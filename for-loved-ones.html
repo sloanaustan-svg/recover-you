@@ -13,24 +13,25 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>For Loved Ones | You Were Strong Too</title>
+  <title>For Loved Ones | You Were Strong Too | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="For the person who loved someone through addiction and has never once been told what that costs. What you were actually watching, what helps, and why boundaries are not punishment.">
+  <meta name="description" content="Austan Sloan and his father on loving someone through addiction. Read the letter, practise setting boundaries and make a plan for the morning after a relapse.">
   <meta name="keywords" content="for loved ones addiction, family of addict support, boundaries not punishment, what helps addiction recovery, relapse plan">
 
-  <meta property="og:title" content="For Loved Ones | You Were Strong Too">
-  <meta property="og:description" content="This page is not for the person in addiction. It is for the person who loved them through it.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:title" content="For Loved Ones | You Were Strong Too | Recover-You">
+  <meta property="og:description" content="Austan Sloan and his father on loving someone through addiction. Read the letter, practise setting boundaries and make a plan for the morning after a relapse.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/mother-hugging-daughter.webp">
+  <meta property="og:image:alt" content="An illustration of a mother holding her daughter close.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/for-loved-ones">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="For Loved Ones | You Were Strong Too">
-  <meta name="twitter:description" content="This page is not for the person in addiction. It is for the person who loved them through it.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:title" content="For Loved Ones | You Were Strong Too | Recover-You">
+  <meta name="twitter:description" content="Austan Sloan and his father on loving someone through addiction. Read the letter, practise setting boundaries and make a plan for the morning after a relapse.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/mother-hugging-daughter.webp">
 
   <link rel="canonical" href="https://recover-you.ca/for-loved-ones">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,14 +60,129 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .loved .v3-hero {
+      --v3-title-size: clamp(74px,8.9vw,132px);
+      --lo-size: min(59vw,920px);
+      --v3-crop: calc(50% + min(21vw,315px)) 12% / var(--lo-size) var(--lo-size);
+      --v3-overlay: linear-gradient(0deg,#09090a 1%,transparent 34%,transparent 68%,#09090aeb),
+                    linear-gradient(90deg,#09090a 1%,#09090af0 11%,transparent 45%,transparent 80%,#09090a);
+      background: none var(--v3-crop) no-repeat, none var(--v3-crop) no-repeat, none var(--v3-crop) no-repeat, #09090a;
+    }
+    .loved .v3-deck { margin-top: 20px; font-size: clamp(20px,1.7vw,25px); max-width: 50%; text-wrap: balance; }
+    .loved .v3-links { gap: 12px 24px; }
+    .loved .v3-links a:not(:first-child) span { color: var(--accent); }
+    .loved .v3-grid { --v3-columns: .87fr 1.13fr; }
+    .loved .v3-punch { text-wrap: pretty; }
+    .loved p a, .loved aside a { font-size: inherit; }
+    .loved #fathers-letter .v3-grid { --v3-columns: .65fr 1.35fr; align-items: center; }
+    .loved .lo-letter {
+      max-width: none; color: #2c241c; background: #f5efe3; padding: clamp(28px,4.4vw,66px);
+      box-shadow: 0 18px 42px #0005; border-top: 4px solid #ba302e;
+    }
+    .loved .lo-letter blockquote { margin: 0; padding: 0; border: 0; }
+    .loved .lo-letter p { font: 400 clamp(19px,1.55vw,23px)/1.55 Georgia,serif; color: inherit; }
+    .loved .lo-letter figcaption { margin: 28px 0 0; padding-top: 18px; border-top: 1px solid #c6bdaa; font: italic 700 19px/1.4 Georgia,serif; color: #622b22; }
+    .loved #after-letter h2 { font-size: clamp(29px,3vw,43px); }
+    .loved #what-helps details:first-of-type { margin-top: 36px; }
+    .loved .lo-distance, .loved #the-distance .v3-quote { font: 600 clamp(22px,2.1vw,32px)/1.38 Poppins,Arial,sans-serif; letter-spacing: -.028em; }
+    .loved .lo-distance { color: #bbb9bb; }
+    .loved #the-distance .v3-quote { margin: 30px 0 0; }
+    .loved #boundaries, .loved #lifeline-plan .v3-wrap { max-width: 980px; }
+    .loved #boundaries .v3-lead { margin-bottom: 16px; }
+    .loved .lo-scenes { margin-block: 32px; }
+    .loved .lo-scenes details[open] summary { color: #ff8183; }
+    .lo-exchange { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-bottom: 16px; }
+    .lo-exchange > div { background: #191a1c; padding: clamp(20px,2.5vw,36px); }
+    .loved .lo-exchange h3 { font: 400 18px/1.45 Lato,Arial,sans-serif; color: #ccc; margin-bottom: 18px; letter-spacing: 0; }
+    .loved .lo-exchange p { font: 600 clamp(18px,1.48vw,21px)/1.5 Poppins,Arial,sans-serif; color: white; letter-spacing: -.02em; border-left: 2px solid var(--accent); padding-left: 16px; }
+    .loved details .lo-note { font-style: italic; max-width: 78ch; }
+    .loved .lo-guilt { max-width: 67ch; }
+    .loved .lo-close { margin-top: 34px; border-top: 1px solid var(--line); padding-top: 28px; }
+    .loved .lo-close p:first-child { margin-bottom: 10px; }
+    .loved .lo-end .v3-actions { margin-top: 0; padding-block: 28px; }
+    .loved #lifeline-plan .v3-grid { --v3-columns: 1fr 1fr; }
+    .loved #lifeline-plan h3 { margin-bottom: 18px; }
+    .loved .lo-urgent { margin: 0 0 44px; padding: 18px 24px; border-left: 3px solid var(--accent); font-size: 16px; background: #222326; }
+    .loved #lifeline-plan .v3-callout { font-size: 21px; color: #fff; font-weight: 700; }
+    .lo-plan { display: flex; align-items: center; gap: 34px; border-top: 1px solid #454548; margin-top: 42px; padding-top: 36px; }
+    .loved .lo-plan .v3-actions { margin-top: 12px; }
+    .loved .lo-plan .v3-kicker { margin-bottom: 10px; }
+    .lo-plan img { image-rendering: pixelated; }
+    .loved .lo-sheet { padding: clamp(24px,3.5vw,46px); background: #191a1c; }
+    .loved .lo-sheet h3 { font-size: clamp(24px,2.5vw,34px); }
+    .loved .lo-sheet p { font-style: italic; }
+    .loved .lo-sheet ol { padding-left: 20px; margin: 24px 0; }
+    .loved .lo-sheet li { margin: 0; padding: 8px 0 10px 4px; border-bottom: 1px solid #444; color: white; }
+    .loved .lo-sheet li::marker { color: #ff8587; font-weight: 700; }
+    .lo-print { padding: 13px 18px; border: 0; border-radius: 3px; background: #c71920; color: white; font: 700 16px/1.35 Lato,Arial,sans-serif; }
+    .lo-print:hover { background: #a80f15; }
+    .lo-paper-only { display: none; }
+    @media screen and (min-width: 761px) and (max-width: 1100px) {
+      .loved .v3-hero { --lo-size: 67vw; min-height: 585px; }
+      .loved .v3-links { gap: 10px 16px; }
+      .loved .v3-links a { font-size: 15px; background: #151516; padding: 0 10px; }
+      .loved .v3-links a:first-child { background: #c71920; }
+    }
+    @media screen and (max-width: 760px) {
+      .loved .v3-hero {
+        min-height: 0; padding: calc(61vw + 52px) 0 24px;
+        --v3-overlay: linear-gradient(180deg,#09090a 48px,transparent calc(50px + 19vw),transparent calc(50px + 45vw),#09090a calc(50px + 74vw));
+        background: none center / cover no-repeat, none center 44px / 100% auto no-repeat, #09090a;
+      }
+      .loved h1 { font-size: 16.8vw; }
+      .loved .v3-intro, .loved .v3-deck { max-width: 440px; }
+      .loved .v3-links { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+      .loved .v3-links a { justify-content: center; padding: 6px; text-align: center; text-wrap: balance; }
+      .loved .v3-links a:first-child { grid-column: 1 / -1; }
+      .loved .v3-links a:not(:first-child) { background: #212124; }
+      .lo-exchange { grid-template-columns: 1fr; }
+      .lo-plan { flex-direction: column-reverse; align-items: start; gap: 22px; }
+      .loved .lo-letter { padding: 26px 22px; }
+      .loved .lo-letter p { font-size: 18px; }
+    }
+    @media print {
+      .loved .v3-section, .loved .v3-hero { padding: 8pt 0; }
+      .loved .v3-kicker, .loved h2 { break-after: avoid; margin-bottom: 8pt; }
+      .loved h1 { font-size: 29pt; }
+      .loved h1 br { display: none; }
+      .loved .v3-deck, .loved .v3-intro { max-width: none; margin-top: 4pt; }
+      .loved .v3-punch, .loved .v3-lead, .loved #the-distance .v3-quote, .loved #lifeline-plan .v3-callout { font: bold 12pt/1.3 Arial,sans-serif; margin: 8pt 0; }
+      .loved h2, .loved #after-letter h2, .loved .lo-distance { font: bold 17pt/1.2 Arial,sans-serif; }
+      .loved .lo-letter, .loved .lo-urgent, .loved .lo-plan, .loved .lo-sheet, .loved #fathers-letter { break-inside: avoid; }
+      .loved .lo-letter { padding: 14pt; box-shadow: none; border: 1px solid #888; }
+      .loved .v3-grid > div:first-child { margin-bottom: 8pt; }
+      .loved #lifeline-plan { break-before: page; }
+      .loved #lifeline-plan .v3-grid { display: grid; gap: 20pt; }
+      .loved #lifeline-plan h3 { margin-bottom: 8pt; }
+      .loved .lo-close { margin: 8pt 0 0; padding: 6pt 0 0; break-inside: avoid; }
+      .loved .lo-end { display: none; }
+      .loved .lo-letter p, .loved .lo-letter figcaption { font: 12pt/1.4 Georgia,serif; }
+      .loved .lo-letter figcaption { margin-top: 8pt; padding-top: 8pt; }
+      .loved .lo-scenes { margin-block: 10pt; }
+      .loved summary, .loved details[open] { padding: 6pt 0; }
+      .loved .lo-exchange > div, .loved .lo-urgent { padding: 6pt; }
+      .loved .lo-exchange p, .loved .lo-exchange h3, .loved .lo-urgent { font: 11pt/1.3 Arial,sans-serif; margin-bottom: 6pt; }
+      .loved .lo-plan { margin-top: 12pt; padding-top: 10pt; gap: 12pt; }
+      .loved .lo-plan img { width: 84pt; height: 84pt; }
+      .loved .lo-plan .v3-actions, .loved .v3-actions { display: none; }
+      .loved .lo-paper-only { display: block; }
+      .loved .lo-sheet { margin: 0; padding: 0; break-before: page; }
+      .loved .lo-sheet li { padding: 10pt 0 80pt; font: bold 13pt/1.25 Arial,sans-serif; border-bottom: 1px solid #999; }
+      .loved .lo-sheet h3 { font-size: 22pt; }
+      .loved.sheet-only > :not(#your-call), .loved.sheet-only #your-call > :not(.lo-sheet) { display: none !important; }
+      .loved.sheet-only .lo-sheet { break-before: auto; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "For Loved Ones | You Were Strong Too",
-    "description": "This page is not for the person in addiction. It is for the person who loved them through it.",
+    "headline": "For Loved Ones | You Were Strong Too | Recover-You",
+    "description": "Austan Sloan and his father on loving someone through addiction. Read the letter, practise setting boundaries and make a plan for the morning after a relapse.",
     "url": "https://recover-you.ca/for-loved-ones",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -98,7 +214,7 @@
 
     <!-- Back to top button -->
     <div class="sk__back-to-top-wrap">
-      <a class="sk__back-to-top" href="#smooth-content"><span class="sk__back-to-top"></span></a>
+      <a class="sk__back-to-top" href="#smooth-content" aria-label="Back to top"><span class="sk__back-to-top"></span></a>
     </div>
 
     <!-- Mobile menu bar -->
@@ -183,7 +299,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -251,227 +366,268 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ======================== PLAIN HERO ======================== -->
-        <section class="ry-page-hero ry-hero--plain" id="page-hero">
-          <div class="container ry-page-hero__inner">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-ed-eyebrow">// For Loved Ones</span>
-                <h1 class="ry-ed-title">You Were <span>Strong</span><br>Too.</h1>
-                <p class="ry-ed-lead">This page is not for the person in addiction. It is for the person who loved them through it, who is still loving them through it, and who has never once been told what that actually costs.</p>
-              </div>
+        <article class="v3 loved" aria-labelledby="loved-title">
+          <header id="page-hero" class="v3-hero" style="background-image: var(--v3-overlay), url('images/webp/mother-hugging-daughter.webp')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">For loved ones <span>6 min read</span></div>
+              <h1 id="loved-title">You were <br><em>strong</em> too.</h1>
+              <p class="v3-deck">I used to think I was the strong one.</p>
+              <p class="v3-intro">This page is for the person who loved someone through addiction. And for the person who’s still waiting for the phone to ring.</p>
+              <nav class="v3-links" aria-label="On this page">
+                <a href="#fathers-letter">My father’s letter <span aria-hidden="true">↓</span></a>
+                <a href="#boundaries">Setting a boundary <span aria-hidden="true">↓</span></a>
+                <a href="#lifeline-plan">After a relapse <span aria-hidden="true">↓</span></a>
+              </nav>
             </div>
-          </div>
-        </section>
+          </header>
 
-        <!-- ======================== FROM THE FOUNDER ======================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="from-the-founder">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-ed-label">// From the founder</span>
-                <div class="ry-ed-rule"></div>
-                <div class="ry-ed-body">
-                  <p>I used to think I was the strong one.</p>
-                  <p>I survived addiction. I clawed my way back from something that kills people. For a long time, that felt like the harder thing. The thing that asked more from a person than most people are ever asked to give.</p>
-                  <p>I don't think that anymore.</p>
-                  <p>What I've come to understand, slowly and with some difficulty, is that the people who loved me through it were doing something I could not have done. They were watching someone they loved dismantle himself in real time, and they had no lever to pull. No amount of love, logic, pleading, or presence could make me choose differently before I was ready to choose.</p>
-                  <p>Here is the part that took me a long time to sit with: I got a break from it. A destructive break, a temporary one, one that made everything worse in the long run, but a break nonetheless. When it got to be too much, I had an escape hatch I could reach for that would take the edge off the unbearable. The crash was brutal. The cost was everything. But for a moment, there was <em>'relief'.</em></p>
-                  <p>My father never drank. He had no version of that. What I was feeling, he felt too. The fear, the grief, the helplessness, and he felt it raw, unfiltered, with nowhere to put it and no way to turn it down. Every day. For years. While holding down a life, showing up to work, and trying not to let the waiting swallow him whole.</p>
-                  <p>My daughter felt it too. In the way children do, not always understanding what was happening, but feeling every bit of it.</p>
-                  <p>They had to find a way to keep living while holding a truth I could not face yet: that one day, they might get a phone call. That I might not make it. And that it would be my choice, not theirs, that decided it.</p>
-                  <p>I don't know what that takes. I know it's not nothing.</p>
-                </div>
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="from-the-founder" class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">Austan Sloan</div>
+                <h2>I got a break from it.</h2>
+                <p>I survived addiction. I clawed my way back from something that kills people. For a long time, that felt like the harder thing.</p>
+                <p class="v3-punch">I don’t think that anymore.</p>
               </div>
-            </div>
+              <div>
+                <p>Here’s the part that took me a long time to sit with. When it got to be too much, I had an escape hatch. A destructive one. A temporary one. One that made everything worse in the long run.</p>
+                <p>The crash was brutal. The cost was everything. But for a moment, there was relief.</p>
+                <p><strong>My father never drank. He had no version of that.</strong></p>
+                <p>The fear, the grief, the helplessness. He felt it raw, unfiltered, with nowhere to put it and no way to turn it down. Every day. For years. While holding down a life, showing up to work and trying not to let the waiting swallow him whole.</p>
+                <p>My daughter felt it too. In the way children do, not always understanding what was happening, but feeling every bit of it.</p>
+                <p>They had to keep living with the possibility that one day they might get a phone call. That I might not make it. And there wasn’t a lever either one of them could pull to make me choose differently.</p>
+                <p><strong>I don’t know what that takes. I know it’s not nothing.</strong></p>
+              </div>
+            </section>
           </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
 
-        <!-- ====================== THE FATHER'S LETTER ====================== -->
-        <section id="fathers-letter">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 col-xl-7">
-                <span class="ry-ed-label">// My father watched all of it. I asked him to write something. This is what he said.</span>
-                <figure class="ry-testimony" style="margin-top:24px;">
-                  <blockquote>
+          <section id="fathers-letter" class="v3-band" aria-labelledby="letter-title">
+            <div class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">In his own words</div>
+                <h2 id="letter-title">My father watched all of it.</h2>
+                <p>I asked him to write something. This is what he said.</p>
+              </div>
+              <figure class="lo-letter">
+                <blockquote>
                     <p>There were times when I felt like I was watching you slip further away and there was nothing I could do to stop it. That kind of helplessness is something a father never forgets. The worry, the sleepless nights, the fear of getting the worst kind of phone call. It stays with you.</p>
-                    <p style="margin-top:20px;">But so does something else: love. It never left, not for a second.</p>
-                    <p style="margin-top:20px;">Seeing you now, putting in the work to get your life back, means more to me than I can fully put into words. I know the strength it takes to face what you've faced. I know it isn't easy. And I want you to know that I see it. I see you.</p>
-                    <p style="margin-top:20px;">I'm proud of you, not just for being sober, but for choosing to keep going, one day at a time. That matters more than anything. No matter what's behind us, I'm here. Always.</p>
+                    <p>But so does something else: love. It never left, not for a second.</p>
+                    <p>Seeing you now, putting in the work to get your life back, means more to me than I can fully put into words. I know the strength it takes to face what you've faced. I know it isn't easy. And I want you to know that I see it. I see you.</p>
+                    <p>I'm proud of you, not just for being sober, but for choosing to keep going, one day at a time. That matters more than anything. No matter what's behind us, I'm here. Always.</p>
                   </blockquote>
-                  <figcaption class="ry-testimony__attrib">Austan's father</figcaption>
-                </figure>
+                <figcaption>Austan’s father</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section id="after-letter" class="v3-wrap v3-section">
+            <div class="v3-narrow">
+              <h2>I included his full letter because it earns its ending.</h2>
+              <p>What preceded it was nearly twenty-five years of addiction, hospitalizations, suicide attempts and nights I simply should not have survived. My father sat through all of it.</p>
+              <p class="v3-punch">He didn’t know how it would end. Neither did I.</p>
+              <p>Not every story lands where ours did. I know that. People do get better. Not all of them, not always, not on any timeline that feels reasonable from where you’re standing.</p>
+              <p>And if you’ve already lost the person you came here thinking about, please don’t read my father’s letter as a list of things you could’ve done differently.</p>
+            </div>
+          </section>
+
+          <section id="what-you-were-watching" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">What you were watching</div>
+                <h2>“If I were enough, things would be different.”</h2>
+                <p>When someone keeps picking up the very thing that’s tearing your family apart, it can look a hell of a lot like they love it more than they love you.</p>
+              </div>
+              <div>
+                <p>I can tell you what it looked like from inside my own skin. I was reaching for relief from something I didn’t know how to live with. Trauma was part of my story. I can’t tell you how much of that fits the person you love.</p>
+                <p>Understanding why I kept reaching for that escape hatch doesn’t erase a single night my father lay awake.</p>
+                <p class="v3-punch">His love for me was never in question. Neither was mine for him.</p>
+                <p>You can understand someone’s pain and still be furious about what they did with it.</p>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ===================== AFTER THE LETTER ===================== -->
-        <section id="after-letter">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <div class="ry-ed-body">
-                  <p>I included his full letter because it earns its ending. The relief and the pride at the close of it did not come cheaply. What preceded it was nearly twenty-five years of addiction, hospitalizations, suicide attempts, and nights I simply should not have survived. My father sat through all of it. He did not know how it would end. Neither did I.</p>
-                  <p>Not every story lands where ours did. I know that. But if there is one thing I want you to take from his words, it is that the ending he describes is possible. People do get better. Not all of them, not always, not on any timeline that feels reasonable from where you are standing. But it happens. And sometimes the people who watched the worst of it get to be there for that too.</p>
-                  <p>If you're here because you love someone in addiction, or someone in recovery who keeps slipping, or someone you're not sure you can keep watching, this page is for you. Not for them. <em><strong class="ry-hl">For you.</strong></em></p>
-                  <p>I have built this site on one principle: no borrowed wisdom dressed up as insight, no soft landings, no telling people what they want to hear when the truth would do more. I have held to that for the person in addiction across every page here. I will hold to it here too.</p>
-                  <p>What that means for you: some of what follows will sit uncomfortably with what you already believe, what you have already tried, or what feels like the loving thing to do. That discomfort is worth listening to. The most useful path forward for a loved one is almost always the one that feels the least natural, because everything your instincts are telling you to do comes from love, and love alone has never been enough to get someone sober.</p>
-                  <p>This page is not going to tell you to stop loving them. It is going to try to redirect some of that love somewhere it can actually do something.</p>
+          <section id="what-helps" class="v3-wrap v3-section">
+            <div class="v3-narrow">
+              <div class="v3-kicker">What helps</div>
+              <h2>Before you have that conversation again</h2>
+              <p>If you’re so angry you can barely get the words out, you’re allowed to take a minute. Their recovery doesn’t hinge on you delivering the perfect bloody sentence.</p>
+              <details>
+                <summary>When you want to ask, “How could you do this to us?”</summary>
+                <p>Maybe what you mean is “I was scared out of my mind last night.” Say that. You can ask if now’s a good time to talk. And you can say, “I know you were hurting. I’m still hurt that you lied to me.” Both can be true.</p>
+              </details>
+              <details>
+                <summary>When you’re checking their phone or sniffing their breath</summary>
+                <p>Of course you want to know. You’re trying to get ahead of the next awful surprise. But you cannot monitor your way to someone else’s recovery. What’s all that checking costing you in sleep, work and time with the other people you love?</p>
+              </details>
+              <details>
+                <summary>When you’re about to call in sick for them again</summary>
+                <p>There’s a difference between sitting beside someone while they make a hard call and spending your morning inventing a story for their boss. You can offer one and decline the other.</p>
+              </details>
+              <details>
+                <summary>When you want to reach out and have no idea what to say</summary>
+                <p>A text. A meal. Showing up without an agenda. “I made too much soup. Want some?” Sometimes it’s a relief to have one conversation that has absolutely nothing to do with addiction.</p>
+              </details>
+            </div>
+          </section>
+
+          <section id="the-distance" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">The distance between two sentences</div>
+                <h2 class="lo-distance">“I’m done with you. I can’t watch you destroy yourself.”</h2>
+                <p class="v3-quote v3-callout">“I love you, but I have to take a step back.”</p>
+              </div>
+              <div>
+                <p>In my experience, the distance between those two sentences is infinite. They can sound similar from the outside. They land completely differently on the inside.</p>
+                <p>I know this because I’ve been on the receiving end of both. The version that carried the promise of reconnection became something I held onto. Not immediately. But it was there when I needed it.</p>
+                <p><strong>That’s what it meant to me. It doesn’t obligate you to make that promise.</strong></p>
+                <p>You’re allowed to step back, leave or stop contact. You don’t owe anyone access to you at the expense of your safety.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="boundaries" class="v3-wrap v3-section">
+            <div class="v3-kicker">Boundaries</div>
+            <h2>What can I actually say?</h2>
+            <p class="v3-lead">If they didn’t change a damn thing tomorrow, what would you still need to do for yourself today?</p>
+            <p>Start there. Pick a situation. Their words are in quotes. The replies are yours to try on. Leave out any offer you can’t or don’t want to make.</p>
+            <div class="lo-scenes">
+              <details open>
+                <summary>The 2 a.m. argument</summary>
+                <div class="lo-exchange">
+                  <div>
+                    <h3>“You’re hanging up on me?”</h3>
+                    <p>I love you. I’m too tired and too angry to have this conversation tonight. I’m going to bed. I’ll call you after breakfast.</p>
+                  </div>
+                  <div>
+                    <h3>“You always say we should talk. Now I’m talking.”</h3>
+                    <p>I do want to talk. I’m still going to bed.</p>
+                  </div>
+                </div>
+                <p class="lo-note">If you offer a call in the morning, make it one you can actually make.</p>
+              </details>
+              <details>
+                <summary>Money</summary>
+                <div class="lo-exchange">
+                  <div>
+                    <h3>“Can you send me some money? I’ll pay you back Friday.”</h3>
+                    <p>I can’t lend you money. I can drop off groceries on my way home if you’d like.</p>
+                  </div>
+                  <div>
+                    <h3>“So you don’t trust me.”</h3>
+                    <p>We can talk about trust another time. I’m not lending money today.</p>
+                  </div>
+                </div>
+                <p class="lo-note">The groceries are optional. You can stop after the first sentence. You don’t have to make someone go hungry to prove a point, either.</p>
+              </details>
+              <details>
+                <summary>Your home</summary>
+                <div class="lo-exchange">
+                  <div>
+                    <h3>“Can I stay at your place tonight?”</h3>
+                    <p>I’m not comfortable having you here tonight. I can help you make a couple of calls to find somewhere else.</p>
+                  </div>
+                  <div>
+                    <h3>“You’d leave me with nowhere to go?”</h3>
+                    <p>I’m worried about you, too. My place still isn’t an option tonight.</p>
+                  </div>
+                </div>
+                <p class="lo-note">You decide what feels safe in your home. If a conversation could put you or a child in danger, focus on getting safe. You can leave the explanation for later.</p>
+              </details>
+              <details>
+                <summary>Being their only support</summary>
+                <div class="lo-exchange">
+                  <div>
+                    <h3>“You’re the only person I can call.”</h3>
+                    <p>I’m glad you called. I’ve got twenty minutes. Before I go, can we figure out who else you’d feel okay calling?</p>
+                  </div>
+                  <div>
+                    <h3>“Oh bullshit. You’re leaving, just like everyone else.”</h3>
+                    <p>I hear how much that hurts. I can stay on the phone for those twenty minutes.</p>
+                  </div>
+                </div>
+                <p class="lo-note">You can offer a specific time if that helps. You don’t have to promise you’ll always pick up.</p>
+              </details>
+            </div>
+            <p class="lo-guilt">You may feel guilty anyway. Sit with that for a minute before you take back the boundary. Feeling guilty doesn’t tell you whether you’ve done something wrong.</p>
+          </section>
+
+          <section class="v3-band" id="lifeline-plan">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">After a relapse</div>
+              <h2>The Recovery Lifeline Plan</h2>
+              <p class="v3-lead">Built when things are good. Reached for when they aren’t.</p>
+              <aside class="lo-urgent">
+                <strong>If you suspect an opioid overdose, call <a href="tel:911">911</a> immediately.</strong> Give naloxone if available and follow the dispatcher’s instructions. <a href="https://www.canada.ca/en/health-canada/services/opioids/overdose.html">Health Canada’s overdose guidance</a>
+              </aside>
+              <div class="v3-grid">
+                <div>
+                  <h3>The morning after</h3>
+                  <p>Imagine waking up with “not again” already playing on repeat. Now you’ve got to figure out who to call, what to say and whether the person who picks up is going to make you feel worse.</p>
+                  <p>What if you’d already had that conversation?</p>
+                  <p class="v3-callout">“I used last night. Can we do what we talked about?”</p>
+                  <p>If everyone’s safe, start with what you agreed to. Maybe that’s sitting together while they call their counsellor. The questions about what happened and what it means for the relationship can wait.</p>
+                </div>
+                <div>
+                  <h3>Before the call</h3>
+                  <p>I built this for people leaving treatment or in a stretch of stability. Sit down together when you both have the room for it. If things are still going sideways every week, get support now. The paperwork can wait.</p>
+                  <p>Agree on who gets the call, who’s next if they don’t answer, what help is welcome and where your limits are. A sponsor can be that person. So can someone else who’s agreed to the job.</p>
+                  <p>Practise the first two sentences out loud. Keep a copy somewhere you can both find it.</p>
+                  <a href="resources-alberta-health#call-map-title">Find support in Alberta <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+              <div class="lo-plan">
+                <img src="images/recovery-lifeline-plan-qr.png" width="136" height="136" alt="QR code to open the Recovery Lifeline Plan PDF">
+                <div>
+                  <div class="v3-kicker">Scan or download · Seven-page PDF</div>
+                  <p>Pages 2–4 are for the person in recovery. <strong>Pages 5 and 6 are yours.</strong> On page 7 you sign it together.</p>
+                  <p class="lo-paper-only">recover-you.ca/assets/recovery-lifeline-plan.pdf</p>
+                  <div class="v3-actions">
+                    <a href="assets/recovery-lifeline-plan.pdf" download="recovery-lifeline-plan.pdf" target="_blank" rel="noopener">Download the plan ↓</a>
+                    <a href="assets/recovery-lifeline-plan.pdf#page=5" target="_blank" rel="noopener">Open at page 5 ↗</a>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ================= WHAT YOU WERE ACTUALLY WATCHING ================= -->
-        <section id="what-you-were-watching">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-ed-label">// What you were actually watching</span>
-                <div class="ry-ed-rule"></div>
-                <div class="ry-ed-body">
-                  <p>When someone you love is deep in addiction, the behaviour you're witnessing looks like a choice. It looks like selfishness. It looks like they love the substance more than they love you, more than they love themselves, more than they love anything worth keeping.</p>
-                  <p>That framing is understandable. Any reasonable person watching from the outside would arrive at the same conclusion. You are not wrong to think and feel that way. We are taught to read character by what people do, not by what they say. But in the often counterintuitive world of trauma laced addiction, that read is incomplete, and it matters that you understand why. Not to excuse what happened, but because the way you understand it will shape everything you do next.</p>
-                  <p>Here is what that incomplete picture misses: in trauma, we are almost always applying moral frameworks to what are actually physiological reactions. The person you love was not just making bad decisions. They were running survival responses through a nervous system that had learned, often long before the addiction started, that the world was not safe. The shame, the secrecy, the cycle of promises and relapse, these look like character failures from the outside. From the inside, they are the architecture of a person trying to manage unbearable internal states with the only tools they had. Many of us in recovery were not failed adults. We were very old children who never got to finish growing up.</p>
-                  <p>And those moral frameworks do not stay contained to the person in addiction. They bleed into the people around them. If he keeps doing this, he must not love us enough. If she wanted to get better, she would. If I were enough, things would be different. These are not irrational thoughts. They are the natural conclusions of watching someone destroy themselves and trying to make sense of it through a human lens.</p>
-                  <p>But try this lens instead: what you were watching was a desperate bid for relief from a nervous system in genuine distress, hijacked by both trauma and addiction, reaching for the only thing that had ever made the unbearable feel manageable, even temporarily.</p>
-                  <p>It sits differently that way. It does not erase the damage. It does not mean the behaviour was acceptable. But it opens a door that moral framing keeps locked, and that door is empathy. Not the kind that pulls you under with them. The kind that lets you stay present without losing yourself entirely.</p>
-                </div>
+          <section id="your-call" class="v3-wrap v3-section v3-grid">
+            <div>
+              <div class="v3-kicker">Your side of the call</div>
+              <h2>When you hang up, who do <em>you</em> call?</h2>
+              <p>There’s a version of love that erases the person doing the loving. It happens slowly, across a hundred small accommodations, a hundred moments of putting your own needs on the shelf because the crisis in front of you felt more urgent.</p>
+              <p>Then one day you look up and you’re exhausted, resentful and barely recognizable to yourself. And somehow you feel guilty about that too.</p>
+              <p>You deserve somebody who’ll stay on the phone long enough to hear how <em>you’re</em> doing.</p>
+              <p><a href="https://smartrecovery.org/family">SMART Recovery Family &amp; Friends</a> offers free meetings for people affected by someone else’s addiction.</p>
+              <div class="lo-close">
+                <p>My father got to write the last paragraph of that letter. I’m grateful he did.</p>
+                <p class="v3-punch">But the first paragraph is why this page is here.</p>
               </div>
             </div>
-          </div>
-        </section>
-
-        <!-- =================== WHAT HELPS AND WHAT DOESN'T =================== -->
-        <section id="what-helps">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-ed-label">// What helps and what doesn't</span>
-                <div class="ry-ed-rule"></div>
-                <div class="ry-ed-body">
-                  <p>Most advice aimed at loved ones of people in addiction falls into one of two traps. It is either so soft it is useless, or so clinical it feels like it was written for somebody else's life. What follows is neither. It is drawn from research, from lived experience on both sides, and from the honest reality of what actually moves the needle, and what quietly makes things worse.</p>
-                </div>
-
-                <span class="ry-ed-subhead ry-ed-subhead--helps">What actually helps</span>
-                <div class="ry-ed-grid">
-                  <div class="ry-ed-grid__item ry-ed-grid__item--helps"><strong>Regulate yourself first</strong><p>The emotional state you bring into a conversation with someone in active addiction or early recovery is not neutral. A nervous system in distress is contagious. When you approach them anxious, angry, or braced for the worst, their system reads it instantly and answers in kind, usually by shutting down, getting defensive, or reaching for whatever makes the feeling stop. This is not a character flaw. It is biology. The single most powerful thing you can offer someone in that state is your own calm. That means doing whatever you need to do to find it before the conversation, not during it.</p></div>
-                  <div class="ry-ed-grid__item ry-ed-grid__item--helps"><strong>Validate without endorsing</strong><p>There is a difference between telling someone their feelings make sense and telling them their behaviour is acceptable. Loved ones often collapse these two because it feels like you cannot do one without doing the other. You can. &ldquo;I can see you are overwhelmed&rdquo; is not the same as &ldquo;so it makes sense you relapsed.&rdquo; Keeping those two separate is one of the more useful skills you can build.</p></div>
-                  <div class="ry-ed-grid__item ry-ed-grid__item--helps"><strong>Ask before you push</strong><p>One of the defining features of trauma laced addiction is a history of having no control over what happens to you. Restoring even small amounts of agency matters more than it sounds. Asking &ldquo;is now a good time to talk about what happened, or do you need a bit longer?&rdquo; is not weakness. It is the difference between a conversation that opens something and one that slams everything shut.</p></div>
-                  <div class="ry-ed-grid__item ry-ed-grid__item--helps"><strong>Keep showing up in small ways</strong><p>Recovery is not linear and neither is the relationship around it. Grand gestures matter less than consistency. A text. A meal. Showing up without an agenda. The message underneath all of it is: I am still here, and I am not keeping score today.</p></div>
-                </div>
-
-                <span class="ry-ed-subhead ry-ed-subhead--hurts">What makes it worse</span>
-                <div class="ry-ed-grid">
-                  <div class="ry-ed-grid__item ry-ed-grid__item--hurts"><strong>Absorbing the chaos</strong><p>This is the most common default, and the one most likely already happening for whoever is reading this. Calling in sick for them. Covering the financial fallout. Smoothing things over with people they have hurt. Every time the natural consequences of the addiction get absorbed by the people around it, the feedback loop that might otherwise create motivation gets interrupted. Helping someone into treatment is support. Helping them avoid the reality of what their addiction is costing them is something else entirely.</p></div>
-                  <div class="ry-ed-grid__item ry-ed-grid__item--hurts"><strong>Shame and blame</strong><p>&ldquo;How could you do this to us&rdquo; and &ldquo;why can't you just stop&rdquo; are not questions. They are accusations dressed as questions, and the answer they produce is not honesty. It is withdrawal, defensiveness, and the quiet reinforcement of the belief that they are too broken to recover. Moving from &ldquo;what is wrong with you&rdquo; to &ldquo;what happened to you&rdquo; is not letting them off the hook. It is choosing the framing that actually has a chance of reaching them.</p></div>
-                  <div class="ry-ed-grid__item ry-ed-grid__item--hurts"><strong>Tough love as abandonment</strong><p>Boundaries are necessary. Withdrawing care entirely is a different thing. For someone whose addiction is rooted in trauma, and whose trauma is often rooted in early experiences of abandonment or neglect, being cut off completely during a relapse can confirm the belief they've carried their whole lives: that they are fundamentally unlovable, that people always leave, that there is no point. This is not an argument against consequences. It is an argument for knowing the difference between a consequence and a wound.</p></div>
-                  <div class="ry-ed-grid__item ry-ed-grid__item--hurts"><strong>Surveillance and policing</strong><p>Checking phones, sniffing breath, tracking movements. It feels like vigilance. What it builds is a dynamic where the person in addiction becomes more secretive, more skilled at hiding, and less likely to come to you when something is actually wrong. It also locks you into a role that will exhaust you completely, because you cannot monitor your way to someone else's recovery.</p></div>
-                </div>
-              </div>
+            <div class="lo-sheet">
+              <div class="v3-kicker">Recover-You &nbsp; / &nbsp; For loved ones</div>
+              <h3>My side of the call</h3>
+              <p>“I’ve spent the last hour talking about how they’re doing. Can I talk about how I’m doing for a minute?”</p>
+              <ol>
+                <li>Who I can call and how to reach them</li>
+                <li>What I need from them</li>
+                <li>What I’m willing to do today</li>
+                <li>What I’m leaving for someone else</li>
+              </ol>
+              <p class="lo-paper-only">recover-you.ca/for-loved-ones</p>
+              <button type="button" class="lo-print v3-screen" hidden>Print my worksheet</button>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ======================= THE DISTANCE QUOTE ======================= -->
-        <section id="the-distance">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 col-xl-7">
-                <figure class="ry-testimony">
-                  <blockquote><p>In my experience, the distance between &ldquo;I'm done with you, I can't watch you destroy yourself&rdquo; and &ldquo;I love you, but I have to take a step back&rdquo; is infinite. They can sound similar from the outside. They land completely differently on the inside.</p></blockquote>
-                  <figcaption class="ry-testimony__attrib">Austan Sloan, Founder, Recover-You</figcaption>
-                </figure>
-                <div class="ry-testimony" style="margin-top:32px;">
-                  <blockquote>
-                    <p style="font-size:1rem; font-style:normal; color:rgba(255,255,255,0.75);">Even when you say the loving version, it may not land that way. You may get &ldquo;oh bullshit, you are leaving, just like everyone else.&rdquo; That response is real, and it will hurt, and it does not mean you said the wrong thing. It means you are talking to someone whose history has taught them that people who leave do not come back. You cannot fix that belief in the moment. What you can do is mean what you said, and follow through when they are ready.</p>
-                    <p style="font-size:1rem; font-style:normal; color:rgba(255,255,255,0.75); margin-top:16px;">I know this because I have been on the receiving end of both. The version that carried the promise of reconnection, that made clear the door was not being closed permanently, became something I held onto. Not immediately. But it was there when I needed it.</p>
-                  </blockquote>
-                </div>
-              </div>
+          <nav class="v3-band lo-end" aria-label="Continue reading">
+            <div class="v3-wrap v3-actions">
+              <a href="#fathers-letter">Read his letter again ↑</a>
+              <a href="start-here">Start Here →</a>
+              <button type="button" hidden data-v3-print>Print the full guide</button>
             </div>
-          </div>
-        </section>
-
-        <!-- ==================== BOUNDARIES ARE NOT PUNISHMENT ==================== -->
-        <section id="boundaries">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-ed-label">// Boundaries are not punishment</span>
-                <div class="ry-ed-rule"></div>
-                <div class="ry-ed-body">
-                  <p>If there is one word that gets more misused in the world of addiction and recovery than any other, it is boundaries. It gets weaponized, collapsed into ultimatums, confused with punishment, and abandoned out of guilt the moment it is tested.</p>
-                  <p>A boundary is not something you set to control another person. It is something you set to protect yourself. That distinction matters more than it sounds, because the moment a boundary becomes about changing the other person's behaviour, it stops being a boundary and starts being a negotiation you are guaranteed to lose. Every. Single. Time.</p>
-                  <p>The other thing worth naming so you're prepared before going in: setting a boundary with someone in active addiction will almost certainly be met with resistance, guilt, anger, or all three. That resistance is not evidence the boundary is wrong. In most cases it is evidence the boundary is necessary. If it did not matter, there would be no reaction.</p>
-                  <p>One more thing before we get into what boundaries actually look like in practice. If you are setting a boundary because you want them to finally understand you mean business, to see that you are serious this time, to shock them into changing, you have got it twisted. I say that with love, but it is the truth.</p>
-                </div>
-
-                <blockquote class="ry-pullquote">
-                  <p>Before you set a boundary, ask yourself one honest question: am I setting this because I genuinely need it for my own sanity, or am I setting it because I want them to hurt the way they have been hurting me?</p>
-                </blockquote>
-
-                <div class="ry-ed-body">
-                  <p>One of those answers is healthy. The other resembles malice, even if it is dressed up in the language of self-care. And I promise you, in the likely event that a malice-driven boundary blows up in your face, you will be farther from your loved one than when you started, and they will be more defensive and more closed off for it. You will have confirmed something they already feared: that people do not actually show up for them, they just find more sophisticated ways to punish them.</p>
-                </div>
-
-                <div class="ry-scope-box">
-                  <p>Boundaries are not a performance of seriousness. They are not leverage. They are not a message you're sending to the person in addiction. They are an act of not abandoning yourself in the process of loving someone who is currently unable to love themselves well.</p>
-                  <p>There is a version of love that erases the person doing the loving. It happens slowly, across a hundred small accommodations, a hundred moments of putting your own needs on the shelf because the crisis in front of you felt more urgent. Then one day you look up and you have lost your footing entirely. You are exhausted and resentful and barely recognizable to yourself, and somehow you feel guilty about that too.</p>
-                  <p>That is not love. That is self erasure wearing love's clothes.</p>
-                  <p><strong>You cannot be a stable presence for someone in chaos if the chaos has consumed you too. The boundary is not for them. It is for you. It is how you stay intact enough to still be there when they are ready. And if they never get ready, it is how you stay intact regardless.</strong></p>
-                </div>
-
-                <div class="ry-ed-grid" style="margin-top:48px;">
-                  <div class="ry-ed-grid__item"><strong>Your physical space</strong><p>You are allowed to decide what happens in your home. Substances in the house, people under the influence in the house, behaviour that makes your home feel unsafe: these are things you get to have a position on. &ldquo;If you choose to use, you cannot be here tonight&rdquo; is not cruelty. It is a decision about your own space.</p></div>
-                  <div class="ry-ed-grid__item"><strong>Your emotional capacity</strong><p>You are not your loved one's therapist, their crisis line, or their emotional storage unit. Loving someone does not obligate you to be available for every spiraling conversation at every hour, or to absorb rage that belongs somewhere else. &ldquo;I love you and I want to support you, but I cannot be your only source of support&rdquo; is a complete sentence. Meaning it is the hardest part.</p></div>
-                  <div class="ry-ed-grid__item"><strong>Your finances</strong><p>Money that goes toward keeping someone comfortable in their addiction is not help, it is insulation from the consequences that might otherwise create motivation. Paying for groceries, a medical appointment, or a treatment program is different from covering rent so the fallout of active use never fully arrives. You are allowed to know the difference and act on it.</p></div>
-                  <div class="ry-ed-grid__item"><strong>Your conversations</strong><p>You do not have to engage with someone who is under the influence. You do not have to sit in arguments that go nowhere at 2am. &ldquo;I am not able to have this conversation right now, but I want to when you are in a better place&rdquo; is not abandonment. It is refusing to let the addiction set the terms of your relationship.</p></div>
-                </div>
-
-                <p class="ry-ed-aside">A note on guilt: when you set a boundary and someone you love responds with pain or anger, the guilt that follows can feel like confirmation that you did something wrong. It is almost never that. Guilt in this context is usually the feeling of doing something unfamiliar, something that cuts against years of instinct and accommodation. It passes. The boundary, if it is the right one, holds.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE RECOVERY LIFELINE PLAN ==================== -->
-        <section id="lifeline-plan">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-ed-label">// The recovery lifeline plan</span>
-                <div class="ry-ed-rule"></div>
-                <div class="ry-ed-body">
-                  <p>Everything above is about understanding. This next part is about preparing.</p>
-                  <p>A relapse is not the end of the story. It is a flaw in the design of the recovery, and like any flaw, it carries information. The only way a relapse becomes a true failure is if nothing is learned from it, and no one shows up.</p>
-                  <p>The Recovery Lifeline Plan exists so that the worst morning has a shape to it. So that when the person you love wakes up crushed by shame and regret, already drowning in &ldquo;not again,&rdquo; they are not also trying to figure out who to call, what to say, how to ask for help, and whether the person they call is going to make it worse. The two of you already figured that out. Together. While both of you were clear headed enough to do it well.</p>
-                  <p>This is not a sponsor call. A sponsor call is valuable and has its place, but a sponsor is responding in real time, from whatever headspace they happen to be in that day, without preparation. This plan is different. The person on the other end of that call has already said yes. Not just yes to being called, but yes to a specific role, a specific response, and a specific set of actions. They already know what they are doing when they pick up the phone. That call has been rehearsed, prepared for, and agreed to in advance.</p>
-                  <p>The plan below is a loose framework. It names the things that tend to get missed, the ones nobody thinks to include until the moment they need them. The specifics are yours to fill in. Print it. Sit down together with the person in recovery. Talk through it honestly. Fill it in while both of you are stable and clear. Sign it. Put it somewhere you can both find it.</p>
-                  <p>One honest note on timing: this plan is not for someone cycling through relapse week to week. It is for people leaving treatment, or people in a sustained period of stability who are serious about what comes next. A plan built in the wrong window will get abandoned the first time it is tested. Built in the right one, it becomes something both of you can reach for in the dark.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ============================= CTA ============================= -->
-        <section class="ry-ed-cta">
-          <div class="container">
-            <h2>The Recovery Lifeline Plan</h2>
-            <p>A two-sided planning document for the person in recovery and the person who loves them. Built when things are good. Reached for when they are not.</p>
-            <a class="ry-ed-cta__link" href="assets/recovery-lifeline-plan.pdf" download>Download the Plan &darr;</a>
-            <a class="ry-ed-cta__link ry-ed-cta__link--ghost" href="start-here">Explore the Site &rarr;</a>
-          </div>
-        </section>
+          </nav>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -574,153 +730,19 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+      const article = document.querySelector('.loved');
+      const printSheet = article.querySelector('.lo-print');
+      printSheet.hidden = false;
+      printSheet.addEventListener('click', function () {
+        article.classList.add('sheet-only');
+        window.print();
       });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
+      window.addEventListener('afterprint', function () {
+        article.classList.remove('sheet-only');
+      });
     })();
   </script>
 

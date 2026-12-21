@@ -13,23 +13,23 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>The Trauma-Avoidant Flaw: When &lsquo;Informed&rsquo; Isn&rsquo;t Enough | Recover-You</title>
+  <title>When Trauma Is Avoided | Trauma-Informed Addiction Care | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="Most programmes calling themselves trauma-informed are trauma-avoidant: the wound is documented, policy is built around it, and then nobody treats it. What Rat Park missed, and what better care would require.">
+  <meta name="description" content="Austan Sloan on the gap between acknowledging trauma and treating it, the conversations that happened after group, and what to ask a treatment centre.">
   <meta name="keywords" content="trauma-informed care, trauma-avoidant, Rat Park, addiction treatment critique, EMDR ART IFS access, trauma processing, Gabor Mate, addiction and trauma">
 
-  <meta property="og:title" content="Trauma &ldquo;Avoidant&rdquo;">
-  <meta property="og:description" content="When &ldquo;trauma-informed care&rdquo; becomes avoidance in a softer accent.">
+  <meta property="og:title" content="When Trauma Is Avoided | Trauma-Informed Addiction Care | Recover-You">
+  <meta property="og:description" content="Austan Sloan on the gap between acknowledging trauma and treating it, the conversations that happened after group, and what to ask a treatment centre.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/trauma-avoidant">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Trauma &ldquo;Avoidant&rdquo; | Recover-You">
-  <meta name="twitter:description" content="Trauma-avoidance isn&rsquo;t compassion. It&rsquo;s abandonment dressed as care.">
+  <meta name="twitter:title" content="When Trauma Is Avoided | Trauma-Informed Addiction Care | Recover-You">
+  <meta name="twitter:description" content="Austan Sloan on the gap between acknowledging trauma and treating it, the conversations that happened after group, and what to ask a treatment centre.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/trauma-avoidant">
@@ -59,16 +59,169 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Trauma-avoidant page layer (the Rat Park overband, practices, asks) -->
-  <link href="assets/css/ry-avoid.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
+  <style>
+    @media screen {
+      .avoid [tabindex="-1"]:focus { outline:none; }
+      .avoid .v3-hero { --v3-title-size:min(9vw,130px); position:relative; overflow:hidden; background:#09090a; min-height:clamp(610px,49vw,800px); }
+      .avoid .v3-hero .ry-page-hero__bg { position:absolute; inset:52% 0 auto auto; width:min(60vw, calc(50% + 154px)); height:auto; aspect-ratio:3/2; background:center/cover no-repeat; transform:translateY(-50%); filter:brightness(1.48); mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(180deg,transparent,#000 12% 75%,transparent); mask-composite:intersect; }
+      .avoid .v3-hero .v3-wrap { position:relative; z-index:2; }
+      .avoid .v3-deck, .avoid .v3-intro { max-width:43%; text-wrap:pretty; }
+      .avoid .v3-links { width:fit-content; }
+      .avoid .split { display:grid; grid-template-columns:1fr 1fr; gap:6%; align-items:center; }
+      .avoid figure.ry-figure { max-width:540px; margin-inline:auto; }
+      .avoid .ry-figure img { border-radius:4px; }
+      .avoid .ry-zoom-btn { position:static; margin-top:12px; }
+      .avoid .plan h3 { border-top:1px solid var(--line); padding-top:24px; margin-top:30px; }
+      .avoid #surfaces { position:relative; isolation:isolate; background:radial-gradient(ellipse 43% 72% at 0 32%,#a966251c,transparent),radial-gradient(ellipse 38% 68% at 100% 72%,#a5552c1a,transparent),#121315; }
+      .avoid .room-light { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; }
+      .avoid #surfaces .ry-hero-particles-toggle { bottom:16px; right:clamp(72px,7vw,96px); top:auto; }
+      .avoid #surfaces .ry-hero-particles-toggle:not([hidden]) + .v3-wrap { padding-bottom:max(76px,clamp(64px,7vw,102px)); }
+      .avoid p a { font-size:inherit; }
+      .avoid #where-next h2 a { font:inherit; text-decoration:none; letter-spacing:inherit; display:inline-block; }
+      .avoid #where-next h2 span { color:var(--accent); }
+      .avoid .v3-punch, .avoid .v3-quote { text-wrap:pretty; }
+    }
+    @media screen and (max-width:1100px) {
+      .avoid .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+      .avoid .v3-links a { justify-content:center; }
+      .avoid .v3-links a:not(:first-child) { background:#212124; border-radius:3px; }
+    }
+    @media screen {
+      .avoid .v3-hero .v3-deck { text-wrap:balance; }
+      .avoid .on-paper { display:none; }
+      .avoid .notice { border-left:2px solid #cc9966; padding-left:18px; color:#ccc7c0; font-size:16px; line-height:1.5; margin-bottom:36px; }
+      .avoid .notice a { color:#edc598; text-decoration-color:#9b7753; text-underline-offset:3px; display:inline-block; }
+      .avoid #before-you-read h2 { font-size:clamp(27px,3.1vw,39px); line-height:1.2; }
+      .avoid #why { padding:0; background:linear-gradient(125deg,#161615,#111214 60%); }
+      .avoid .split > img { width:100%; height:auto; }
+      .avoid .park { margin-block:clamp(48px,6vw,88px); }
+      .avoid .rat-art { border-radius:5px; }
+      .avoid .driver h2 { font-size:clamp(33px,3vw,46px); }
+      .avoid .after { margin-top:clamp(40px,5vw,72px); }
+      .avoid .voices,.avoid .echoes { border-left:2px solid #d9ac79; padding-left:clamp(18px,3vw,42px); }
+      .avoid .voices { margin-block:36px; }
+      .avoid :is(.voices,.echoes) p { font:italic 400 clamp(23px,2vw,30px)/1.33 Georgia,serif; color:#f1d0aa; margin-bottom:.48em; text-wrap:pretty; }
+      .avoid .echoes h3 { font:700 12px/1.5 Lato,Arial,sans-serif; letter-spacing:.14em; text-transform:uppercase; margin-bottom:21px; color:#f0ede7; }
+      .avoid .plan { border-top:1px solid #5c4937; margin-top:32px; padding-top:30px; }
+      .avoid #beginning .rx-art { grid-row:1; grid-column:1; border-radius:4px; }
+      .avoid #beginning .v3-quote { margin:26px 0; }
+      .avoid #mate { margin:40px 0 0; padding:30px 0 0; border-top:1px solid var(--line); scroll-margin-top:80px; }
+      .avoid #mate p { font:italic 400 clamp(22px,2vw,28px)/1.4 Georgia,serif; color:#ead5ba; margin:0 0 14px; text-wrap:pretty; }
+      .avoid #mate cite { font:400 16px/1.5 Lato,Arial,sans-serif; color:#e4e2dd; }
+      .avoid #practices { background:radial-gradient(ellipse 55% 48% at 80% 20%,#1b2a2c,transparent),#101214; }
+      .avoid #practices .v3-quote { margin-bottom:0; }
+      .avoid .questions { list-style:none; padding:0; margin:30px 0; counter-reset:q; }
+      .avoid .questions li { display:flex; gap:24px; counter-increment:q; border-top:1px solid #ffffff26; padding:22px 0; color:#fff; margin:0; font-size:clamp(18px,1.6vw,21px); line-height:1.45; }
+      .avoid .questions li:last-child { border-bottom:1px solid #ffffff26; }
+      .avoid .questions li::before { content:counter(q,decimal-leading-zero); color:#edb873; font:400 41px/1 'Bebas Neue',Impact,sans-serif; }
+      .avoid .ask { padding:clamp(22px,3vw,40px); margin:36px 0; background:linear-gradient(115deg,#25201a,#171615); border-left:3px solid #d6a46b; }
+      .avoid .ask h3 { margin-bottom:16px; color:#f2bf88; }
+      .avoid #mission { background:radial-gradient(ellipse 65% 180% at 0 0,#39221b,transparent),#181415; }
+      .avoid .signature { margin-top:34px; color:#e5bb91; font-size:15px; font-weight:700; letter-spacing:.04em; }
+    }
+    @media screen and (max-width:800px) {
+      .avoid .v3-hero { padding:calc(55vw + 50px) 0 26px; min-height:0; }
+      .avoid .v3-hero .ry-page-hero__bg { top:48px; width:100%; transform:none; mask-image:linear-gradient(180deg,transparent,#000 15% 62%,transparent); }
+      .avoid #page-hero .ry-hero-particles-toggle { top:calc(45vw + 28px); bottom:auto; }
+      .avoid h1 { font-size:min(18vw,118px); }
+      .avoid .v3-deck { max-width:540px; }
+      .avoid .v3-links { width:100%; max-width:440px; }
+      .avoid .v3-links a:first-child { padding:0 6px; }
+      .avoid .v3-hero .v3-kicker { letter-spacing:.08em; }
+      .avoid .v3-hero .v3-kicker span { margin-left:4px; padding-left:6px; }
+      .avoid .split { grid-template-columns:1fr; gap:28px; }
+      .avoid .split > img { max-width:470px; margin:auto; }
+      .avoid .park .rat-art { grid-row:1; }
+      .avoid #beginning .rx-art { grid-row:auto; max-width:390px; }
+      .avoid .questions li { gap:16px; }
+      .avoid .signature { font-size:14px; text-wrap:balance; }
+      .avoid .notice a { margin-top:8px; }
+    }
+    @media screen and (max-width:370px) {
+      .avoid .v3-hero .v3-kicker { font-size:10px; }
+      .avoid .v3-links a { font-size:12.5px; }
+    }
+    @media print {
+      @page { margin:.65in .75in .7in; }
+      .avoid #where-next,.avoid .v3-actions,.avoid .ry-zoom-btn,.avoid .v3-hero .v3-kicker span,.avoid br { display:none!important; }
+      .avoid .v3-section,.avoid .v3-hero,.avoid #why { min-height:0; padding:0!important; }
+      .avoid .v3-narrow { max-width:none; }
+      .avoid .v3-kicker { font:bold 9pt/1.3 Arial,sans-serif; letter-spacing:.11em; margin-bottom:7pt; }
+      .avoid h1 { font:bold 29pt/1.08 Arial,sans-serif; text-transform:none; margin:0 0 7pt; }
+      .avoid h2 { font:bold 20pt/1.15 Arial,sans-serif; margin:0 0 10pt; }
+      .avoid h3 { font:bold 14pt/1.15 Arial,sans-serif; margin:12pt 0 5pt; }
+      .avoid p,.avoid p a,.avoid .v3-lead { font:11.5pt/1.35 Arial,sans-serif; margin:0 0 8pt; }
+      .avoid .v3-quote,.avoid .v3-punch { font:bold 14pt/1.25 Arial,sans-serif; margin:11pt 0; }
+      .avoid .v3-callout { padding-left:12pt; border-color:#ab1619; }
+      .avoid .v3-deck { font:bold 13pt/1.2 Arial,sans-serif; margin:0 0 4pt; }
+      .avoid #sources * { background:transparent!important; }
+      .avoid #sources summary { font:bold 13pt/1.15 Arial,sans-serif; padding:12pt 0 8pt; }
+      .avoid #sources details[open] { padding-bottom:9pt; }
+      .avoid #sources details p,.avoid #sources details a { font:11pt/1.32 Arial,sans-serif; margin-bottom:7pt; }
+      .avoid a,.avoid #sources details a { text-decoration:underline; text-decoration-color:#777; text-underline-offset:2px; }
+      .avoid a[href^="https"]::after { content:none; }
+      .avoid :focus-visible { outline:none!important; }
+    }
+    @media print {
+      .avoid :is(#rat-park,#surfaces,#beginning,#practices,#supports,#sources) { break-before:page; }
+      .avoid :is(#before-you-read,#why,#education,#witnessed,#mission) { margin-top:14pt; }
+      .avoid .v3-hero { padding-bottom:9pt!important; border-bottom:1pt solid #aa2025; }
+      .avoid .v3-hero .v3-deck { margin-bottom:0; }
+      .avoid :is(#why,#before-you-read) h2 { font-size:17pt; margin-bottom:7pt; }
+      .avoid :is(#why,#before-you-read) p:not(.v3-quote,.v3-punch) { font:10.8pt/1.25 Arial,sans-serif; margin:0 0 5pt; }
+      .avoid #before-you-read p.notice,.avoid #before-you-read p.on-paper { font-size:10pt; }
+      .avoid #before-you-read p.on-paper { margin-bottom:12pt; font-weight:bold; }
+      .avoid :is(#why,#before-you-read) .v3-quote,.avoid #before-you-read .v3-punch { font-size:12.5pt; margin:8pt 0; }
+      .avoid .split { display:grid; grid-template-columns:1fr 190pt; gap:18pt; align-items:center; }
+      .avoid figure.ry-figure { display:block!important; margin:0; }
+      .avoid .park { margin:19pt 0; border-top:1px solid #aaa; padding-top:16pt; }
+      .avoid .rat-art { width:100%; height:auto; }
+      .avoid .park h2 { font-size:17pt; }
+      .avoid .park p,.avoid .park a { font:11pt/1.3 Arial,sans-serif; margin-bottom:6pt; }
+      .avoid .park .v3-punch { font-weight:bold; }
+      .avoid #rat-park .v3-quote { font-size:14pt; margin:11pt 0; }
+      .avoid :is(#surfaces,#education,#beginning,#witnessed) p,.avoid #beginning p a { font:10.6pt/1.23 Arial,sans-serif; margin-bottom:5pt; }
+      .avoid :is(#surfaces,#education,#beginning,#witnessed) :is(.v3-punch,.v3-quote) { font:bold 12pt/1.2 Arial,sans-serif; margin:7pt 0; }
+      .avoid .voices,.avoid .echoes { padding-left:12pt; border-left:2pt solid #ab1619; margin:9pt 0; }
+      .avoid :is(.voices,.echoes) p { font:bold italic 11pt/1.19 Arial,sans-serif; margin-bottom:3pt; }
+      .avoid #education { border-top:1px solid #999; padding-top:11pt!important; }
+      .avoid #education .split { grid-template-columns:1fr 174pt; gap:14pt; }
+      .avoid #education h2 { font-size:15pt; margin-bottom:6pt; }
+      .avoid #education .after { margin-top:6pt; }
+      .avoid #beginning .split { grid-template-columns:1fr 161pt; margin-bottom:6pt; }
+      .avoid .rx-art { width:100%; height:auto; }
+      .avoid figure img { box-shadow:none!important; border-radius:0!important; }
+      .avoid #surfaces p,.avoid #education p { margin:0 0 4pt; line-height:1.19; }
+      .avoid #education .v3-punch,.avoid #surfaces .v3-punch { margin:4pt 0; font-size:11.5pt; }
+      .avoid #education { margin-top:9pt; padding-top:8pt!important; }
+      .avoid #surfaces .voices { margin:6pt 0; }
+      .avoid #surfaces .voices p { margin-bottom:2pt; }
+      .avoid #witnessed { padding-top:15pt!important; border-top:1px solid #999; }
+      .avoid .echoes h3 { font-size:11pt; margin:0 0 7pt; }
+      .avoid #witnessed .after { margin-top:10pt; }
+      .avoid #mate { margin:14pt 0 0; padding:10pt 0 0; border-top:1px solid #999; }
+      .avoid #mate p { font:italic 13pt/1.3 Georgia,serif; }
+      .avoid #mate cite,.avoid #mate a { font:11pt/1.3 Arial,sans-serif; }
+      .avoid #practices .split { grid-template-columns:1fr 212pt; }
+      .avoid #practices .after { margin-top:17pt; }
+      .avoid .questions { padding-left:19pt; margin:10pt 0; }
+      .avoid .questions li { font:11pt/1.25 Arial,sans-serif; padding:6pt 0; border-top:1px solid #aaa; margin:0; }
+      .avoid .ask { margin:15pt 0; border-left:2pt solid #ac191c; padding-left:12pt; }
+      .avoid #mission { border-top:1px solid #aaa; padding-top:14pt!important; }
+      .avoid #mission .signature { font-weight:bold; font-size:10pt; }
+      .avoid #sources :is(span,em) { font-size:inherit; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Trauma \u201cAvoidant\u201d",
-    "description": "Why programmes that adopt trauma-informed language routinely decline to treat the wound they have just documented, and what Rat Park never measured.",
+    "headline": "When Trauma Is Avoided",
+    "description": "Austan Sloan on the gap between acknowledging trauma and treating it, the conversations that happened after group, and what to ask a treatment centre.",
     "url": "https://recover-you.ca/trauma-avoidant",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -185,7 +338,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,469 +405,256 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/trauma-avoidant-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Critical Lens</span>
-              <h1 class="ry-page-hero__title">Trauma &ldquo;Avoidant&rdquo;</h1>
-              <p class="ry-page-hero__sub">When &ldquo;trauma-informed care&rdquo; becomes avoidance in a softer accent</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
+        <article class="v3 avoid" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero" data-hero-particles="lamplight" tabindex="-1">
+            <div class="ry-page-hero__bg v3-screen" style="background-image:url('images/webp/trauma-avoidant-hero.webp')"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; Critical lens <span>10 min read</span></div>
+              <h1 id="article-title">Trauma <br><em>“Avoidant”</em></h1>
+              <p class="v3-deck">When “trauma-informed care” becomes avoidance in a softer accent.</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#before-you-read">Start reading ↓</a><a href="#rat-park">Rat Park</a><a href="#surfaces">In treatment</a><a href="#sources">Sources &amp; PDF</a>
+              </nav>
+            </div>
+            <button type="button" class="ry-hero-particles-toggle v3-screen" hidden>Pause animation</button>
+          </header>
 
-        <!-- ==================== A NOTE BEFORE YOU READ ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+          <section id="before-you-read" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">Before you read this</div>
+            <p class="notice">This page mentions childhood abuse, including sexual abuse. If you’re in treatment, read it as a set of questions to ask about your care, not as a reason to walk away from it. <a class="v3-screen" href="#practices">Skip to the discussion of care ↓</a></p>
+            <p class="on-paper">In Canada, call or text 988 for the 24/7 Suicide Crisis Helpline.</p>
+            <p>This is a critique of the systems that shape how addiction care gets delivered. The frameworks, the funding, the institutional defaults.</p>
+            <h2>I owe my life to many of the people working inside them.</h2>
+            <p>Counsellors, caseworkers, nurses, intake workers and peers who showed up with more care than their job descriptions ever asked of them.</p>
+            <p>I’ve also watched some of them carry a grief I wouldn’t wish on anyone. Losing a client after watching them complete treatment. That kind of heartbreak doesn’t leave a person. I’ve seen it in their faces. It stays.</p>
+            <p>In many cases, they’re the only thing standing between someone and the floor. This critique is for them as much as anyone. They deserve better tools, better frameworks, and systems that give their care somewhere to actually land.</p>
+            <p class="v3-punch">The fact that any of this is hard to say out loud is precisely why it has to be said.</p>
+          </section>
 
-        <section id="before-you-read">
-          <div class="container" style="padding-top:56px;">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-note">
-                  <span class="ry-note__label">A note before you read this</span>
-                  <div class="ry-prose" style="font-style:italic;">
-                  <p>This page is a critique of systems: the frameworks, funding structures, and institutional defaults that shape how addiction care gets delivered. It is not a critique of the people working inside them.</p>
-                  <p>I owe my life to many of those people. Counsellors, caseworkers, nurses, intake workers, and peers who showed up with more care than their job descriptions ever asked of them. I've also watched some of them carry a grief I wouldn't wish on anyone: losing a client after watching them complete treatment. That kind of heartbreak doesn't leave a person. I've seen it in their faces. It stays.</p>
-                  <p>The people inside these systems aren't the problem. In many cases, they're the only thing standing between someone and the floor. This critique is for them as much as anyone. They deserve better tools, better frameworks, and systems that give their care somewhere to actually connect and improve a clients trajectory.</p>
-                  <p>The fact that any of this is hard to say out loud is precisely why it has to be said.</p>
-                  </div>
-                </div>
+          <section id="why" class="v3-band">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">Critical lens</div>
+              <h2>The hollow label</h2>
+              <p>“Trauma-informed care” has become one of the most repeated phrases in addiction treatment, and one of the least meaningful. Too many programs carrying the label are, as far as I’m concerned, trauma-avoidant.</p>
+              <p>What makes this particularly hard to excuse is that adopting trauma-informed language is itself a formal admission. You’ve trained your staff. You’ve updated your intake language. You’ve built policy around the fact that the people coming through your doors may have been traumatized.</p>
+              <p>That acknowledgement is on the record. It’s in the frameworks you signed onto. It’s in the room.</p>
+              <p>And yet the pathway to actual trauma treatment is routinely absent. Underfunded. Referred out with no real coordination. Or deferred until “after stabilization,” which for many people never arrives.</p>
+              <p class="v3-quote v3-callout">The institution has looked at the wound, documented the wound, built policy around the existence of the wound, and then declined to treat it.</p>
+              <p>There are excellent centres that genuinely integrate trauma and addiction work, and they’re worth seeking out. I don’t expect every facility to do that work in-house.</p>
+              <p>But if I’m ready to deal with the very thing I was drinking to get away from, and all you can offer me is another round of managing the symptoms, that’s containment.</p>
+              <p><strong>I expect an answer to “Where do I go from here?”</strong></p>
+            </div>
+          </section>
+
+          <section id="rat-park" class="v3-wrap v3-section">
+            <div class="v3-narrow driver">
+              <div class="v3-kicker">Why this matters</div>
+              <h2>For me, the core driver of addiction wasn’t the substance.</h2>
+              <p>It was pain deep enough that escape felt worth any consequence.</p>
+              <p>After more than two decades in active addiction and thousands of conversations with people in use and in recovery, one pattern held steady. Unresolved emotional pain, especially <a href="aces-high">childhood trauma</a>, was one of the most significant drivers I kept encountering.</p>
+            </div>
+            <div class="split park">
+              <div class="copy">
+                <h2>Even “Rat Park” missed a piece.</h2>
+                <p>If you’re like me and you’ve spent enough time in recovery spaces, you’ve undoubtedly run into the Rat Park experiment, or at least the <a href="https://www.ted.com/talks/johann_hari_everything_you_think_you_know_about_addiction_is_wrong">famous TED Talk</a> built on it. It gets passed around like gospel, and to be fair, it earned the airtime. But sit with it long enough and you start to notice what it leaves out.</p>
+                <p>A single rat in a barren cage. I doubt the researchers saw it this way at the time, but to me that sounds like a controlled study in despair.</p>
+                <p>In <a href="https://pubmed.ncbi.nlm.nih.gov/98787/">one of the original experiments</a>, when the rats had a choice between water and a morphine solution, the ones living together in a large colony drank less morphine than the ones housed alone.</p>
+                <p class="v3-punch">Their drug use didn’t disappear. It decreased. That distinction matters.</p>
+              </div>
+              <img class="rat-art" src="images/webp/rat-park.webp" width="1024" height="1024" loading="lazy" alt="An isolated rat beside a drinking bottle and a rat in a larger enclosure with other rats.">
+            </div>
+            <div class="v3-narrow">
+              <p>A <a href="https://pubmed.ncbi.nlm.nih.gov/7291261/">later study</a> looked at early housing, too. Some rats were moved from isolation to the colony, others the opposite way. Where they were living at the time of testing mattered. The effect of earlier isolation was less clear.</p>
+              <p>My problem is with what happens when we bring that story into a room full of human beings and call it an explanation.</p>
+              <p class="v3-quote v3-callout">What if the drive to numb predates the cage entirely?</p>
+              <p>What if the internal state is unbearable no matter what the present looks like?</p>
+              <p>Connection matters. Environment matters. But the person who walks into treatment carries their internal landscape into every environment they enter, including the enriched one.</p>
+              <p class="v3-punch">A beautiful cage doesn’t erase the need to numb inner torment.</p>
+            </div>
+          </section>
+
+          <section id="surfaces">
+            <canvas class="room-light v3-screen" aria-hidden="true"></canvas>
+            <button type="button" class="ry-hero-particles-toggle v3-screen" hidden>Pause animation</button>
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">In treatment</div>
+              <h2>When the real pain finally surfaces</h2>
+              <p>The most honest moments I’ve experienced in treatment didn’t happen in group or in a therapist’s office. They happened quietly and unceremoniously, late at night or tucked off in a corner somewhere, between people who had built enough trust to mean it. There’s a point where words stop being managed. An unspoken understanding settles, and both of you decide it’s safe enough to tell your truth.</p>
+              <div class="voices"><p>“I’ve never told anyone this before.”</p>
+        <p>“I know it wasn’t my fault, but it still feels like it.”</p>
+        <p>“I don’t think I’ll ever truly be okay.”</p></div>
+              <p>Sometimes what comes out is almost unbearable to hear. Stories of emotional, physical, or sexual abuse. People hurt by strangers, parents, friends, partners. People who witnessed or endured things no one should ever have to.</p>
+              <p>And when the truth finally surfaces, it’s astonishing, in retrospect, to see how close we really were without knowing it. We were already ninety percent there and completely oblivious. Standing at the threshold, the point where real work could begin if someone knew how to catch it.</p>
+              <p>But no one does. So it passes. And what could have been a breakthrough becomes two hopeless, uninformed addicts swapping war stories in the dark.</p>
+              <div class="plan">
+                <p class="v3-punch">“Are you going to talk to someone about it?”</p>
+                <p>Nine times out of ten, the answer is some version of “Screw that, I don’t want to talk about that shit.” And the tenth? They’ll say yes. Not because they mean it, but because they want the conversation to end.</p>
+                <p>We get defensive, and why wouldn’t we? When someone asks if we’re going to “talk to someone” about our deepest wounds, it can feel invasive, even threatening. It’s protection. Of course we shut down. Especially when we don’t have a damn clue where to take it.</p>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== THE HOLLOW LABEL ==================== -->
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">10 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/When-Trauma-Is-Avoided.pdf" download="When-Trauma-Is-Avoided-Recover-You.pdf" data-fathom-event="download-pdf-when-trauma-is-avoided" aria-label="Download the full Trauma Avoidant page as a printable PDF, 7 pages, 328 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>7 pages</span><span>328 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <span class="ry-section-eyebrow"><i>//</i> Critical Lens</span>
-                <h2 class="ry-eyebrow-h">The <strong>Hollow Label</strong></h2>
+          <section id="education" class="v3-wrap v3-section">
+            <div class="split">
+              <div class="copy">
+                <div class="v3-kicker">The caveat</div>
+                <h2>We can’t, and shouldn’t, force anyone to relive their trauma.</h2>
+                <p>The only reason I finally faced mine was education. Being lucky enough to learn how trauma can keep the body and brain locked in survival mode. Knowledge gave it shape. It turned avoidance into something I could actually work with.</p>
+                <p>If someone had shown me the science, the studies, the data, the actual evidence, I believe I would have faced it sooner.</p>
+                <p>Recovery culture is saturated with spirituality, metaphor and cliché. It’s easy to say “I get it” when you don’t, and no one is the wiser. Maybe not even you.</p>
+              </div>
+              <figure class="ry-figure" data-ry-zoom="images/webp/polishing-the-problem.webp" data-ry-zoom-alt="A man polishes a pile on a table. “Is that shit!?” “Yup! But look how shiny it is!”" data-ry-zoom-label="Enlarge comic">
+                <img src="images/webp/polishing-the-problem.webp" width="900" height="600" loading="lazy" decoding="async" alt="A man polishes a pile on a table. “Is that shit!?” “Yup! But look how shiny it is!”">
+              </figure>
+            </div>
+            <div class="v3-narrow after">
+              <p>You can echo the right phrases. You can spin a compelling story. You can look like someone doing the work without doing any of it.</p>
+              <p>But real evidence, once you actually understand it, is harder to outrun. It takes away the comfortable ambiguity. It makes the cost of continued avoidance visible in a way stock phrases never could. And that’s exactly what treatment centres should be putting in the room.</p>
+              <p class="v3-punch">Processing isn’t essential for every person in recovery. A responsible pathway is.</p>
+            </div>
+          </section>
+
+          <section id="beginning" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="split">
+                <div class="copy">
+                  <div class="v3-kicker">The missing question</div>
+                  <h2>When nobody asks about the beginning</h2>
+                  <p>Across detoxes, inpatient stays, outpatient programs and psychiatric assessments, not once did anyone ask me the most basic question.</p>
+                  <p class="v3-quote v3-callout">“Tell me about your life.”</p>
+                  <p>I sat through intakes that ran for hours. The focus never changed. How much, how often, how long. Charted. Documented. Categorised. That was the entire picture they wanted.</p>
+                  <p>It felt like being read the way you’d read a volatile stock. Someone tracking the price action of a human life without once asking what was driving it.</p>
+                </div>
+                <img class="rx-art" src="images/webp/take-these-pills.webp" width="800" height="800" loading="lazy" alt="A collage of prescription bottles and two speech bubbles. “What’s wrong with you!?” and “Here, take these.”">
+              </div>
+              <div class="v3-narrow after">
+                <p>Context forced its way in accidentally. When you walk through your use chronologically, you remember what was happening around it. The breakup. The chaos. The fear. The event always comes with the substance. That should matter.</p>
+                <p>But the system didn’t stay there. It went back to the numbers. Even when medications were prescribed, trauma was treated as interference. The whole signal, filed under background noise, unless I forced it into the room myself.</p>
+                <p>The <a href="dsm-explained">DSM</a> can label my behaviour. It can’t explain my pain.</p>
+                <p class="v3-punch">When no one asks about the beginning, the pattern becomes the diagnosis. For people like me, the beginning is the story.</p>
               </div>
             </div>
+          </section>
 
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-7 col-xl-6">
-                <div class="ry-prose">
-                  <p><strong>"Trauma-informed care"</strong> has become one of the most repeated phrases in addiction treatment, and one of the least meaningful. Most programs carrying the label aren't trauma-informed. They're <strong>trauma-avoidant.</strong> And the people running them usually know it.</p>
-                  <p>For anyone trying to heal from addiction, that isn't a minor gap in service delivery. A facility that doesn't offer trauma-specific therapy, or a clear pathway toward it, isn't treating the condition. It's managing the symptoms while the wound stays open. <strong>That's not care. That's containment.</strong></p>
-                  <p>What makes this particularly hard to excuse is that adopting trauma-informed language is itself a formal admission. When a treatment centre designates a program as trauma-informed (training staff in trauma principles, updating intake language, building policy around it), it is officially acknowledging that the population it serves is traumatized. That acknowledgement is on the record. It's in the frameworks they signed onto. It's in the room.</p>
-                  <p>And yet the pathway to actual trauma processing, the therapy that addresses what the acknowledgement names, is routinely absent. Underfunded. Referred out with no real coordination. Or deferred until "after stabilization," which for many people never arrives.</p>
-                </div>
-                <blockquote class="ry-pullquote">The institution has looked at the wound, documented the wound, built policy around the existence of the wound, and then declined to treat it. That isn't a service gap. <strong>It's a contradiction inside the system's own stated framework. It fails on its own terms.</strong></blockquote>
-                <div class="ry-prose">
-                  <p>There are excellent centres that genuinely integrate trauma and addiction work, and they're worth seeking out. But they remain the exception in a field still more comfortable polishing the surface than examining what's underneath it.</p>
-                </div>
+          <section id="witnessed" class="v3-wrap v3-section">
+            <div class="split">
+              <div class="copy">
+                <div class="v3-kicker">Lived experience</div>
+                <h2>What I’ve witnessed firsthand</h2>
+                <p>For years I couldn’t understand why my friends could stop after a night out while I kept disappearing for days. What I eventually had to accept, and what nearly cost me my life before I did, was that I was escaping something.</p>
+                <p class="v3-punch">For them, the hangover outweighed the fun. For me, the escape outweighed the crash. Every. Single. Time.</p>
               </div>
-              <div class="col-12 col-lg-3 col-xl-3">
-                <div class="ry-note" style="margin-top:0;">
-                  <span class="ry-note__label">Bottom line</span>
-                  <p>If a "trauma-informed" facility doesn't offer <em>trauma-specific therapy, or a clear and accessible pathway toward it,</em> it isn't trauma-informed.<br/>Full stop.</p>
-                </div>
+              <div class="echoes">
+                <h3>Echoes from recovery rooms</h3>
+                <p>“I didn’t feel safe as a kid.”</p>
+        <p>“I had to raise myself.”</p>
+        <p>“I was punished for showing emotion.”</p>
+        <p>“I was abused and couldn’t stop it.”</p>
+        <p>“I hated going home.”</p>
               </div>
             </div>
+            <div class="after v3-narrow">
+              <p>These weren’t unusual disclosures. In room after room, across years of treatment and recovery, the same story kept surfacing in different words. Addiction is often the medication for wounds that never healed.</p>
+              <blockquote id="mate">
+                <p>“Addiction is neither a choice nor an inherited disease, but a psychological and physiological response to painful life experiences.”</p>
+                <cite>Gabor Maté, <a href="https://drgabormate.com/wp-content/uploads/2017/04/Beyond-Drugs.pdf">Beyond Drugs</a></cite>
+              </blockquote>
+            </div>
+          </section>
 
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow" style="margin-top:52px;"><i>//</i> why this matters</span>
-                <h2 class="ry-eyebrow-h">The Core Driver of Addiction <strong>Isn&rsquo;t the Substance</strong></h2>
-                <blockquote class="ry-pullquote"><strong>For trauma survivors, this was never just about bad choices.</strong> It was about pain deep enough that escape felt worth any consequence.</blockquote>
-                <div class="ry-prose">
-                  <p>After more than two decades in active addiction and thousands of conversations with people in use and in recovery, one pattern held steady: <strong>unresolved emotional pain, especially childhood trauma, is one of the most significant drivers of addiction.</strong> Not a contributing factor. A driver.</p>
+          <section id="practices" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="split">
+                <div class="copy">
+                  <div class="v3-kicker">The dangerous logic</div>
+                  <h2>When “not forced” quietly becomes “never invited”</h2>
+                  <p>Gentler language. Staff trained to communicate with more sensitivity and care. A calmer environment. Less chaos, more predictable structure. A policy of not digging.</p>
+                  <p>These are meaningful steps. Nobody should be forced to revisit trauma. That’s a vital protection.</p>
+                  <p>What bothers me is how easily “never invited” becomes the default end of the conversation.</p>
+                  <p class="v3-punch">The label stops describing the care and starts covering for the absence of it.</p>
                 </div>
-                <div class="ry-bignum">
-                  <span class="ry-bignum__value">75–90%</span>
-                  <p class="ry-bignum__body">Estimates suggest 75–90% of people in substance use treatment report histories of trauma. That isn't coincidence. That's signal. (Including adverse childhood experiences: <u><a href="aces-high">learn more here.</a></u>)</p>
-                </div>
-                <p class="ry-bignum-src">source: <a class="text-decoration-underline" href="https://www.samhsa.gov/" target="_blank">Substance Abuse and Mental Health Services Administration (SAMHSA)</a></p>
-                <div class="ry-prose">
-                  <p>One person can try a drug and walk away. Another spirals. The difference isn't willpower. It's whether there's a wound deep enough that escape feels worth the cost.</p>
-                </div>
+                <figure class="ry-figure" data-ry-zoom="images/webp/we-dont-do-that-here.webp" data-ry-zoom-alt="“Yes, we’re trauma-informed.” A client says, “I’d like to talk about my trauma.” The reply is “Yeah… we don’t do that here.”" data-ry-zoom-label="Enlarge two-panel comic">
+                <img src="images/webp/we-dont-do-that-here.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="“Yes, we’re trauma-informed.” A client says, “I’d like to talk about my trauma.” The reply is “Yeah… we don’t do that here.”">
+              </figure>
               </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ==================== RAT PARK ==================== -->
-        <!-- Text over the image, not beside it. The picture holds the top of
-             the band so the whole diptych stays visible, then a graded scrim
-             carries it into black under the eleven paragraphs of body copy.
-             See ry-avoid.css section 1 for why it is built this way. -->
-        <section class="ry-overband" id="rat-park">
-          <div class="ry-overband__bg" style="background-image:url('images/webp/rat-park.webp');"></div>
-          <div class="ry-overband__scrim"></div>
-          <div class="ry-overband__inner container" style="padding-top:clamp(80px,14vh,150px);padding-bottom:clamp(70px,9vw,120px);">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <!-- min-height is on the block, not a margin on the one after
-                     it: that ties where the body starts to the height of the
-                     picture rather than to how many lines the lead happens to
-                     wrap onto. See ry-avoid.css section 1. -->
-                <div class="ry-overband__top">
-                  <span class="ry-section-eyebrow"><i>//</i> Rethinking Addiction</span>
-                  <h2 class="ry-band-title" style="font-size:clamp(32px,5vw,60px);margin-bottom:28px;">Even the <span class="ry-hl">&ldquo;Rat Park&rdquo;</span> Experiment Missed a Piece</h2>
-                  <p class="ry-overband__lead">If you're like me and you've spent enough time in recovery spaces, you've undoubtedly run into the Rat Park experiment, or at least the famous <a class="ry-hl" href="https://www.ted.com/talks/johann_hari_everything_you_think_you_know_about_addiction_is_wrong" rel="noopener" style="text-decoration:underline;" target="_blank">TED Talk</a> built on it. It gets passed around like gospel, and to be fair, it earned the airtime. But sit with it long enough and you start to notice what it leaves out.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <div class="ry-overband__body">
-                    <p>Before Rat Park, early addiction research was brutally simplistic. A single rat in a barren cage was given two bottles: one with water, one with a drug like morphine or cocaine. Predictably, the rat kept choosing the drug until it died. I doubt the researchers saw it this way at the time, but that wasn't an addiction experiment. It was a controlled study in despair.</p>
-                    <p>Rat Park added nuance. In the original experiment, both isolated and socially housed rats were exposed to morphine for an extended period. When given a choice between morphine and water, the rats living in the enriched social environment consumed significantly less morphine than the isolated rats. <strong>Importantly, their drug use didn't disappear. It decreased.</strong> That distinction matters. Rat Park didn't show that connection makes addiction vanish. It showed that <strong>connection and environment can meaningfully influence drug consumption.</strong></p>
-                    <p>But Rat Park only changed the <em>current</em> environment. It didn't touch the internal world of the animals. It didn't ask about early adversity, fear conditioning, or the nervous system damage accumulated long before the experiment began. That layer was never examined. And that layer is the one that matters most for understanding addiction in human beings.</p>
-                    <p>Rat Park corrected the environment. It never examined motive. It assumed drug use rises when connection is absent and falls when connection is restored. Often, that's true. But it leaves an unanswered question sitting at the centre of the whole model:</p>
-                  <p class="ry-overband__turn"><strong>What if the drive to numb predates the cage entirely?</strong></p>
-                    <p>What if the organism enters the experiment with a nervous system already sensitized by chronic threat, not because of what's happening now but because of what happened then? What if the substance isn't chosen because the present feels empty, but because the internal state is unbearable no matter what the present looks like?</p>
-                    <p>Put it in human terms and the gap gets uncomfortable fast. Did that rat grow up in an addicted household? Was it abused by the people who were supposed to protect it? Did it witness violence it couldn't escape or make sense of? Was it left alone with a fear it had no words for? Nobody knows, because nobody asked. Laboratory rats are bred in standardized colonies for the express purpose of eliminating that kind of variation, and the study never measured early-life adversity in a single animal. That whole domain, the one that matters most in human addiction, was designed out of the picture before the experiment began. <strong>You cannot test a variable you've deliberately held constant, and you cannot theorize about one you never measured.</strong></p>
-
-                  <!-- what the experiment varied, and what it didn't -->
-                  <ul class="ry-varied">
-                  <li class="ry-varied__item ry-varied__item--varied">
-                    <span class="ry-varied__state">Varied</span>
-                    <span class="ry-varied__what">Housing and social environment</span>
-                    <p class="ry-varied__note">Isolated cage against the enriched colony. This is the thing Rat Park changed, and what it found there was real.</p>
-                  </li>
-                  <li class="ry-varied__item ry-varied__item--held">
-                    <span class="ry-varied__state">Held constant by design</span>
-                    <span class="ry-varied__what">Genetic and developmental background</span>
-                    <p class="ry-varied__note">Laboratory rats are bred in standardized colonies for the express purpose of eliminating that variation.</p>
-                  </li>
-                  <li class="ry-varied__item ry-varied__item--unknown">
-                    <span class="ry-varied__state">Never measured</span>
-                    <span class="ry-varied__what">Early-life adversity</span>
-                    <p class="ry-varied__note">Not recorded in a single animal &mdash; and in human addiction, the layer that matters most.</p>
-                  </li>
-                  </ul>
-                  <p class="ry-varied-note"><strong>Study design, not results.</strong> This describes what the Rat Park experiments manipulated, what was standardised out before they began, and what was never recorded &mdash; it reports no finding and measures nothing. The reading is this page&rsquo;s own.</p>
-
-                    <p>This is what we rarely ask: not what conditions surround the behaviour, but what internal pain the behaviour is regulating. Early adversity wires hypervigilance. Chronic unpredictability lowers the threshold for stress. Attachment rupture teaches the body that safety is unstable. When those things happen early enough and go unaddressed long enough, the substance stops being a reaction to the environment. <strong>It becomes the only available answer to an internal state that nothing in the outside world has ever reached.</strong></p>
-                  <blockquote class="ry-pullquote">Rat Park never addressed motive.<br/>A beautiful cage doesn't erase the need to numb inner torment.</blockquote>
-                    <p>Rat Park revealed an essential truth. Connection matters. Environment matters. What it didn't account for is the person who carries their internal landscape into every environment they enter, including the enriched one. External conditions can support recovery. They can't do the internal work. <strong>And for survivors of early trauma, the internal work is where it starts.</strong></p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== WHEN THE REAL PAIN SURFACES ==================== -->
-        <!-- ash field: a long stretch of testimony between the Rat Park
-             picture and the Mate quote band, with nothing behind it -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="surfaces">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> Core of the Matter</span>
-                <h2 class="ry-eyebrow-h">When the Real Pain <strong>Finally Surfaces</strong></h2>
-                <div class="ry-prose">
-                  <p>The most honest moments I've experienced in treatment didn't happen in group or in a therapist's office. They happened quietly and unceremoniously, late at night or tucked off in a corner somewhere, between people who had built enough trust to mean it. There's a point where words stop being managed. An unspoken understanding settles, and both of you decide it's safe enough to tell your truth:</p>
-                </div>
-                <ul class="ry-said">
-                    <li>"I've never told anyone this before."</li>
-                    <li>"I know it wasn't my fault, but it still feels like it."</li>
-                    <li>"I don't think I'll ever truly be okay."</li>
-                </ul>
-                <div class="ry-prose">
-                  <p>Sometimes what comes out is almost unbearable to hear. Stories of emotional, physical, or sexual abuse. People hurt by strangers, parents, friends, partners. People who witnessed or endured things no one should ever have to.</p>
-                </div>
-                <blockquote class="ry-pullquote">And when the truth finally surfaces, it's astonishing, in retrospect, to see <strong>how close we really were without knowing it.</strong> In those moments we were already ninety percent there and completely oblivious: standing at the threshold, the point where real work could begin if someone knew how to catch it. But no one does. So it passes. And what could have been a breakthrough becomes what it always does: two hopeless, uninformed addicts swapping war stories in the dark.</blockquote>
-
-                <div class="ry-exchange">
-                  <span class="ry-exchange__label">the question</span>
-                  <p class="ry-exchange__claim"><strong>"Are you going to talk to someone about it?"</strong></p>
-                  <div class="ry-exchange__response">
-<p>Nine times out of ten, the answer is some version of: <em class="ry-hl">"Screw that, I don't want to talk about that shit."</em></p><p> And the tenth? <strong>They'll say yes. Not because they mean it, but because they want the conversation to end.</strong></p>
-                  </div>
-                </div>
-
-                <div class="ry-prose">
-                  <p>We get defensive, and why wouldn't we? When someone asks if we're going to "talk to someone" about our deepest wounds, it can feel invasive, even threatening. <strong>It isn't arrogance; <em class="ry-hl">it's protection.</em></strong> Of course we shut down. Especially when we don't have a damn clue where to take it, or what the <strong><em>very real</em></strong> cost of leaving it buried actually is.</p>
-                  <p>The only reason I finally faced mine was education: being lucky enough to learn the science of how unprocessed trauma keeps the body and brain locked in survival mode. Knowledge gave it shape. It turned avoidance into something I could actually work with.</p>
-                </div>
-
-                <div class="ry-exchange">
-                  <span class="ry-exchange__label">// the caveat</span>
-                  <p class="ry-exchange__claim"><strong>We can't, and shouldn't, force anyone to relive their trauma.</strong></p>
-                  <div class="ry-exchange__response">
-<p><span class="ry-hl"><strong>But treatment centres fail critically when they don't teach <em>why</em> processing trauma is essential to recovery.</strong></span> If someone had shown me the science, the studies, the data, the actual evidence, I believe I would have faced it sooner. Recovery culture is saturated with spirituality, metaphor, and cliché. It's easy to say "I get it" when you don't, and no one is the wiser. Maybe not even you. You can echo the right phrases. You can spin a compelling story. You can look like someone doing the work without doing any of it. But real evidence, once you actually understand it, is harder to outrun. It takes away the comfortable ambiguity. It makes the cost of continued avoidance visible in a way stock phrases never could. <strong>And that's exactly what treatment centres should be putting in the room.</strong></p>
-                  </div>
-                </div>
-
-                <figure class="ry-figure">
-                  <div class="ry-sheet ry-sheet--plate">
-                    <img src="images/webp/polishing-the-problem.webp" alt="Cartoon of someone proudly polishing a pile while another looks horrified, symbolizing surface-level trauma care." width="900" height="600" loading="lazy" decoding="async">
-                  </div>
-                  <figcaption><span class="ry-hl">//</span> When "trauma-informed" becomes a glossy veneer on the same old program, life-saving insight parked neatly just outside the scope of practice.</figcaption>
-                </figure>
-
-                <div class="ry-prose">
-                  <p>If people believe they can keep shoving it down, they will. Until the weight of what's buried pulls them back under.</p>
-                </div>
-                <blockquote class="ry-pullquote"><strong>Trauma-avoidance isn't compassion.</strong><br/>It's abandonment dressed as care.</blockquote>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ==================== GABOR MATE ==================== -->
-        <section class="ry-quote-section ry-sh-quote" id="mate" aria-label="featured quote">
-          <div class="container sk__py-l text-center">
-            <blockquote class="ry-pullquote ry-pullquote--center" style="font-size:clamp(21px,3vw,32px);">Addiction is neither a choice nor an inherited disease, but a psychological and physiological response to painful life experiences.</blockquote>
-            <p class="ry-quote-cite">— Gabor Maté, In the Realm of Hungry Ghosts (2008)</p>
-          </div>
-        </section>
-
-        <!-- ==================== NOBODY ASKS ABOUT THE BEGINNING ==================== -->
-        <section class="ry-split" id="beginning">
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> The Missing Question</span>
-            <h2 class="ry-eyebrow-h">When Nobody Asks <strong>About the Beginning</strong></h2>
-            <p>Across detoxes, inpatient stays, outpatient programs, and psychiatric assessments, not once did anyone ask the most basic question:</p>
-            <blockquote class="ry-pullquote">"Tell me about your life."</blockquote>
-            <p>I sat through intakes that ran for hours. The focus never changed: how much, how often, how long. Charted. Documented. Categorised. That was the entire picture they wanted.</p>
-            <p>It felt like being read the way you'd read a volatile stock. Someone tracking the price action of a human life without once asking what was driving it. Nobody looked at the early conditions, the instability, the nervous system shaped long before the first drink. They had the numbers. No one asked about the whole person.</p>
-            <p>Context forced its way in accidentally. When you walk through your use chronologically, you remember what was happening around it. The breakup. The chaos. The fear. The event always comes with the substance. <em>That should matter.</em></p>
-            <p>But the system didn't stay there. It went back to the numbers. Even when medications were prescribed (antidepressants, anti-anxiety meds, stimulants), trauma was treated as interference. The whole signal, filed under background noise, unless I forced it into the room myself.</p>
-            <p>When no one asks about the beginning, the pattern becomes the diagnosis. <strong>For people like me, the beginning <em>is</em> the story.</strong></p>
-            <blockquote class="ry-pullquote">The DSM-5 (<a href="dsm-explained" style="color:inherit; text-decoration:underline;">learn more here</a>) doesn't ask <em>why</em>.<br/> It measures symptoms. Not context.<br/> It can label my behaviour. It can't explain my pain.</blockquote>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/take-these-pills.webp');"></div>
-        </section>
-
-        <!-- ==================== WHAT I'VE WITNESSED ==================== -->
-        <section id="witnessed">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> Lived Experience</span>
-                <h2 class="ry-eyebrow-h">What I&rsquo;ve Witnessed <strong>Firsthand</strong></h2>
-                <div class="ry-prose">
-                  <p>For years I couldn't understand why my friends could stop after a night out while I kept disappearing for days. What I eventually had to accept, and what nearly cost me my life before I did, was that they weren't escaping anything. I was. For them, the hangover outweighed the fun. For me, <strong>the escape outweighed the crash.</strong> Every. Single. Time.</p>
-                </div>
-                <span class="ry-note__label" style="display:block;margin-bottom:10px;">echoes from recovery rooms</span>
-                <ul class="ry-said">
-                    <li>"I didn't feel safe as a kid."</li>
-                    <li>"I had to raise myself."</li>
-                    <li>"I was punished for showing emotion."</li>
-                    <li>"I was abused and couldn't stop it."</li>
-                    <li>"I hated going home."</li>
-                </ul>
-                <div class="ry-prose">
-                  <p>These weren't unusual disclosures. They were nearly universal. In room after room, across years of treatment and recovery, the same story kept surfacing in different words. Addiction is often the medication for wounds that never healed.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <figure class="ry-figure">
-                  <div class="ry-sheet ry-sheet--plate">
-                    <img src="images/webp/we-dont-do-that-here.webp" alt="Two comic panels: a clinician saying &ldquo;Yes, we&rsquo;re trauma-informed&rdquo;, then telling a client asking to talk about his trauma, &ldquo;Yeah, we don&rsquo;t do that here.&rdquo;" width="1024" height="1024" loading="lazy" decoding="async">
-                  </div>
-                </figure>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Critical Lens</span>
-                <h2 class="ry-eyebrow-h">The Dangerous Logic of <strong>&ldquo;Trauma-Informed&rdquo; Care That Avoids Trauma</strong></h2>
-                <div class="ry-prose">
-                  <p>In practice, "trauma-informed" usually means some combination of this:</p>
-                </div>
-                <ul class="ry-practice">
-                    <li class="ry-practice__item">
-                      <span class="ry-practice__label">Practice 01</span>
-                      <h3 class="ry-practice__title">Gentler Language</h3>
-                      <ul class="ry-practice__points">
-                      <li>Staff trained to communicate with more sensitivity and care</li>
-                      <li>Softer framing around difficult topics</li>
-                      <li>Language that acknowledges trauma exists, without ever addressing it</li>
-                      </ul>
-                    </li>
-                    <li class="ry-practice__item">
-                      <span class="ry-practice__label">Practice 02</span>
-                      <h3 class="ry-practice__title">A Calmer Environment</h3>
-                      <ul class="ry-practice__points">
-                      <li>Less chaos, cleaner spaces, more predictable structure</li>
-                      <li>Environments designed not to retraumatize</li>
-                      <li>Safety as a setting, not a therapeutic outcome</li>
-                      </ul>
-                    </li>
-                    <li class="ry-practice__item">
-                      <span class="ry-practice__label">Practice 03</span>
-                      <h3 class="ry-practice__title">A Policy of Not Digging</h3>
-                      <ul class="ry-practice__points">
-                      <li>Clients aren't forced to revisit trauma, a vital protection</li>
-                      <li>But "not forced" quietly becomes "never invited"</li>
-                      <li>And "never invited" becomes the default end of the conversation</li>
-                      </ul>
-                    </li>
-                    <li class="ry-practice__item ry-practice__item--gap">
-                      <span class="ry-practice__label">The Gap</span>
-                      <h3 class="ry-practice__title">What's Missing</h3>
-                      <ul class="ry-practice__points">
-                      <li>A clear, funded pathway to trauma-specific therapy</li>
-                      <li>Clinicians trained and resourced to do trauma processing, not just trauma awareness</li>
-                      <li>Any answer to the question: <em>what happens after we acknowledge the wound?</em></li>
-                      </ul>
-                    </li>
-                </ul>
-                <blockquote class="ry-pullquote">These are meaningful steps. But when "trauma-informed" becomes a reason to avoid trauma entirely, the label stops describing the care and starts <strong>covering for the absence of it.</strong></blockquote>
-                <div class="ry-prose">
-                  <p>If unresolved trauma fuels relapse, how can tiptoeing around it be justified? Not naming it doesn't protect people. It <strong>abandons</strong> them with the same wounds that drove them to substances in the first place.</p>
-                  <p>This avoidance isn't always deliberate. Some of it is under-resourcing. Some of it is real uncertainty about how to hold what comes up. But I can't help wondering about the reasons that are harder to name:</p>
-                </div>
-                <ul class="ry-asks">
-                    <li class="ry-asks__item">
-                      <span class="ry-asks__n">01</span>Are some staff simply not equipped to hold what surfaces when the door actually opens, and does the system know it?
-                    </li>
-                    <li class="ry-asks__item">
-                      <span class="ry-asks__n">02</span>Are some centres keeping trauma outside the scope of practice, not out of uncertainty but out of liability?
-                    </li>
-                    <li class="ry-asks__item">
-                      <span class="ry-asks__n">03</span>Does the cost of real trauma treatment make it easier to stop at "trauma-informed" and call that close enough?
-                    </li>
-                </ul>
-                <div class="ry-prose">
-                  <p>I don't have clean answers to those questions. But they're worth sitting with, because whatever the reason for the gap, the consequence doesn't change. Good intentions don't heal pain. Pain left unaddressed becomes relapse waiting to happen.</p>
-                  <p>If a treatment centre claims to focus on <em>"what happened to you,"</em> there has to be a clear, accessible pathway to <strong>clinical, trauma-specific therapy.</strong> Without it, it's marketing language wrapped around avoidance.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== WHERE ARE THE REAL SUPPORTS ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="supports">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> Hard Questions</span>
-                <h2 class="ry-eyebrow-h">Where Are the <strong>Real Trauma Supports?</strong></h2>
-                <div class="ry-prose">
-                  <p>These are the questions the system should be answering. The fact that it isn't answering them is not an oversight. It's a choice.</p>
-                </div>
-                <ul class="ry-asks ry-asks--query">
-                    <li class="ry-asks__item">Where are the <strong>trauma-specific support groups</strong> inside treatment centres? Not "process groups," but spaces actually designed for what trauma survivors are carrying.</li>
-                    <li class="ry-asks__item">Where is consistent, funded access to proven trauma treatments like <strong>EMDR</strong>, <strong>ART</strong>, and <strong>IFS</strong>, therapies that address the root, not just the symptom?</li>
-                    <li class="ry-asks__item">Where is the <strong>public funding</strong> for trauma healing instead of another round of revolving-door detox that sends the same people back through the same doors with the same wounds?</li>
-                </ul>
-                <div class="ry-prose">
-                  <p>Until those questions get real answers, treatment will keep failing the very people it claims to serve. Not missing the mark. <strong>Failing them.</strong> The ones using substances not to party, but to <strong>survive unbearable pain.</strong></p>
-                </div>
-                <blockquote class="ry-pullquote">These questions weren't being asked out loud. That's why this site exists.</blockquote>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ==================== THE MISSION ==================== -->
-        <section class="ry-interstitial" id="mission">
-          <div class="ry-interstitial__inner">
-            <p class="ry-interstitial__label">The Mission</p>
-            <h2 class="ry-interstitial__title">The Mission of <span class="ry-hl">Recover-You</span></h2>
-            <div class="ry-interstitial__body">
-              <p><strong>Recover-You</strong> exists because behaviour management isn't recovery. Because polishing the surface isn't compassion. It's a way of avoiding the work while still collecting the credit.</p>
-              <p>Lasting recovery requires going to the root. This site exists so the next person doesn't have to wait as long as I did to find out what the root actually is.</p>
-            </div>
-            <p class="ry-sources-note" style="margin-top:34px;letter-spacing:0.06em;">Survivor-made • Science-backed • Alberta-informed</p>
-          </div>
-        </section>
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="cbt">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">The CBT Problem</div>
-                    <p>Why CBT falls short for trauma, and the narrow cases where it helps.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="better-model-of-care">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">More Than Managed</div>
-                    <p>Why stabilizing symptoms isn't healing, and what trauma-aware care must add.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="misdiagnosed">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Wrong Diagnosis</div>
-                    <p>How trauma hides as ADHD, anxiety, and depression. Root cause matters.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="why-traditional-treatment-falls-short">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The System Is Broken</div>
-                    <p>Why most addiction treatment fails, and what the evidence actually shows.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-samhsa-2014">SAMHSA. (2014). <strong>SAMHSA's Concept of Trauma and Guidance for a Trauma-Informed Approach.</strong> HHS Publication No. (SMA) 14-4884. The federal policy document that defined trauma-informed care and established its Six Key Principles: the framework this page argues has become widespread in its language but inconsistent in its depth, often functioning as organisational posture rather than actual trauma resolution. <a href="https://www.nctsn.org/sites/default/files/resources/resource-guide/samhsa_trauma.pdf" rel="noopener" target="_blank">Download PDF</a></li>
-                  <li id="ref-edelman-2023">Edelman, N. (2023). <strong>Doing trauma-informed work in a trauma-informed way: understanding difficulties and finding solutions.</strong> <em>Health Services Insights, 16.</em> Contemporary paper documenting the gap between trauma-informed care as a policy commitment and its actual implementation, examining why practitioners trained in trauma-informed principles still struggle to deliver it, and what structural conditions are required for it to function as designed rather than as a risk-management framework. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10685790/" rel="noopener" target="_blank">View on PMC</a></li>
-                  <li id="ref-harris-fallot-2001">Harris, M., &amp; Fallot, R. D. (Eds.). (2001). <strong>Using Trauma Theory to Design Service Systems.</strong> Jossey-Bass. The foundational text introducing trauma-informed service design, and one of the earliest articulations of the distinction this page makes: that trauma-informed systems create conditions for disclosure and avoid retraumatization, but do not themselves constitute trauma treatment. <a href="https://www.goodreads.com/book/show/650972.Using_Trauma_Theory_to_Design_Service_Systems" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-felitti-1998">Felitti, V. J., Anda, R. F., et al. (1998). <strong>Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults.</strong> <em>American Journal of Preventive Medicine, 14</em>(4), 245–258. The original ACE Study, establishing that early adversity is pervasive, its effects are dose-dependent and lasting, and that systems treating only symptoms while leaving underlying trauma unaddressed are working against their own outcomes. <a href="https://doi.org/10.1016/S0749-3797(98)00017-8" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-najavits-2002">Najavits, L. M. (2002). <strong>Seeking Safety: A Treatment Manual for PTSD and Substance Abuse.</strong> Guilford Press. Developed specifically because standard SUD treatment was failing trauma survivors, documenting that addressing the substance while leaving trauma unprocessed leaves the core driver intact and increases relapse risk. A direct clinical argument for moving beyond avoidance into structured processing. <a href="https://www.goodreads.com/book/show/655506.Seeking_Safety" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-ford-courtois-2014">Ford, J. D., &amp; Courtois, C. A. (2014). <strong>Complex PTSD, affect dysregulation, and borderline personality disorder.</strong> <em>Borderline Personality Disorder and Emotion Dysregulation, 1</em>(1), 9. Documents the clinical and neurobiological distinction between C-PTSD and single-incident PTSD, establishing why generic trauma-informed approaches designed for simpler presentations frequently fail complex trauma survivors, and why avoiding trauma-specific care produces the misdiagnosis and treatment dropout patterns this page describes. <a href="https://bpded.biomedcentral.com/articles/10.1186/2051-6673-1-9" rel="noopener" target="_blank">View Article</a></li>
-                  <li id="ref-vdk-2014">Van der Kolk, B. A. (2014). <strong>The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma.</strong> Viking. Seminal synthesis of trauma neuroscience, documenting how trauma is stored somatically and why systems that manage behaviour without addressing the underlying neurological state are more likely to produce accommodation than resolution. Central to this page's argument that trauma-avoidant care, however well-intentioned, falls short of durable healing. <a href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-briere-scott-2015">Briere, J., &amp; Scott, C. (2015). <strong>Principles of Trauma Therapy: A Guide to Symptoms, Evaluation, and Treatment</strong> (2nd ed.). SAGE Publications. Comprehensive clinical reference covering the full spectrum of trauma-informed assessment and treatment, including the distinction between stabilization-focused and processing-focused approaches, and why both are necessary components of a complete model rather than alternatives. <a href="https://www.goodreads.com/book/show/1113117.Principles_of_Trauma_Therapy" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-chadwick-2022">Chadwick, M., et al. (2022). <strong>Barriers to delivering trauma-focused interventions: a meta-review.</strong> <em>Frontiers in Psychology, 13.</em> Meta-review documenting the systemic, training, and resource barriers that prevent trauma-focused treatment from being delivered even when clinicians recognise its necessity, contextualising this page's critique as systemic rather than individual: trauma-avoidant care is often structural, not a failure of intention. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9304310/" rel="noopener" target="_blank">View on PMC</a></li>
+              <div class="v3-narrow after">
+                <p>This avoidance isn’t always deliberate. Some of it is under-resourcing. Some of it is real uncertainty about how to hold what comes up. But I can’t help wondering about the reasons that are harder to name.</p>
+                <ol class="questions">
+                  <li>Are some staff simply not equipped to hold what surfaces when the door actually opens, and does the system know it?</li>
+                  <li>Are some centres keeping trauma outside the scope of practice, not out of uncertainty but out of liability?</li>
+                  <li>Does the cost of real trauma treatment make it easier to stop at “trauma-informed” and call that close enough?</li>
                 </ol>
-                <p class="ry-sources-note">These sources highlight the evolution of trauma-informed care, the documented gap between its principles and its implementation, and why moving from accommodation to actual trauma processing is the necessary next step for systems serious about durable recovery outcomes. Educational only, not medical advice.</p>
+                <p>I don’t have clean answers to those questions. But if a treatment centre claims to focus on “what happened to you,” there has to be a clear, accessible pathway to clinical, trauma-specific therapy.</p>
+                <p>That means clinicians trained and paid to do the work. It means somebody knows who’s taking the referral, what it costs and how long the wait is. Otherwise, who’s left to figure all that out?</p>
+                <p class="v3-quote v3-callout">Trauma-avoidance isn’t compassion. It’s abandonment dressed as care.</p>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
+
+          <section id="supports" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">Hard questions</div>
+            <h2>Where are the real trauma supports?</h2>
+            <p>Where are the trauma-specific support groups inside treatment centres? Spaces actually designed for what trauma survivors are carrying?</p>
+            <p>Where is consistent, funded access to <a href="types-of-therapy">treatments for PTSD</a> like cognitive processing therapy, EMDR and prolonged exposure?</p>
+            <p>Where is the public funding for trauma healing instead of another round of revolving-door detox that sends the same people back through the same doors with the same wounds?</p>
+            <p>Until those questions get real answers, treatment will keep failing the very people it claims to serve. Not missing the mark. Failing them. The ones using substances not to party, but to survive unbearable pain.</p>
+            <div class="ask">
+              <h3>If you’re currently in a program</h3>
+              <p>Take this to the people responsible for your care. Ask it plainly.</p>
+              <p class="v3-punch">“Is there a pathway from here to actual trauma processing, and what is it?”</p>
+              <p>A good program will have an answer, or will help you find one <a href="resources-trauma-therapy">outside the building</a>.</p>
+            </div>
+            <p>And if you’ve been through treatment that acknowledged your trauma without ever offering to treat it, that experience wasn’t a misunderstanding on your part.</p>
+            <p class="v3-punch">You weren’t imagining the thing that was missing.</p>
+          </section>
+
+          <section id="mission" class="v3-band">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">The mission of Recover-You</div>
+              <h2>These questions weren’t being asked out loud.</h2>
+              <p>Recover-You exists because behaviour management isn’t recovery. Because polishing the surface isn’t compassion. It’s a way of avoiding the work while still collecting the credit.</p>
+              <p>Lasting recovery requires going to the root. This site exists so the next person doesn’t have to wait as long as I did to find out what the root actually is.</p>
+              <p class="signature">Survivor-made &nbsp; • &nbsp; Science-backed &nbsp; • &nbsp; Alberta-informed</p>
+            </div>
+          </section>
+
+          <section id="sources">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Sources &amp; further reading</div>
+              <h2>Behind the label</h2>
+              <details>
+                <summary>What “trauma-informed” means</summary>
+                <p id="ref-samhsa-2014">SAMHSA’s <a href="https://www.samhsa.gov/mental-health/trauma-violence/trauma-informed-approaches-programs">description of trauma-informed care</a> covers how an organization recognizes trauma, responds to it and works to prevent further harm. The label alone doesn’t tell you whether a therapist is available.</p>
+                <p id="ref-harris-fallot-2001">Maxine Harris and Roger Fallot’s <em>Using Trauma Theory to Design Service Systems</em> (2001) looks at how services are organized. <span id="ref-edelman-2023">Natalie Edelman <a href="https://doi.org/10.1177/11786329231215037">examines the difficulties of putting those principles into practice</a>.</span></p>
+                <p id="ref-chadwick-2022">Eleanor Chadwick and colleagues <a href="https://pubmed.ncbi.nlm.nih.gov/35124894/">interviewed clinicians about barriers to trauma-focused care</a> for people with both psychosis and PTSD. Their study concerns that particular setting.</p>
+              </details>
+              <details>
+                <summary>What Rat Park actually tested</summary>
+                <p>Alexander, Coambs and Hadaway’s <a href="https://pubmed.ncbi.nlm.nih.gov/98787/">1978 study</a> compared morphine consumption in rats housed alone and in a colony. The <a href="https://pubmed.ncbi.nlm.nih.gov/7291261/">1981 study</a> varied housing from weaning and moved some animals later on.</p>
+                <p>The rats living in a colony at testing drank less morphine solution. Among those rats, the difference associated with earlier isolation was statistically significant only at the lowest morphine concentration. The question about the drive to numb is mine.</p>
+              </details>
+              <details>
+                <summary>Early adversity, addiction and treatment</summary>
+                <p id="ref-felitti-1998">The <a href="https://pubmed.ncbi.nlm.nih.gov/9635069/">Adverse Childhood Experiences study</a> linked early adversity to later alcohol and drug problems. That association can’t tell us why any one person uses. Gabor Maté’s <a href="https://drgabormate.com/wp-content/uploads/2017/04/Beyond-Drugs.pdf"><em>Beyond Drugs</em></a> gives his perspective on the role of pain.</p>
+                <p id="ref-najavits-2002">The National Center for PTSD <a href="https://www.ptsd.va.gov/professional/treat/cooccurring/tx_sud_va.asp">reviews care for PTSD and substance use disorders together</a>. It compares coping-focused approaches such as Lisa Najavits’ <em>Seeking Safety</em> with trauma-focused therapies, including cognitive processing therapy, prolonged exposure and EMDR.</p>
+                <p id="ref-ford-courtois-2014">For more on complex trauma, see <a href="https://doi.org/10.1186/2051-6673-1-9">Ford and Courtois on complex PTSD and emotion regulation</a>, <span id="ref-vdk-2014">Bessel van der Kolk’s <em>The Body Keeps the Score</em></span> and <span id="ref-briere-scott-2015">John Briere and Catherine Scott’s <em>Principles of Trauma Therapy</em></span>.</p>
+              </details>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/When-Trauma-Is-Avoided.pdf" download="When-Trauma-Is-Avoided-Recover-You.pdf" data-fathom-event="download-pdf-when-trauma-is-avoided">Download the guide (PDF) ↓</a>
+                <button type="button" data-v3-print hidden>Print or save this article</button>
+              </div>
+            </div>
+          </section>
+          <section id="where-next" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Up next &nbsp; / &nbsp; Therapeutic models</div>
+              <h2><a class="ry-reveal" data-reveal="up" href="cbt">The CBT Problem <span aria-hidden="true">→</span></a></h2>
+              <p>What cognitive behavioural therapy can do, and where it falls short for trauma.</p>
+              <div class="v3-actions"><a href="better-model-of-care">More Than Managed</a><a href="misdiagnosed">The Wrong Diagnosis</a><a href="why-traditional-treatment-falls-short">The System Is Broken</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+            </div>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -724,8 +663,9 @@
           </div></div>
         </section>
 
-        <script src="assets/js/ry-ash.js"></script>
+        <script src="assets/js/ry-hero-particles.js"></script>
         <script src="assets/js/ry-reveal.js"></script>
+        <script src="assets/js/ry-zoom.js"></script>
 
         <!-- ============================= -->
         <!-- FOOTER -->
@@ -819,153 +759,98 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
+    // Warm dust in the margins of the late-night conversations. Share the hero's pause setting.
+    (() => {
+      const section = document.getElementById('surfaces');
+      const canvas = section.querySelector('.room-light');
+      const ctx = canvas.getContext('2d');
+      if (!ctx || !window.IntersectionObserver || !window.ResizeObserver) return;
+      const toggle = section.querySelector('.ry-hero-particles-toggle');
+      const gallery = document.querySelector('#page-hero .ry-hero-particles-toggle');
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      let w, h, margin, motes = [], visible = false, paused = false;
+      let frame = 0, last = 0, time = 0;
 
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
+      const lights = ['255,186,101','255,231,193'].map(rgb => {
+        const sprite = document.createElement('canvas');
+        sprite.width = sprite.height = 48;
+        const pen = sprite.getContext('2d');
+        const glow = pen.createRadialGradient(24,24,0,24,24,24);
+        for (const [stop,alpha] of [[0,1],[.15,.94],[.28,.42],[.5,.12],[1,0]]) {
+          glow.addColorStop(stop, 'rgba(' + rgb + ',' + alpha + ')');
         }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+        pen.fillStyle = glow;
+        pen.fillRect(0,0,48,48);
+        return sprite;
       });
-    })();
-  </script>
 
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
+      function draw() {
+        ctx.clearRect(0,0,w,h);
+        for (const p of motes) {
+          const y = ((p.y * h - time * p.speed) % h + h) % h;
+          const x = p.x * w + 13 * Math.sin(time * .45 + p.phase);
+          const edge = Math.min(x,w-x);
+          const fade = Math.max(0,Math.min(1,edge/12,y/60,(h-y)/60));
+          const side = Math.max(0,Math.min(1,(margin + 30 - edge) / Math.min(90,margin+18)));
+          const flicker = .78 + .22 * Math.sin(time * .8 + p.phase);
+          ctx.globalAlpha = fade * flicker * (.13 + .8 * side) * p.alpha;
+          ctx.drawImage(p.light,x-p.r,y-p.r,2*p.r,2*p.r);
         }
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
 
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
+      function tick(now) {
+        if (!last || now-last >= 32) {
+          if (last) time += Math.min(.08,(now-last)/1000);
+          last = now;
+          draw();
+        }
+        frame = requestAnimationFrame(tick);
+      }
 
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
+      function sync() {
+        toggle.hidden = reduced.matches;
+        toggle.textContent = paused ? 'Resume animation' : 'Pause animation';
+        if (frame) cancelAnimationFrame(frame);
+        frame = last = 0;
+        if (reduced.matches) ctx.clearRect(0,0,w,h);
+        else if (visible && !paused && !document.hidden && motes.length) frame = requestAnimationFrame(tick);
+      }
+
+      function resize() {
+        w = section.clientWidth;
+        h = section.clientHeight;
+        if (!w || !h || reduced.matches) return sync();
+        margin = (w - section.querySelector('.v3-wrap').clientWidth) / 2;
+        const dpr = Math.min(devicePixelRatio || 1,1.6,Math.sqrt(3400000/(w*h)));
+        canvas.width = Math.round(w*dpr);
+        canvas.height = Math.round(h*dpr);
+        ctx.setTransform(dpr,0,0,dpr,0,0);
+        const count = Math.min(185,Math.max(48,Math.round(w*h/8300)));
+        motes.length = Math.min(count,motes.length);
+        while (motes.length < count) {
+          const near = Math.random(), soft = Math.random() < .14;
+          const edge = Math.random() * (margin + 12) / w;
+          motes.push({
+            x: Math.random() < .55 ? Math.random() : Math.random() < .5 ? edge : 1-edge,
+            y: Math.random(), phase: Math.random()*Math.PI*2, speed: 5 + near*12,
+            r: (2.4 + near*near*4.8) * (soft ? 1.9 : 1),
+            alpha: (.52 + near*.4) * (soft ? .28 : 1),
+            light: lights[Math.random() < .7 ? 0 : 1]
+          });
+        }
+        draw();
+        sync();
+      }
+
+      gallery.addEventListener('click', () => { paused = !paused; sync(); });
+      toggle.addEventListener('click', () => gallery.click());
+      document.addEventListener('visibilitychange',sync);
+      reduced.addEventListener('change',resize);
+      new ResizeObserver(resize).observe(section);
+      new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(section);
+      resize();
     })();
   </script>
 

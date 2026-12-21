@@ -1,51 +1,87 @@
-/* Genetic Predisposition — page artwork, pacing, and reading navigation. */
-.ry-genetics-page { --ry-gen-amber: #e9af64; }
-/* Use the shared article hero layout; only the artwork crop is page-specific. */
-.ry-gen-hero__image { background-position: right top; }
-.ry-gen-not-equal { color: var(--ry-gen-amber); font-size: 1.4em; padding: 0 .25em; }
-.ry-genetics-page .ry-gen-section { scroll-margin-top: 100px; }
-.ry-gen-reading { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; margin: 0 0 34px; }
-.ry-gen-reading .ry-readtime { margin: 0; color: #aaa; }
-.ry-prose a.ry-gen-jump {
-  display: inline-flex; gap: 16px; align-items: center; padding: 10px 17px;
-  border: 1px solid rgba(233,175,100,.4); border-radius: 30px;
-  color: #f3d4ac; font-size: 13px; line-height: 1.4; font-weight: 500;
-  background: rgba(233,175,100,.06);
+/* Genetic predisposition · V3 */
+.genetics {
+  --gold: #ffbf6c;
+  --v3-title-size: clamp(72px,7.65vw,122px);
+  --v3-mobile-title: 15vw;
+  --v3-crop: 60% center / cover;
+  --v3-shade: #060609cf 36%,transparent 62%;
+  --v3-mobile-space: clamp(182px,51vw,295px);
+  --v3-mobile-crop: 77% 0 / auto 51%;
 }
-.ry-prose a.ry-gen-jump:hover { color: #fff; border-color: #e9af64; }
-.ry-gen-jump span { font-size: 22px; }
-.ry-gen-statement { padding: 45px 0; border-block: 1px solid rgba(233,175,100,.2); background: radial-gradient(ellipse at center, rgba(233,175,100,.09), transparent 75%); text-align: center; }
-.ry-gen-statement__label { display: block; color: #aaa; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 20px; }
-.ry-gen-statement p { display: flex; flex-wrap: wrap; gap: 12px 26px; justify-content: center; align-items: center; margin: 0; color: #fff; font-family: Poppins, sans-serif; font-size: clamp(20px, 3vw, 40px); font-weight: 300; }
-.ry-gen-statement__symbol { color: var(--ry-gen-amber); font-size: 1.7em; line-height: 1; }
-.ry-gen-ref { font-size: 10px; white-space: nowrap; }
-.ry-prose .ry-gen-ref a { color: #d5af82; border: 0; padding: 3px; }
-.ry-gen-related { display: flex; flex-wrap: wrap; gap: 14px 26px; margin-top: 28px; }
-.ry-gen-related a { font-size: 13px; font-weight: 600; }
-.ry-gen-related a span { margin-left: 7px; }
-.ry-gen-split { max-width: 1600px; margin-inline: auto; }
-.ry-gen-split:not(.ry-split--reverse) .ry-split__figure { order: 1; }
-.ry-gen-split .ry-split__figure { padding: 48px 4vw; }
-.ry-gen-split .ry-split__figure img { border-radius: 3px; max-height: 650px; }
-.ry-gen-panel { border-block: 1px solid rgba(255,255,255,.08); background: linear-gradient(135deg, #101012, #060607 70%); }
-.ry-gen-closing { background: radial-gradient(ellipse at 50% 90%, rgba(233,175,100,.06), transparent 70%); }
-.ry-gen-closing .ry-pullquote { border-left-color: var(--ry-gen-amber); }
-.ry-gen-summary-section { padding: 8px 0 28px; }
-.ry-genetics-page #smooth-content :is(a,summary):focus-visible { outline: 2px solid var(--ry-gen-amber); outline-offset: 5px; }
-.ry-genetics-page .ry-faq summary:focus-visible { outline-offset: -5px; border-radius: 10px; }
-.ry-genetics-page .ry-faq__body { color: rgba(255,255,255,.8); }
-.ry-genetics-page #where-next .ry-next-grid { margin-top: 30px; }
-.ry-genetics-page .ry-sources li { scroll-margin-top: 110px; }
-.ry-genetics-page .ry-sources li:target { background: rgba(233,175,100,.06); }
-@media (max-width: 991.98px) {
-  .ry-gen-split .ry-split__figure { padding: 38px 24px 0; }
-  .ry-gen-split:not(.ry-split--reverse) .ry-split__figure { order: -1; }
-  .ry-gen-split .ry-split__figure img { max-height: 420px; width: auto; max-width: 100%; }
+.genetics #the-question { --v3-columns: 1.14fr .86fr; }
+.genetics #tilt .v3-grid { --v3-columns: .92fr 1.08fr; }
+.genetics #tilt .v3-grid:not(:has(.gn-game:not([hidden]))) { display: block; max-width: 720px; }
+.genetics #inherited { --v3-columns: 1.05fr .95fr; }
+.genetics #heritability { margin-top: 0; border-color: var(--gold); background: linear-gradient(140deg,#25201b,#17181b); }
+.genetics #heritability h3 { font-size: clamp(26px,2.5vw,38px); }
+.genetics #heritability span { display: block; font: 400 clamp(78px,8vw,116px)/1.05 'Bebas Neue', Impact, sans-serif; color: var(--gold); }
+.genetics #point-of-knowing h2 span { color: var(--gold); }
+.genetics #point-of-knowing .v3-callout { border-color: var(--gold); }
+.genetics #questions h3 { margin-bottom: 20px; }
+.genetics #questions summary { font-size: 17px; }
+.genetics :is(#questions,#metabolism,#heritability,[id^="ref-"]) { scroll-margin-top: 110px; }
+.genetics #sources li { font-size: 17px; }
+.genetics #sources li:target { background: #362b1d; }
+.genetics #tldr { padding-bottom: 0; border: 1px solid #795836; }
+.genetics #tldr summary { padding: 22px 28px; }
+.genetics #tldr summary::after { color: var(--gold); }
+.genetics #tldr .ry-summary__body { margin-inline: 28px; }
+.gn-game svg { display: block; width: 100%; margin: 0 auto 18px; max-width: 488px; }
+.gn-game .gn-extra { filter: drop-shadow(0 0 6px #57e7ec) hue-rotate(140deg); }
+.gn-controls { display: grid; grid-template-columns: 1fr 1fr 1.25fr; gap: 8px; }
+.gn-controls button {
+  min-height: 48px; padding: 8px 4px; border-radius: 4px; font: 700 16px/1.2 Lato,Arial,sans-serif;
+  background: #242426; color: white; border: 1px solid #535354;
 }
-@media (max-width: 575.98px) {
-  .ry-gen-hero .ry-page-hero__title { font-size: clamp(32px, 10vw, 38px); }
-  .ry-gen-statement p { flex-direction: column; gap: 8px; }
-  .ry-gen-statement__label { font-size: 9px; letter-spacing: .1em; }
-  .ry-genetics-page .ry-faq summary { gap: 10px; }
-  .ry-genetics-page .ry-faq summary .ry-faq__q { min-width: 0; }
+.gn-controls button:hover { border-color: var(--gold); }
+.gn-controls [aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: #121212; }
+.genetics .gn-status { font-size: 17px; font-weight: 700; color: white; margin: 14px 0 0; min-height: 3em; line-height: 1.5; }
+.genetics .gn-game figcaption { color: #c1c0c2; letter-spacing: 0; font: 400 15px/1.5 Lato, Arial, sans-serif; }
+@media (max-width: 1000px) {
+  .genetics .v3-hero { --v3-crop: 52% center / cover; --v3-shade: #060609d9 46%,transparent 76%; }
+  .gn-controls button { font-size: 15px; }
+}
+@media (max-width: 800px) {
+  .genetics .gn-game { width: 100%; margin: 0 auto; }
+  .genetics figure { justify-self: center; }
+  .genetics #development figure { order: 1; }
+}
+@media (max-width: 600px) {
+  .genetics .v3-hero { --v3-overlay: linear-gradient(0deg,#09090a 0%,#09090a 49%,transparent 73%,#0009); }
+  .genetics #point-of-knowing h2 { font-size: clamp(27px,7vw,34px); }
+  .genetics #tldr summary { flex-direction: row; align-items: center; padding: 17px; font-size: 16px; }
+  .genetics #tldr .ry-summary__body { margin-inline: 17px; }
+  .gn-controls { gap: 5px; }
+  .gn-controls button { font-size: clamp(13px,3.7vw,16px); }
+  .genetics .gn-status { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gn-controls button { transition: none; }
+}
+@media (forced-colors: active) {
+  .gn-controls [aria-pressed="true"] { border: 3px solid Highlight; }
+}
+@media print {
+  .genetics.v3 * { background: transparent !important; }
+  .genetics #exposure .v3-actions { display: none; }
+  .genetics #questions h3 { margin: 8pt 0 6pt; }
+  .genetics.v3 .v3-section, .genetics.v3 header { padding: 8pt 0; }
+  .genetics h1 br { display: none; }
+  .genetics h1 em::before { content: " "; }
+  .genetics .v3-kicker { break-after: avoid; margin-bottom: 5pt; }
+  .genetics .v3-aside, .genetics #heritability { padding: 6pt 12pt; margin: 8pt 0; }
+  .genetics #heritability h3, .genetics #heritability span, .genetics #point-of-knowing h2 { display: inline; font: bold 16pt/1.3 Arial,sans-serif; }
+  .genetics .v3-punch, .genetics .v3-quote { font-size: 13pt; margin: 8pt 0; }
+  .genetics details[open] { padding-bottom: 5pt; }
+  .genetics summary, .genetics #questions summary, .genetics #tldr summary { padding: 6pt 0; font-size: 11pt; }
+  .genetics #tldr { overflow: visible; box-shadow: none; padding: 6pt 10pt; }
+  .genetics #tldr .ry-summary__body { padding: 4pt 0; margin: 0; }
+  .genetics .v3-actions { gap: 10pt; margin-top: 6pt; }
+  .genetics a { text-decoration: none; }
+  .genetics :is(#the-question,#inherited,#epigenetics,#questions) a::after { content: none; }
+  .genetics #sources li, .genetics #sources a { font-size: 9.5pt; line-height: 1.26; }
+  .genetics #sources li { margin-bottom: 4pt; }
+  .genetics #sources ul { padding-left: 14pt; margin-bottom: 4pt; }
+  .genetics #sources .v3-wrap > p { max-width: none; margin-bottom: 8pt; }
+  .genetics #where-next, .genetics #tilt { break-inside: avoid; }
 }

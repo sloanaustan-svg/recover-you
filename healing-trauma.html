@@ -13,23 +13,23 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>Post-Traumatic Growth: Beyond Survival to Real Healing | Recover-You</title>
+  <title>Post-Traumatic Growth | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="What healing from trauma actually looks like: the five domains of post-traumatic growth, twenty concrete markers of progress beyond days sober, and one thing to try in each.">
+  <meta name="description" content="Austan Sloan on healing beyond days sober, five areas of post-traumatic growth, and what he finally heard in a crowded movie theatre after treatment.">
   <meta name="keywords" content="post-traumatic growth, PTG domains, Tedeschi Calhoun, healing from trauma, markers of recovery progress, nonlinear healing, trauma recovery">
 
-  <meta property="og:title" content="Post-Traumatic Growth">
-  <meta property="og:description" content="What healing from trauma actually looks like.">
+  <meta property="og:title" content="Post-Traumatic Growth | Recover-You">
+  <meta property="og:description" content="Austan Sloan on healing beyond days sober, five areas of post-traumatic growth, and what he finally heard in a crowded movie theatre after treatment.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/healing-trauma">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Post-Traumatic Growth | Recover-You">
-  <meta name="twitter:description" content="The goal was never to be unaffected by what happened.">
+  <meta name="twitter:description" content="Austan Sloan on healing beyond days sober, five areas of post-traumatic growth, and what he finally heard in a crowded movie theatre after treatment.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/healing-trauma">
@@ -59,9 +59,163 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
   <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
-  <!-- Post-traumatic-growth page layer (the five domains, the signs) -->
-  <link href="assets/css/ry-ptg.css" rel="stylesheet">
+  <style>
+    @media screen {
+      .healing-trauma [tabindex="-1"]:focus { outline:none; }
+      .healing-trauma .v3-hero { --v3-title-size:min(9vw,130px); position:relative; overflow:hidden; background:#09090a; min-height:clamp(610px,49vw,800px); }
+      .healing-trauma .v3-hero .ry-page-hero__bg { position:absolute; inset:52% 0 auto auto; width:min(60vw, calc(50% + 154px)); height:auto; aspect-ratio:3/2; background:center/cover no-repeat; transform:translateY(-50%); filter:brightness(1.48); mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(180deg,transparent,#000 12% 75%,transparent); mask-composite:intersect; }
+      .healing-trauma .v3-hero .v3-wrap { position:relative; z-index:2; }
+      .healing-trauma .v3-deck, .healing-trauma .v3-intro { max-width:43%; text-wrap:pretty; }
+      .healing-trauma .v3-links { width:fit-content; }
+      .healing-trauma .split { display:grid; grid-template-columns:1fr 1fr; gap:6%; align-items:center; }
+      .healing-trauma figure.ry-figure { max-width:540px; margin-inline:auto; }
+      .healing-trauma .ry-figure img { border-radius:4px; }
+      .healing-trauma .ry-zoom-btn { position:static; margin-top:12px; }
+      .healing-trauma .plan h3 { border-top:1px solid var(--line); padding-top:24px; margin-top:30px; }
+      .healing-trauma #theatre { position:relative; isolation:isolate; background:radial-gradient(ellipse 43% 72% at 0 32%,#b284401a,transparent),radial-gradient(ellipse 38% 68% at 100% 72%,#e0b84e0c,transparent),#121315; }
+      .healing-trauma .room-light { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; }
+      .healing-trauma #theatre .ry-hero-particles-toggle { bottom:16px; right:clamp(72px,7vw,96px); top:auto; }
+      .healing-trauma #theatre .ry-hero-particles-toggle:not([hidden]) + .v3-wrap { padding-bottom:max(76px,clamp(64px,7vw,102px)); }
+      .healing-trauma p a { font-size:inherit; }
+      .healing-trauma #where-next h2 a { font:inherit; text-decoration:none; letter-spacing:inherit; display:inline-block; }
+      .healing-trauma #where-next h2 span { color:var(--accent); }
+      .healing-trauma .v3-punch, .healing-trauma .v3-quote { text-wrap:pretty; }
+    }
+    @media screen and (max-width:1100px) {
+      .healing-trauma .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+      .healing-trauma .v3-links a { justify-content:center; }
+      .healing-trauma .v3-links a:not(:first-child) { background:#212124; border-radius:3px; }
+    }
+    @media screen {
+      .healing-trauma .paper-only {display:none}
+      .healing-trauma .v3-hero {--v3-title-size:clamp(78px,7.15vw,112px);--v3-mobile-title:13vw;background:#070d10}
+      .healing-trauma .v3-hero .ry-page-hero__bg {width:min(71vw,1260px);right:-5%;top:50%;mask-image:linear-gradient(90deg,transparent,#000 28%),linear-gradient(transparent,#000 10% 79%,transparent);filter:brightness(1.16)}
+      .healing-trauma .v3-hero h1 {text-shadow:0 3px 23px #0009}
+      .healing-trauma .v3-hero h1 em {font-size:1.38em}
+      .healing-trauma .v3-links {gap:14px 19px}
+      .healing-trauma .v3-links a:not(:first-child) {text-shadow:0 2px 5px #000,0 1px 8px #000}
+      .healing-trauma .notice {font-size:17px;padding:0 0 0 19px;color:#c5c6c7;border-left:2px solid #d4b675;margin:0 0 48px}
+      .healing-trauma .v3-lead {margin-bottom:22px}
+      .healing-trauma .ry-figure {width:min(100%,440px);padding:0}
+      .healing-trauma .agency {margin-top:50px}
+      .healing-trauma #real-life {--v3-columns:1.13fr .87fr}
+      .healing-trauma ul {padding:0 0 0 18px;margin:20px 0 0}
+      .healing-trauma li {padding-left:7px;margin-bottom:10px}
+      .healing-trauma li::marker {color:#ff6567}
+      .healing-trauma #five-domains {background:#0c141e;--gold:#f5d18e}
+      .healing-trauma .domain-intro {position:relative;isolation:isolate}
+      .healing-trauma .domain-intro img {position:absolute;right:0;top:0;height:100%;width:50%;object-fit:cover;object-position:50% 54%;mask-image:linear-gradient(90deg,transparent,#000 28% 75%,transparent),linear-gradient(transparent,#000 23% 80%,transparent);mask-composite:intersect;z-index:-1}
+      .healing-trauma .domain-intro>div {width:49%}
+      .healing-trauma .domain-nav {margin-top:30px}
+      .healing-trauma .domain-nav a {display:grid;grid-template-columns:34px 1fr auto;align-items:center;border-top:1px solid #37404a;text-decoration:none;padding:12px 4px;min-height:49px}
+      .healing-trauma .domain-nav a:last-child {border-bottom:1px solid #37404a}
+      .healing-trauma .domain-nav span,.healing-trauma .domain-nav i {font:700 14px Lato,sans-serif;color:var(--gold)}
+      .healing-trauma .domain-nav i {font-size:18px}
+      .healing-trauma .domain-nav a:hover {color:var(--gold);background:#ffffff08}
+      .healing-trauma .domain {background:#0f161e;padding:clamp(78px,6vw,95px) 0 clamp(54px,5.5vw,84px);border-top:1px solid #263039}
+      .healing-trauma .domain:nth-of-type(even) {background:#0a0c0f}
+      .healing-trauma .domain h3 {font-size:clamp(28px,3vw,42px);display:flex;align-items:baseline;gap:22px;margin-bottom:26px}
+      .healing-trauma .domain h3 span {color:var(--gold);font:400 1.12em/1 'Bebas Neue',sans-serif;letter-spacing:.01em}
+      .healing-trauma .domain-grid {display:grid;grid-template-columns:1.3fr 1fr;gap:7%}
+      .healing-trauma .markers {border-left:1px solid #ffffff30;padding-left:clamp(24px,3vw,44px)}
+      .healing-trauma .domain h4 {font:700 13px/1.5 Lato,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin:0}
+      .healing-trauma .markers ul {margin:14px 0 0}
+      .healing-trauma .markers li {font-size:17px;line-height:1.48;margin-bottom:9px}
+      .healing-trauma .markers li::marker {color:var(--gold)}
+      .healing-trauma .start {display:grid;grid-template-columns:auto 1fr;gap:30px;margin-top:30px;padding:23px 27px;background:#ffffff09;border-left:2px solid var(--gold)}
+      .healing-trauma .start h4 {padding-top:5px}
+      .healing-trauma #lived {padding-top:clamp(84px,7vw,102px)}
+      .healing-trauma #theatre {background:radial-gradient(ellipse 65% 120% at 8% -12%,#956a3929,transparent),radial-gradient(ellipse 54% 88% at 100% 94%,#752b171c,transparent),#141313}
+      .healing-trauma #theatre:before {position:absolute;content:"";inset:0;z-index:-2;background:linear-gradient(123deg,transparent 14%,#f7c5750e 22%,transparent 34%,#f4ca8708 41%,transparent 47%);pointer-events:none}
+      .healing-trauma .hush {font-size:clamp(36px,4.25vw,62px);color:#ffe3b1;letter-spacing:-.045em;margin:38px 0;text-shadow:0 0 42px #e5b87336}
+      .healing-trauma #in-motion {--v3-columns:1fr 1fr}
+      .healing-trauma #in-motion h2 {font-size:clamp(29px,2.65vw,40px)}
+      .healing-trauma .v3-video {overflow:hidden;border-radius:4px}
+      .healing-trauma .v3-punch a {font:inherit;color:inherit}
+    }
+    @media screen and (min-width:601px) and (max-width:1100px) {
+      .healing-trauma .v3-hero {--v3-title-size:7.4vw}
+      .healing-trauma .v3-hero .ry-page-hero__bg {width:88vw;right:-14%;top:46%}
+      .healing-trauma .v3-hero .v3-kicker span {display:block;border:none;padding:0;margin:3px 0 0}
+      .healing-trauma .v3-links {gap:8px}
+      .healing-trauma .domain-intro>div {width:55%}
+      .healing-trauma .domain-intro img {width:46%;mask-image:linear-gradient(90deg,transparent,#000 30% 70%,transparent),linear-gradient(transparent 8%,#000 30% 68%,transparent 92%);object-fit:contain}
+    }
+    @media screen and (max-width:800px) {
+      .healing-trauma .domain-grid,.healing-trauma .start {grid-template-columns:1fr;gap:22px}
+      .healing-trauma .start {gap:10px;padding:18px 20px}
+      .healing-trauma .start h4 {padding-top:0}
+      .healing-trauma .markers {padding:18px 0 0;border:0;border-top:1px solid #ffffff25}
+      .healing-trauma .markers li:last-child {margin-bottom:0}
+      .healing-trauma .ry-figure {max-width:350px}
+      .healing-trauma .v3-grid {gap:30px}
+      .healing-trauma .domain h3 {gap:13px}
+      .healing-trauma .agency {margin-top:35px}
+    }
+    @media screen and (max-width:600px) {
+      .healing-trauma .v3-hero {min-height:0;padding:calc(76vw + 14px) 0 76px}
+      .healing-trauma .v3-hero .ry-page-hero__bg {width:123vw;right:-17vw;top:41px;transform:none;mask-image:linear-gradient(transparent,#000 15% 74%,transparent)}
+      .healing-trauma .v3-hero .v3-kicker {font-size:10px;letter-spacing:.1em}
+      .healing-trauma .v3-deck {max-width:none}
+      .healing-trauma .v3-links {width:100%;gap:9px}
+      .healing-trauma .v3-links a {padding:0 6px}
+      .healing-trauma .notice {font-size:16px;margin-bottom:34px}
+      .healing-trauma #why,.healing-trauma #sources .v3-wrap {padding-top:72px}
+      .healing-trauma .domain-intro {padding-top:calc(78vw + 20px)}
+      .healing-trauma .domain-intro img {height:82vw;width:100%;object-position:50% 63%}
+      .healing-trauma .domain-intro>div {width:100%}
+      .healing-trauma .domain-nav a {font-size:15px;grid-template-columns:30px 1fr auto}
+      .healing-trauma .domain h3 {font-size:26px}
+    }
+    @media print {
+      @page { margin:.65in .75in .7in; }
+      .healing-trauma #where-next,.healing-trauma .v3-actions,.healing-trauma .ry-zoom-btn,.healing-trauma .v3-hero .v3-kicker span,.healing-trauma br { display:none!important; }
+      .healing-trauma .v3-section,.healing-trauma .v3-hero,.healing-trauma #why { min-height:0; padding:0!important; }
+      .healing-trauma .v3-narrow { max-width:none; }
+      .healing-trauma .v3-kicker { font:bold 9pt/1.3 Arial,sans-serif; letter-spacing:.11em; margin-bottom:7pt; }
+      .healing-trauma h1 { font:bold 29pt/1.08 Arial,sans-serif; text-transform:none; margin:0 0 7pt; }
+      .healing-trauma h2 { font:bold 20pt/1.15 Arial,sans-serif; margin:0 0 10pt; }
+      .healing-trauma h3 { font:bold 14pt/1.15 Arial,sans-serif; margin:12pt 0 5pt; }
+      .healing-trauma p,.healing-trauma p a,.healing-trauma .v3-lead { font:11.5pt/1.35 Arial,sans-serif; margin:0 0 8pt; }
+      .healing-trauma .v3-quote,.healing-trauma .v3-punch { font:bold 14pt/1.25 Arial,sans-serif; margin:11pt 0; }
+      .healing-trauma .v3-callout { padding-left:12pt; border-color:#ab1619; }
+      .healing-trauma .v3-deck { font:bold 13pt/1.2 Arial,sans-serif; margin:0 0 4pt; }
+      .healing-trauma #sources * { background:transparent!important; }
+      .healing-trauma #sources summary { font:bold 13pt/1.15 Arial,sans-serif; padding:12pt 0 8pt; }
+      .healing-trauma #sources details[open] { padding-bottom:9pt; }
+      .healing-trauma #sources details p,.healing-trauma #sources details a { font:11pt/1.32 Arial,sans-serif; margin-bottom:7pt; }
+      .healing-trauma a,.healing-trauma #sources details a { text-decoration:underline; text-decoration-color:#777; text-underline-offset:2px; }
+      .healing-trauma a[href^="https"]::after { content:none; }
+      .healing-trauma :focus-visible { outline:none!important; }
+    }
+    @media print {
+      .healing-trauma #in-motion {display:none!important}
+      .healing-trauma #real-life,.healing-trauma #strength,.healing-trauma #possibilities,.healing-trauma #meaning,.healing-trauma #theatre,.healing-trauma #sources {break-before:page}
+      .healing-trauma .v3-media {padding-top:0!important}
+      .healing-trauma #framework,.healing-trauma .domain-intro,.healing-trauma #relationships,.healing-trauma #appreciation,.healing-trauma #lived,.healing-trauma #in-motion,.healing-trauma #nonlinear {margin-top:14pt;padding-top:12pt!important;border-top:1px solid #aaa}
+      .healing-trauma .v3-kicker,.healing-trauma .domain h3 span,.healing-trauma h4,.healing-trauma #sources summary {color:#9d191d!important}
+      .healing-trauma .v3-deck {margin-bottom:13pt}
+      .healing-trauma .notice {font:10.5pt/1.3 Arial,sans-serif;padding:0 0 0 10pt;border-left:2pt solid #a61b1d;margin:10pt 0 14pt}
+      .healing-trauma .v3-punch a {font:inherit}
+      .healing-trauma ul {padding-left:16pt;margin:7pt 0 10pt}
+      .healing-trauma li {font:11pt/1.25 Arial,sans-serif;margin:0 0 4pt}
+      .healing-trauma li::marker {color:#a01919!important}
+      .healing-trauma .domain h3 {font:bold 19pt/1.15 Arial,sans-serif;margin:0 0 10pt}
+      .healing-trauma .domain h3 span {margin-right:6pt}
+      .healing-trauma h4 {font:bold 11pt/1.2 Arial,sans-serif;letter-spacing:.02em;margin:8pt 0 5pt}
+      .healing-trauma .domain .v3-wrap {break-inside:avoid}
+      .healing-trauma .start {border-left:1.8pt solid #a61919;padding-left:10pt}
+      .healing-trauma .start p {font:11pt/1.3 Arial,sans-serif}
+      .healing-trauma #theatre p,.healing-trauma #in-motion p,.healing-trauma #nonlinear p {font:11pt/1.25 Arial,sans-serif;margin:0 0 6pt}
+      .healing-trauma #theatre .hush {font:bold 17pt/1.2 Arial,sans-serif;margin:7pt 0;color:#9d191d!important}
+      .healing-trauma #in-motion h2,.healing-trauma #nonlinear h2 {font-size:16pt;margin:0 0 6pt}
+      .healing-trauma #nonlinear .v3-punch,.healing-trauma #nonlinear .v3-quote {font-weight:bold}
+      .healing-trauma #sources details p {max-width:none}
+      .healing-trauma #sources .paper-only {font:10pt/1.3 Arial,sans-serif;margin-top:15pt;border-left:2px solid #a31618;padding-left:9pt}
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -69,7 +223,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Post-Traumatic Growth",
-    "description": "The five domains of post-traumatic growth, with concrete markers of progress and a practical starting point in each.",
+    "description": "Austan Sloan on healing beyond days sober, five areas of post-traumatic growth, and what he finally heard in a crowded movie theatre after treatment.",
     "url": "https://recover-you.ca/healing-trauma",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -186,7 +340,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -254,380 +407,295 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero" data-hero-particles="growth">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/healing-trauma.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Beyond Survival</span>
-              <h1 class="ry-page-hero__title">Post-Traumatic Growth</h1>
-              <p class="ry-page-hero__sub">What Healing from Trauma Actually Looks Like</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-          <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
-        </section>
+        <article class="v3 healing-trauma" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero" data-hero-particles="growth" tabindex="-1">
+            <div class="ry-page-hero__bg v3-screen" style="background-image:url('images/webp/healing-trauma.webp')"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; Beyond survival <span>10 min read</span></div>
+              <h1 id="article-title">Post-Traumatic <br><em>Growth</em></h1>
+              <p class="v3-deck">What healing from trauma actually looks like</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#why">Start reading ↓</a><a href="#five-domains">Five domains</a><a href="#lived">My experience</a><a href="#sources">Sources &amp; PDF</a>
+              </nav>
+            </div>
+            <button type="button" class="ry-hero-particles-toggle v3-screen" hidden>Pause animation</button>
+          </header>
 
-        <!-- ==================== POST-TRAUMATIC GROWTH ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+          <section id="why" class="v3-wrap v3-section v3-narrow">
+            <aside class="notice">If you’re in the thick of it, a list of what growth looks like can read as a list of ways you’re falling short. <strong>Nothing here is a checklist you’re behind on.</strong></aside>
+            <div class="v3-kicker">Beyond survival</div>
+            <h2>Who am I becoming?</h2>
+            <p class="v3-lead">Healing from trauma isn’t about forgetting what happened. It’s not about waking up one day “fixed.” And it’s not about performing recovery for the people around you while the interior stays exactly the same.</p>
+            <p>For many of us, trauma was not a single event. It was the air we breathed growing up. Of course it shaped how we thought, felt, acted, connected, and protected ourselves.</p>
+            <p>Post-traumatic growth is a name for positive changes some people notice as they work through what happened. For me, it’s the ongoing, unglamorous work of finding out who you actually are when you’re not just trying to stay alive.</p>
+            <p class="v3-punch v3-callout">You are allowed to heal and still believe it never should have occurred. Those two things sit together fine.</p>
+          </section>
 
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-readtime">12 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/Post-Traumatic-Growth.pdf" download="Post-Traumatic-Growth-Recover-You.pdf" data-fathom-event="download-pdf-post-traumatic-growth" aria-label="Download the full Post-Traumatic Growth page as a printable PDF">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>7 pages</span><span>331 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <span class="ry-section-eyebrow"><i>//</i> The Frame</span>
-                <h2 class="ry-eyebrow-h">Post-Traumatic <strong>Growth</strong></h2>
-                <div class="ry-prose">
-                  <p>Healing from trauma isn't about forgetting what happened. It's not about waking up one day "fixed." And it's not about performing recovery for the people around you while the interior stays exactly the same.</p>
-                  <p>It's about reclaiming what trauma tried to take. Building a self that isn't just surviving the present but can actually inhabit it. Not in spite of what happened, but because of the work you did with it.</p>
-                  <p>Growth means understanding how those experiences rewired you, biologically and psychologically, and then beginning to rewrite the patterns. With consistency, not perfection. It's not a destination. <strong>It is the ongoing, unglamorous work of finding out who you actually are when you're not just trying to stay alive.</strong></p>
-                  <p>For many of us, trauma was not a single event. It was the air we breathed growing up. Of course it shaped how we thought, felt, acted, connected, and protected ourselves. But the trajectory your childhood set in motion is not a life sentence. The course can change. It changes slowly, with work. But it changes.</p>
-                </div>
-                <blockquote class="ry-pullquote">Healing isn't erasing what happened. It's reaching the point where what happened no longer gets to decide who you are.</blockquote>
+          <section id="framework" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <figure class="ry-figure" data-ry-zoom="images/webp/why-this-matters.webp" data-ry-zoom-alt="Five points of light rise above a dark valley." data-ry-zoom-label="Enlarge illustration">
+                <img src="images/webp/why-this-matters.webp" width="1024" height="1024" alt="Five points of light rise above a dark valley." loading="lazy">
+              </figure>
+              <div>
+                <div class="v3-kicker">Why this matters</div>
+                <h2>What “days sober” can’t tell you</h2>
+                <p>I built this page for three reasons.</p>
+                <p><strong>First,</strong> I wanted meaningful markers of progress beyond “days sober.” What’s actually shifting in my thinking, my relationships, my reactions, my sense of who I am?</p>
+                <p><strong>Second,</strong> if you’re like me, your nervous system was trained to scan for threat, not track progress. Growth moves slowly, often below the threshold that hypervigilance bothers to register.</p>
+                <p><strong>Third,</strong> addiction programs can teach coping, abstinence and crisis management without ever showing people what actual healing looks like. Without that, it’s easy to assume you’re failing when you’re actually growing.</p>
+                <p>Sometimes it takes looking back to realize, <strong>“I’m actually doing better than I thought.”</strong></p>
               </div>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+          </section>
 
-        <!-- ==================== WHY THIS FRAMEWORK MATTERS ==================== -->
-        <section class="ry-split ry-split--reverse" id="framework">
-          <div class="ry-split__media" style="background-image:url('images/webp/why-this-matters.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> Three Reasons</span>
-            <h2 class="ry-eyebrow-h">Why This Framework Matters</h2>
-            <p>I built this page for three reasons.</p>
-            <p><strong>First:</strong> it gives you meaningful markers of progress beyond <em>"days sober."</em> Time alone tells you nothing. This framework tracks what's actually shifting: your thinking, your relationships, your reactions, your sense of who you are. The question it keeps asking is <em>"Who am I becoming?"</em> not <em>"Have I stayed clean?"</em> It's a more honest one.</p>
-            <p><strong>Second:</strong> if you're like me, your nervous system was trained to scan for threat, not track progress. Growth moves slowly, often below the threshold that hypervigilance bothers to register. So when your instinct is to dismiss how far you've come, you can return to these domains, check them honestly, and find what your threat-detection system missed: <em>"I'm actually doing better than I thought."</em></p>
-            <p><strong>Third:</strong> most addiction programs never show people what actual healing looks like. They teach coping, abstinence, crisis management. Not transformation. Without a map, survivors assume they're failing when they're actually growing. <strong>This framework is the map.</strong></p>
-            <p>Post-traumatic growth is measurable and research-backed. It's not linear and it's not fast. But when you know what to look for, you start to see changes that have been accumulating quietly, long before you had language for them.</p>
-          </div>
-        </section>
-
-        <!-- ==================== WHAT HEALING LOOKS LIKE ==================== -->
-        <section id="real-life">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center">
-              <div class="col-12 col-lg-5 margin-30px-bottom">
-                <figure class="ry-figure" style="margin:0;">
-                  <img src="images/webp/what-healing-looks-like.webp" alt="What Healing Looks Like Illustration" width="625" height="725" loading="lazy" decoding="async">
-                </figure>
-              </div>
-              <div class="col-12 col-lg-6 offset-lg-1">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> "How will I know?"</span>
-                  <h2 class="ry-eyebrow-h">What Healing Looks Like in Real Life</h2>
-                  <p>Healing does not look like a straight line. It looks like progress, then setbacks, <em>then a deeper kind of progress.</em> Some days it is a breakthrough. Some days it is simply making it through without shutting down.</p>
-                  <p>In real life, it may look like:</p>
-                </div>
-                <ul class="ry-signs">
-                    <li>Noticing when you are triggered and choosing to pause.</li>
-                    <li>Feeling emotions without needing to run from them or solve them.</li>
-                    <li>Recognizing your inner critic and, with increasing clarity, choosing not to believe it.</li>
-                    <li>Building boundaries that once felt impossible.</li>
-                    <li>Feeling safe in your own body for the first time in years, maybe ever.</li>
-                    <li>Responding with curiosity instead of shame.</li>
-                    <li>Reclaiming your agency. Moving from someone things happen to, toward someone who decides.</li>
+          <section id="real-life" class="v3-wrap v3-section">
+            <div class="v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">“How will I know?”</div>
+                <h2>What healing looks like in real life</h2>
+                <p>Some days it’s a breakthrough. Some days it’s simply making it through without shutting down.</p>
+                <ul>
+                  <li>Noticing when you are triggered and choosing to pause.</li>
+                  <li>Feeling emotions without needing to run from them or solve them.</li>
+                  <li>Recognizing your inner critic and, with increasing clarity, choosing not to believe it.</li>
+                  <li>Building boundaries that once felt impossible.</li>
+                  <li>Feeling safe in your own body for the first time in years, maybe ever.</li>
+                  <li>Responding with curiosity instead of shame.</li>
+                  <li>Reclaiming your agency. Moving from someone things happen to, toward someone who decides.</li>
                 </ul>
-                <div class="ry-prose">
-                  <p>Looking back, I can see I've moved on several of these. I no longer believe every intense emotion must be avoided, escaped, or solved. That shift alone took years. Even the areas I once wrote off as permanent, reclaiming my sense of agency chief among them, are slowly being rebuilt by me, from the inside.</p>
-                  <p>The hardest thing to sit with was realizing that agency had been taken long before addiction entered the picture. It wasn't only the years inside substance use. It was the life that came before, the one that made substance use feel like the only available exit. That's why I won't carry labels like <em>"once an addict, always an addict."</em> <strong>I know the wiring of addiction, and I know the odds were tilted. But I won't reduce myself to a title made probable by my past. I made choices, yes, but I made them inside a system that was tilted against me from the start.</strong></p>
-                  <p>If change feels impossible right now, I'm not going to tell you it isn't. What I can tell you is that I believed the same thing, and I was wrong. Not because I found willpower, but because I found the right information, the right support, and enough time to let the work do what work eventually does.</p>
-                </div>
               </div>
+              <figure class="ry-figure" data-ry-zoom="images/webp/what-healing-looks-like.webp" data-ry-zoom-alt="A seated man carefully fills the cracks in his own leg with gold." data-ry-zoom-label="Enlarge illustration">
+                <img src="images/webp/what-healing-looks-like.webp" width="625" height="725" alt="A seated man carefully fills the cracks in his own leg with gold." loading="lazy">
+              </figure>
             </div>
-          </div>
-        </section>
+            <div class="v3-narrow agency">
+              <p>Looking back, I can see I’ve moved on several of these. I no longer believe every intense emotion must be avoided, escaped, or solved. That shift alone took years. Even the areas I once wrote off as permanent, reclaiming my sense of agency chief among them, are slowly being rebuilt by me, from the inside.</p>
+              <p>The hardest thing to sit with was realizing that agency had been taken long before addiction entered the picture. It wasn’t only the years inside substance use. It was the life that came before, the one that made substance use feel like the only available exit.</p>
+              <p class="v3-quote v3-callout ry-reveal" data-reveal="up">That’s why I won’t carry labels like “once an addict, always an addict.”</p>
+              <p>I know the wiring of addiction, and I know the odds were tilted. But I won’t reduce myself to a title made probable by my past. I made choices, yes, but I made them inside a system that was tilted against me from the start.</p>
+              <p>If change feels impossible right now, I’m not going to tell you it isn’t. What I can tell you is that I believed the same thing, and I was wrong. I found the right information, the right support, and enough time to let the work do what work eventually does.</p>
+            </div>
+          </section>
 
-        <!-- ==================== THE FIVE DOMAINS ==================== -->
-        <section class="ry-diptych-section" id="five-domains">
-          <div class="ry-diptych-section__bg" style="background-image:url('images/webp/ptg-bg.webp');"></div>
-          <div class="ry-diptych-section__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title" style="margin-bottom:14px;">The <strong class="ry-hl">Five</strong> Domains of Post-Traumatic Growth</h2>
-                <p class="ry-sources-note" style="letter-spacing:0.04em;">Based on the original Post-Traumatic Growth model developed by<br/> <strong>Tedeschi &amp; Calhoun</strong>.</p>
+          <section id="five-domains">
+            <div class="v3-wrap v3-section domain-intro">
+              <img class="v3-screen" src="images/webp/ptg-bg.webp" width="700" height="1000" loading="lazy" alt="">
+              <div>
+                <div class="v3-kicker">Post-traumatic growth</div>
+                <h2>The five domains</h2>
+                <p>Richard Tedeschi and Lawrence Calhoun asked people what they felt had changed after trauma. Their <a href="https://pubmed.ncbi.nlm.nih.gov/8827649/">original inventory</a> described five areas of growth. A <a href="https://pubmed.ncbi.nlm.nih.gov/28099764/">later version</a> made more room for questions of meaning outside of religion.</p>
+                <p>These are my examples. Some might sound familiar. Some might not. There’s no schedule here.</p>
+                <nav class="domain-nav v3-screen" aria-label="Jump to a domain">
+                  <a href="#strength"><span aria-hidden="true">01</span>Personal Strength<i aria-hidden="true">↓</i></a>
+                  <a href="#relationships"><span aria-hidden="true">02</span>Relating to Others<i aria-hidden="true">↓</i></a>
+                  <a href="#possibilities"><span aria-hidden="true">03</span>New Possibilities<i aria-hidden="true">↓</i></a>
+                  <a href="#appreciation"><span aria-hidden="true">04</span>Appreciation of Life<i aria-hidden="true">↓</i></a>
+                  <a href="#meaning"><span aria-hidden="true">05</span>Meaning &amp; Existential Change<i aria-hidden="true">↓</i></a>
+                </nav>
               </div>
             </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <ol class="ry-domains">
-                  <li class="ry-domain ry-reveal" data-reveal="up">
-                    <div class="ry-domain__head">
-                      <span class="ry-domain__n">1</span>
-                      <h3 class="ry-domain__name">Personal Strength</h3>
-                    </div>
-                    <div class="ry-domain__body">
-                      <p><strong>Growth begins with awareness.</strong> You start noticing the patterns that finally make sense: why your body reacts under stress, why old survival instincts hijack the present. You realize these aren't flaws. They're adaptations. They kept you alive. The work here isn't to eliminate them. It's to update them.</p> <p><strong>Strength also means learning to regulate.</strong> Not just intellectually, but physically: breath, movement, presence. Tools that create space between trigger and reaction. I still feel anxious, but now I understand why. And sometimes, just naming the moment is enough to shift the outcome. Over time, that space widens. The reactions that once felt automatic start to feel like choices.</p>
-                    </div>
-                    <div class="ry-domain__markers">
-                      <span class="ry-domain__markers-label">You might notice</span>
-                      <ul>
-                        <li>Recognizing body cues and responding before escalation.</li>
-                        <li>Handling stress without immediate avoidance or numbing.</li>
-                        <li>Feeling emotions without shame or panic.</li>
-                        <li>Returning to baseline faster after being triggered.</li>
-                      </ul>
-                    </div>
-                    <div class="ry-domain__start">
-                      <span class="ry-domain__start-label">A place to start</span>
-                      <p>The next time you notice a strong physical reaction, whether it's tension, shutdown, or the urge to flee, try naming it before acting on it. "This is my nervous system responding to a perceived threat." That's not weakness. That's the beginning of regulation.</p>
-                    </div>
-                  </li>
-                  <li class="ry-domain ry-reveal" data-reveal="up">
-                    <div class="ry-domain__head">
-                      <span class="ry-domain__n">2</span>
-                      <h3 class="ry-domain__name">Relating to Others</h3>
-                    </div>
-                    <div class="ry-domain__body">
-                      <p>Trauma taught me that love was conditional and trust was dangerous. Healing is slowly unlearning that. It doesn't mean becoming naive. It means developing the capacity to assess safety accurately, rather than through a lens ground down by old wounds. Over time, relationships start to feel less like a threat and more like a genuine exchange. <strong>These are not small wins.</strong> They are tectonic shifts in how connection feels in your body.</p> <p>This domain grows incrementally. You don't leap from isolation to intimacy. You say one true thing to one safe person. You set one boundary and survive the discomfort. You notice that closeness didn't destroy you. And slowly, the evidence accumulates.</p>
-                    </div>
-                    <div class="ry-domain__markers">
-                      <span class="ry-domain__markers-label">You might notice</span>
-                      <ul>
-                        <li>Telling the truth about how I feel without fear of chaos.</li>
-                        <li>Saying no and realizing the world does not collapse.</li>
-                        <li>Choosing closeness instead of isolation when someone <strong>proves</strong> safe.</li>
-                        <li>Apologising without shame and forgiving without surrender.</li>
-                      </ul>
-                    </div>
-                    <div class="ry-domain__start">
-                      <span class="ry-domain__start-label">A place to start</span>
-                      <p>Identify one person in your life who has consistently shown up without conditions. Tell them one true thing about how you're actually doing. Not the edited version. Notice what happens.</p>
-                    </div>
-                  </li>
-                  <li class="ry-domain ry-reveal" data-reveal="up">
-                    <div class="ry-domain__head">
-                      <span class="ry-domain__n">3</span>
-                      <h3 class="ry-domain__name">New Possibilities</h3>
-                    </div>
-                    <div class="ry-domain__body">
-                      <p>When you live in survival mode, the horizon shrinks to "just get through today." Future-thinking feels dangerous. Hope has let you down before, and wanting something means risking the loss of it. Growth begins when that calculus shifts. When you can imagine more than endurance. When the question stops being <em>"how do I get through this?"</em> and starts being <em>"what do I actually want?"</em></p> <p><strong>This doesn't require becoming an optimist overnight.</strong> It means your imagination is no longer held hostage by <span class="ry-hl">shame or self-doubt.</span> It may start small: a hobby picked up without needing to be good at it, an old interest revisited, a single plan made beyond the next crisis. These aren't trivial. They are the nervous system beginning to believe the future is worth showing up for.</p>
-                    </div>
-                    <div class="ry-domain__markers">
-                      <span class="ry-domain__markers-label">You might notice</span>
-                      <ul>
-                        <li>Trying new routines or activities even when motivation is low.</li>
-                        <li>Revisiting interests from before the trauma.</li>
-                        <li>Feeling safe enough to plan beyond the next crisis.</li>
-                        <li>Letting curiosity lead instead of fear.</li>
-                      </ul>
-                    </div>
-                    <div class="ry-domain__start">
-                      <span class="ry-domain__start-label">A place to start</span>
-                      <p>Think of something you used to enjoy before things got heavy, or something you've been curious about but talked yourself out of. Do one small version of it this week. Not to be good at it. Just to remind your nervous system that pleasure is still an option.</p>
-                    </div>
-                  </li>
-                  <li class="ry-domain ry-reveal" data-reveal="up">
-                    <div class="ry-domain__head">
-                      <span class="ry-domain__n">4</span>
-                      <h3 class="ry-domain__name">Appreciation of Life</h3>
-                    </div>
-                    <div class="ry-domain__body">
-                      <p>This one is quiet. It's not about forced gratitude or reframing pain into lessons. It's about noticing that you're still here, and that still here carries weight. You notice your child's laugh. You feel the calm of a safe morning. A meal that actually tastes like something. A conversation that doesn't cost you. <strong class="ry-hl">Life feels more precious precisely because you know how fragile it is.</strong></p> <p>For many survivors, this domain arrives unexpectedly. You don't schedule it. You're folding laundry or sitting in traffic and something connects differently than it used to: lighter, more present, less braced. That's not nothing. That's the nervous system beginning to release its grip on the past and make room for now.</p>
-                    </div>
-                    <div class="ry-domain__markers">
-                      <span class="ry-domain__markers-label">You might notice</span>
-                      <ul>
-                        <li>Feeling moments of calm or joy without waiting for them to disappear.</li>
-                        <li>Noticing beauty in ordinary routines.</li>
-                        <li>Spending time intentionally with people or activities that matter.</li>
-                        <li>Holding gratitude without guilt for having survived.</li>
-                      </ul>
-                    </div>
-                    <div class="ry-domain__start">
-                      <span class="ry-domain__start-label">A place to start</span>
-                      <p>Once a day, for one week, name one thing that was tolerable, pleasant, or simply not terrible. Not as a gratitude practice. As a data-collection exercise. You're training your threat-detection system to register more of the full picture.</p>
-                    </div>
-                  </li>
-                  <li class="ry-domain ry-reveal" data-reveal="up">
-                    <div class="ry-domain__head">
-                      <span class="ry-domain__n">5</span>
-                      <h3 class="ry-domain__name">Meaning & Existential Change</h3>
-                    </div>
-                    <div class="ry-domain__body">
-                      <p>This domain isn't necessarily about spirituality. It's about the questions that surface when survival is no longer the only thing on your agenda. Who am I now? What do I actually stand for? What kind of person am I choosing to become? These aren't abstract questions. They're the architecture of a life built forward rather than lived in reaction to the past.</p> <p>For me, meaning came into focus when I realized that putting substances down was never really the goal. The goal was becoming the kind of father and man I wanted to be. That reframe changed everything, because it gave me something to move toward, not just something to move away from. Over time, that direction becomes its own anchor.</p>
-                    </div>
-                    <div class="ry-domain__markers">
-                      <span class="ry-domain__markers-label">You might notice</span>
-                      <ul>
-                        <li>Redefining purpose beyond survival or achievement.</li>
-                        <li>Acting in alignment with your values instead of fear or guilt.</li>
-                        <li>Feeling a sense of connection to something larger than yourself: community, legacy, meaning.</li>
-                        <li>Finding purpose in helping others who are where you once were.</li>
-                      </ul>
-                    </div>
-                    <div class="ry-domain__start">
-                      <span class="ry-domain__start-label">A place to start</span>
-                      <p>Ask yourself, if the pain from my past had a purpose, what would I want it to be? You don't have to answer it fully. Just let the question sit. What it points toward may be the beginning of this domain for you.</p>
-                    </div>
-                  </li>
-                </ol>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== A WORD FROM LIVED EXPERIENCE ==================== -->
-        <section class="ry-diptych-section" id="lived">
-          <div class="ry-diptych-section__bg" style="background-image:url('images/webp/distorted-bg.webp');"></div>
-          <div class="ry-diptych-section__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> Lived Experience</span>
-                <h2 class="ry-band-title" style="font-size:clamp(28px,4vw,46px);margin-bottom:24px;">A Word from Lived Experience</h2>
-                <div class="ry-prose">
-                <p>I'm a nearly forty-year-old man who grew up believing that time heals all wounds. <strong>I know now that's a pile of crap.</strong> It wasn't that I was told to bury pain or keep quiet about it. If I'd wanted to talk about the things that bothered me, I probably could have. The reality was, they didn't <em>seem</em> to bother me. So I felt no reason to bring them up.</p>
-                <p><strong>I believed that putting it behind me and healing were one and the same.</strong> Not a doctor, a teacher, or a therapist ever explained that unprocessed pain doesn't vanish. That it needs to be faced to lose its hold.</p>
-                <p>Then one day in therapy, I tried to describe a memory from thirty years ago. I could barely get through the first sentence before I broke down. <strong>The emotions hit immediately. It felt like that decades-old memory was happening in that room, in that moment.</strong> That's when I understood. What I thought I'd left behind, what I thought I'd "healed" from, had never actually gone anywhere. It had planted itself like a landmine, waiting for me to step back onto it.</p>
+            <section class="domain" id="strength" aria-labelledby="title-strength">
+              <div class="v3-wrap">
+                <h3 id="title-strength"><span>01</span> Personal Strength</h3>
+                <div class="domain-grid">
+                  <div>
+                    <p>You start noticing the patterns that finally make sense. Why your body reacts under stress. Why old survival instincts hijack the present. They kept you alive. The work here is to update them.</p>
+                    <p>I still feel anxious, but now I understand why. And sometimes, just naming the moment is enough to shift the outcome. Over time, that space widens. The reactions that once felt automatic start to feel like choices.</p>
+                  </div>
+                  <div class="markers">
+                    <h4>You might notice</h4>
+                    <ul>
+                      <li>Recognizing body cues and responding before escalation.</li>
+                      <li>Handling stress without immediate avoidance or numbing.</li>
+                      <li>Feeling emotions without shame or panic.</li>
+                      <li>Returning to baseline faster after being triggered.</li>
+                    </ul>
+                  </div>
                 </div>
-                <blockquote class="ry-pullquote">I wasn't forced to be silent. <strong class="ry-hl">I was never taught to speak.</strong></blockquote>
-                <div class="ry-prose">
-                <p><strong>What you don't process does not disappear.</strong> It echoes. It shapes the present. And the longer you ignore it, the louder it gets.</p>
+                <div class="start"><h4>A place to start</h4><p>The next time you notice a strong physical reaction, whether it’s tension, shutdown, or the urge to flee, try naming it before acting on it. What’s happening in my body? What’s happening around me?</p></div>
+              </div>
+            </section>
+            <section class="domain" id="relationships" aria-labelledby="title-relationships">
+              <div class="v3-wrap">
+                <h3 id="title-relationships"><span>02</span> Relating to Others</h3>
+                <div class="domain-grid">
+                  <div>
+                    <p>Trauma taught me that love was conditional and trust was dangerous. Healing is slowly unlearning that. It doesn’t mean becoming naive. It means being able to tell who’s safe to get close to.</p>
+                    <p>You don’t leap from isolation to intimacy. You say one true thing to one safe person. You set one boundary and survive the discomfort. You notice that closeness didn’t destroy you. And slowly, the evidence accumulates.</p>
+                  </div>
+                  <div class="markers">
+                    <h4>You might notice</h4>
+                    <ul>
+                      <li>Telling the truth about how I feel without fear of chaos.</li>
+                      <li>Saying no and realizing the world does not collapse.</li>
+                      <li>Choosing closeness instead of isolation when someone proves safe.</li>
+                      <li>Apologizing without shame and forgiving without surrender.</li>
+                    </ul>
+                  </div>
                 </div>
+                <div class="start"><h4>A place to start</h4><p>Identify one person in your life who has consistently shown up without conditions. Tell them one true thing about how you’re actually doing. Not the edited version. Notice what happens.</p></div>
+              </div>
+            </section>
+            <section class="domain" id="possibilities" aria-labelledby="title-possibilities">
+              <div class="v3-wrap">
+                <h3 id="title-possibilities"><span>03</span> New Possibilities</h3>
+                <div class="domain-grid">
+                  <div>
+                    <p>When you live in survival mode, the horizon shrinks to “just get through today.” Future-thinking feels dangerous. Hope has let you down before, and wanting something means risking the loss of it.</p>
+                    <p>Growth begins when that calculus shifts. When the question stops being “How do I get through this?” and starts being “What do I actually want?”</p>
+                    <p>A hobby picked up without needing to be good at it. An old interest revisited. A single plan made beyond the next crisis. These aren’t trivial.</p>
+                  </div>
+                  <div class="markers">
+                    <h4>You might notice</h4>
+                    <ul>
+                      <li>Trying new routines or activities even when motivation is low.</li>
+                      <li>Revisiting interests from before the trauma.</li>
+                      <li>Feeling safe enough to plan beyond the next crisis.</li>
+                      <li>Letting curiosity lead instead of fear.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="start"><h4>A place to start</h4><p>Think of something you used to enjoy before things got heavy, or something you’ve been curious about but talked yourself out of. Do one small version of it this week. You don’t have to be good at it.</p></div>
+              </div>
+            </section>
+            <section class="domain" id="appreciation" aria-labelledby="title-appreciation">
+              <div class="v3-wrap">
+                <h3 id="title-appreciation"><span>04</span> Appreciation of Life</h3>
+                <div class="domain-grid">
+                  <div>
+                    <p>This one is quiet. It’s about noticing that you’re still here, and that <em>still here</em> carries weight. You notice your child’s laugh. You feel the calm of a safe morning. A meal that actually tastes like something. A conversation that doesn’t cost you.</p>
+                    <p>You don’t schedule it. You’re folding laundry or sitting in traffic and something connects differently than it used to. Lighter, more present, less braced. That’s not nothing.</p>
+                  </div>
+                  <div class="markers">
+                    <h4>You might notice</h4>
+                    <ul>
+                      <li>Feeling moments of calm or joy without waiting for them to disappear.</li>
+                      <li>Noticing beauty in ordinary routines.</li>
+                      <li>Spending time intentionally with people or activities that matter.</li>
+                      <li>Holding gratitude without guilt for having survived.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="start"><h4>A place to start</h4><p>Once a day, for one week, name one thing that was tolerable, pleasant, or simply not terrible. Not as a gratitude practice. As a data-collection exercise. What else did you notice while you were busy scanning for what might go wrong?</p></div>
+              </div>
+            </section>
+            <section class="domain" id="meaning" aria-labelledby="title-meaning">
+              <div class="v3-wrap">
+                <h3 id="title-meaning"><span>05</span> Meaning &amp; Existential Change</h3>
+                <div class="domain-grid">
+                  <div>
+                    <p>This domain isn’t necessarily about <a href="spirituality">spirituality</a>. It’s about the questions that surface when survival is no longer the only thing on your agenda. Who am I now? What do I actually stand for? What kind of person am I choosing to become?</p>
+                    <p>For me, meaning came into focus when I realized that putting substances down was never really the goal. <strong>The goal was becoming the kind of father and man I wanted to be.</strong> That reframe changed everything, because it gave me something to move toward, not just something to move away from.</p>
+                  </div>
+                  <div class="markers">
+                    <h4>You might notice</h4>
+                    <ul>
+                      <li>Redefining purpose beyond survival or achievement.</li>
+                      <li>Acting in alignment with your values instead of fear or guilt.</li>
+                      <li>Feeling a sense of connection to something larger than yourself through community, legacy or meaning.</li>
+                      <li>Finding purpose in helping others who are where you once were.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="start"><h4>A place to start</h4><p>What kind of person do I want to be, and where am I already showing up that way? You don’t have to answer it fully. Just let the question sit.</p></div>
+              </div>
+            </section>
+          </section>
 
-                <h2 class="ry-band-title" style="font-size:clamp(26px,3.4vw,40px);margin:58px 0 22px;">Healing Happens Slowly, Until All at Once</h2>
-                <div class="ry-prose">
-                <p>For most of my life I carried a tension I had no name for. Every crowded space was an assault: every voice, every conversation landing at the same volume, each one processed individually and all at once. I wasn't just aware of my surroundings. I was mentally engaged with all of it, simultaneously, whether I wanted to be or not. My brain had learned to treat noise as a potential threat. My body enforced that decision constantly. I thought that was just how people experienced the world.</p>
-                <p>After treatment, a friend and I went to a movie. Just a normal outing, unremarkable by design. I sat down, braced for the familiar wall of noise, and instead heard something I hadn't expected: a soft hum. A kind of <em>static</em>. White noise where the threat-scan used to be.</p>
-                <p><strong>I wasn't hearing every individual conversation in the room.</strong> I was hearing the ordinary roar of a crowd: undifferentiated, unthreatening, background. My body had stopped sorting every person, every cluster, every potential danger. My nervous system wasn't bracing.</p>
-                <p>It felt like hearing a song you used to love but haven't heard in decades. Familiar, comforting, and almost unreal.</p>
-                <p><strong>My body had found calm. Maybe for the first time since early childhood.</strong> I sat in that theatre and felt something shift that I didn't have language for yet. Not a breakthrough. Not a transformation. Just a quiet sign that something, somewhere in the system, had started to let go. That's how healing tends to arrive. Not announced, not dramatic. Long before you know how to look for it.</p>
-                </div>
+          <section id="lived" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">A word from lived experience</div>
+            <h2>“Time heals all wounds.”</h2>
+            <p class="v3-lead">I’m a nearly forty-year-old man who grew up believing that time heals all wounds. I know now that’s a pile of crap.</p>
+            <p>It wasn’t that I was told to bury pain or keep quiet about it. If I’d wanted to talk about the things that bothered me, I probably could have. The reality was, they didn’t seem to bother me. So I felt no reason to bring them up.</p>
+            <p>I believed that putting it behind me and healing were one and the same.</p>
+            <p>Then one day in therapy, I tried to describe a memory from thirty years ago. I could barely get through the first sentence before I broke down. The emotions hit immediately. It felt like that decades-old memory was happening in that room, in that moment.</p>
+            <p>That’s when I understood. What I thought I’d left behind, what I thought I’d “healed” from, had never actually gone anywhere.</p>
+            <p class="v3-quote v3-callout ry-reveal" data-reveal="up">I wasn’t forced to be silent. I was never taught to speak.</p>
+          </section>
+
+          <section id="theatre">
+            <canvas class="room-light v3-screen" aria-hidden="true"></canvas>
+            <button type="button" class="ry-hero-particles-toggle v3-screen" hidden>Pause animation</button>
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">After treatment</div>
+              <h2>Healing happens slowly, until all at once</h2>
+              <p>For most of my life I carried a tension I had no name for. Every crowded space was an assault. Every voice, every conversation landing at the same volume, each one processed individually and all at once.</p>
+              <p>I wasn’t just aware of my surroundings. I was mentally engaged with all of it, simultaneously, whether I wanted to be or not. My brain had learned to treat noise as a potential threat. My body enforced that decision constantly. I thought that was just how people experienced the world.</p>
+              <p>After treatment, a friend and I went to a movie. Just a normal outing, unremarkable by design. I sat down, braced for the familiar wall of noise, and instead heard something I hadn’t expected.</p>
+              <p class="v3-quote hush">A soft hum.</p>
+              <p>A kind of static. White noise where the threat-scan used to be.</p>
+              <p>I wasn’t hearing every individual conversation in the room. I was hearing the ordinary roar of a crowd. Undifferentiated, unthreatening, background. My body had stopped sorting every person, every cluster, every potential danger. My nervous system wasn’t bracing.</p>
+              <p>It felt like hearing a song you used to love but haven’t heard in decades. Familiar, comforting, and almost unreal.</p>
+              <p class="plan"><strong>My body had found calm. Maybe for the first time since early childhood.</strong> I sat in that theatre and felt something shift that I didn’t have language for yet. Just a quiet sign that something, somewhere in the system, had started to let go.</p>
+            </div>
+          </section>
+
+          <section id="in-motion" class="v3-wrap v3-section v3-grid v3-media">
+            <a class="v3-video" href="https://www.youtube.com/watch?v=V8FBBtnG0FY" aria-label="Watch Alix Woolard’s TEDx talk on YouTube" target="_blank" rel="noopener">
+              <img src="https://img.youtube.com/vi/V8FBBtnG0FY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span aria-hidden="true">▶</span>
+            </a>
+            <div>
+              <div class="v3-kicker">TEDxYouth@KingsPark &nbsp; / &nbsp; Dr. Alix Woolard</div>
+              <h2>Post-traumatic growth is real – with the right support</h2>
+              <p>Childhood trauma researcher Alix Woolard brings her own experience into the conversation about how we can help one another heal.</p>
+              <p><a href="https://www.youtube.com/watch?v=V8FBBtnG0FY" target="_blank" rel="noopener">Watch the talk on YouTube ↗</a></p>
+            </div>
+          </section>
+
+          <section id="nonlinear" class="v3-band">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">The honest part</div>
+              <h2>The nonlinear truth</h2>
+              <p>Healing is messy. Progress doesn’t erase grief. Growth doesn’t mean you never stumble. Old patterns still flare. Some days you’ll shut down. Some days you’ll wonder if anything has changed at all.</p>
+              <p>Healing isn’t the absence of pain. It’s the presence of choice. It’s the growing ability to respond differently. To reach for tools you never had before. To hold onto the truth that you are not, and never were, permanently broken.</p>
+              <p class="v3-quote v3-callout">The goal was never to be unaffected by what happened. It was to stop being controlled by it.</p>
+              <p>The clearest proof often shows up only in hindsight. A reaction you didn’t have, a conversation you didn’t derail, a moment you stayed present for instead of disappearing.</p>
+              <p>And there is nothing wrong with simply not being harmed anymore.</p>
+              <p class="v3-punch">Come back to <a href="#five-domains">these domains</a> when the ground feels unsteady. Not to measure yourself against them. To remember how far back the starting line actually was.</p>
+            </div>
+          </section>
+
+          <section id="sources">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Sources &amp; further reading</div>
+              <h2>What the research can tell us</h2>
+              <details>
+                <summary>Where the five domains came from</summary>
+                <p id="ref-tedeschi-calhoun-1996">Richard Tedeschi and Lawrence Calhoun developed the <a href="https://pubmed.ncbi.nlm.nih.gov/8827649/">Posttraumatic Growth Inventory (1996)</a>. Its 21 questions ask people about changes they attribute to their experience. Their <a href="https://doi.org/10.1207/s15327965pli1501_01">2004 paper</a> explains the model.</p>
+                <p>In <a href="https://pubmed.ncbi.nlm.nih.gov/28099764/">2017, Tedeschi and colleagues</a> added four questions to better reflect spiritual and existential changes across different cultures. That’s why the section on meaning leaves room for both religious and nonreligious experiences.</p>
+              </details>
+              <details>
+                <summary>What a questionnaire can miss</summary>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/19515115/">Frazier et al. (2009)</a> compared what 122 students remembered changing after trauma with measures taken before and after. The two generally didn’t line up.</p>
+                <p><a href="https://doi.org/10.1002/per.1963">Jayawickreme and Blackie (2014)</a> explore what it would take to establish lasting personality change. A report of growth tells you how someone understands their experience. It can’t tell you whether their symptoms have gone away.</p>
+              </details>
+              <details>
+                <summary>Growth, grief and support</summary>
+                <p>In <a href="https://www.apa.org/news/podcasts/speaking-of-psychology/transformation-trauma">an interview with the American Psychological Association</a>, Tedeschi discusses how people describe growth, why it varies, and what it means to support someone after trauma.</p>
+                <p>Dr. Alix Woolard’s TEDxYouth@KingsPark talk, <a href="https://www.youtube.com/watch?v=V8FBBtnG0FY">Post-traumatic growth is real – with the right support</a>, explores the part other people can play in healing.</p>
+              </details>
+              <details>
+                <summary>Further reading on recovery</summary>
+                <p id="ref-herman-1992">Judith Herman’s <a href="https://www.goodreads.com/book/show/542700.Trauma_and_Recovery">Trauma and Recovery</a> explores safety, remembrance, mourning and reconnection.</p>
+                <p id="ref-vdk-2014">Bessel van der Kolk’s <a href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score">The Body Keeps the Score</a> looks at the physical experience of trauma. Stephen Porges offers one theoretical perspective on safety and social connection in <a id="ref-porges-2011" href="https://www.goodreads.com/book/show/9939396-the-polyvagal-theory">The Polyvagal Theory</a>.</p>
+              </details>
+              <p class="paper-only">If you’re feeling overwhelmed, you can set this down. In Canada, call or text 988 for the 24/7 Suicide Crisis Helpline.</p>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/Post-Traumatic-Growth.pdf" download="Post-Traumatic-Growth-Recover-You.pdf" data-fathom-event="download-pdf-post-traumatic-growth">Download the guide (PDF) ↓</a>
+                <button type="button" data-v3-print hidden>Print or save this article</button>
               </div>
             </div>
-          </div>
-        </section>
-
-        <!-- ==================== GROWTH IN MOTION ==================== -->
-        <section id="in-motion">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center">
-              <div class="col-12 col-lg-5 margin-30px-bottom">
-                <p class="ry-video-lead">TEDx – Post-Traumatic Growth Is Real (Alix Woolard)</p>
-                <a class="ry-video-card" href="https://www.youtube.com/watch?v=V8FBBtnG0FY" rel="noopener" target="_blank" aria-label="Watch Dr Alix Woolard's TEDx talk on post-traumatic growth on YouTube">
-                  <img src="https://img.youtube.com/vi/V8FBBtnG0FY/hqdefault.jpg" alt="Watch: Dr. Alix Woolard – Post-Traumatic Growth Is Real" loading="lazy" width="480" height="360">
-                  <span class="ry-video-card__play" aria-hidden="true"></span>
-                  <span class="ry-video-card__bar">Watch on YouTube</span>
-                </a>
-                <p class="ry-video-caption"><em>This TEDx talk bridges science and lived experience, showing that post-traumatic growth isn't wishful thinking. It's a measurable process that unfolds when survivors receive the right support, safety, and space to make meaning.</em></p>
-              </div>
-              <div class="col-12 col-lg-6 offset-lg-1">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> Growth After the Breaking Point</span>
-                  <h2 class="ry-eyebrow-h">What post-traumatic growth looks like in motion</h2>
-                  <p>Clinical psychologist <strong>Dr. Alix Woolard</strong> argues that healing doesn't erase trauma. It changes what trauma means, and what it's allowed to take from you going forward. People who've endured profound hardship, she explains, often develop forms of <strong>strength, empathy, and purpose</strong> that couldn't have existed without the breaking.</p>
-                  <p>Her research maps directly onto the <strong>five domains of post-traumatic growth</strong> explored on this page, personal strength, deeper relationships, new possibilities, appreciation of life, and redefined meaning. What she makes clear is that recovery isn't just symptom management. It's reorganisation. A person rebuilt with better materials, around a clearer foundation.</p>
-                  <p>Growth is not linear or glamorous. It's often quiet, repetitive work. But Woolard's central point holds: the people who come through trauma with something gained, not instead of the loss but alongside it, tend to be the ones who were given the right conditions to process it honestly.</p>
-                </div>
-                <blockquote class="ry-pullquote">"Post-traumatic growth isn't about being grateful for what happened. It's about realizing who you've become because you survived it." <em>Dr. Alix Woolard, TEDxYouth@KingsPark</em></blockquote>
-              </div>
+          </section>
+          <section id="where-next" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Up next &nbsp; / &nbsp; Healing &amp; tools</div>
+              <h2><a class="ry-reveal" data-reveal="up" href="types-of-therapy">Which Therapy Fits? <span aria-hidden="true">→</span></a></h2>
+              <p>EMDR, ART, IFS and somatic work. What each does and when it might help.</p>
+              <div class="v3-actions"><a href="the-resilience-lie">The Resilience Lie</a><a href="spirituality">Whatever Moves You</a><a href="identity-values-and-beliefs">Who Are You, Really?</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
             </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE NONLINEAR TRUTH ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="nonlinear">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> The Honest Part</span>
-                <h2 class="ry-eyebrow-h">The Nonlinear <strong>Truth</strong></h2>
-                <div class="ry-prose">
-                  <p>Healing is messy. Progress doesn't erase grief. Growth doesn't mean you never stumble. Old patterns still flare. Some days you will shut down. Some days you'll wonder if anything has changed at all. That isn't failure. <strong><em class="ry-hl">That is the process.</em></strong></p>
-                  <p>Healing isn't the absence of pain. <em>It's the presence of choice.</em> It's the growing ability to respond differently. To reach for tools you never had before. To hold onto the truth that you are not, and never were, permanently broken.</p>
-                  <p>Healing isn't about becoming someone new. It's about reclaiming the self that trauma tried to bury, and giving that person room to exist without apology.</p>
-                </div>
-                <blockquote class="ry-pullquote">The goal was never to be unaffected by what happened. It was to stop being <em>controlled</em> by it.</blockquote>
-                <div class="ry-prose">
-                  <p>If you're unsure whether you're actually growing, that uncertainty is part of it. Healing rarely announces itself. The clearest proof often shows up only in hindsight: a reaction you didn't have, a conversation you didn't derail, a moment you stayed present for instead of disappearing. Come back to these domains when the ground feels unsteady. Not to measure yourself against them. To remember how far back the starting line actually was.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="types-of-therapy">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">Which Therapy Fits?</div>
-                    <p>EMDR, ART, IFS, somatic work — what each does and when it works.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="the-resilience-lie">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Resilience Lie</div>
-                    <p>Why 'children are resilient' is often a myth with a steep deferred cost.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="spirituality">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Whatever Moves You</div>
-                    <p>Why spirituality belongs in recovery — whatever you choose to call it.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="identity-values-and-beliefs">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Who Are You, Really?</div>
-                    <p>Rebuilding identity, values, and beliefs trauma dismantled from inside out.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-tedeschi-calhoun-1996">Tedeschi, R. G., &amp; Calhoun, L. G. (1996). <strong>The Posttraumatic Growth Inventory: measuring the positive legacy of trauma.</strong> <em>Journal of Traumatic Stress, 9</em>(3), 455–471. Also: Tedeschi, R. G., &amp; Calhoun, L. G. (2004). <strong>Posttraumatic growth: conceptual foundations and empirical evidence.</strong> <em>Psychological Inquiry, 15</em>(1), 1–18. Tedeschi and Calhoun developed the PTG framework and validated the 21-item PTG Inventory assessing the five domains of positive change: personal strength, new possibilities, relating to others, appreciation for life, and spiritual change. The 2004 paper reviews consistent PTG emergence across 39 populations, trauma types, and cultures — establishing growth through adversity as a measurable, replicable phenomenon rather than an anecdote. <a href="https://pubmed.ncbi.nlm.nih.gov/8827649/" rel="noopener" target="_blank">View 1996 Paper on PubMed</a> · <a href="https://doi.org/10.1207/s15327965pli1501_01" rel="noopener" target="_blank">View 2004 Paper via DOI</a></li>
-                  <li id="ref-herman-1992">Herman, J. L. (1992). <strong>Trauma and Recovery: The Aftermath of Violence — from Domestic Abuse to Political Terror.</strong> Basic Books. Established the three-stage trauma recovery model — safety, mourning/remembrance, reconnection — that frames this page's argument that post-traumatic growth is not a bypass around grief but what emerges on the other side of it. <a href="https://www.goodreads.com/book/show/542700.Trauma_and_Recovery" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-vdk-2014">Van der Kolk, B. A. (2014). <strong>The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma.</strong> Viking. Essential for understanding that healing from trauma is not primarily cognitive — that the nervous system must be engaged alongside the narrative, and that genuine recovery involves the body learning safety, not just the mind accepting it. <a href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-porges-2011">Porges, S. W. (2011). <strong>The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-Regulation.</strong> Norton. Documents the neurophysiological basis for why connection and felt safety are not soft supplements to recovery but biological prerequisites for it — explaining how the social engagement system must be activated before genuine growth can take root. <a href="https://www.goodreads.com/book/show/9939396-the-polyvagal-theory" rel="noopener" target="_blank">View on Goodreads</a></li>
-                </ol>
-                <p class="ry-sources-note">These sources represent the core scientific foundations of post-traumatic growth, nervous system regulation, and modern trauma recovery. They are for educational context, not medical advice.</p>
-              </div>
-            </div>
-          </div>
-        </section>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -636,9 +704,9 @@
           </div></div>
         </section>
 
-        <script src="assets/js/ry-ash.js"></script>
         <script src="assets/js/ry-hero-particles.js"></script>
         <script src="assets/js/ry-reveal.js"></script>
+        <script src="assets/js/ry-zoom.js"></script>
 
         <!-- ============================= -->
         <!-- FOOTER -->
@@ -732,153 +800,98 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
+    // A few points of light at the edges of the theatre, synced to the hero control.
+    (() => {
+      const section = document.getElementById('theatre');
+      const canvas = section.querySelector('.room-light');
+      const ctx = canvas.getContext('2d');
+      if (!ctx || !window.IntersectionObserver || !window.ResizeObserver) return;
+      const toggle = section.querySelector('.ry-hero-particles-toggle');
+      const gallery = document.querySelector('#page-hero .ry-hero-particles-toggle');
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      let w, h, margin, motes = [], visible = false, paused = false;
+      let frame = 0, last = 0, time = 0;
 
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
+      const lights = ['255,211,139','255,242,210'].map(rgb => {
+        const sprite = document.createElement('canvas');
+        sprite.width = sprite.height = 48;
+        const pen = sprite.getContext('2d');
+        const glow = pen.createRadialGradient(24,24,0,24,24,24);
+        for (const [stop,alpha] of [[0,1],[.15,.94],[.28,.42],[.5,.12],[1,0]]) {
+          glow.addColorStop(stop, 'rgba(' + rgb + ',' + alpha + ')');
         }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+        pen.fillStyle = glow;
+        pen.fillRect(0,0,48,48);
+        return sprite;
       });
-    })();
-  </script>
 
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
+      function draw() {
+        ctx.clearRect(0,0,w,h);
+        for (const p of motes) {
+          const y = ((p.y * h - time * p.speed) % h + h) % h;
+          const x = p.x * w + 13 * Math.sin(time * .45 + p.phase);
+          const edge = Math.min(x,w-x);
+          const fade = Math.max(0,Math.min(1,edge/12,y/60,(h-y)/60));
+          const side = Math.max(0,Math.min(1,(margin + 30 - edge) / Math.min(90,margin+18)));
+          const flicker = .78 + .22 * Math.sin(time * .8 + p.phase);
+          ctx.globalAlpha = fade * flicker * (.13 + .8 * side) * p.alpha;
+          ctx.drawImage(p.light,x-p.r,y-p.r,2*p.r,2*p.r);
         }
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
 
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
+      function tick(now) {
+        if (!last || now-last >= 32) {
+          if (last) time += Math.min(.08,(now-last)/1000);
+          last = now;
+          draw();
+        }
+        frame = requestAnimationFrame(tick);
+      }
 
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
+      function sync() {
+        toggle.hidden = reduced.matches;
+        toggle.textContent = paused ? 'Resume animation' : 'Pause animation';
+        if (frame) cancelAnimationFrame(frame);
+        frame = last = 0;
+        if (reduced.matches) ctx.clearRect(0,0,w,h);
+        else if (visible && !paused && !document.hidden && motes.length) frame = requestAnimationFrame(tick);
+      }
+
+      function resize() {
+        w = section.clientWidth;
+        h = section.clientHeight;
+        if (!w || !h || reduced.matches) return sync();
+        margin = (w - section.querySelector('.v3-wrap').clientWidth) / 2;
+        const dpr = Math.min(devicePixelRatio || 1,1.6,Math.sqrt(3400000/(w*h)));
+        canvas.width = Math.round(w*dpr);
+        canvas.height = Math.round(h*dpr);
+        ctx.setTransform(dpr,0,0,dpr,0,0);
+        const count = Math.min(185,Math.max(48,Math.round(w*h/8300)));
+        motes.length = Math.min(count,motes.length);
+        while (motes.length < count) {
+          const near = Math.random(), soft = Math.random() < .14;
+          const edge = Math.random() * (margin + 12) / w;
+          motes.push({
+            x: Math.random() < .55 ? Math.random() : Math.random() < .5 ? edge : 1-edge,
+            y: Math.random(), phase: Math.random()*Math.PI*2, speed: 5 + near*12,
+            r: (2.4 + near*near*4.8) * (soft ? 1.9 : 1),
+            alpha: (.52 + near*.4) * (soft ? .28 : 1),
+            light: lights[Math.random() < .7 ? 0 : 1]
+          });
+        }
+        draw();
+        sync();
+      }
+
+      gallery.addEventListener('click', () => { paused = !paused; sync(); });
+      toggle.addEventListener('click', () => gallery.click());
+      document.addEventListener('visibilitychange',sync);
+      reduced.addEventListener('change',resize);
+      new ResizeObserver(resize).observe(section);
+      new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(section);
+      resize();
     })();
   </script>
 

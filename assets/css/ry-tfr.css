@@ -1,295 +1,128 @@
-/* ====================================================================
-   Recover-You — The Four Trauma Responses (page layer)
-   --------------------------------------------------------------------
-   The legacy page already had the right idea: each response as a card
-   with a huge ghost word set behind it. On white that watermark had to
-   sit at 3% opacity to stay tasteful, which made it nearly invisible.
-   On black it can carry real weight — it becomes the thing you see
-   before you read anything, which is exactly right for a page whose
-   whole question is "which one is me".
-
-   Requires ry-article.css for the :root tokens.
-   ==================================================================== */
-
-/* ====================================================================
-   1. THE RESPONSE CARD
-   ==================================================================== */
-.ry-response-card {
-  position: relative;
-  border-radius: 16px;
-  border: 1px solid var(--ry-hairline);
-  background: var(--ry-glass-bg);
-  box-shadow: var(--ry-glass-shadow);
-  overflow: hidden;
-  margin-bottom: 26px;
+/* The Four Trauma Responses · V3 */
+.tfr {
+  --v3-title-size: clamp(73px, 7.6vw, 120px);
+  --v3-mobile-title: 15.1vw;
+  --v3-crop: right center / 67% auto;
+  --v3-fade: right center / 67% 44.67vw;
+  --v3-edges: linear-gradient(0deg,#080b0d 0%,transparent 21%,transparent 79%,#080b0d);
+  --v3-shade: #050506f5 29%, #050506c9 37%, transparent 53%;
+  --v3-mobile-crop: center 36px / 100% auto;
+  --v3-mobile-space: clamp(205px, 60vw, 345px);
 }
-
-/* the ghost word. Bebas is a display face with tight sidebearings, so it
-   can run enormous and still read as texture rather than as a heading */
-.ry-response-card__ghost {
-  position: absolute;
-  right: -0.06em;
-  bottom: -0.28em;
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(110px, 20vw, 260px);
-  line-height: 0.8;
-  letter-spacing: -0.01em;
-  color: #fff;
-  opacity: 0.045;
-  pointer-events: none;
-  user-select: none;
-  white-space: nowrap;
-  z-index: 0;
+.tfr #fawn-response h3 { margin: 1.65em 0 .65em; font-size: 26px; }
+.tfr .v3-aside { margin-top: 0; }
+.tf-questions { list-style: none; padding: 0; }
+.tf-questions strong { display: block; }
+.tfr .tf-questions li { font-size: 17px; margin-bottom: 14px; }
+.tfr .tf-questions strong { color: #ff8184; }
+.tf-demo { display: grid; grid-template-columns: 41% 1fr; gap: 7%; align-items: start; }
+.tf-message { min-width: 0; }
+.tf-incoming {
+  display: inline-block; position: relative; border-radius: 24px 24px 24px 4px;
+  padding: 18px 26px; margin: 0 0 40px; background: #f2efea; color: #171719;
+  font: 600 clamp(22px, 2vw, 30px)/1.24 Poppins, Arial, sans-serif; letter-spacing: -.035em;
 }
-
-.ry-response-card__head {
-  position: relative;
-  z-index: 1;
-  padding: 34px 36px 30px;
-  border-bottom: 1px solid var(--ry-hairline);
+.tf-tabs { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; }
+.tf-tabs button {
+  padding: 14px 0 10px; border: 1px solid #434446; background: #1d1e21; color: white;
+  font: 600 16px/1.4 Poppins, Arial, sans-serif; border-radius: 5px;
 }
-.ry-response-card__top {
-  display: flex;
-  align-items: baseline;
-  gap: 18px;
-  flex-wrap: wrap;
-  margin-bottom: 18px;
+.tf-tabs button:nth-child(1) { --door: #ff5750; }
+.tf-tabs button:nth-child(2) { --door: #ffb44e; }
+.tf-tabs button:nth-child(3) { --door: #6fdde3; }
+.tf-tabs button:nth-child(4) { --door: #a2ce72; }
+.tf-tabs button::before {
+  display: block; content: ""; width: 29px; height: 45px; margin: 0 auto 10px;
+  border: 2px solid var(--door); border-radius: 18px 18px 0 0;
+  background: radial-gradient(circle at 76% 60%,var(--door) 1.6px, transparent 2px), #0c0c0d;
 }
-.ry-response-card__badge {
-  flex: 0 0 auto;
-  padding: 6px 14px;
-  border-radius: 4px;
-  border: 1px solid rgba(255, 47, 110, 0.4);
-  background: rgba(255, 47, 110, 0.1);
-  font-family: 'Poppins', sans-serif;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--ry-red);
+.tf-tabs button:is(:hover,[aria-selected="true"]) { border-color: var(--door); }
+.tf-tabs [aria-selected="true"] { box-shadow: inset 0 -3px var(--door); color: var(--door); }
+.tf-tabs [aria-selected="true"]::before {
+  background: radial-gradient(circle at 76% 60%,#131416 1.6px, transparent 2px), var(--door);
+  box-shadow: 0 0 24px color-mix(in srgb,var(--door) 35%, transparent);
 }
-/* the maxim is the single line that tells you whether this one is
-   yours, so it gets the weight the legacy version gave to a grey <em> */
-.ry-response-card__maxim {
-  flex: 1 1 300px;
-  margin: 0;
-  font-family: 'Poppins', sans-serif;
-  font-size: clamp(16px, 2vw, 20px);
-  line-height: 1.42;
-  font-weight: 400;
-  font-style: italic;
-  color: #fff;
+.tfr .tf-instructions, .tfr .tf-archive p { font-size: 16px; color: #c3c3c5; margin-top: 14px; }
+.tf-panels { min-width: 0; }
+.tf-panel + .tf-panel { margin-top: 38px; }
+.tf-panel .v3-kicker { margin-bottom: 8px; }
+.tfr .tf-panel h3 { font-size: clamp(25px,2.2vw,33px); margin-bottom: 16px; }
+.tfr .tf-thought { padding-left: 20px; border-left: 3px solid var(--accent); color: #eee; }
+.tf-thought strong { display: block; }
+.tf-panel dl { margin: 0; }
+.tf-panel dt { font-weight: 900; color: white; }
+.tf-panel dd { color: #d2d1d3; font-size: 17px; margin: 2px 0 14px; }
+.tfr .tf-caption { padding-top: 22px; margin-top: 38px; border-top: 1px solid var(--line); max-width: 76ch; }
+.tfr .tf-diagram { position: relative; }
+.tf-diagram a { display: block; }
+.tfr .tf-download { background: #c41920; color: white; text-decoration: none; padding: 12px 16px; border-radius: 3px; }
+.tfr .tf-download:hover { background: #a20c12; color: white; }
+.tf-archive { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+@media screen {
+  .tf-ready .tf-panel:not(.tf-current) { display: none; }
+  .tf-ready .tf-panel { margin: 0; }
 }
-.ry-response-card__body {
-  margin: 0;
-  font-size: 15.5px;
-  line-height: 1.8;
-  font-weight: 300;
-  color: var(--ry-ink);
+@media (prefers-reduced-motion: no-preference) {
+  .tf-tabs button, .tf-tabs button::before { transition: border-color .2s, box-shadow .2s; }
+  .tf-current { animation: tf-arrival .23s ease-out; }
+  @keyframes tf-arrival { from { transform: translateY(6px); opacity: .5; } }
 }
-.ry-response-card__body strong { color: #fff; font-weight: 600; }
-
-/* ---- the subtype strip ---- */
-.ry-subtypes {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
-  /* hairline rules between cells instead of borders on each, so the
-     strip reads as one object divided rather than four things abutting */
-  gap: 1px;
-  background: var(--ry-hairline);
+@media (min-width: 601px) and (max-width: 1100px) {
+  .tfr .v3-hero {
+    --v3-crop: right center / 76% auto;
+    --v3-fade: right center / 76% 50.67vw;
+    --v3-shade: #050506ef 29%,#0505069e 46%,transparent 68%;
+  }
 }
-.ry-subtype {
-  display: flex;
-  flex-direction: column;
-  padding: 26px 24px 22px;
-  background: #060606;
+@media (max-width: 900px) {
+  .tf-demo { grid-template-columns: 1fr; gap: 28px; }
+  .tf-tabs { max-width: 480px; }
+  .tf-incoming { margin-bottom: 26px; }
+  .tf-panels { max-width: 68ch; }
 }
-.ry-subtype__name {
-  font-family: 'Poppins', sans-serif;
-  font-size: 14.5px;
-  font-weight: 600;
-  color: #fff;
-  margin: 0 0 10px;
-  letter-spacing: 0;
-  text-transform: none;
+@media (min-width: 601px) and (max-width: 740px) {
+  .tfr .v3-hero {
+    min-height: 0; padding-block: 118px 52px;
+    --v3-title-size: 10vw;
+    --v3-crop: right center / 84% auto;
+    --v3-fade: right center / 84% 56vw;
+  }
 }
-.ry-subtype__desc {
-  flex: 1 1 auto;
-  margin: 0 0 18px;
-  font-size: 13.5px;
-  line-height: 1.68;
-  font-weight: 300;
-  color: var(--ry-ink-dim);
+@media (max-width: 600px) {
+  .tfr .v3-hero { --v3-overlay: linear-gradient(0deg,#09090a 0%,#09090a 48%,transparent 70%,transparent 84%,#000d); }
+  .tf-tabs { gap: 6px; }
+  .tf-tabs button { font-size: clamp(13px,3.7vw,16px); padding: 10px 0 8px; }
+  .tf-tabs button::before { height: 33px; width: 22px; margin-bottom: 7px; }
+  .tfr .tf-instructions { font-size: 15px; }
+  .tfr .tf-panel summary { font-size: 16px; }
+  .tfr .tf-caption { margin-top: 24px; }
 }
-/* the cost line is the point of the whole taxonomy: every one of these
-   worked, and every one charged for it */
-.ry-subtype__cost {
-  margin: 0;
-  padding-top: 12px;
-  border-top: 1px solid rgba(255, 255, 255, 0.07);
-  font-family: 'Poppins', sans-serif;
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--ry-ink-faint);
+@media (forced-colors: active) {
+  .tf-tabs [aria-selected="true"] { outline: 3px solid Highlight; }
 }
-.ry-subtype__cost b {
-  color: rgba(255, 47, 110, 0.85);
-  font-weight: 600;
+@media print {
+  .tfr.v3 .v3-section, .tfr.v3 header, .tfr.v3 #sources { padding: 8pt 0; }
+  .tfr h1 { font-size: 31pt; }
+  .tfr h1 br { display: none; }
+  .tfr h1 em::before { content: " "; }
+  .tfr .v3-kicker { margin: 0 0 5pt; break-after: avoid; }
+  .tfr .v3-lead, .tfr .v3-quote, .tfr .v3-punch { font-size: 13pt; margin: 8pt 0; }
+  .tfr .v3-aside { margin: 8pt 0; padding: 5pt 12pt; }
+  .tf-demo { display: block; }
+  .tf-incoming { padding: 0; margin: 0 0 10pt; font-size: 15pt; break-after: avoid; }
+  .tfr .tf-panel { margin-top: 8pt; break-inside: avoid; }
+  .tfr .tf-panel h3, .tfr #fawn-response h3 { font-size: 14pt; margin: 5pt 0; }
+  .tfr .tf-panel p, .tfr .tf-questions li, .tfr .tf-panel dl { margin: 0 0 6pt; font-size: 10.5pt; }
+  .tfr .tf-questions strong, .tf-thought strong { display: inline; margin-right: 4pt; }
+  .tfr .tf-caption { margin: 6pt 0; padding-top: 6pt; }
+  .tfr .tf-panel dt, .tfr .tf-panel dd { font-size: 10pt; line-height: 1.3; }
+  .tf-panel dd { margin: 0 0 4pt; }
+  .tfr summary { padding: 5pt 0; }
+  .tfr details[open] { padding-bottom: 6pt; }
+  .tfr .v3-actions { margin-top: 7pt; gap: 9pt; }
+  .tfr .tf-download { padding: 0; }
+  .tfr .tf-download::after { content: " (recover-you.ca/four-trauma-responses)"; }
+  .tfr #where-next, .tfr #four-f-graphic, .tfr #four-f-addiction { break-inside: avoid; }
+  .tfr #sources { padding: 0; }
+  .tfr .tf-panel { padding-bottom: 8pt; }
 }
-
-@media (max-width: 991.98px) { .ry-subtypes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 575.98px) {
-  .ry-subtypes { grid-template-columns: 1fr; }
-  .ry-response-card__head { padding: 26px 22px 24px; }
-  .ry-subtype { padding: 22px; }
-}
-
-/* ====================================================================
-   2. THE FAWN SECTION
-   The copy argues fawn is different in kind, not degree — subcortical
-   reflex versus learned competency. So it gets set apart rather than
-   presented as the fourth item in a list: its own band, its own
-   watermark, a red rail down the side.
-   ==================================================================== */
-.ry-fawn {
-  position: relative;
-  overflow: hidden;
-  border-top: 1px solid var(--ry-hairline);
-  border-bottom: 1px solid var(--ry-hairline);
-  background:
-    radial-gradient(120% 90% at 100% 50%, rgba(255, 47, 110, 0.09) 0%, rgba(0,0,0,0) 62%),
-    #030303;
-}
-.ry-fawn__ghost {
-  position: absolute;
-  right: -0.05em;
-  top: 50%;
-  transform: translateY(-50%);
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(150px, 26vw, 340px);
-  line-height: 0.8;
-  color: var(--ry-red);
-  opacity: 0.07;
-  pointer-events: none;
-  user-select: none;
-  white-space: nowrap;
-  z-index: 0;
-}
-.ry-fawn > .container { position: relative; z-index: 1; }
-
-.ry-fawn__maxim {
-  margin: 0 0 30px;
-  padding-left: 20px;
-  border-left: 3px solid var(--ry-red);
-  font-size: clamp(17px, 2.2vw, 22px);
-  line-height: 1.5;
-  font-weight: 400;
-  font-style: italic;
-  color: #fff;
-}
-
-/* a set-aside block inside the fawn argument: the gender note, the
-   hostage passage, the Machiavellian endpoint */
-.ry-aside {
-  margin: 34px 0;
-  padding: 28px 30px;
-  border-radius: 12px;
-  border-left: 3px solid rgba(255, 255, 255, 0.2);
-  background: rgba(255, 255, 255, 0.04);
-}
-.ry-aside--red { border-left-color: var(--ry-red); }
-.ry-aside__label {
-  display: block;
-  font-family: 'Poppins', sans-serif;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #fff;
-  margin-bottom: 14px;
-}
-/* the author's own caveat on the Machiavellian section — quieter than
-   the label it trails, because it is a qualifier, not a heading */
-.ry-aside__caveat {
-  font-size: 11px;
-  font-weight: 300;
-  font-style: italic;
-  letter-spacing: 0;
-  text-transform: none;
-  color: var(--ry-ink-faint);
-  margin-left: 6px;
-}
-.ry-aside p {
-  margin: 0 0 16px;
-  font-size: 15px;
-  line-height: 1.8;
-  font-weight: 300;
-  color: var(--ry-ink);
-}
-.ry-aside p:last-child { margin-bottom: 0; }
-.ry-aside strong { color: #fff; font-weight: 600; }
-
-/* ====================================================================
-   3. ADDICTION CONTRAST CARDS
-   ==================================================================== */
-.ry-contrast {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  margin: 34px 0;
-}
-@media (max-width: 767.98px) { .ry-contrast { grid-template-columns: 1fr; } }
-.ry-contrast__card {
-  padding: 30px 30px 26px;
-  border-radius: 14px;
-  border: 1px solid var(--ry-hairline);
-  border-top: 3px solid var(--ry-red);
-  background: var(--ry-glass-bg);
-  box-shadow: var(--ry-glass-shadow);
-}
-.ry-contrast__title {
-  font-family: 'Poppins', sans-serif;
-  font-size: 12.5px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #fff;
-  margin: 0 0 14px;
-}
-.ry-contrast__card p {
-  margin: 0;
-  font-size: 14.5px;
-  line-height: 1.8;
-  font-weight: 300;
-  color: var(--ry-ink-dim);
-}
-
-/* ====================================================================
-   4. THE REFERENCE DIAGRAM
-   Light-background artwork, so it needs a plate. Wired to the shared
-   zoom lightbox — thirteen subtypes at column width is a thumbnail.
-   ==================================================================== */
-.ry-diagram {
-  position: relative;
-  margin: 0;
-  border-radius: 12px;
-  overflow: hidden;
-  background: #f1efec;
-  line-height: 0;
-  box-shadow: 0 34px 66px -36px rgba(0, 0, 0, 0.95);
-}
-.ry-diagram img { display: block; width: 100%; height: auto; }
-.ry-diagram__caption {
-  margin: 14px 0 0;
-  font-family: 'Poppins', sans-serif;
-  font-size: 12px;
-  font-weight: 300;
-  letter-spacing: 0.04em;
-  text-align: center;
-  color: var(--ry-ink-faint);
-}
-.ry-diagram__caption strong { color: rgba(255, 255, 255, 0.8); font-weight: 600; }

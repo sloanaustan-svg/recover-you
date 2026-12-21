@@ -16,21 +16,21 @@
   <title>The TFR Model: A Trauma-Focused Framework for Recovery | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
   <meta name="description" content="The survivor-led, evidence-informed Trauma-Focused Recovery Model: a sequenced framework connecting stabilization, trauma literacy, processing, and integration.">
   <meta name="keywords" content="TFR Model, Trauma-Focused Recovery, addiction recovery framework, trauma literacy, phase-based treatment, Alberta addiction treatment">
 
   <meta property="og:title" content="The Trauma-Focused Recovery Model">
   <meta property="og:description" content="A survivor-led, evidence-informed framework connecting stabilization, trauma literacy, trauma processing, and integration.">
-  <meta property="og:image" content="images/webp/bridge.webp">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/bridge.webp">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/tfr-model">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="The Trauma-Focused Recovery Model | Recover-You">
   <meta name="twitter:description" content="A personal perspective on connecting stability, understanding, choice, and further support.">
-  <meta name="twitter:image" content="images/webp/bridge.webp">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/bridge.webp">
 
   <link rel="canonical" href="https://recover-you.ca/tfr-model">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -60,10 +60,162 @@
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
   <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
-  <!-- Resources page layer -->
-  <link href="assets/css/ry-resources.css" rel="stylesheet">
-  <!-- Trauma-Focused Recovery Model page layer -->
-  <link href="assets/css/ry-tfr-model.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .tfr .stages { display:grid; grid-template-columns:repeat(4,1fr) }
+    .tfr .stages span,.tfr .paper > * { display:block }
+    .tfr .blueprint { position:relative }
+    .tfr .blueprint img,.tfr .foundation img { width:100%; height:auto; display:block }
+    .tfr .blueprint span { position:absolute; top:46%; left:49%; transform:translate(-50%,-50%) rotate(4deg); font:400 clamp(16px,2.15vw,30px)/1 'Bebas Neue',Impact,sans-serif; color:#922027; letter-spacing:.035em; white-space:nowrap }
+    .tfr .v3-grid { gap:6% }
+    @media screen {
+    .tfr { --gold:#f7c383; --accent:#ff6d70; --line:#3a393d }
+    .tfr [id] { scroll-margin-top:86px }
+    .tfr [tabindex="-1"]:focus { outline:none }
+    .tfr .v3-hero { isolation:isolate; position:relative; overflow:hidden; padding:145px 0 95px; min-height:clamp(560px,72vh,780px); background:#09090a }
+    .tfr .ry-page-hero__bg,.tfr .ry-page-hero__scrim { position:absolute; inset:0 }
+    .tfr .ry-page-hero__bg { left:33%; background-size:cover; background-position:center 43% }
+    .tfr .ry-page-hero__scrim { background:linear-gradient(0deg,#09090a,transparent 27%,transparent 72%,#000c),linear-gradient(90deg,#09090a 33%,#09090ad9 40%,#09090a30 63%,#09090a11 89%,#09090a42) }
+    .tfr .cover { position:relative; z-index:2 }
+    .tfr .cover .v3-kicker { color:var(--gold) }
+    .tfr h1 { font-size:clamp(70px,7.9vw,116px); line-height:1; margin-bottom:4px }
+    .tfr .opening { max-width:475px; width:44%; font-size:clamp(19px,1.65vw,23px); line-height:1.48; color:#fff; margin:22px 0 0 }
+    .tfr .v3-section,.tfr #why { padding-block:clamp(58px,6vw,90px) }
+    .tfr h2 { font-size:clamp(33px,3.2vw,47px); text-wrap:pretty }
+    .tfr .scene { --v3-columns:1.04fr .96fr; align-items:center }
+    .tfr .scene h2 { font-size:clamp(32px,2.95vw,43px) }
+    .tfr .v3-punch { font-size:clamp(21px,1.85vw,26px) }
+    .tfr p a,.tfr figcaption a { font-size:inherit }
+    .tfr .cites { display:inline-block; white-space:nowrap; line-height:1 }
+    .tfr .ref { display:inline-block; font:900 14px/1.7 Lato,Arial,sans-serif; text-decoration:none; color:#ffa09b; padding:0 2px }
+    .tfr .ref:hover { color:white; text-decoration:underline }
+    .tfr .map-intro { max-width:760px }
+    .tfr #model-sequence { background:radial-gradient(ellipse at 35% 50%,#3b251638,transparent 48%),linear-gradient(#27272b40 1px,transparent 1px) 0 0 / 46px 46px,linear-gradient(90deg,#27272b40 1px,transparent 1px) 0 0 / 46px 46px,#141519 }
+    .tfr .stages { gap:15px; margin:40px 0 32px }
+    .tfr .stages a { position:relative; display:flex; flex-direction:column; padding:22px clamp(16px,1.65vw,24px) 26px; border-radius:7px; background:#1c1d21; border:1px solid #424145; text-decoration:none; font:400 17px/1.45 Lato,Arial,sans-serif; color:#dedde0 }
+    .tfr .stages .addition { color:#fff5e8; border-color:#e8b576; background:linear-gradient(135deg,#422e1d,#221e1c 85%) }
+    .tfr .stages a:hover,.tfr .stages a:focus-visible { border-color:white; color:white }
+    .tfr .stages a::after { position:absolute; right:20px; top:22px; content:"↓"; font:700 20px/1 Lato,Arial,sans-serif; color:#fff }
+    .tfr .stages .number { font:400 62px/1 'Bebas Neue',Impact,sans-serif; color:#ff7373; margin:0 0 16px }
+    .tfr .stages .number::before { content:"Stage"; display:block; font:900 11px/1.5 Lato,Arial,sans-serif; letter-spacing:.15em; text-transform:uppercase; margin-bottom:6px }
+    .tfr .stages .stage-title { color:#fff; font:600 clamp(18px,1.58vw,22px)/1.22 Poppins,Arial,sans-serif; min-height:2.44em; margin:0 0 15px; letter-spacing:-.025em }
+    .tfr .stages .addition .number,.tfr .stages .addition::after { color:var(--gold) }
+    .tfr .choice { display:grid; grid-template-columns:1fr 3fr; align-items:baseline; gap:22px; margin-bottom:26px }
+    .tfr .choice strong { font:600 clamp(20px,1.7vw,24px)/1.25 Poppins,Arial,sans-serif; color:var(--gold); letter-spacing:-.025em }
+    .tfr .scope { border-top:1px solid #46474b; padding-top:22px; color:#c7c6c6; font-size:16px }
+    .tfr .foundation { position:relative; isolation:isolate; border-radius:6px; overflow:hidden }
+    .tfr .foundation img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2 }
+    .tfr .foundation::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,#09090afc 0%,#09090aea 22%,#09090aaf 53%,transparent 81%) }
+    .tfr blockquote { margin:0; padding:0; border:0; background:none }
+    .tfr .foundation blockquote { padding:48% 7% 7% }
+    .tfr .foundation p,.tfr .herman-quote p { color:white; font:600 clamp(18px,1.65vw,24px)/1.42 Poppins,Arial,sans-serif; letter-spacing:-.02em }
+    .tfr .foundation p::before { content:"“"; display:block; height:38px; color:var(--gold); font:700 76px/.97 Georgia,serif }
+    .tfr .scrutiny { background:radial-gradient(ellipse at 4% 20%,#40191d73,transparent 64%),#161416 }
+    .tfr .ry-ashfield .v3-wrap,.tfr.ry-ashfield .v3-wrap { position:relative; z-index:1; align-items:center }
+    .tfr .refrain p { font:500 clamp(20px,1.8vw,26px)/1.42 Poppins,Arial,sans-serif; letter-spacing:-.025em; color:#ede3de; padding-left:19px; border-left:2px solid #da373e; margin-bottom:22px }
+    .tfr .refrain p:last-child { margin-bottom:0 }
+    .tfr .argument { font:700 clamp(26px,2.45vw,36px)/1.24 Poppins,Arial,sans-serif; letter-spacing:-.035em; color:white }
+    .tfr .argument strong { font-weight:inherit; color:#ff7373 }
+    .tfr .herman { width:min(100%,385px); justify-self:center }
+    .tfr .herman img { filter:invert(1); mix-blend-mode:screen; opacity:.93 }
+    .tfr .herman figcaption { margin-top:0; line-height:1.55 }
+    .tfr .blue { background:linear-gradient(#417ca214 1px,transparent 1px) 0 0/36px 36px,linear-gradient(90deg,#417ca214 1px,transparent 1px) 0 0/36px 36px,#0c1821 }
+    .tfr .blue .v3-kicker { color:var(--gold) }
+    .tfr .blue h2 { font-size:clamp(36px,3.75vw,54px) }
+    .tfr .blueprint { border-radius:6px; overflow:hidden; box-shadow:0 15px 50px #0005 }
+    .tfr .lesson,.tfr .distinction { margin-top:42px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; border-top:1px solid #ffffff38; padding-top:38px }
+    .tfr .lesson h3,.tfr .distinction h3 { font-size:clamp(20px,1.7vw,24px); margin-bottom:18px; color:var(--gold) }
+    .tfr .lesson ul,.tfr .questions { padding:0; margin:0 }
+    .tfr .lesson li { list-style:none; padding-left:26px; position:relative; margin-bottom:14px }
+    .tfr .lesson li::before { position:absolute; left:0; content:"+"; font-weight:900; color:var(--gold) }
+    .tfr .herman-quote { border-left:3px solid var(--accent); align-self:center; padding-left:30px }
+    .tfr .herman-quote cite { font:400 16px/1.5 Lato,Arial,sans-serif; color:var(--gold) }
+    .tfr .therapy { --v3-columns:1.12fr .88fr }
+    .tfr .therapy figure { grid-area:1/1; border-radius:5px; overflow:hidden }
+    .tfr .therapy > div { grid-area:1/2 }
+    .tfr .distinction { margin-bottom:24px }
+    .tfr #trauma-processing .v3-punch { max-width:850px }
+    .tfr .questions { counter-reset:point }
+    .tfr .questions li { counter-increment:point; list-style:none; border-top:1px solid var(--line); padding:22px 0 22px 62px; margin:0; position:relative }
+    .tfr .questions li:last-child { padding-bottom:0 }
+    .tfr .questions li::before { content:counter(point,decimal-leading-zero); position:absolute; top:20px; left:0; font:400 40px/1 'Bebas Neue',Impact,sans-serif; color:var(--accent) }
+    .tfr .questions h3 { font-size:clamp(18px,1.65vw,22px) }
+    .tfr #integration { background:radial-gradient(ellipse at 12% 80%,#4633206e,transparent 65%),#171718 }
+    .tfr #integration .v3-kicker { color:var(--gold) }
+    .tfr #whitepaper { --v3-columns:1.15fr .85fr; align-items:center }
+    .tfr .paper { border-radius:6px; display:block; text-decoration:none; background:linear-gradient(0deg,#100f11 1%,#0c0b0dfc 29%,#0c0b0dd4 57%,#0001 93%),url('images/webp/bridge.webp') center top/100% auto no-repeat,#16161a; padding:36% 7% 7%; border:1px solid #45454a }
+    .tfr .paper:hover { border-color:var(--gold) }
+    .tfr .paper .v3-kicker { color:var(--gold); margin-bottom:9px }
+    .tfr .paper strong { font:700 clamp(24px,2.1vw,31px)/1.15 Poppins,Arial,sans-serif; letter-spacing:-.025em; margin-bottom:14px }
+    .tfr .paper .download { display:flex; align-items:center; justify-content:space-between; border-top:1px solid #ffffff4a; padding-top:18px; margin-top:28px; color:var(--gold) }
+    .tfr .paper .download small { font-size:15px; font-weight:400; color:white }
+    .tfr #sources .v3-wrap > p { max-width:745px }
+    .tfr #sources summary { padding-right:5px }
+    .tfr #sources ol { padding-left:28px }
+    .tfr #sources li { list-style:decimal; padding:12px 10px; font-size:16px; line-height:1.6; color:#cfcece }
+    .tfr #sources li::marker { font-weight:900; color:var(--gold) }
+    .tfr #sources li:target { background:#312428; outline:1px solid #cd6767; border-radius:5px }
+    .tfr #sources .notice { font-size:16px; margin:24px 0 0 }
+    @media (max-width:1040px) {
+     .tfr .stages { grid-template-columns:repeat(2,minmax(0,1fr)) }
+     .tfr .stages a { padding:21px 28px 22px 92px }
+     .tfr .stages .stage-title { min-height:0; padding-right:16px; margin-bottom:10px; font-size:19px }
+     .tfr .stage-title br { display:none }
+     .tfr .stages .number { position:absolute; left:18px; top:22px; font-size:48px }
+     .tfr .therapy { --v3-columns:.9fr 1.1fr }
+    }
+    @media (max-width:800px) {
+     .tfr .v3-grid { grid-template-columns:1fr; gap:27px }
+     .tfr .v3-hero { min-height:0; padding:130px 0 85px }
+     .tfr .v3-hero .ry-page-hero__bg { left:30% }
+     .tfr .v3-hero .ry-page-hero__scrim { background:linear-gradient(0deg,#09090a,transparent 30%,transparent 75%,#000b),linear-gradient(90deg,#09090a 30%,#09090ad6 46%,#09090a45 69%) }
+     .tfr .opening { width:56%; font-size:18px }
+     .tfr .v3-grid > div > h2:last-child { margin-bottom:0 }
+     .tfr .foundation,.tfr .herman,.tfr .blueprint,.tfr .therapy figure,.tfr .paper { justify-self:center; width:100%; max-width:480px }
+     .tfr .herman { max-width:320px }
+     .tfr .blueprint span { font-size:min(5.3vw,29px) }
+     .tfr .therapy > div,.tfr .therapy figure { grid-area:auto }
+     .tfr .lesson,.tfr .distinction { gap:26px; grid-template-columns:1fr }
+     .tfr .choice { grid-template-columns:1fr; gap:12px }
+     .tfr .paper { padding: min(32vw,185px) 6% 6% }
+    }
+    @media (max-width:700px) {
+     .tfr .stages { grid-template-columns:1fr; gap:12px; margin:28px 0 26px }
+     .tfr .stages a { font-size:16px; padding:17px 20px 17px 82px }
+     .tfr .stages .number { top:17px; left:16px; font-size:43px }
+     .tfr .stages a::after { top:17px; right:14px }
+     .tfr .stages .stage-title { font-size:17px; margin-bottom:7px }
+     .tfr .v3-hero { padding:clamp(235px,57vw,320px) 0 44px }
+     .tfr .v3-hero .ry-page-hero__bg { top:0; left:0; height:clamp(290px,80vw,465px); background-position:center 45% }
+     .tfr .v3-hero .ry-page-hero__scrim { background:linear-gradient(to bottom,#000d,#0007 55px,transparent 98px,#09090ad9 39%,#09090a 49%) }
+     .tfr .ry-hero-particles-toggle { top:72px; bottom:auto; right:6%; padding:6px 10px; background:#000b; color:white }
+     .tfr h1 { font-size:clamp(51px,13.1vw,80px) }
+     .tfr .opening { width:100%; margin-top:17px }
+     .tfr .v3-section,.tfr #why { padding-block:48px }
+     .tfr .questions li { padding-left:45px }
+     .tfr .questions li::before { font-size:32px }
+     .tfr .herman-quote { padding-left:19px }
+     .tfr .v3-kicker { letter-spacing:.12em }
+    }
+    @media (max-width:375px) {
+     .tfr .v3-links { grid-template-columns:1.14fr 1fr }
+     .tfr .v3-links a:first-child { padding-inline:4px }
+     .tfr .stages a { padding-left:67px }
+     .tfr .stages .number { left:12px; font-size:38px }
+    }
+    }
+    @media print {
+     .tfr .ry-hero-particles-toggle,.tfr .ry-page-hero__bg,.tfr .ry-page-hero__scrim,.tfr .foundation img,.tfr .blueprint,.tfr .therapy figure { display:none!important }
+     .tfr .herman { max-width:210pt }
+     .tfr .stages { grid-template-columns:1fr 1fr; gap:10pt; margin:12pt 0 }
+     .tfr .stage-title,.tfr .stages .number { font-weight:bold }
+     .tfr .stages .number::before { content:"Stage " }
+     .tfr .stage-title br { display:none }
+     .tfr #sources details { break-inside:auto }
+     .tfr #sources li,.tfr .questions li,.tfr .paper { break-inside:avoid }
+     .tfr #sources li a::after { content:none }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -78,6 +230,14 @@
     "isPartOf": { "@type": "WebSite", "name": "Recover-You", "url": "https://recover-you.ca" }
   }
   </script>
+  <noscript>
+    <style>
+      .sk__master-curtain, #main-nav, .sk__mobile-menu-bar, .sk__back-to-top-wrap { display:none!important }
+      html, body, #primary, #smooth-wrapper, #smooth-content { opacity:1!important; visibility:visible!important; position:static!important; height:auto!important; overflow:visible!important }
+      body { overflow-x:hidden!important }
+      .tfr .v3-hero { padding-top:42px }
+    </style>
+  </noscript>
 </head>
 
 <body class="sk__article-page dark-shade-1-bg ry-article-page ry-resources-page ry-tfr-page">
@@ -188,7 +348,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -255,383 +414,285 @@
     <!-- /.sk__menu -->
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero ry-tfr-hero" id="page-hero" data-hero-particles="bridge">
-          <div class="ry-page-hero__bg" style="background-image: url('images/webp/bridge.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-11">
-              <span class="ry-hero-eyebrow">Survivor-Led. Evidence-Informed.</span>
-              <h1 class="ry-page-hero__title">The Trauma-Focused Recovery Model</h1>
-              <p class="ry-page-hero__sub">What I wish I had understood sooner, and why trauma needs a seat at the table</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-          <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
-        </section>
+        <article class="v3 tfr" aria-labelledby="page-heading">
+          <header id="page-hero" class="v3-hero" data-hero-particles="bridge">
+            <div class="ry-page-hero__bg" style="background-image:url('images/webp/bridge.webp')"></div>
+            <div class="ry-page-hero__scrim"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap cover">
+              <div class="v3-kicker">Survivor-led &nbsp; / &nbsp; Evidence-informed</div>
+              <h1 id="page-heading">The <em>TFR</em> Model</h1>
+              <p class="v3-deck">Trauma-Focused Recovery</p>
+              <p class="opening">I learned how to manage my drinking long before I understood what I had been trying to manage through it.</p>
+              <div class="v3-links"><a href="#model-sequence">Explore the model ↓</a><a href="#whitepaper">Whitepaper <span>↓</span></a></div>
+            </div>
+            <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
+          </header>
 
-        <section class="ry-tfr-intro" id="why">
-          <div class="container"><div class="row justify-content-center"><div class="col-12 col-xl-10">
-            <span class="ry-section-eyebrow"><i>//</i> Why This Model Exists</span>
-            <h2>In recovery spaces, I kept seeing the same pattern.</h2>
-            <p class="ry-tfr-lede">Many people I met carried heartbreaking stories about their life in addiction. Hundreds of people, maybe thousands, side by side in active use or standing in the same treatment lines. Many also shared painful accounts of what had happened long before they started using. Those conversations stayed with me. They are part of why I began looking for a better understanding of my own story.</p>
+          <section class="v3-section v3-wrap v3-grid" id="why">
+            <div>
+              <div class="v3-kicker">Why this model exists</div>
+              <h2>In recovery spaces, I kept seeing the same pattern.</h2>
+            </div>
+            <div>
+              <p>Hundreds of people, maybe thousands. Side by side in active use or standing in the same treatment lines. I heard some heartbreaking stories about what happened to people in addiction. Many of those same people told me what had happened long before they started using.</p>
+              <p>Those conversations stayed with me. They’re part of why I went looking for a better understanding of my own story.</p>
+              <p>When I first entered treatment, I believed I simply liked using. For most of my 24-year battle with addiction, I was taught that my problem was alcohol. Abstain. Build structure. Work the program. Manage cravings. Stay accountable.</p>
+              <p class="v3-punch">So I tried. Repeatedly.</p>
+              <p>Treatment gave me structure, support and some stability. What I struggled to find was a clear connection between managing my addiction and understanding the trauma in my own life. That’s the gap this model grew out of.</p>
+            </div>
+          </section>
 
-            <div class="ry-tfr-origin">
-              <div class="ry-tfr-origin__copy">
-                <p>Treatment gave me structure, support, and temporary stability. What I struggled to find was a clear connection between managing addiction and understanding the trauma in my own life. I learned things later that I wish someone had explained much earlier. That is the gap this model grew out of.</p>
-                <p>I am writing this as someone who has been through addiction and gone looking for answers. I am not a clinician or a researcher. What I can speak to is my experience, what I found useful, and the questions it left me with. One of those questions is simple: when treatment helps someone get stable, what helps them understand what is still hurting, and where can they turn next?</p>
-                <p>Judith Herman's three-stage picture of trauma recovery helped me make sense of that question: safety, remembrance and mourning, and reconnection. TFR draws on those ideas and gives education a more visible place between them. The stages can overlap; they are not a timetable everyone has to follow. <a class="text-deep-pink" href="#ref-herman-1992">[Herman, 1992]</a></p>
+          <section id="model-sequence" class="v3-band">
+            <div class="v3-section v3-wrap">
+              <div class="v3-kicker">The Trauma-Focused Recovery Model</div>
+              <h2>How the pieces fit.</h2>
+              <p class="map-intro">Judith Herman’s work on safety, remembrance and mourning, and reconnection helped me make sense of my own recovery. <span class="cites"><a class="ref" href="#ref-herman-1992" aria-label="Source 14. Trauma and Recovery: The Aftermath of Violence — From Domestic Abuse to Political Terror." title="Trauma and Recovery: The Aftermath of Violence — From Domestic Abuse to Political Terror.">[14]</a></span></p>
+              <p class="map-intro">My addition is giving education a place of its own. I call it <strong>Stage 1.5.</strong></p>
+              <nav class="stages" aria-label="Go to a part of the TFR Model">
+                <a href="#stabilization">
+                  <span class="number">1</span><span class="stage-title">Stabilization<br> &amp; structure</span>
+                  <span>What do I need to feel safe and get through the day?</span>
+                </a>
+                <a href="#missing-middle" class="addition">
+                  <span class="number">1.5</span><span class="stage-title">Trauma<br> literacy</span>
+                  <span>What was I trying to manage through my drinking?</span>
+                </a>
+                <a href="#trauma-processing">
+                  <span class="number">2</span><span class="stage-title">Structured trauma processing</span>
+                  <span>Do I want help working through this? Who can I turn to?</span>
+                </a>
+                <a href="#integration">
+                  <span class="number">3</span><span class="stage-title">Reconnection<br> &amp; integration</span>
+                  <span>Who am I beyond addiction? What kind of life do I want?</span>
+                </a>
+              </nav>
+              <div class="choice"><strong>You can pause.</strong><p>These stages overlap. You can come back to any of them. You can work on rebuilding your life while you’re getting stable. You can decide against trauma therapy altogether and still deserve support. <a href="#choice">More on that choice ↓</a></p></div>
+              <p class="scope">I’m writing this as someone who’s been through addiction and gone looking for answers. I’m not a clinician or a researcher. <strong>TFR hasn’t been tested as a complete model.</strong> The <a href="#sources">research</a> supports parts of this picture. What I’m putting forward is a way to think about recovery and ask better questions.</p>
+            </div>
+          </section>
+
+          <section id="science-gap">
+            <div class="v3-wrap v3-section v3-grid scene">
+              <div>
+                <div class="v3-kicker">The science gap</div>
+                <h2>We’ve known about this connection for decades.</h2>
+                <p>In 1998, the Adverse Childhood Experiences (ACE) Study documented a pattern. The more types of childhood adversity people reported, the greater their risk of alcohol and drug problems. Research on childhood abuse and neglect has also found lasting differences in brain systems involved in stress, emotion and memory. <span class="cites"><a class="ref" href="#ref-felitti-1998" aria-label="Source 1. Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults." title="Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults.">[1]</a> <a class="ref" href="#ref-teicher-2016" aria-label="Source 3. Annual research review: Enduring neurobiological effects of childhood abuse and neglect." title="Annual research review: Enduring neurobiological effects of childhood abuse and neglect.">[3]</a></span></p>
+                <p>Trauma doesn’t explain every addiction. And having experienced trauma doesn’t automatically mean you have post-traumatic stress disorder (PTSD). But studies of people seeking help for substance use have found PTSD symptoms that clinicians had missed. <span class="cites"><a class="ref" href="#ref-gielen-2012" aria-label="Source 7. Prevalence of post-traumatic stress disorder among patients with substance use disorder: It is higher than clinicians think it is." title="Prevalence of post-traumatic stress disorder among patients with substance use disorder: It is higher than clinicians think it is.">[7]</a> <a class="ref" href="#ref-karsberg-2025" aria-label="Source 8. Trauma and ICD-11 PTSD in substance use disorder treatment: a Danish multi-site study." title="Trauma and ICD-11 PTSD in substance use disorder treatment: a Danish multi-site study.">[8]</a></span></p>
+                <p>What I struggle with is the distance between what we knew and what I understood when I left treatment.</p>
               </div>
-              <figure class="ry-tfr-origin__figure">
-                <div class="ry-tfr-origin__image"><img src="images/webp/triphasic-model.webp" alt="Triphasic model of trauma recovery showing safety and stabilization, processing and grief, and integration and recovery"></div>
-                <figcaption>Herman's triphasic recovery sequence: safety, processing, and integration.</figcaption>
-              </figure>
+              <div class="foundation">
+                <img src="images/webp/fractured-foundation.webp" width="1024" height="1024" loading="lazy" alt="Steel beams resting on a cracked concrete foundation.">
+                <blockquote><p>Maybe 5 to 10 percent of this material was taught to me in any program I attended. I had to find the rest on my own, and what I found was infinitely more useful than anything the system gave me.</p></blockquote>
+              </div>
             </div>
-
-            <p>A person can leave treatment feeling more hopeful and still have questions that coping skills and a relapse-prevention plan have not answered. If trauma is part of that picture, knowing what further help exists can matter.</p>
-            <p>If we can help people find stability, can we also help them leave with a better understanding of themselves and a clearer idea of where to go next?</p>
-
-            <blockquote class="ry-tfr-pullquote"><p>Maybe 5 to 10 percent of this material was taught to me in any program I attended. I had to find the rest on my own, and what I found was infinitely more useful than anything the system gave me.</p></blockquote>
-
-            <aside class="ry-tfr-status" aria-label="Evidence status of the TFR Model">
-              <span>What the evidence does and does not say</span>
-              <h3>What I am putting forward</h3>
-              <p>TFR brings together my experience and ideas I found in trauma and addiction research. It has not been tested as a complete model. The sources support parts of the picture, rather than proving that TFR works. I am sharing a way to think about recovery and ask better questions, not instructions for how someone should be treated.</p>
-            </aside>
-          </div></div></div>
-        </section>
-
-        <section class="ry-tfr-split ry-tfr-science" id="science-gap">
-          <div class="ry-tfr-split__image" style="background-image:url('images/webp/fractured-foundation.webp');" role="img" aria-label="Cracked structural foundation supporting steel beams"></div>
-          <div class="ry-tfr-split__copy">
-            <span class="ry-section-eyebrow"><i>//</i> The Science Gap</span>
-            <h2>The link between early adversity and addiction has been documented for decades.</h2>
-            <p>This is not a new connection. In 1998, the ACE Study documented a strong relationship between childhood adversity and later alcohol and drug problems: the more types of adversity people reported, the greater the risks. Research on childhood abuse and neglect has also documented lasting differences in brain systems involved in stress, emotion, and memory. These experiences can reach well into adult life. <a class="text-deep-pink" href="#ref-felitti-1998">[Felitti et al., 1998]</a> <a class="text-deep-pink" href="#ref-teicher-2016">[Teicher &amp; Samson, 2016]</a></p>
-            <p>The gap is visible in addiction-treatment research too. Studies have found substantial levels of PTSD among people seeking help for substance use, and have documented symptoms that clinicians had not recognized. Trauma does not explain every addiction. But its relevance to addiction care is well established, and recognizing it has real consequences for the help someone is offered. <a class="text-deep-pink" href="#ref-gielen-2012">[Gielen et al., 2012]</a> <a class="text-deep-pink" href="#ref-karsberg-2025">[Karsberg et al., 2025]</a></p>
-            <p>That is why I struggle with the distance between what this research has documented and what I understood when I left treatment. I learned how to manage my drinking long before I understood what I had been trying to manage through it. Getting sober mattered. It did not, by itself, explain the pain underneath. I had to piece that understanding together later. I do not think people should have to find it by chance.</p>
-            <div class="ry-tfr-refrains" aria-label="Common explanations after relapse">
-              <p>"I guess they weren't ready."</p>
-              <p>"They must have missed something."</p>
-              <p>"They weren't being honest about where they were at."</p>
+            <div class="ry-ashfield scrutiny">
+              <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+              <div class="v3-section v3-wrap v3-grid">
+                <div class="refrain">
+                  <p>“I guess they weren’t ready.”</p>
+                  <p>“They must have missed something.”</p>
+                  <p>“They weren’t being honest about where they were at.”</p>
+                </div>
+                <div>
+                  <p>Honesty and willingness matter. But when those become the whole explanation for someone returning to use, the treatment itself escapes the same scrutiny.</p>
+                  <p class="argument">If we’re going to ask what someone missed in treatment, we also need to ask <strong>what their treatment missed.</strong></p>
+                </div>
+              </div>
             </div>
-            <p>Honesty and willingness matter. But when those become the whole explanation for someone returning to use, the treatment itself escapes the same scrutiny. We need to ask more of that conversation:</p>
-            <blockquote>If we are going to ask what someone missed in treatment, we also need to ask what their treatment missed.</blockquote>
-          </div>
-        </section>
+          </section>
 
-        <section class="ry-tfr-missing ry-ashfield ry-tfr-smoke" id="missing-middle">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-          <div class="container"><div class="row justify-content-center"><div class="col-12 col-xl-10">
-            <span class="ry-section-eyebrow"><i>//</i> What Treatment Gets Right</span>
-            <h2>Stabilization matters. What comes next matters too.</h2>
-            <p>Before anything else, I want to be clear: treatment helped me. Structure, safety, peer connection, and support mattered. For many of us, treatment was the first safe environment we'd had in a long time. That is real. It saved lives. Mine included.</p>
-            <p>Being encouraged to work the program, stay honest, and lean on community can have real value. But when someone is still struggling with trauma-related symptoms, encouragement alone may not be enough. They may need further help, alongside the addiction care that is already helping them.</p>
-
-            <figure class="ry-tfr-blueprint">
-              <img src="images/webp/blueprint-missing-detail.webp" alt="Architectural blueprint with a missing middle section, illustrating the gap between stabilization and trauma processing">
-              <figcaption><span>The missing middle</span> A program can create safety and still leave no navigable route into the work that follows.</figcaption>
+          <section class="v3-section v3-wrap v3-grid scene" id="stabilization">
+            <div>
+              <div class="v3-kicker">Stage 1 &nbsp; / &nbsp; Stabilization &amp; structure</div>
+              <h2>Treatment helped me.</h2>
+              <p>Before I go any further, I want to be clear about that. Structure, safety, peer connection and support mattered. For many of us, treatment was the first safe environment we’d had in a long time.</p>
+              <p class="v3-punch">That’s real. It saved lives. Mine included.</p>
+              <p>What it takes to get stable will differ from person to person. Help with substance use, medical care, medication, practical support and your own recovery goals all belong in that conversation.</p>
+              <p>You can leave treatment feeling more hopeful and still have questions that coping skills and a relapse-prevention plan haven’t answered. I did.</p>
+            </div>
+            <figure class="herman">
+              <img src="images/webp/triphasic-model.webp" width="1024" height="1024" loading="lazy" alt="Three phases, from safety and stabilization through processing and grief to integration and recovery.">
+              <figcaption>My starting point was <a href="resources-prominent-voices#profile-herman">Judith Herman’s three-stage model</a>. I could finally put a name to the part I kept cycling through.</figcaption>
             </figure>
+          </section>
 
-            <div class="ry-tfr-literacy">
-              <div class="ry-tfr-literacy__mark"><span>1.5</span><small>TFR Addition</small></div>
-              <div class="ry-tfr-literacy__copy">
-                <h3>Trauma Literacy</h3>
-                <p>This is the part I call <strong>Stage 1.5: Trauma Literacy.</strong> In ordinary language, it means understanding more about what trauma can look like, how it may connect to our struggles, and what help is available. Some programs already teach this. I would like that understanding to be easier to find and connected to something people can actually do next.</p>
-                <p>For me, learning about trauma changed the way I understood my drinking and the experiences underneath it. I want other people to have the chance to learn, without being told what their story must mean. I cannot promise that education will make shame disappear or make someone ready for therapy. Research on shame gives us a reason to pay attention; it does not prove those results for TFR. <a class="text-deep-pink" href="#ref-bhuptani-2024">[Bhuptani et al., 2024]</a> <a class="text-deep-pink" href="#ref-mahoney-2020">[Mahoney et al., 2020]</a></p>
-                <p>No personal disclosure required. No pressure to find a trauma explanation if it does not fit. Just a chance to understand the options and ask questions. Even learning about trauma can bring up difficult feelings, so there needs to be room to pause and ask for support. Education should not become another course someone has to pass before they can get help.</p>
+          <section id="missing-middle" class="blue">
+            <div class="v3-wrap v3-section">
+              <div class="v3-grid scene">
+                <div>
+                  <div class="v3-kicker">Stage 1.5 &nbsp; / &nbsp; The missing middle</div>
+                  <h2>Trauma literacy.</h2>
+                  <p>This is the part of TFR I feel most strongly about.</p>
+                  <p>For a long time, I had explanations for my drinking, but very little language for the experiences underneath it. Learning about trauma helped me make sense of things I’d taken as evidence that something was wrong with me.</p>
+                  <p>Some programs already teach this. I’d like it to be easier to find, easier to understand and connected to something people can actually do next.</p>
+                </div>
+                <div class="blueprint">
+                  <img src="images/webp/blueprint-missing-detail.webp" width="1536" height="1024" loading="lazy" alt="A man studying a blueprint with its middle section missing.">
+                  <span aria-hidden="true">1.5 &nbsp; Trauma literacy</span>
+                </div>
+              </div>
+              <div class="lesson v3-grid">
+                <div>
+                  <h3>What I wish someone had explained to me</h3>
+                  <ul>
+                    <li>What trauma can look like, including the stuff I might never have thought to call trauma.</li>
+                    <li>How it can show up in my reactions, my relationships and the way I handle stress. <span class="cites"><a class="ref" href="#ref-teicher-2016" aria-label="Source 3. Annual research review: Enduring neurobiological effects of childhood abuse and neglect." title="Annual research review: Enduring neurobiological effects of childhood abuse and neglect.">[3]</a></span></li>
+                    <li>How alcohol or drugs can become a way of finding relief. <span class="cites"><a class="ref" href="#ref-khantzian-1985" aria-label="Source 6. The self-medication hypothesis of addictive disorders: Focus on heroin and cocaine dependence." title="The self-medication hypothesis of addictive disorders: Focus on heroin and cocaine dependence.">[6]</a></span></li>
+                    <li>What kind of help exists, what to ask and how to get to it.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>What I wouldn’t ask of anyone</h3>
+                  <p>No personal disclosure required. No pressure to find a trauma explanation if it doesn’t fit. Even learning about trauma can bring things up. There needs to be room to pause and someone to turn to for support.</p>
+                  <p>I can’t promise that education will make shame disappear or make someone ready for therapy. The research doesn’t establish either of those things. <span class="cites"><a class="ref" href="#ref-bhuptani-2024" aria-label="Source 9. Interpersonal trauma, shame, and substance use: A systematic review." title="Interpersonal trauma, shame, and substance use: A systematic review.">[9]</a> <a class="ref" href="#ref-mahoney-2020" aria-label="Source 18. How important are Phase 1 interventions for complex interpersonal trauma? A pilot randomized control trial of a group psychoeducational intervention." title="How important are Phase 1 interventions for complex interpersonal trauma? A pilot randomized control trial of a group psychoeducational intervention.">[18]</a></span></p>
+                  <p><strong>Education shouldn’t become another course someone has to pass before they can get help.</strong></p>
+                </div>
               </div>
             </div>
-          </div></div></div>
-        </section>
+          </section>
 
-        <section class="ry-tfr-quote" aria-label="Quotation from Judith Herman">
-          <div class="container"><blockquote>
-            <span aria-hidden="true">&ldquo;</span>
-            <p>The conflict between the will to deny horrible events and the will to proclaim them aloud is the central dialectic of psychological trauma.</p>
-            <cite>Judith Lewis Herman, <em>Trauma and Recovery</em></cite>
-          </blockquote></div>
-        </section>
-
-        <section class="ry-tfr-split ry-tfr-processing" id="trauma-processing">
-          <div class="ry-tfr-split__copy">
-            <span class="ry-section-eyebrow"><i>//</i> Stage 2</span>
-            <h2>Structured Trauma Processing</h2>
-            <p>Understanding something and getting help with it are different steps. For someone still struggling with trauma-related symptoms, the next step may be working with a trained therapist. That can happen during addiction treatment or afterwards, depending on the person and the help available. <a class="text-deep-pink" href="#ref-va-sud">[National Center for PTSD]</a></p>
-            <p>By trauma processing, I mean working with a trained professional on the effects of traumatic experiences. For PTSD, prolonged exposure (PE), cognitive processing therapy (CPT), and EMDR have strong research support. Other approaches include ART, IFS, and somatic therapies, but their evidence differs. A qualified therapist can help someone understand those differences and consider what fits. I am not recommending one treatment for every reader. <a class="text-deep-pink" href="#ref-va-therapy">[National Center for PTSD]</a> <a class="text-deep-pink" href="#ref-ifs-2026">[Joss et al., 2026]</a></p>
-            <p>A treatment centre does not have to offer every kind of therapy to help someone take the next step. If further help is needed, can the conversation become more specific than “find a therapist”?</p>
-            <ul class="ry-tfr-handoff">
-              <li><span>01</span>Help people find qualified trauma therapists or services they can contact.</li>
-              <li><span>02</span>Explain public, community, and insurance-funded options, including costs and waiting lists.</li>
-              <li><span>03</span>With permission, help make contact and work out what the next step involves.</li>
-              <li><span>04</span>Make sure people know where to turn for support while waiting, or if a referral falls through.</li>
-            </ul>
-            <p>I know this takes time and resources. I cannot claim it would cost nothing or fit every program. What I am asking people to consider is whether someone can leave treatment with a clearer understanding of their options and some help reaching them. Treatment that addresses PTSD and substance use together already exists; TFR draws on that work. <a class="text-deep-pink" href="#ref-mills-2012">[Mills et al., 2012]</a> <a class="text-deep-pink" href="#ref-hien-2023">[Hien et al., 2023]</a></p>
-          </div>
-          <div class="ry-tfr-split__image" style="background-image:url('images/webp/trauma-session.webp');" role="img" aria-label="A client in a quiet therapy session"></div>
-        </section>
-
-        <section class="ry-tfr-sequence ry-ashfield ry-tfr-smoke" id="model-sequence">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-          <div class="container">
-            <div class="row justify-content-center"><div class="col-12 col-xl-10">
-              <span class="ry-section-eyebrow"><i>//</i> The TFR Model</span>
-              <h2>How the Pieces Fit</h2>
-              <p class="ry-tfr-sequence__lede">The stages help explain the idea. They can overlap, and people may return to parts of them as their needs change. Learning and rebuilding a life can begin early. The point is to connect the pieces, without making everyone follow the same timetable.</p>
-
-              <div class="ry-tfr-path" aria-label="The four stages of the Trauma-Focused Recovery Model">
-                <article class="ry-tfr-stage">
-                  <span class="ry-tfr-stage__n">Stage 1</span>
-                  <h3>Stabilization &amp; Structure</h3>
-                  <p>Find enough safety and support to begin dealing with what is happening: day-to-day structure, help with substance use, and medical care when needed. Medication, practical support, and recovery goals belong in the conversation too. What that looks like will differ from person to person.</p>
-                </article>
-                <article class="ry-tfr-stage ry-tfr-stage--addition">
-                  <span class="ry-tfr-stage__tag">TFR Addition</span>
-                  <span class="ry-tfr-stage__n">Stage 1.5</span>
-                  <h3>Trauma Literacy</h3>
-                  <p>A chance to understand more about trauma, stress, coping, and the help available. No one has to disclose their story or accept an explanation that does not fit. Education can happen alongside other support.</p>
-                </article>
-                <article class="ry-tfr-stage">
-                  <span class="ry-tfr-stage__n">Stage 2</span>
-                  <h3>Structured Trauma Processing</h3>
-                  <p>Work with a trained therapist when trauma treatment is wanted and appropriate. Addiction support can continue alongside it. This is one option within recovery, not a requirement for everyone.</p>
-                </article>
-                <article class="ry-tfr-stage">
-                  <span class="ry-tfr-stage__n">Stage 3</span>
-                  <h3>Reconnection &amp; Integration</h3>
-                  <p>Build relationships, identity, community, and a life with meaning. Who am I beyond addiction? What matters to me? What kind of life am I trying to build? This work can happen with or without trauma processing.</p>
-                </article>
-              </div>
-
-              <div class="ry-tfr-offramp">
-                <div class="ry-tfr-offramp__sign"><span>Choice</span><strong>Proceed or pause</strong></div>
-                <div><h3>The Choice to Proceed or Pause</h3><p>People should have a say in what happens next. Someone may want trauma therapy, may want to pause, or may choose not to pursue it. Those decisions can change. A qualified professional can help them think through the options and timing. The off-ramp matters because support should continue whichever path someone takes. <a class="text-deep-pink" href="#ref-va-sud">[National Center for PTSD]</a></p></div>
-              </div>
-            </div></div>
-          </div>
-        </section>
-
-        <section class="ry-tfr-closing" id="whitepaper">
-          <div class="container"><div class="row justify-content-center"><div class="col-12 col-xl-10 text-center">
-            <span class="ry-section-eyebrow"><i>//</i> Bringing It All Together</span>
-            <h2>Help people leave with understanding, options, and somewhere to turn.</h2>
-            <p>I wish I had understood more about myself sooner. I wish the connection between getting stable and finding further help had been clearer. I cannot know how that would have changed my recovery. I can say that finding this information mattered to me, and that having to piece it together was part of what led me to build Recover-You.</p>
-            <p>That is what I hope TFR can contribute: a useful conversation about what treatment helps with, what someone still needs, and how to make the next step easier to find.</p>
-            <div class="ry-tfr-formula" aria-label="Parts of recovery that can overlap">Stabilization <span>&harr;</span> Understanding <span>&harr;</span> Choice <span>&harr;</span> Processing, if appropriate <span>&harr;</span> Integration</div>
-            <div class="ry-tfr-download">
-              <div><span>Full Model Whitepaper</span><h3>The idea, the experience behind it, and the research I drew on.</h3><p>A fuller explanation of the stages, the choice to pause, and what a clearer next step could look like.</p></div>
-              <a href="assets/TFR-Model-Whitepaper.pdf" target="_blank" rel="noopener noreferrer">Open the TFR Model PDF <span>&rarr;</span></a>
+          <section id="choice" class="v3-wrap v3-section v3-grid">
+            <div>
+              <div class="v3-kicker">The choice to proceed or pause</div>
+              <h2>Who gets to decide?</h2>
+              <p>You do. You might want trauma therapy now, later, or never. You’re allowed to change your mind. A qualified professional can help you think through the options and the timing. Support should continue whichever way you go. <span class="cites"><a class="ref" href="#ref-va-sud" aria-label="Source 23. Treatment of co-occurring PTSD and substance use disorder in VA." title="Treatment of co-occurring PTSD and substance use disorder in VA.">[23]</a></span></p>
             </div>
-          </div></div></div>
-        </section>
+            <blockquote class="herman-quote">
+              <p>“The conflict between the will to deny horrible events and the will to proclaim them aloud is the central dialectic of psychological trauma.”</p>
+              <cite>Judith Lewis Herman, <a href="#ref-herman-1992"><em>Trauma and Recovery</em></a></cite>
+            </blockquote>
+          </section>
 
-        <section class="ry-tfr-sources" id="sources">
-          <div class="container"><div class="row justify-content-center"><div class="col-12 col-xl-10">
-            <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-            <h2>The model is a synthesis. These are the foundations underneath it.</h2>
-            <p>The references support the connection between trauma, substance use, shame, stress biology, psychoeducation, and phase-based or integrated care. They do not constitute validation of the TFR Model as a standalone protocol.</p>
-            <details class="ry-tfr-references">
-              <summary><span>Open the complete reference list</span><small>28 sources</small><i aria-hidden="true"></i></summary>
-              <div class="ry-tfr-references__body">
-<ol class="list-style-9 text-small text-medium-gray">
+          <section class="v3-band" id="trauma-processing">
+            <div class="v3-wrap v3-section">
+              <div class="v3-grid scene therapy">
+                <div>
+                  <div class="v3-kicker">Stage 2 &nbsp; / &nbsp; Structured trauma processing</div>
+                  <h2>Understanding something and getting help with it are different steps.</h2>
+                  <p>By trauma processing, I mean working with a trained professional on the effects of traumatic experiences. Nobody should have to disclose painful memories in a group before they want to, or be expected to work through them alone.</p>
+                  <p>Treatment for PTSD and substance use can happen together. Trauma therapy can also happen later. You and your clinician can talk through what makes sense for you. <span class="cites"><a class="ref" href="#ref-va-sud" aria-label="Source 23. Treatment of co-occurring PTSD and substance use disorder in VA." title="Treatment of co-occurring PTSD and substance use disorder in VA.">[23]</a> <a class="ref" href="#ref-mills-2012" aria-label="Source 24. Integrated exposure-based therapy for co-occurring posttraumatic stress disorder and substance dependence: A randomized controlled trial." title="Integrated exposure-based therapy for co-occurring posttraumatic stress disorder and substance dependence: A randomized controlled trial.">[24]</a> <a class="ref" href="#ref-hien-2023" aria-label="Source 26. Project Harmony: A meta-analysis with individual patient data on behavioral and pharmacologic trials for comorbid posttraumatic stress and alcohol or other drug use disorders." title="Project Harmony: A meta-analysis with individual patient data on behavioral and pharmacologic trials for comorbid posttraumatic stress and alcohol or other drug use disorders.">[26]</a></span></p>
+                  <p>For PTSD, prolonged exposure (PE), cognitive processing therapy (CPT) and EMDR have strong research support. You may also hear about ART, IFS and somatic therapies. The evidence differs across approaches. <span class="cites"><a class="ref" href="#ref-va-therapy" aria-label="Source 22. Overview of psychotherapy for PTSD." title="Overview of psychotherapy for PTSD.">[22]</a> <a class="ref" href="#ref-ifs-2026" aria-label="Source 28. A randomized controlled trial of an online group-based internal family systems treatment for posttraumatic stress disorder: The Program for Alleviating and Resolving Trauma and Stress (PARTS) study." title="A randomized controlled trial of an online group-based internal family systems treatment for posttraumatic stress disorder: The Program for Alleviating and Resolving Trauma and Stress (PARTS) study.">[28]</a></span></p>
+                  <a href="types-of-therapy" data-url="recover-you.ca/types-of-therapy">Which Therapy Fits? →</a>
+                </div>
+                <figure><img src="images/webp/trauma-session.webp" width="1024" height="1024" loading="lazy" alt="Two people talking in a softly lit therapy room."></figure>
+              </div>
+              <div class="distinction">
+                <div>
+                  <h3>Trauma-informed care</h3>
+                  <p>How a service works with people. Does it take trauma into account? Does it make room for safety, trust, choice and collaboration? <span class="cites"><a class="ref" href="#ref-samhsa-2014" aria-label="Source 15. SAMHSA's Concept of Trauma and Guidance for a Trauma-Informed Approach." title="SAMHSA's Concept of Trauma and Guidance for a Trauma-Informed Approach.">[15]</a></span></p>
+                </div>
+                <div>
+                  <h3>Trauma-focused treatment</h3>
+                  <p>What the treatment addresses directly. Is there someone trained to work with me on the effects of what happened? <span class="cites"><a class="ref" href="#ref-va-therapy" aria-label="Source 22. Overview of psychotherapy for PTSD." title="Overview of psychotherapy for PTSD.">[22]</a></span></p>
+                </div>
+              </div>
+              <p class="v3-punch">A program can do both. Calling it “trauma-informed” doesn’t tell me whether I can actually get trauma therapy there.</p>
+            </div>
+          </section>
 
-              <li id="ref-felitti-1998">
-                Felitti, V. J., Anda, R. F., et al. (1998). <strong>Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults.</strong>
-                <em>American Journal of Preventive Medicine, 14</em>(4), 245–258. Found graded associations between reported childhood adversity and adult health risks, including alcohol and drug problems. This observational study does not establish individual causation or test a treatment sequence.
-                <a class="text-deep-pink" href="https://doi.org/10.1016/S0749-3797(98)00017-8" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              <li id="ref-anda-2006">
-                Anda, R. F., Felitti, V. J., Bremner, J. D., et al. (2006). <strong>The enduring effects of abuse and related adverse experiences in childhood: A convergence of evidence from neurobiology and epidemiology.</strong>
-                <em>European Archives of Psychiatry and Clinical Neuroscience, 256</em>(3), 174–186. Synthesizes epidemiological and neurobiological research on childhood adversity. It offers possible mechanisms and developmental context, not proof that every addiction is caused by trauma.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/16311898/" target="_blank" rel="noopener noreferrer">View on PubMed</a>
-              </li>
-
-              <li id="ref-khantzian-1985">
-                Khantzian, E. J. (1985). <strong>The self-medication hypothesis of addictive disorders: Focus on heroin and cocaine dependence.</strong>
-                <em>American Journal of Psychiatry, 142</em>(11), 1259–1264. Proposes the self-medication hypothesis for heroin and cocaine dependence. This influential clinical account is one explanatory model, not a universal account of addiction or a trial of TFR.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/3904487/" target="_blank" rel="noopener noreferrer">View on PubMed</a>
-              </li>
-
-              <li id="ref-herman-1992">
-                Herman, J. L. (1992). <strong>Trauma and Recovery: The Aftermath of Violence — From Domestic Abuse to Political Terror.</strong>
-                Basic Books. An influential clinical framework organized around safety, remembrance and mourning, and reconnection. It informs TFR conceptually but does not establish a mandatory treatment sequence for every client.
-                <a class="text-deep-pink" href="https://www.goodreads.com/book/show/542700.Trauma_and_Recovery" target="_blank" rel="noopener noreferrer">View on Goodreads</a>
-              </li>
-
-              <li id="ref-najavits-2002">
-                Najavits, L. M. (2002). <strong>Seeking Safety: A Treatment Manual for PTSD and Substance Abuse.</strong>
-                Guilford Press. A present-focused, integrated treatment manual addressing PTSD and substance use through coping and safety. It demonstrates that integrated approaches predate TFR; it is not a trauma-memory processing protocol.
-                <a class="text-deep-pink" href="https://www.goodreads.com/book/show/593291.Seeking_Safety" target="_blank" rel="noopener noreferrer">View on Goodreads</a>
-              </li>
-
-              <li id="ref-mclellan-2000">
-                McLellan, A. T., Lewis, D. C., O'Brien, C. P., &amp; Kleber, H. D. (2000). <strong>Drug dependence, a chronic medical illness: Implications for treatment, insurance, and outcomes evaluation.</strong>
-                <em>JAMA, 284</em>(13), 1689–1695. Discusses drug dependence as a chronic medical condition and the need for continuing care. It does not attribute repeated treatment episodes specifically to unprocessed trauma.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/11015800/" target="_blank" rel="noopener noreferrer">View on PubMed</a>
-              </li>
-
-              <li id="ref-scott-2005">
-                Scott, C. K., Foss, M. A., &amp; Dennis, M. L. (2005). <strong>Pathways in the relapse, treatment, and recovery cycle over three years.</strong>
-                <em>Journal of Substance Abuse Treatment, 28</em>(Suppl. 1), S63–S72. Followed 1,326 adults recruited from 12 Chicago treatment facilities and described transitions among substance use, treatment, incarceration, and non-use. It did not test TFR or establish that missing trauma processing caused these transitions. The “Stage-1 Loop” is TFR terminology, not the study’s conclusion.
-                <a class="text-deep-pink" href="https://doi.org/10.1016/j.jsat.2004.09.006" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              
-              <li id="ref-gielen-2012">
-                Gielen, N., Havermans, R. C., Tekelenburg, M., &amp; Jansen, A. (2012). <strong>Prevalence of post-traumatic stress disorder among patients with substance use disorder: It is higher than clinicians think it is.</strong>
-                <em>European Journal of Psychotraumatology, 3</em>, 17734. Found current PTSD in 36.6% of the SUD group in this study and substantial under-recognition in clinical practice. This is a sample-specific estimate, not a prevalence rate for all treatment settings or Alberta.
-                <a class="text-deep-pink" href="https://doi.org/10.3402/ejpt.v3i0.17734" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              
-              <li id="ref-mccauley-2012">
-                McCauley, J. L., Killeen, T., Gros, D. F., Brady, K. T., &amp; Back, S. E. (2012). <strong>Posttraumatic stress disorder and co-occurring substance use disorders: Advances in assessment and treatment.</strong>
-                <em>Clinical Psychology: Science and Practice, 19</em>(3), 283–304. Reviews assessment, co-occurrence, and treatment of PTSD and SUD. Prevalence varies across populations and methods; the review supports identifying both conditions and considering integrated care.
-                <a class="text-deep-pink" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3811127/" target="_blank" rel="noopener noreferrer">View on PMC</a>
-              </li>
-
-              <li id="ref-mills-2012">
-                Mills, K. L., Teesson, M., Back, S. E., Brady, K. T., et al. (2012). <strong>Integrated exposure-based therapy for co-occurring posttraumatic stress disorder and substance dependence: A randomized controlled trial.</strong>
-                <em>JAMA, 308</em>(7), 690&ndash;699. This randomized controlled trial found that exposure-based PTSD treatment could be delivered alongside usual substance-use care without worsening substance outcomes, while producing greater improvement in PTSD symptoms. It supports the feasibility of addressing trauma and substance dependence together without claiming equal effects across every outcome.
-                <a class="text-deep-pink" href="https://doi.org/10.1001/jama.2012.9071" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              
-              <li id="ref-hien-2010">
-                Hien, D. A., Jiang, H., Campbell, A. N. C., et al. (2010). <strong>Do treatment improvements in PTSD severity affect substance use outcomes? A secondary analysis from a randomized clinical trial in NIDA's Clinical Trials Network.</strong>
-                <em>American Journal of Psychiatry, 167</em>(1), 95–101. A secondary analysis of 353 women found that PTSD improvement was associated with subsequent substance-use improvement. This temporal association supports further study of integrated care; it does not prove a universal causal pathway or validate TFR.
-                <a class="text-deep-pink" href="https://doi.org/10.1176/appi.ajp.2009.09091261" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              <li id="ref-hien-2023">
-                Hien, D. A., Morgan-L&oacute;pez, A. A., Saavedra, L. M., et al. (2023). <strong>Project Harmony: A meta-analysis with individual patient data on behavioral and pharmacologic trials for comorbid posttraumatic stress and alcohol or other drug use disorders.</strong>
-                <em>American Journal of Psychiatry, 180</em>(2), 155–166. Individual-patient meta-analysis of 36 trials (4,046 participants). Findings favoured some trauma-focused and medication combinations for PTSD and alcohol outcomes; drug-use findings were less consistent. Cross-trial comparisons do not validate TFR or a mandatory stabilization-first pathway.
-                <a class="text-deep-pink" href="https://doi.org/10.1176/appi.ajp.22010071" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              <li id="ref-cloitre-2010">
-                Cloitre, M., Stovall-McClough, K. C., Nooner, K., et al. (2010). <strong>Treatment for PTSD related to childhood abuse: A randomized controlled trial.</strong>
-                <em>American Journal of Psychiatry, 167</em>(8), 915–924. In 104 women with childhood-abuse-related PTSD, STAIR followed by exposure had advantages over the study’s comparison conditions. The exposure comparator also began with supportive sessions; this was not a comparison against immediate exposure from the outset.
-                <a class="text-deep-pink" href="https://doi.org/10.1176/appi.ajp.2010.09081247" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              <li id="ref-cloitre-2012">
-                Cloitre, M., Courtois, C. A., Charuvastra, A., et al. (2011). <strong>Treatment of complex PTSD: Results of the ISTSS expert clinician survey on best practices.</strong>
-                <em>Journal of Traumatic Stress, 24</em>(6), 615–627. An expert survey, published in 2011, found support for phase-based care. Expert consensus provides a research rationale, not randomized evidence that a preparatory phase is always necessary.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/22147449/" target="_blank" rel="noopener noreferrer">View on PubMed</a>
-              </li>
-
-              
-              <li id="ref-karsberg-2025">
-                Karsberg, S., Najavits, L., Pedersen, M. U., Elklit, A., &amp; Vang, M. L. (2025). <strong>Trauma and ICD-11 PTSD in substance use disorder treatment: a Danish multi-site study.</strong>
-                <em>BMC Psychiatry, 25</em>, 770. Interviewed 1,347 adults entering five Danish SUD services. Among 1,286 with PTSD classification data, 23.9% met screening criteria for probable ICD-11 PTSD and 14.5% for subclinical PTSD. These are screening findings from Denmark, not confirmed diagnoses or Alberta prevalence estimates.
-                <a class="text-deep-pink" href="https://doi.org/10.1186/s12888-025-07164-w" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              <li id="ref-teicher-2016">
-                Teicher, M. H., &amp; Samson, J. A. (2016). <strong>Annual research review: Enduring neurobiological effects of childhood abuse and neglect.</strong>
-                <em>Journal of Child Psychology and Psychiatry, 57</em>(3), 241&ndash;266. Reviews lasting neurobiological differences associated with childhood abuse and neglect, including systems involved in threat perception, stress regulation, and emotional processing. It provides developmental context for addiction vulnerability without reducing addiction to a single cause.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/26831814/" target="_blank" rel="noopener noreferrer">View on PubMed</a>
-              </li>
-
-              <li id="ref-mcewen-2007">
-                McEwen, B. S. (2007). <strong>Physiology and neurobiology of stress and adaptation: Central role of the brain.</strong>
-                <em>Physiological Reviews, 87</em>(3), 873–904. Reviews stress, adaptation, and the brain. It does not test whether coping skills or stabilization are sufficient for recovery, or establish that trauma processing is necessary for everyone.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/17615391/" target="_blank" rel="noopener noreferrer">View on PubMed</a>
-              </li>
-
-              <li id="ref-mahoney-2019">
-                Mahoney, A., Karatzias, T., &amp; Hutton, P. (2019). <strong>A systematic review and meta-analysis of group treatments for adults with symptoms associated with complex post-traumatic stress disorder.</strong>
-                <em>Journal of Affective Disorders, 243</em>, 305–321. Reviews 36 randomized trials of group interventions for symptoms associated with complex interpersonal trauma. Heterogeneous interventions and populations limit direct application to TFR’s proposed literacy component in addiction care.
-                <a class="text-deep-pink" href="https://doi.org/10.1016/j.jad.2018.09.059" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              <li id="ref-mahoney-2020">
-                Mahoney, A., Karatzias, T., Halliday, K., &amp; Dougal, N. (2020). <strong>How important are Phase 1 interventions for complex interpersonal trauma? A pilot randomized control trial of a group psychoeducational intervention.</strong>
-                <em>Clinical Psychology &amp; Psychotherapy, 27</em>(4), 597–610. A pilot trial in 86 incarcerated women found no significant between-group differences on its main PTSD and behavioural outcomes. It did not establish improved readiness for later processing. This is an important limit on claims for standalone psychoeducation.
-                <a class="text-deep-pink" href="https://doi.org/10.1002/cpp.2447" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              <li id="ref-bhuptani-2024">
-                Bhuptani, P. H., Zhang, Y., Danzey, L., Bali, A., Langdon, K., &amp; Orchowski, L. M. (2024). <strong>Interpersonal trauma, shame, and substance use: A systematic review.</strong>
-                <em>Drug and Alcohol Dependence, 258</em>, 111253. This systematic review documents robust associations among interpersonal trauma, shame, and substance use, and identifies shame as a potentially important treatment target. Stage 1.5 proposes psychoeducation as one way to reduce self-blame, but this review did not directly test that intervention.
-                <a class="text-deep-pink" href="https://doi.org/10.1016/j.drugalcdep.2024.111253" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              <li id="ref-persson-2017">
-                Persson, A., Back, S. E., Killeen, T. K., Brady, K. T., et al. (2017). <strong>Concurrent treatment of PTSD and substance use disorders using prolonged exposure (COPE): A pilot study in alcohol-dependent women.</strong>
-                <em>Journal of Addiction Medicine, 11</em>(2), 119–125. A small, uncontrolled pilot of COPE in alcohol-dependent women supports feasibility and further research. Without a randomized comparator, improvements cannot be confidently attributed to the intervention.
-                <a class="text-deep-pink" href="https://doi.org/10.1097/ADM.0000000000000286" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              <li id="ref-rehm-2017">
-                Rehm, J., Gmel, G. E., Sr., Gmel, G., Hasan, O. S. M., et al. (2017). <strong>The relationship between different dimensions of alcohol use and the burden of disease: An update.</strong>
-                <em>Addiction, 112</em>(6), 968&ndash;1001. Reviews the relationship between patterns of alcohol use and disease burden. It provides population-level context for why improving treatment matters, but it does not directly test the TFR Model or its proposed sequencing.
-                <a class="text-deep-pink" href="https://doi.org/10.1111/add.13757" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              
-              <li id="ref-moffitt-2011">
-                Moffitt, T. E., Arseneault, L., Belsky, D., et al. (2011). <strong>A gradient of childhood self-control predicts health, wealth, and public safety.</strong>
-                <em>Proceedings of the National Academy of Sciences, 108</em>(7), 2693&ndash;2698. This longitudinal study found that childhood self-control predicted later health, substance dependence, financial, and public-safety outcomes. It adds developmental context, though adversity itself was not the study's primary exposure.
-                <a class="text-deep-pink" href="https://doi.org/10.1073/pnas.1010076108" target="_blank" rel="noopener noreferrer">View via DOI</a>
-              </li>
-
-              <li id="ref-samhsa-2014">
-                SAMHSA. (2014). <strong>SAMHSA's Concept of Trauma and Guidance for a Trauma-Informed Approach.</strong>
-                HHS Publication No. SMA 14-4884. Describes an organizational approach emphasizing safety, trust, peer support, collaboration, empowerment, and cultural context. Trauma-informed services can include trauma-specific treatments; these are complementary levels of care.
-                <a class="text-deep-pink" href="https://library.samhsa.gov/sites/default/files/sma14-4884.pdf" target="_blank" rel="noopener noreferrer">Download PDF</a>
-              </li>
-
-              <li id="ref-vanvliet-2021">
-                van Vliet, N. I., et al. (2021). <strong>Phase-based treatment versus immediate trauma-focused treatment for post-traumatic stress disorder due to childhood abuse: Randomised clinical trial.</strong>
-                <em>BJPsych Open, 7</em>(6), e211. Among 121 adults, STAIR followed by EMDR did not outperform immediate EMDR on measured outcomes. This challenges a universal preparation requirement; it does not show that preparation is never useful.
-                <a class="text-deep-pink" href="https://doi.org/10.1192/bjo.2021.1057" target="_blank" rel="noopener noreferrer">View source</a>
-              </li>
-
-              <li id="ref-va-therapy">
-                U.S. Department of Veterans Affairs, National Center for PTSD. <strong>Overview of psychotherapy for PTSD.</strong>
-                Summarizes the 2023 VA/DoD guideline, including strong support for PE, CPT, and EMDR. Evidence strength differs across other approaches. Consulted October 3, 2026.
-                <a class="text-deep-pink" href="https://www.ptsd.va.gov/professional/treat/txessentials/overview_therapy.asp" target="_blank" rel="noopener noreferrer">View source</a>
-              </li>
-
-              <li id="ref-va-sud">
-                U.S. Department of Veterans Affairs, National Center for PTSD. <strong>Treatment of co-occurring PTSD and substance use disorder in VA.</strong>
-                Supports access to evidence-based treatment for both disorders, shared decision-making, and concurrent care. Either diagnosis should not automatically exclude treatment for the other. Consulted October 3, 2026.
-                <a class="text-deep-pink" href="https://www.ptsd.va.gov/professional/treat/cooccurring/tx_sud_va.asp" target="_blank" rel="noopener noreferrer">View source</a>
-              </li>
-
-              <li id="ref-ifs-2026">
-                Joss, D., et al. (2026). <strong>A randomized controlled trial of an online group-based internal family systems treatment for posttraumatic stress disorder: The Program for Alleviating and Resolving Trauma and Stress (PARTS) study.</strong>
-                <em>Psychological Trauma: Theory, Research, Practice, and Policy.</em> In 60 adults, both PARTS and an active comparison program improved PTSD symptoms, with no significant between-group difference. PARTS had higher attendance and satisfaction. This supports feasibility, not superiority or equivalence to established PTSD therapies.
-                <a class="text-deep-pink" href="https://doi.org/10.1037/tra0002089" target="_blank" rel="noopener noreferrer">View source</a>
-              </li>
+          <section id="handoff" class="v3-wrap v3-section v3-grid">
+            <div>
+              <div class="v3-kicker">Before discharge</div>
+              <h2>Can we get a little more specific than “find a therapist”?</h2>
+              <p>I don’t expect every treatment centre to offer every kind of therapy. I know this takes time and resources. I can’t claim it would cost nothing or fit every program.</p>
+              <p>But if I’m walking out of treatment with a referral in my hand, I’d like to know a few things.</p>
+              <a href="resources-trauma-therapy" data-url="recover-you.ca/resources-trauma-therapy">Finding a trauma therapist →</a>
+            </div>
+            <ol class="questions">
+              <li><h3>Who am I calling?</h3><p>Give me a name, a number and an idea of what they’re qualified to help with. Are they taking new people?</p></li>
+              <li><h3>What’s it going to cost me?</h3><p>Walk me through the public, community and insurance-funded options. How long is the wait?</p></li>
+              <li><h3>Can we make the first call together?</h3><p>Ask my permission. Help me make contact if you can, and make sure I understand what happens next.</p></li>
+              <li><h3>What if it falls through?</h3><p>Who can I turn to while I’m waiting? What support stays in place? Who do I call if the answer is no?</p></li>
             </ol>
-                <p class="ry-tfr-references__note">Educational only. This framework is not clinical advice, a diagnosis, or a substitute for individualized medical or mental health care.</p>
-              </div>
-            </details>
-          </div></div></div>
-        </section>
+          </section>
 
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center text-center"><div class="col-12 col-lg-9">
-              <h2 class="ry-band-title">Where to Next?</h2>
-              <p class="ry-lede">The model names the sequence. These pages go deeper into the system, the evidence, and the support needed to move through it.</p>
-            </div></div>
-            <div class="row justify-content-center"><div class="col-12 col-lg-11"><div class="ry-next-grid">
-              <a class="ry-next-card ry-next-card--up" href="resources"><span class="ry-next-card__label">Use the Map</span><div class="ry-next-card__title">Resources Hub</div><p>Find treatment, therapy, detox, books, and Alberta-specific support by need.</p><span class="ry-next-card__arrow">Open the resource hub &rarr;</span></a>
-              <a class="ry-next-card" href="why-traditional-treatment-falls-short"><span class="ry-next-card__label">See the Gap</span><div class="ry-next-card__title">Why Treatment Falls Short</div><p>Examine the structural limits that make stabilization look like completion.</p><span class="ry-next-card__arrow">Read the critique &rarr;</span></a>
-              <a class="ry-next-card" href="trauma-addiction-evidence"><span class="ry-next-card__label">Review the Evidence</span><div class="ry-next-card__title">Trauma &amp; Addiction</div><p>Follow the evidence connecting adversity, nervous-system adaptation, and substance use.</p><span class="ry-next-card__arrow">See the evidence &rarr;</span></a>
-              <a class="ry-next-card" href="resources-trauma-therapy"><span class="ry-next-card__label">Find Support</span><div class="ry-next-card__title">Finding a Trauma Therapist</div><p>Use training, pacing, safety, and fit to evaluate trauma-focused care.</p><span class="ry-next-card__arrow">Open the therapist guide &rarr;</span></a>
-            </div></div></div>
-          </div>
-        </section>
+          <section id="integration" class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <div class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">Stage 3 &nbsp; / &nbsp; Reconnection &amp; integration</div>
+                <h2>Who am I beyond addiction?</h2>
+              </div>
+              <div>
+                <p class="v3-punch">What matters to me? What kind of life am I trying to build?</p>
+                <p>To me, this is where relationships, identity, community, purpose and ordinary life come in. I’ve put it last on the page. That doesn’t mean it has to wait.</p>
+                <p>This work belongs to people who choose trauma therapy and to people who don’t. <strong>No one should have to complete a particular kind of treatment before their life is allowed to become bigger.</strong></p>
+                <div class="v3-actions"><a href="connection" data-url="recover-you.ca/connection">Connection Is Medicine</a><a href="identity-values-and-beliefs" data-url="recover-you.ca/identity-values-and-beliefs">Identity, Values &amp; Beliefs</a></div>
+              </div>
+            </div>
+          </section>
+
+          <section id="whitepaper" class="v3-wrap v3-section v3-grid">
+            <div>
+              <div class="v3-kicker">What I wish had been different</div>
+              <h2>I wish those conversations had happened closer together.</h2>
+              <p>We talked a lot about how to manage my drinking. It took me much longer to understand what I’d been trying to manage through it. I can’t know how learning that sooner would have changed the course of my recovery. I can say that having to piece it together on my own was part of what led me to build Recover-You.</p>
+              <p>If we can help people find stability, can we also help them leave with a better understanding of themselves and a clearer idea of where to go next?</p>
+            </div>
+            <a class="paper" href="assets/TFR-Model-Whitepaper.pdf" target="_blank" rel="noopener noreferrer">
+              <span class="v3-kicker">Austan Sloan &nbsp; / &nbsp; Whitepaper</span>
+              <strong>The Trauma-Focused Recovery Model</strong>
+              <span>The full model, the experience behind it and the research I drew on.</span>
+              <span class="download">Open the PDF ↗ <small>12 pages</small></span>
+            </a>
+          </section>
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">28 sources &amp; further reading</div>
+              <h2>What I drew on.</h2>
+              <p>The studies below address different questions. Evidence for treating PTSD alongside addiction doesn’t establish that everyone needs trauma processing or a period of preparation first. TFR itself hasn’t been tested as a complete model.</p>
+              <details><summary>Trauma, adversity &amp; the body (5)</summary><ol start="1">
+        <li id="ref-felitti-1998" tabindex="-1">Felitti, V. J., Anda, R. F., et al. (1998). <strong>Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults.</strong> <em>American Journal of Preventive Medicine, 14</em>(4), 245–258. Found graded associations between reported childhood adversity and adult health risks, including alcohol and drug problems. This observational study does not establish individual causation or test a treatment sequence. <a href="https://doi.org/10.1016/S0749-3797(98)00017-8" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-anda-2006" tabindex="-1">Anda, R. F., Felitti, V. J., Bremner, J. D., et al. (2006). <strong>The enduring effects of abuse and related adverse experiences in childhood: A convergence of evidence from neurobiology and epidemiology.</strong> <em>European Archives of Psychiatry and Clinical Neuroscience, 256</em>(3), 174–186. Synthesizes epidemiological and neurobiological research on childhood adversity. It offers possible mechanisms and developmental context, not proof that every addiction is caused by trauma. <a href="https://pubmed.ncbi.nlm.nih.gov/16311898/" target="_blank" rel="noopener noreferrer">View on PubMed</a></li>
+        <li id="ref-teicher-2016" tabindex="-1">Teicher, M. H., &amp; Samson, J. A. (2016). <strong>Annual research review: Enduring neurobiological effects of childhood abuse and neglect.</strong> <em>Journal of Child Psychology and Psychiatry, 57</em>(3), 241&ndash;266. Reviews lasting neurobiological differences associated with childhood abuse and neglect, including systems involved in threat perception, stress regulation, and emotional processing. It provides developmental context for addiction vulnerability without reducing addiction to a single cause. <a href="https://pubmed.ncbi.nlm.nih.gov/26831814/" target="_blank" rel="noopener noreferrer">View on PubMed</a></li>
+        <li id="ref-mcewen-2007" tabindex="-1">McEwen, B. S. (2007). <strong>Physiology and neurobiology of stress and adaptation: Central role of the brain.</strong> <em>Physiological Reviews, 87</em>(3), 873–904. Reviews stress, adaptation, and the brain. It does not test whether coping skills or stabilization are sufficient for recovery, or establish that trauma processing is necessary for everyone. <a href="https://pubmed.ncbi.nlm.nih.gov/17615391/" target="_blank" rel="noopener noreferrer">View on PubMed</a></li>
+        <li id="ref-moffitt-2011" tabindex="-1">Moffitt, T. E., Arseneault, L., Belsky, D., et al. (2011). <strong>A gradient of childhood self-control predicts health, wealth, and public safety.</strong> <em>Proceedings of the National Academy of Sciences, 108</em>(7), 2693&ndash;2698. This longitudinal study found that childhood self-control predicted later health, substance dependence, financial, and public-safety outcomes. It adds developmental context, though adversity itself was not the study's primary exposure. <a href="https://doi.org/10.1073/pnas.1010076108" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        </ol></details>
+        <details><summary>Addiction, shame &amp; missed PTSD (8)</summary><ol start="6">
+        <li id="ref-khantzian-1985" tabindex="-1">Khantzian, E. J. (1985). <strong>The self-medication hypothesis of addictive disorders: Focus on heroin and cocaine dependence.</strong> <em>American Journal of Psychiatry, 142</em>(11), 1259–1264. Proposes the self-medication hypothesis for heroin and cocaine dependence. This influential clinical account is one explanatory model, not a universal account of addiction or a trial of TFR. <a href="https://pubmed.ncbi.nlm.nih.gov/3904487/" target="_blank" rel="noopener noreferrer">View on PubMed</a></li>
+        <li id="ref-gielen-2012" tabindex="-1">Gielen, N., Havermans, R. C., Tekelenburg, M., &amp; Jansen, A. (2012). <strong>Prevalence of post-traumatic stress disorder among patients with substance use disorder: It is higher than clinicians think it is.</strong> <em>European Journal of Psychotraumatology, 3</em>, 17734. Found current PTSD in 36.6% of the SUD group in this study and substantial under-recognition in clinical practice. This is a sample-specific estimate, not a prevalence rate for all treatment settings or Alberta. <a href="https://doi.org/10.3402/ejpt.v3i0.17734" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-karsberg-2025" tabindex="-1">Karsberg, S., Najavits, L., Pedersen, M. U., Elklit, A., &amp; Vang, M. L. (2025). <strong>Trauma and ICD-11 PTSD in substance use disorder treatment: a Danish multi-site study.</strong> <em>BMC Psychiatry, 25</em>, 770. Interviewed 1,347 adults entering five Danish SUD services. Among 1,286 with PTSD classification data, 23.9% met screening criteria for probable ICD-11 PTSD and 14.5% for subclinical PTSD. These are screening findings from Denmark, not confirmed diagnoses or Alberta prevalence estimates. <a href="https://doi.org/10.1186/s12888-025-07164-w" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-bhuptani-2024" tabindex="-1">Bhuptani, P. H., Zhang, Y., Danzey, L., Bali, A., Langdon, K., &amp; Orchowski, L. M. (2024). <strong>Interpersonal trauma, shame, and substance use: A systematic review.</strong> <em>Drug and Alcohol Dependence, 258</em>, 111253. This systematic review documents robust associations among interpersonal trauma, shame, and substance use, and identifies shame as a potentially important treatment target. Stage 1.5 proposes psychoeducation as one way to reduce self-blame, but this review did not directly test that intervention. <a href="https://doi.org/10.1016/j.drugalcdep.2024.111253" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-mccauley-2012" tabindex="-1">McCauley, J. L., Killeen, T., Gros, D. F., Brady, K. T., &amp; Back, S. E. (2012). <strong>Posttraumatic stress disorder and co-occurring substance use disorders: Advances in assessment and treatment.</strong> <em>Clinical Psychology: Science and Practice, 19</em>(3), 283–304. Reviews assessment, co-occurrence, and treatment of PTSD and SUD. Prevalence varies across populations and methods; the review supports identifying both conditions and considering integrated care. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3811127/" target="_blank" rel="noopener noreferrer">View on PMC</a></li>
+        <li id="ref-mclellan-2000" tabindex="-1">McLellan, A. T., Lewis, D. C., O'Brien, C. P., &amp; Kleber, H. D. (2000). <strong>Drug dependence, a chronic medical illness: Implications for treatment, insurance, and outcomes evaluation.</strong> <em>JAMA, 284</em>(13), 1689–1695. Discusses drug dependence as a chronic medical condition and the need for continuing care. It does not attribute repeated treatment episodes specifically to unprocessed trauma. <a href="https://pubmed.ncbi.nlm.nih.gov/11015800/" target="_blank" rel="noopener noreferrer">View on PubMed</a></li>
+        <li id="ref-scott-2005" tabindex="-1">Scott, C. K., Foss, M. A., &amp; Dennis, M. L. (2005). <strong>Pathways in the relapse, treatment, and recovery cycle over three years.</strong> <em>Journal of Substance Abuse Treatment, 28</em>(Suppl. 1), S63–S72. Followed 1,326 adults recruited from 12 Chicago treatment facilities and described transitions among substance use, treatment, incarceration, and non-use. It did not test TFR or establish that missing trauma processing caused these transitions. The “Stage-1 Loop” is TFR terminology, not the study’s conclusion. <a href="https://doi.org/10.1016/j.jsat.2004.09.006" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-rehm-2017" tabindex="-1">Rehm, J., Gmel, G. E., Sr., Gmel, G., Hasan, O. S. M., et al. (2017). <strong>The relationship between different dimensions of alcohol use and the burden of disease: An update.</strong> <em>Addiction, 112</em>(6), 968&ndash;1001. Reviews the relationship between patterns of alcohol use and disease burden. It provides population-level context for why improving treatment matters, but it does not directly test the TFR Model or its proposed sequencing. <a href="https://doi.org/10.1111/add.13757" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        </ol></details>
+        <details><summary>Trauma literacy, safety &amp; preparation (8)</summary><ol start="14">
+        <li id="ref-herman-1992" tabindex="-1">Herman, J. L. (1992). <strong>Trauma and Recovery: The Aftermath of Violence — From Domestic Abuse to Political Terror.</strong> Basic Books. An influential clinical framework organized around safety, remembrance and mourning, and reconnection. It informs TFR conceptually but does not establish a mandatory treatment sequence for every client. <a href="https://www.goodreads.com/book/show/542700.Trauma_and_Recovery" target="_blank" rel="noopener noreferrer">View on Goodreads</a></li>
+        <li id="ref-samhsa-2014" tabindex="-1">SAMHSA. (2014). <strong>SAMHSA's Concept of Trauma and Guidance for a Trauma-Informed Approach.</strong> HHS Publication No. SMA 14-4884. Describes an organizational approach emphasizing safety, trust, peer support, collaboration, empowerment, and cultural context. Trauma-informed services can include trauma-specific treatments; these are complementary levels of care. <a href="https://library.samhsa.gov/sites/default/files/sma14-4884.pdf" target="_blank" rel="noopener noreferrer">Download PDF</a></li>
+        <li id="ref-najavits-2002" tabindex="-1">Najavits, L. M. (2002). <strong>Seeking Safety: A Treatment Manual for PTSD and Substance Abuse.</strong> Guilford Press. A present-focused, integrated treatment manual addressing PTSD and substance use through coping and safety. It demonstrates that integrated approaches predate TFR; it is not a trauma-memory processing protocol. <a href="https://www.goodreads.com/book/show/593291.Seeking_Safety" target="_blank" rel="noopener noreferrer">View on Goodreads</a></li>
+        <li id="ref-mahoney-2019" tabindex="-1">Mahoney, A., Karatzias, T., &amp; Hutton, P. (2019). <strong>A systematic review and meta-analysis of group treatments for adults with symptoms associated with complex post-traumatic stress disorder.</strong> <em>Journal of Affective Disorders, 243</em>, 305–321. Reviews 36 randomized trials of group interventions for symptoms associated with complex interpersonal trauma. Heterogeneous interventions and populations limit direct application to TFR’s proposed literacy component in addiction care. <a href="https://doi.org/10.1016/j.jad.2018.09.059" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-mahoney-2020" tabindex="-1">Mahoney, A., Karatzias, T., Halliday, K., &amp; Dougal, N. (2020). <strong>How important are Phase 1 interventions for complex interpersonal trauma? A pilot randomized control trial of a group psychoeducational intervention.</strong> <em>Clinical Psychology &amp; Psychotherapy, 27</em>(4), 597–610. A pilot trial in 86 incarcerated women found no significant between-group differences on its main PTSD and behavioural outcomes. It did not establish improved readiness for later processing. This is an important limit on claims for standalone psychoeducation. <a href="https://doi.org/10.1002/cpp.2447" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-cloitre-2010" tabindex="-1">Cloitre, M., Stovall-McClough, K. C., Nooner, K., et al. (2010). <strong>Treatment for PTSD related to childhood abuse: A randomized controlled trial.</strong> <em>American Journal of Psychiatry, 167</em>(8), 915–924. In 104 women with childhood-abuse-related PTSD, STAIR followed by exposure had advantages over the study’s comparison conditions. The exposure comparator also began with supportive sessions; this was not a comparison against immediate exposure from the outset. <a href="https://doi.org/10.1176/appi.ajp.2010.09081247" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-cloitre-2012" tabindex="-1">Cloitre, M., Courtois, C. A., Charuvastra, A., et al. (2011). <strong>Treatment of complex PTSD: Results of the ISTSS expert clinician survey on best practices.</strong> <em>Journal of Traumatic Stress, 24</em>(6), 615–627. An expert survey, published in 2011, found support for phase-based care. Expert consensus provides a research rationale, not randomized evidence that a preparatory phase is always necessary. <a href="https://pubmed.ncbi.nlm.nih.gov/22147449/" target="_blank" rel="noopener noreferrer">View on PubMed</a></li>
+        <li id="ref-vanvliet-2021" tabindex="-1">van Vliet, N. I., et al. (2021). <strong>Phase-based treatment versus immediate trauma-focused treatment for post-traumatic stress disorder due to childhood abuse: Randomised clinical trial.</strong> <em>BJPsych Open, 7</em>(6), e211. Among 121 adults, STAIR followed by EMDR did not outperform immediate EMDR on measured outcomes. This challenges a universal preparation requirement; it does not show that preparation is never useful. <a href="https://doi.org/10.1192/bjo.2021.1057" target="_blank" rel="noopener noreferrer">View source</a></li>
+        </ol></details>
+        <details><summary>Trauma therapy &amp; concurrent care (7)</summary><ol start="22">
+        <li id="ref-va-therapy" tabindex="-1">U.S. Department of Veterans Affairs, National Center for PTSD. <strong>Overview of psychotherapy for PTSD.</strong> Summarizes the 2023 VA/DoD guideline, including strong support for PE, CPT, and EMDR. Evidence strength differs across other approaches. Consulted October 3, 2026. <a href="https://www.ptsd.va.gov/professional/treat/txessentials/overview_therapy.asp" target="_blank" rel="noopener noreferrer">View source</a></li>
+        <li id="ref-va-sud" tabindex="-1">U.S. Department of Veterans Affairs, National Center for PTSD. <strong>Treatment of co-occurring PTSD and substance use disorder in VA.</strong> Supports access to evidence-based treatment for both disorders, shared decision-making, and concurrent care. Either diagnosis should not automatically exclude treatment for the other. Consulted October 3, 2026. <a href="https://www.ptsd.va.gov/professional/treat/cooccurring/tx_sud_va.asp" target="_blank" rel="noopener noreferrer">View source</a></li>
+        <li id="ref-mills-2012" tabindex="-1">Mills, K. L., Teesson, M., Back, S. E., Brady, K. T., et al. (2012). <strong>Integrated exposure-based therapy for co-occurring posttraumatic stress disorder and substance dependence: A randomized controlled trial.</strong> <em>JAMA, 308</em>(7), 690&ndash;699. This randomized controlled trial found that exposure-based PTSD treatment could be delivered alongside usual substance-use care without worsening substance outcomes, while producing greater improvement in PTSD symptoms. It supports the feasibility of addressing trauma and substance dependence together without claiming equal effects across every outcome. <a href="https://doi.org/10.1001/jama.2012.9071" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-hien-2010" tabindex="-1">Hien, D. A., Jiang, H., Campbell, A. N. C., et al. (2010). <strong>Do treatment improvements in PTSD severity affect substance use outcomes? A secondary analysis from a randomized clinical trial in NIDA's Clinical Trials Network.</strong> <em>American Journal of Psychiatry, 167</em>(1), 95–101. A secondary analysis of 353 women found that PTSD improvement was associated with subsequent substance-use improvement. This temporal association supports further study of integrated care; it does not prove a universal causal pathway or validate TFR. <a href="https://doi.org/10.1176/appi.ajp.2009.09091261" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-hien-2023" tabindex="-1">Hien, D. A., Morgan-L&oacute;pez, A. A., Saavedra, L. M., et al. (2023). <strong>Project Harmony: A meta-analysis with individual patient data on behavioral and pharmacologic trials for comorbid posttraumatic stress and alcohol or other drug use disorders.</strong> <em>American Journal of Psychiatry, 180</em>(2), 155–166. Individual-patient meta-analysis of 36 trials (4,046 participants). Findings favoured some trauma-focused and medication combinations for PTSD and alcohol outcomes; drug-use findings were less consistent. Cross-trial comparisons do not validate TFR or a mandatory stabilization-first pathway. <a href="https://doi.org/10.1176/appi.ajp.22010071" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-persson-2017" tabindex="-1">Persson, A., Back, S. E., Killeen, T. K., Brady, K. T., et al. (2017). <strong>Concurrent treatment of PTSD and substance use disorders using prolonged exposure (COPE): A pilot study in alcohol-dependent women.</strong> <em>Journal of Addiction Medicine, 11</em>(2), 119–125. A small, uncontrolled pilot of COPE in alcohol-dependent women supports feasibility and further research. Without a randomized comparator, improvements cannot be confidently attributed to the intervention. <a href="https://doi.org/10.1097/ADM.0000000000000286" target="_blank" rel="noopener noreferrer">View via DOI</a></li>
+        <li id="ref-ifs-2026" tabindex="-1">Joss, D., et al. (2026). <strong>A randomized controlled trial of an online group-based internal family systems treatment for posttraumatic stress disorder: The Program for Alleviating and Resolving Trauma and Stress (PARTS) study.</strong> <em>Psychological Trauma: Theory, Research, Practice, and Policy.</em> In 60 adults, both PARTS and an active comparison program improved PTSD symptoms, with no significant between-group difference. PARTS had higher attendance and satisfaction. This supports feasibility, not superiority or equivalence to established PTSD therapies. <a href="https://doi.org/10.1037/tra0002089" target="_blank" rel="noopener noreferrer">View source</a></li>
+        </ol></details>
+
+              <p class="notice">For education only. This model can’t diagnose you or replace individual medical or mental health care.</p>
+            </div>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Where to next?</div>
+            <h2>Take a closer look.</h2>
+            <div class="v3-actions"><a href="resources" data-url="recover-you.ca/resources">Resources Hub</a><a href="why-traditional-treatment-falls-short" data-url="recover-you.ca/why-traditional-treatment-falls-short">Why Treatment Falls Short</a><a href="trauma-addiction-evidence" data-url="recover-you.ca/trauma-addiction-evidence">Trauma &amp; Addiction</a><a href="resources-trauma-therapy" data-url="recover-you.ca/resources-trauma-therapy">Finding a Trauma Therapist</a><a href="#model-sequence">Back to the model ↑</a></div>
+          </section>
+        </article>
+
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
-            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
-            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
           </div></div>
         </section>
 
@@ -661,7 +722,7 @@
                 <a href="sitemap">Site Map</a>
               </div>
               <div class="col-lg-4 mb-3 mb-lg-0 text-center">
-                <span class="ry-footer-copy">&copy; 2025 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
+                <span class="ry-footer-copy">&copy; 2025–2026 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
               </div>
               <div class="col-lg-4 text-lg-end">
                 <span class="ry-footer-copy">Calgary, Alberta</span>
@@ -687,9 +748,10 @@
         <button type="button" class="privacy-modal__close" aria-label="Close privacy policy" data-close-policy="">&times;</button>
       </div>
       <div class="privacy-modal__body">
-        <p><strong>Last updated:</strong> March 2026</p>
+        <p><strong>Last updated:</strong> December 2026</p>
         <p>If you reach out through the contact form, I'll collect your name, email, and message &mdash; nothing more. That information is used only to get back to you. It's not shared, sold, or used for anything else.</p>
-        <p>This site uses two analytics tools to help me understand how people find and use it. Google Analytics is only active if you choose to allow analytics cookies. Netlify Web Analytics runs quietly in the background using general server data &mdash; no cookies, no individual tracking.</p>
+        <p>I use Fathom Analytics to see how people find and use this site. Fathom runs without analytics cookies. My hosting provider, Netlify, may also compile traffic statistics from server logs through Netlify Web Analytics.</p>
+        <p>Google Analytics loads with analytics cookies turned off by default. If you decline, Google can still receive measurements without those cookies. If you accept, Google can also use analytics cookies.</p>
         <p>A few third-party services help keep the site running &mdash; things like hosting and the contact form. Some of these are based outside Canada, so your information may be processed there. I've chosen providers I trust, but I want you to know.</p>
         <p>Please don't share anything urgent or crisis-related through the contact form &mdash; it's not monitored in real time. If you're in immediate distress, please reach out to a crisis line or emergency services.</p>
         <p>Questions about this policy, or want to see or correct something I have about you? You can reach me through the contact page &mdash; I'm happy to help.</p>
@@ -701,7 +763,7 @@
   <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent banner" aria-live="polite">
     <div class="cookie-banner-inner">
       <p class="cookie-banner-text">
-        <strong>Optional analytics:</strong> I use optional analytics to understand how people use the site, where pages lose people, and what needs improvement. You can decline and still use the site normally. If you decline, I may ask again later in case your preferences change.
+        <strong>Analytics cookies</strong> · Can Google Analytics use cookies to help me understand how people use this site? You can decline and still use the site normally. Cookieless analytics can still run either way. I may ask again later.
       </p>
       <div class="cookie-banner-actions">
         <button id="cookie-decline" class="cookie-btn cookie-btn-decline" type="button">Decline</button>
@@ -722,188 +784,43 @@
   <!-- Main Theme JS -->
   <script src="assets/js/theme.js"></script>
 
-  <!-- Keep the smooth-scroll document height aligned with the reference drawer -->
-  <script>
-    (function () {
-      const references = document.querySelector('.ry-tfr-references');
-      if (!references) return;
-
-      function refreshPageHeight() {
-        window.setTimeout(function () {
-          window.requestAnimationFrame(function () {
-            if (window.ScrollTrigger && typeof window.ScrollTrigger.refresh === 'function') {
-              window.ScrollTrigger.refresh(true);
-            }
-            window.dispatchEvent(new Event('resize'));
-          });
-        }, 80);
-      }
-
-      references.addEventListener('toggle', refreshPageHeight);
-      window.addEventListener('load', refreshPageHeight);
-    })();
-  </script>
-
   <!-- Local file:// preview only; no-op on a real server -->
   <script src="assets/js/ry-local-preview.js"></script>
 
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
-
-  <!-- Subtle visual atmosphere used behind the opening section -->
-  <script src="assets/js/ry-ash.js"></script>
   <script src="assets/js/ry-hero-particles.js"></script>
-
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-ash.js"></script>
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.getElementById('page-hero');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      const article = document.querySelector('.tfr');
+      function reveal(hash) {
+        const target = document.getElementById(hash.slice(1));
+        if (!target || !article.contains(target)) return;
+        const section = target.closest('details');
+        if (section) section.open = true;
+        return target;
       }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
+      article.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        const a = e.target.closest('a[href^="#"]');
+        if (!a) return;
+        const target = reveal(a.hash);
+        if (!target) return;
+        target.tabIndex = -1;
+        // Keep the browser's fragment history and menu offset instead of the theme's smooth scroll.
+        e.stopPropagation();
+      }, true);
+      function follow() {
+        const target = reveal(location.hash);
+        if (target) requestAnimationFrame(() => target.scrollIntoView({behavior:'instant'}));
       }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
+      window.addEventListener('hashchange', follow);
+      window.addEventListener('pageshow', e => { if (!e.persisted) follow(); });
+      reveal(location.hash);
     })();
   </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed: typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip: draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
-
   <script>
     /* Privacy policy modal */
     (function () {

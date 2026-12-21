@@ -13,23 +13,23 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>The Hijacked Engine: Understanding the Dopamine Reward System | Recover-You</title>
+  <title>The Hijacked Engine | Addiction, Dopamine &amp; Craving | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="How the dopamine reward system is hijacked in addiction, why cue-memory outlasts sobriety, and the question most explanations skip: why was the engine vulnerable in the first place?">
+  <meta name="description" content="Why can you still want a drug when you no longer enjoy it? Austan Sloan explores dopamine, craving, the role of memory and what helps in recovery.">
   <meta name="keywords" content="dopamine reward system, hijacked brain, addiction neuroscience, cue reactivity, tolerance and withdrawal, mesolimbic pathway, craving, prefrontal cortex, salience">
 
-  <meta property="og:title" content="Addiction: The Mechanisms Behind the Torment">
-  <meta property="og:description" content="Addiction is not proof of a defective brain &mdash; it's proof of an incredibly adaptive one.">
+  <meta property="og:title" content="The Hijacked Engine | Recover-You">
+  <meta property="og:description" content="Why can you still want a drug when you no longer enjoy it? Austan Sloan explores dopamine, craving, the role of memory and what helps in recovery.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/the-hijacked-engine">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="The Hijacked Engine | Recover-You">
-  <meta name="twitter:description" content="Why was my engine so vulnerable in the first place?">
+  <meta name="twitter:description" content="Why can you still want a drug when you no longer enjoy it? Austan Sloan explores dopamine, craving, the role of memory and what helps in recovery.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/the-hijacked-engine">
@@ -60,8 +60,111 @@
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
   <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
-  <!-- Hijacked Engine page layer (the surge chart, Go/Stop, facet cards) -->
-  <link href="assets/css/ry-engine.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .engine .v3-hero {
+      background:#09090a; overflow:hidden; position:relative;
+      --v3-title-size:min(8vw,126px); --v3-mobile-title:15.6vw; --v3-mobile-space:65vw;
+      min-height:clamp(635px,78vh,820px); padding-block:150px 76px;
+    }
+    .engine .ry-page-hero__bg { left:39%; top:62px; transform:none; background-position:50% 36%; }
+    .engine .v3-hero::before { content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+      background:linear-gradient(90deg,#09090a 39%,#09090ad9 46%,transparent 66%),linear-gradient(0deg,#09090a,transparent 25%,transparent 84%,#000b);
+    }
+    .engine .v3-hero .v3-wrap { position:relative; z-index:2; pointer-events:none; }
+    .engine .v3-hero .v3-wrap > * { pointer-events:auto; }
+    .engine .v3-deck { max-width:min(49%,510px); text-wrap:balance; }
+    .engine .v3-intro { text-wrap:pretty; max-width:min(430px,46%); }
+    .engine .v3-links { gap:10px 22px; margin-top:24px; max-width:max-content; }
+    .engine .v3-links a { text-shadow:0 1px 6px #000; }
+    .engine .ry-hero-particles-toggle { font-size:13px; min-height:40px; }
+    .engine #why h2 { font-size:clamp(31px,3vw,43px); }
+    .engine .v3-media { --v3-columns:1fr 1fr; gap:5%; }
+    .engine .v3-media img { border-radius:6px; }
+    .engine .v3-media p a, .engine #mechanism p a { font:inherit; }
+    .engine .study { max-width:100%; margin:0 0 30px; }
+    .engine .study figcaption { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px 20px; margin:0 0 17px; }
+    .engine .study figcaption span { color:#c1bec4; letter-spacing:0; font:400 16px/1.45 Lato,Arial,sans-serif; }
+    .engine .films { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+    .engine .film { --light:#8ed9e5; border:1px solid #333b40; border-radius:12px; overflow:hidden; background:linear-gradient(145deg,#1b292e,#121416 85%); }
+    .engine .cue-film { --light:#ffb184; border-color:#493733; background:linear-gradient(145deg,#32201f,#181415 85%); }
+    .engine .film svg { width:100%; display:block; }
+    .engine .scores { padding:clamp(18px,2.3vw,31px); }
+    .engine .scores h3 { font-size:clamp(20px,2vw,27px); margin:0; }
+    .engine .scores dl { display:grid; grid-template-columns:repeat(3,1fr); margin:18px 0 0; border-top:1px solid #ffffff24; padding-top:18px; }
+    .engine .scores dl div + div { border-left:1px solid #ffffff24; padding-left:18%; }
+    .engine .scores dt { font:700 13px/1.4 Lato,Arial,sans-serif; text-transform:uppercase; letter-spacing:.13em; color:#c6c6ca; }
+    .engine .scores dd { margin:5px 0 0; color:#fff; font:600 clamp(31px,3.3vw,48px)/1.13 Poppins,Arial,sans-serif; letter-spacing:-.04em; font-variant-numeric:tabular-nums; }
+    .engine .scores dl div:last-child dd { color:var(--light); }
+    .engine .study-note { max-width:79ch; }
+    .engine #final-word { margin-top:36px; padding-top:28px; border-top:1px solid var(--line); }
+    .engine #where-next h2 a { display:inline-block; font:inherit; letter-spacing:inherit; text-decoration:none; }
+    .engine #where-next h2 span { color:var(--accent); }
+    @media (max-width:1090px) {
+      .engine .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:9px; max-width:min(375px,55%); }
+      .engine .v3-links a { justify-content:center; border-radius:3px; }
+      .engine .v3-links a:not(:first-child) { background:#202124; }
+      .engine .v3-hero { --v3-title-size:8.35vw; }
+      .engine .v3-media img { aspect-ratio:1.1; object-fit:cover; }
+      .engine .scores dl div + div { padding-left:14%; }
+    }
+    @media (max-width:800px) {
+      .engine .v3-media { gap:26px; }
+      .engine .v3-media img { aspect-ratio:1.5; }
+      .engine .v3-media figure { order:1; margin-inline:auto; max-width:510px; }
+      .engine .v3-deck, .engine .v3-intro { max-width:53%; }
+      .engine .v3-links a { font-size:14px; }
+      .engine .films { gap:14px; }
+      .engine .scores dt { font-size:11px; }
+      .engine .scores dd { font-size:29px; }
+    }
+    @media (max-width:700px) {
+      .engine .films { grid-template-columns:1fr; }
+      .engine .study figcaption { display:grid; gap:3px; }
+      .engine .study figcaption span { font-size:15px; }
+      .engine .scores { padding:18px 20px; }
+      .engine .scores dl { margin-top:12px; padding-top:14px; }
+      .engine .v3-hero { --v3-title-size:var(--v3-mobile-title); min-height:0; padding-block:calc(58vw + 58px) 28px; }
+      .engine .ry-page-hero__bg { inset:50px 0 auto; aspect-ratio:1.5; width:100%; }
+      .engine .v3-hero::before { background:linear-gradient(180deg,#09090a 0,transparent 29vw,transparent 46vw,#09090a calc(67vw + 50px)); }
+      .engine .ry-hero-particles-toggle { top:66px; right:10px; bottom:auto; font-size:11px; padding:6px 9px; min-height:36px; }
+      .engine .v3-hero .v3-kicker { letter-spacing:.09em; font-size:11px; }
+      .engine .v3-hero .v3-kicker span { margin-left:8px; padding-left:10px; }
+      .engine .v3-intro, .engine .v3-deck, .engine .v3-links { max-width:100%; }
+      .engine .v3-lead { margin-bottom:25px; }
+    }
+    @media (max-width:355px) {
+      .engine .scores { padding:16px 14px; }
+      .engine .scores dt { letter-spacing:.07em; }
+      .engine .v3-hero .v3-kicker { font-size:10px; }
+    }
+    @media print {
+      .engine .ry-hero-particles-toggle, .engine .ry-page-hero__bg, .engine .v3-hero::before, .engine #where-next, .engine .film svg, .engine .v3-hero .v3-kicker span { display:none !important; }
+      .engine .v3-section, .engine .v3-hero, .engine #why, .engine .v3-band > .v3-section, .engine .v3-grid.v3-media { min-height:0; padding:7pt 0 !important; }
+      .engine .v3-hero { position:static; overflow:visible; }
+      .engine .v3-intro, .engine .v3-deck { max-width:none; }
+      .engine h1 { font-size:30pt; }
+      .engine h1 br { display:none; }
+      .engine #why h2, .engine h2, .engine h3, .engine .v3-deck, .engine .v3-quote, .engine .v3-punch { font:bold 15pt/1.25 Arial,sans-serif; margin:4pt 0 6pt; }
+      .engine .v3-kicker, .engine summary { margin:0 0 4pt; padding:4pt 0 0; break-after:avoid; }
+      .engine p, .engine .v3-lead { font:11pt/1.36 Arial,sans-serif; margin:0 0 6pt; }
+      .engine .v3-aside, .engine #final-word { padding:4pt 10pt; margin:8pt 0; }
+      .engine #surge, .engine #memory, .engine #sources { break-before:page; }
+      .engine .study { break-inside:avoid; margin:12pt 0; }
+      .engine .study figcaption, .engine .study figcaption span, .engine .scores h3 { font:bold 12pt/1.25 Arial,sans-serif; margin:0 0 5pt; }
+      .engine .films { grid-template-columns:1fr 1fr; gap:10pt; }
+      .engine .scores { padding:8pt; }
+      .engine .film { border-radius:3pt; }
+      .engine .scores dl { margin:4pt 0; padding-top:3pt; }
+      .engine .scores dt { font:10pt Arial,sans-serif; text-transform:none; letter-spacing:0; }
+      .engine .scores dd { font:bold 13pt Arial,sans-serif; }
+      .engine #sources summary { font:bold 12pt/1.15 Arial,sans-serif; }
+      .engine #sources details[open] { padding:2pt 0; }
+      .engine #sources details p, .engine #sources details a { font:10pt/1.23 Arial,sans-serif; margin-bottom:4pt; }
+      .engine #sources details a { font-weight:bold; text-decoration-color:#777; text-underline-offset:2px; }
+      .engine #sources details a::after { font:8pt/1.1 Arial,sans-serif; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -69,7 +172,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "The Hijacked Engine",
-    "description": "How addiction hijacks the dopamine reward system, why cue-memory persists, and what shapes the vulnerability underneath.",
+    "description": "Why can you still want a drug when you no longer enjoy it? Austan Sloan explores dopamine, craving, the role of memory and what helps in recovery.",
     "url": "https://recover-you.ca/the-hijacked-engine",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -94,7 +197,7 @@
       <div class="mcurtain ry-mcurtain-single">
         <div class="ry-curtain-inner">
           <img class="ry-curtain-logo" src="images/webp/recover-you-logo-white.webp" alt="Recover-You" width="600" height="200">
-          <span class="ry-curtain-title">ADDICTION</span>
+          <span class="ry-curtain-title">THE HIJACKED ENGINE</span>
         </div>
       </div>
     </section>
@@ -186,7 +289,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -254,396 +356,217 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero" data-hero-particles="engine">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/hijacked-engine-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Trauma, Reward &amp; Survival</span>
-              <h1 class="ry-page-hero__title">Addiction</h1>
-              <p class="ry-page-hero__sub">The Mechanisms Behind the Torment</p>
-            </div></div>
+        <article class="v3 engine" aria-labelledby="article-title">
+          <header class="v3-hero" id="page-hero" data-hero-particles="engine" tabindex="-1">
+            <div class="ry-page-hero__bg" aria-hidden="true" style="background-image:url('images/webp/hijacked-engine-hero.webp')"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Brain &amp; body &nbsp; / &nbsp; Addiction <span>5 min read</span></div>
+              <h1 id="article-title">The Hijacked <br><em>Engine</em></h1>
+              <p class="v3-deck">Why can you still want it when you don’t even enjoy it anymore?</p>
+              <p class="v3-intro">What I learned in treatment about craving, and the question it left me with.</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#why">My story ↓</a><a href="#surge">The study</a><a href="#mechanism">Recovery</a><a href="#sources">Research &amp; PDF</a>
+              </nav>
+            </div>
+            <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
+          </header>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="why" class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">Austan Sloan</div>
+              <h2>“Dopamine goes down, receptors go down, so you need more.”</h2>
+              <p>For years, this was the only explanation I ever heard in treatment. I remember sitting in groups thinking, <em>“There has to be more to this than just dopamine and receptors. Something I’m not being told.”</em></p>
+              <p>I’ve sat in groups and lectures where the core message boiled down to <em>your reward system is broken, so you’ll always be vulnerable.</em></p>
+              <p class="v3-quote v3-callout">It always felt like I was being handed the middle chapter of a story with no beginning.</p>
+              <p>The explanation started with what happened to my brain after I used. I wanted to know why I was so vulnerable in the first place.</p>
+            </section>
           </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-          <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
-        </section>
 
-        <!-- ==================== THE SURVIVAL DRIVE ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+          <section id="hijacking" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">Dopamine &amp; motivation</div>
+                <h2>Wanting and liking can come apart.</h2>
+                <p>You’ve probably heard dopamine called the brain’s “pleasure chemical.” That leaves out a hell of a lot.</p>
+                <p>Dopamine helps us learn which experiences are worth pursuing and which signals tell us they’re coming. The smell of coffee can get you moving toward the kitchen before you’ve had a sip.</p>
+                <p>With repeated drug use, the pull of a familiar cue can stay strong even as the pleasure of using fades. Researchers call that pull <em>wanting</em>. How much pleasure you actually get is <em>liking</em>.</p>
+                <p>Imagine telling someone you don’t enjoy drinking anymore. They ask, “Then why do you keep doing it?”</p>
+                <p class="v3-punch">That question assumes you still have to like it to want it.</p>
+              </div>
+              <figure><img src="images/webp/engine-brain.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="A glowing brain suspended above the moving parts of an engine."></figure>
+            </div>
+          </section>
 
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">11 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/The-Hijacked-Engine.pdf" download="The-Hijacked-Engine-Recover-You.pdf" data-fathom-event="download-pdf-the-hijacked-engine" aria-label="Download the full Addiction page as a printable PDF, 6 pages, 340 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>6 pages</span><span>340 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The <strong>Hijacked Engine</strong>: The Brain&rsquo;s <strong>Survival</strong> Drive <strong>Gone Wrong</strong></h2>
-                <div class="ry-prose">
-<p>To understand addiction, we first have to understand what the brain is built for: survival. Buried deep in its most ancient structures is a network of circuits called the reward pathway. Its job is simple — identify what keeps you alive (food, water, connection, sex) and make sure you do it again.
-</p><blockquote class="ry-pullquote">
-<p>Its main chemical messenger is dopamine.</p>
-</blockquote>
-<p>Most people have heard that dopamine is the brain's <em>"pleasure chemical."</em> That's not quite right. It's better understood as the brain's <em>motivation and salience</em> signal — its job isn't to create pleasure, it's to create urgency. When dopamine fires, the message is: <strong>"This matters. Remember it. Do it again."</strong> <span class="ry-highlight">Think of it as the brain's highlighter — marking certain experiences as survival-critical so you're drawn back to them.</span></p>
+          <section id="surge" class="v3-wrap v3-section">
+            <div class="v3-kicker">A study of craving &nbsp; / &nbsp; 2006</div>
+            <h2>A craving can start with a video.</h2>
+            <p class="v3-lead">Nora Volkow and her colleagues showed 18 people with cocaine addiction two videos on separate days. One showed nature scenes. The other showed simulated cocaine use. Everyone rated their craving before each video and again when it ended.</p>
+            <figure class="study" aria-labelledby="study-caption">
+              <figcaption id="study-caption">Average craving scores <span>Seven-point scale &nbsp; / &nbsp; 18 participants</span></figcaption>
+              <div class="films">
+                <div class="film">
+                  <svg viewBox="0 0 520 164" aria-hidden="true" focusable="false">
+                    <defs>
+                      <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#122735"/><stop offset=".54" stop-color="#7ac2c8"/><stop offset=".7" stop-color="#d6e2c1"/><stop offset="1" stop-color="#214854"/></linearGradient>
+                      <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#61929b"/><stop offset="1" stop-color="#112a3b"/></linearGradient>
+                      <path id="spruce" d="M0 0-4 15-2 14-7 25-4 24-10 36-6 34-13 48H-1V54H1V48H13L6 34 10 36 4 24 7 25 2 14 4 15Z"/>
+                    </defs>
+                    <path fill="url(#dusk)" d="M0 0H520V164H0Z"/>
+                    <circle cx="316" cy="58" r="24" fill="#fff8cb"/>
+                    <path fill="#548998" d="M0 73 57 53 90 71 183 29 255 81 278 65 297 73 333 55 346 58 421 29 520 73V112H0Z"/>
+                    <path fill="#b1d3d5" d="M143 47 183 29 223 58 192 42 193 50 179 39 159 50 163 43ZM374 47 421 29 456 45 424 39 410 46 415 38Z"/>
+                    <path fill="#275567" d="M0 70 53 30 116 81 149 63 235 94 252 85 302 103 370 66 382 75 451 42 520 81V116H0Z"/>
+                    <path fill="url(#lake)" d="M0 106H520V164H0Z"/>
+                    <path stroke="#d2e8d4" opacity=".67" d="M244 109h106m-47 3h25m-37 4h52m-42 6h29m-59 8h48m-9 4h29m-54 10h32m-136-23h60m109 3h42m-206 13h33"/>
+                    <path fill="#103342" d="M0 47 39 62 110 100 216 108 107 115 41 129 0 121ZM520 59 470 65 446 90 363 108 462 115 520 142Z"/>
+                    <g fill="#0a2029">
+                      <use href="#spruce" transform="translate(12 17) scale(2.4)"/><use href="#spruce" transform="translate(50 49) scale(1.8)"/><use href="#spruce" transform="translate(88 86) scale(1.2)"/><use href="#spruce" x="111" y="82"/><use href="#spruce" x="127" y="96"/>
+                      <use href="#spruce" transform="translate(477 52) scale(1.8)"/><use href="#spruce" transform="translate(509 22) scale(2.5)"/><use href="#spruce" x="446" y="81"/><use href="#spruce" x="424" y="91"/>
+                      <path d="M0 113 90 121 214 164H0ZM520 98 460 119 348 164H520Z"/>
+                    </g>
+                  </svg>
+                  <div class="scores">
+                    <h3>Nature scenes</h3>
+                    <dl><div><dt>Before</dt><dd>2.8</dd></div><div><dt>After</dt><dd>3.0</dd></div><div><dt>Change</dt><dd>+0.2</dd></div></dl>
+                  </div>
+                </div>
+                <div class="film cue-film">
+                  <svg viewBox="0 0 520 164" aria-hidden="true" focusable="false">
+                    <defs>
+                      <linearGradient id="cinema" x2="1" y2=".35"><stop stop-color="#170f14"/><stop offset=".55" stop-color="#4b2526"/><stop offset="1" stop-color="#b05432"/></linearGradient>
+                      <linearGradient id="light" x2="1" y2="0"><stop stop-color="#ffce8a" stop-opacity=".85"/><stop offset="1" stop-color="#ffb672" stop-opacity=".07"/></linearGradient>
+                      <g id="reel">
+                        <circle r="40" fill="#3d2324" stroke="#ffb773" stroke-width="2.5"/><circle r="35" fill="#f0a56d"/>
+                        <g fill="#332027"><circle r="5"/><circle cy="-22" r="10"/><circle cy="22" r="10"/><circle cx="-22" r="10"/><circle cx="22" r="10"/></g>
+                      </g>
+                    </defs>
+                    <path fill="url(#cinema)" d="M0 0H520V164H0Z"/>
+                    <path fill="url(#light)" d="M244 88 520-28V211L244 114Z"/>
+                    <g stroke="#ffd598" opacity=".36"><path d="M244 91 520 3M244 106 520 160M244 95 520 43M244 101 520 96"/></g>
+                    <g fill="#ffe8b6"><circle cx="367" cy="79" r="1.6"/><circle cx="415" cy="119" r="2"/><circle cx="301" cy="90" r="1.7"/><circle cx="460" cy="54" r="2"/><circle cx="387" cy="113" r="1.3"/><circle cx="330" cy="113" r="1.4"/><circle cx="472" cy="95" r="1.5"/><circle cx="425" cy="65" r="1"/></g>
+                    <path fill="#180f16" d="M0 150H520V164H0Z"/>
+                    <g stroke="#e99862" fill="#291a21" stroke-width="2">
+                      <path d="M94 128H188L198 149H84Z"/><rect x="65" y="76" width="140" height="61" rx="7"/>
+                      <path d="M205 92H222L241 84V118L222 110H205Z"/><path d="M241 84h6v34h-6z" fill="#ffe5a8"/>
+                    </g>
+                    <path d="M80 94h42m-42 8h42m-42 8h42m-42 8h42" stroke="#9b5740" stroke-width="3"/>
+                    <use href="#reel" transform="translate(86 46) rotate(22) scale(.86)"/><use href="#reel" transform="translate(166 44) rotate(55) scale(.92)"/>
+                    <circle cx="181" cy="109" r="8" fill="#f5aa69"/>
+                  </svg>
+                  <div class="scores">
+                    <h3>Scenes of cocaine use</h3>
+                    <dl><div><dt>Before</dt><dd>2.9</dd></div><div><dt>After</dt><dd>3.5</dd></div><div><dt>Change</dt><dd>+0.6</dd></div></dl>
+                  </div>
                 </div>
               </div>
+            </figure>
+            <p class="study-note">The rise in craving was statistically significant after the video with cocaine cues. The smaller change after the nature video wasn’t. These are group averages on a seven-point questionnaire. They measure <strong>reported craving</strong>, not the amount of dopamine in anyone’s brain.</p>
+            <p class="study-note">The researchers also did brain scans. People who reported larger increases in craving tended to show larger changes consistent with dopamine release in a region involved in habits. <a href="#sources">Study details and limitations ↓</a></p>
+          </section>
+
+          <section id="tolerance" class="v3-band">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">What changes with repeated use</div>
+              <h2>What if the relief is just feeling normal again?</h2>
+              <p><strong>Tolerance</strong> means the same amount has less of an effect than it used to. <strong>Withdrawal</strong> is what can happen when your body has adapted to a substance and you cut back or stop.</p>
+              <p>Both can change what someone is after. At first, a drink might have helped them unwind. Later, they may be drinking to settle the shakes. The relief is real, even if the pleasure is long gone.</p>
+              <p>That’s where the explanation I heard in treatment gets too simple. Dopamine signalling can change, but there’s more going on. Stress and disrupted sleep can make it harder to pause and think through the consequences. You can know exactly what happened last time and still feel an overwhelming urgency to use.</p>
+              <aside class="v3-aside">
+                <h3>Before you stop</h3>
+                <p>If you may be physically dependent on alcohol or benzodiazepines, stopping suddenly can be dangerous. Talk with a healthcare professional about a safe plan before cutting back or stopping. <a href="resources-detox">Find withdrawal support in Alberta</a>.</p>
+              </aside>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+          </section>
 
-        <!-- ==================== THE HIJACKING PROCESS ==================== -->
-        <section class="ry-split ry-split--reverse" id="hijacking">
-          <div class="ry-split__media" style="background-image:url('images/webp/engine-brain.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The Hijacking Process</h2>
-<p>When you eat a great meal or connect with a loved one, your brain releases a small, healthy pulse of dopamine. It's a gentle nudge — the natural rhythm of a system designed to reinforce survival.
-</p><p>Addictive substances are different. They don't nudge the system — they detonate it. Most cause a dopamine surge two to ten times greater than any natural reward, with some, like methamphetamine, spiking it even higher.</p>
-<p>That flood sends a distorted, overwhelming signal to your survival centre: <strong class="ry-hl">"This is more important than food. More important than connection. More important than anything you've ever experienced."</strong></p>
-<p>This sets up a brutal conflict between two systems inside your brain:</p>
-            <ul class="ry-conflict">
-                  <li class="ry-conflict__item ry-conflict__item--go">
-                    <span class="ry-conflict__label">GO</span>
-                    <span class="ry-conflict__part">The primitive midbrain (the "Go" system)</span>
-                    <p class="ry-conflict__body">is now screaming for the substance — convinced it's the new key to survival.</p>
-                  </li>
-                  <li class="ry-conflict__item ry-conflict__item--stop">
-                    <span class="ry-conflict__label">STOP</span>
-                    <span class="ry-conflict__part">The prefrontal cortex (the "Stop" system)</span>
-                    <p class="ry-conflict__body">— responsible for logic, impulse control, and long-term thinking — gets drowned out. Think of it as a driver whose gas pedal has been welded to the floor. The brakes are still there, but they can't compete.</p>
-                  </li>
-            </ul>
-<p>This is the biological reality of craving and loss of control. It's not a failure of character — it's a neurological hijacking.
-</p>
-          </div>
-        </section>
+          <section id="memory" class="v3-wrap v3-section v3-grid v3-media">
+            <figure><img src="images/webp/hijack-process.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Faces and memories appear inside a head in profile, connected by fine lines."></figure>
+            <div>
+              <div class="v3-kicker">Memory &amp; craving</div>
+              <h2>It’s just a street corner.</h2>
+              <p>Imagine you’ve been sober for years. You’re in a good mood. You’re walking home after work, and a detour takes you past a place you used to stop every Friday.</p>
+              <p>Suddenly, you want a drink.</p>
+              <p>How much of the next ten minutes do you spend dealing with the urge? How much do you spend wondering what the hell is wrong with you for having it?</p>
+              <p>Your brain learned an association between that corner, the end of a shift and the relief you expected. A smell, a time of day or the way you feel after an argument can bring an old association back.</p>
+              <p class="v3-punch">You didn’t lose years of recovery on the walk home.</p>
+            </div>
+          </section>
 
-        <!-- ==================== THE SURGE, DRAWN ==================== -->
-        <section id="surge">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <span class="ry-section-eyebrow"><i>//</i> The Same Claim, Drawn</span>
-                <h2 class="ry-band-title" style="margin-bottom:8px;">It doesn&rsquo;t nudge the system. It detonates it.</h2>
-                <figure class="ry-surge">
-              <svg class="ry-surge__chart" viewBox="0 0 780 280" role="img" aria-label="Dopamine response relative to a natural reward. A natural reward sits at one. Addictive substances span a band from two to ten times that. Methamphetamine runs past ten and off the axis under an arrow, because the page does not put a number on it.">
-                <line class="ry-surge__grid" x1="246.5" y1="44.0" x2="246.5" y2="244.0"/>
-                <text class="ry-surge__tick" x="246.5" y="36.0" text-anchor="middle">1&times;</text>
-                <line class="ry-surge__grid" x1="392.5" y1="44.0" x2="392.5" y2="244.0"/>
-                <text class="ry-surge__tick" x="392.5" y="36.0" text-anchor="middle">5&times;</text>
-                <line class="ry-surge__grid" x1="575.0" y1="44.0" x2="575.0" y2="244.0"/>
-                <text class="ry-surge__tick" x="575.0" y="36.0" text-anchor="middle">10&times;</text>
-                <line class="ry-surge__axis" x1="210.0" y1="44.0" x2="210.0" y2="244.0"/>
-                <rect class="ry-surge__bar ry-surge__bar--base" x="210.0" y="53.0" width="36.5" height="26.0" rx="3"/>
-                <text class="ry-surge__name" x="194.0" y="64.0" text-anchor="end">A natural reward</text>
-                <text class="ry-surge__sub" x="194.0" y="79.0" text-anchor="end">Food, water, connection, sex</text>
-                <text class="ry-surge__value ry-surge__value--base" x="260.5" y="73.0">1&times;</text>
-                <rect class="ry-surge__bar" x="283.0" y="115.0" width="292.0" height="26.0" rx="3"/>
-                <line class="ry-surge__cap" x1="283.0" y1="110.0" x2="283.0" y2="146.0"/>
-                <line class="ry-surge__cap" x1="575.0" y1="110.0" x2="575.0" y2="146.0"/>
-                <text class="ry-surge__name" x="194.0" y="126.0" text-anchor="end">Addictive substances</text>
-                <text class="ry-surge__sub" x="194.0" y="141.0" text-anchor="end">Most of them, most of the time</text>
-                <text class="ry-surge__value" x="589.0" y="135.0">2&ndash;10&times;</text>
-                <rect class="ry-surge__bar ry-surge__bar--open" x="575.0" y="177.0" width="73.0" height="26.0" rx="3"/>
-                <polygon class="ry-surge__arrow" points="666.0,190.0 652.0,181.0 652.0,199.0"/>
-                <text class="ry-surge__name" x="194.0" y="188.0" text-anchor="end">Methamphetamine</text>
-                <text class="ry-surge__sub" x="194.0" y="203.0" text-anchor="end">No figure given</text>
-                <text class="ry-surge__value" x="678.0" y="197.0">Higher</text>
-              </svg>
-                  <figcaption class="ry-surge__caption">The two-to-ten figure and the note about methamphetamine are the page&rsquo;s own, drawn here rather than restated. The band is a band because the source is a range; the last bar runs off the axis because the source says &ldquo;higher&rdquo; and stops there. Magnitudes vary by substance, dose and route &mdash; this is the shape of the claim, not a measurement of any one drug.</figcaption>
-                </figure>
+          <section id="symptom-or-source" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div id="beyond">
+                <div class="v3-kicker">The question I was left with</div>
+                <h2>What was happening before that first Friday?</h2>
+                <p>For me, that’s where the “hijacked brain” explanation fell short. It could explain why a person kept going back to the same place. What was it about those first few hours of relief that mattered so much?</p>
+                <p>Maybe it was the only time all week their body settled down. Maybe it was the one place somebody knew their name. Maybe it started out as a good time with friends.</p>
+                <p><a href="toxic-stress">Chronic stress</a>, childhood adversity and isolation can all shape vulnerability. So can genetics, access to a substance and repeated use. People with very different histories can end up struggling with the same drug.</p>
+                <p>You don’t have to go looking for a trauma that fits somebody else’s explanation of your life.</p>
+                <p><strong>This information doesn’t excuse our behaviour. But it does help explain it.</strong></p>
+              </div>
+              <figure><img src="images/webp/holistic.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="A branching nerve cell joins a DNA helix inside a human silhouette."></figure>
+            </div>
+          </section>
+
+          <section id="mechanism" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">Recovery &amp; neuroplasticity</div>
+            <h2>Before the next Friday</h2>
+            <p>If the hardest ten minutes of the week start when you walk out of work, that’s a pretty useful thing to know at lunch.</p>
+            <p>You could arrange a ride home with somebody you trust. Take a different route. Ask a friend to meet you at the end of your shift. If it was the company you missed, it’s worth making plans that give you some.</p>
+            <p class="v3-quote v3-callout">“Can you call me at five? The walk home’s been rough lately.”</p>
+            <p>Over time you can learn to expect something different at the end of a shift. The old association can still turn up, especially under stress or in a familiar place. You don’t have to walk past that corner to prove anything.</p>
+            <p>That capacity to keep learning is part of <a href="neuroplasticity">neuroplasticity</a>. Medication, therapy, steady support and changes to your surroundings can all be part of recovery.</p>
+            <div id="final-word">
+              <p class="v3-punch">Your brain adapted to keep you alive. Now you can give it something new to adapt to.</p>
+            </div>
+          </section>
+
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; further reading</div>
+              <h2>What the research can tell us</h2>
+              <details>
+                <summary>What happened in the two-video study?</summary>
+                <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6674019/">Volkow and colleagues (2006), Figure 2B</a> reported the scores shown here. The researchers varied which video came first and used a brief version of the Cocaine Craving Questionnaire.</p>
+                <p>PET scans gave an indirect measure of dopamine changes in the dorsal striatum. The study was small. It didn’t test whether someone would use cocaine after leaving the lab.</p>
+                <p>Across 237 studies, <a href="https://pubmed.ncbi.nlm.nih.gov/35648415/">Vafaie and Kober (2022)</a> found that cues and craving were associated with later use or relapse. That association can’t tell us what one person will do on a Friday afternoon.</p>
+              </details>
+              <details>
+                <summary>Dopamine, wanting and learning</summary>
+                <p>There’s no single dopamine multiplier that applies to every drug and every ordinary reward. Substances act through different systems. Dose, how quickly the drug reaches the brain and prior exposure also matter.</p>
+                <p><a id="ref-volkow-morales-2015" href="https://pubmed.ncbi.nlm.nih.gov/26276628/">Volkow and Morales on reward</a> · <a id="ref-berridge-robinson-1998" href="https://pubmed.ncbi.nlm.nih.gov/27977239/">Berridge and Robinson on wanting and liking</a> · <a id="ref-hyman-2006" href="https://pubmed.ncbi.nlm.nih.gov/16776597/">Hyman and colleagues on memory</a></p>
+              </details>
+              <details>
+                <summary>Why an old urge can come back</summary>
+                <p>In learning research, “extinction” means a response to a cue has weakened. A response can return in a different setting. The studies include animal experiments, and results from the lab don’t always carry over to daily life.</p>
+                <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3138832/">Learning and memory in addiction</a> · <a id="ref-everitt-robbins-2016" href="https://pubmed.ncbi.nlm.nih.gov/26253543/">Everitt and Robbins on habits</a> · <a href="https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/how-stop-alcohol-cravings">NIAAA strategies for handling urges to drink</a></p>
+              </details>
+              <details>
+                <summary>Early adversity, stress and individual risk</summary>
+                <p>Studies find links between <a href="https://pubmed.ncbi.nlm.nih.gov/37689565/">childhood adversity and substance use</a> across groups. A person’s history alone can’t establish what caused their addiction. For more on different paths to vulnerability, see <a href="epigenetics">Epigenetics</a> and <a href="metabolism">Know Your Machinery</a>.</p>
+                <p><a id="ref-mcewen-gianaros" href="https://doi.org/10.1146/annurev-med-052209-100430">McEwen and Gianaros on stress and plasticity</a> · <a id="ref-volkow-2016" href="https://doi.org/10.1056/NEJMra1511480">Volkow and colleagues on addiction and the brain</a></p>
+              </details>
+              <details>
+                <summary>Withdrawal and getting support</summary>
+                <p><a id="ref-koob-volkow" href="https://pubmed.ncbi.nlm.nih.gov/27475769/">Koob and Volkow</a> describe how reward, stress and self-control interact. For safety information, see <a href="https://myhealth.alberta.ca/alberta/Pages/safe-withdrawal-from-alcohol-and-other-drugs.aspx">MyHealth Alberta on safe withdrawal</a> and <a href="https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class">the FDA’s guidance on benzodiazepines</a>.</p>
+              </details>
+              <details>
+                <summary>Books from the original guide</summary>
+                <p>Anna Lembke’s <a id="ref-lembke-2021" href="https://www.goodreads.com/book/show/55723020-dopamine-nation">Dopamine Nation</a>, Bessel van der Kolk’s <a id="ref-van-der-kolk" href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score">The Body Keeps the Score</a> and Gabor Maté’s <a id="ref-mate-2008" href="https://drgabormate.com/book/in-the-realm-of-hungry-ghosts/">In the Realm of Hungry Ghosts</a> offer different clinical perspectives on pleasure, trauma and addiction.</p>
+              </details>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/The-Hijacked-Engine.pdf" download="The-Hijacked-Engine-Recover-You.pdf" data-fathom-event="download-pdf-the-hijacked-engine">Download the original guide (PDF, 6 pages) ↓</a>
+                <button type="button" data-v3-print hidden>Print or save this article</button>
               </div>
             </div>
-          </div>
-        </section>
-
-        <!-- ==================== TOLERANCE, WITHDRAWAL, MEMORY ==================== -->
-        <section id="tolerance">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Tolerance &amp; Withdrawal</h2>
-                <div class="ry-prose">
-<p>Over time, the brain tries to adapt to this chemical flood. It reduces natural dopamine production and prunes away receptors to protect itself. The result is tolerance — you need more of the substance to feel the same effect — and withdrawal, where without it, everything feels flat, joyless, even unbearable. What once felt like choice begins to feel like survival.
-</p><p>For years, this was the only explanation I ever heard in treatment: "dopamine goes down, receptors go down, so you need more." And while that's true, it always felt like a half-story — like the neuroscience had been flattened to the point of missing something essential. I remember sitting in groups thinking, <em>"There has to be more to this than just dopamine and receptors. Something I'm not being told."</em></p>
-<blockquote class="ry-pullquote">
-<p>Addiction doesn't erase free will, <em>it rewires your memory of even having one.</em></p>
-</blockquote>
-                </div>
-
-                <h2 class="ry-eyebrow-h" style="margin-top:56px;"><span class="ry-slash">//</span> The Memory Trap</h2>
-                <div class="ry-prose">
-<p><strong class="ry-hl">Dopamine is not just about craving — it's about memory.</strong>
-            Each surge imprints powerful associations between the substance and everything surrounding it:
-            the people, places, emotions, and sensory details tied to use. The brain doesn't store these
-            as ordinary memories. It tags them through the same survival-learning systems that mark things
-            as essential or dangerous. That encoding is deep, automatic, and stubborn.
-</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <ul class="ry-facets">
-                  <li class="ry-facet">
-                    <span class="ry-facet__label">What gets tagged</span>
-                    <h3 class="ry-facet__title">Survival-Level Encoding</h3>
-                    <ul class="ry-facet__points">
-                      <li>Sights, smells, sounds present during use become cues</li>
-                      <li>Emotional states — stress, loneliness, relief — get encoded alongside the substance</li>
-                      <li>Rituals and routines are stored as part of the "reward sequence"</li>
-                      <li>The mesolimbic system tags all of it: <em>this matters, come back</em></li>
-                    </ul>
-                  </li>
-                  <li class="ry-facet">
-                    <span class="ry-facet__label">Why it persists</span>
-                    <h3 class="ry-facet__title">The Brain Does Not Forget</h3>
-                    <ul class="ry-facet__points">
-                      <li>Cue-reactivity fires below conscious awareness — before you decide anything</li>
-                      <li>Years of sobriety don't erase the tag; they build competing pathways around it</li>
-                      <li>A single sensory cue can trigger a full physiological craving response in milliseconds</li>
-                      <li>This is not weakness — it's the survival system doing exactly what it was built to do</li>
-                    </ul>
-                  </li>
-                  <li class="ry-facet">
-                    <span class="ry-facet__label">The mechanism of change</span>
-                    <h3 class="ry-facet__title">Extinction, Not Erasure</h3>
-                    <ul class="ry-facet__points">
-                      <li>Recovery doesn't delete the cue-memory — it builds a new association on top of it</li>
-                      <li>Repeated, controlled exposure to the cue <em>without</em> the substance gradually weakens its pull</li>
-                      <li>The old highway doesn't disappear — it just gets less travelled</li>
-                      <li>Relapse risk stays elevated longest in familiar environments and emotional states</li>
-                    </ul>
-                  </li>
-                  <li class="ry-facet">
-                    <span class="ry-facet__label">What this means for recovery</span>
-                    <h3 class="ry-facet__title">The Compassion Frame</h3>
-                    <ul class="ry-facet__points">
-                      <li>Someone can be cognitively stable, emotionally improved — and still get floored by a smell or a street corner</li>
-                      <li>Cue-reactivity is one of the slowest neurological systems to normalize</li>
-                      <li>This is why long-term recovery is genuinely hard — not a sign something is wrong with the person</li>
-                      <li>Changing environments, people, and routines isn't just avoidance — it's grounded in neuroscience</li>
-                    </ul>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-note" style="margin-top:12px;">
-                  <span class="ry-note__label">Why this matters</span>
-<p>Cue-reactivity persists well into long-term abstinence. This is not a character flaw or lack
-            of commitment — it reflects how deeply the survival system encodes repeated high-dopamine
-            experiences. Understanding this is one of the most compassion-generating pieces of neuroscience
-            in addiction recovery.
-          </p>
-                </div>
-                <figure class="ry-figure">
-                  <img src="images/webp/hijack-process.webp" alt="A translucent head in profile with circuitry patterns across the skull and a single red point of light glowing at the temple" width="1536" height="1024" loading="lazy" decoding="async">
-                </figure>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SYMPTOM OR SOURCE ==================== -->
-        <section id="symptom-or-source">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> <strong>Symptom</strong> or <strong>Source?</strong> Asking the <strong>Deeper Question</strong></h2>
-                <div class="ry-prose">
-<p>Unfortunately, this is where most mainstream explanations of addiction stop. The story is simple: your brain was hijacked. The end. But that model, on its own, can leave people feeling like they're the victim of a defective brain — doomed to fight this internal machine forever.
-</p><blockquote class="ry-pullquote">
-<p>But we have to ask the question almost no one teaches: <u>Why was my engine so vulnerable in the first place?</u></p>
-</blockquote>
-<p>Is the altered reward system the <em>cause</em> of addiction, or is it a predictable response to years of <a class="ry-hl" href="toxic-stress">stress</a>, environment, and experience? Engines don't fail in a vacuum. They fail because of the conditions they were built in and the terrain they've been forced to navigate.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <ul class="ry-facets">
-                  <li class="ry-facet">
-                    <span class="ry-facet__label">Vulnerability Factor 01</span>
-                    <h3 class="ry-facet__title">Unresolved Trauma</h3>
-                    <ul class="ry-facet__points">
-                      <li>Chronic stress or trauma creates a constant internal alarm state</li>
-                      <li>The brain becomes desperate for relief and regulation</li>
-                      <li>The calming or euphoric effect of a substance can feel like a miracle cure</li>
-                    </ul>
-                  </li>
-                  <li class="ry-facet">
-                    <span class="ry-facet__label">Vulnerability Factor 02</span>
-                    <h3 class="ry-facet__title">Epigenetic Adaptation</h3>
-                    <ul class="ry-facet__points">
-                      <li>Gene expression is shaped not just by inheritance, but by what you live through</li>
-                      <li>Early stress or neglect can alter genes that regulate reward and stress systems</li>
-                      <li>These shifts create a biological thirst for anything that briefly restores balance</li>
-                    </ul>
-                  </li>
-                  <li class="ry-facet">
-                    <span class="ry-facet__label">Vulnerability Factor 03</span>
-                    <h3 class="ry-facet__title">Lack of Secure Connection</h3>
-                    <ul class="ry-facet__points">
-                      <li>Reward systems are designed to be tuned through healthy</li>
-                      <li>When attachment is absent, the brain seeks the next available source of relief</li>
-                      <li>Substances become a substitute for what connection was supposed to provide</li>
-                    </ul>
-                  </li>
-                  <li class="ry-facet">
-                    <span class="ry-facet__label">Vulnerability Factor 04</span>
-                    <h3 class="ry-facet__title">Early Developmental Environment</h3>
-                    <ul class="ry-facet__points">
-                      <li>Safety, predictability, and nurture in early life wire the brain's core stress-response systems</li>
-                      <li>A brain built in chaos or neglect may never develop foundational self-soothing capacity</li>
-                      <li>This leaves it more vulnerable to relying on external chemical solutions later in life</li>
-                    </ul>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-note" style="margin-top:12px;">
-                  <span class="ry-note__label">Note*</span>
-<p>And while trauma is one of the most common forces shaping that vulnerability, it's not the only one. Genetics, chronic stress, social isolation, repeated exposure, and basic human biology can all pull someone into dependence. For many people, though, trauma and early adversity create the steepest slope.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== BEYOND THE HIJACKED BRAIN ==================== -->
-        <section class="ry-split" id="beyond">
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Beyond the Hijacked Brain</h2>
-            <p class="ry-lede" style="color:var(--ry-red);">&ldquo;Your reward system is broken, so you&rsquo;ll always be vulnerable.&rdquo;</p>
-<p>For me, the <em>"hijacked brain"</em> model — the dopamine system run amok, the gas pedal welded to the floor — was where most treatment education on biology began and ended. I've sat in groups and lectures where the core message boiled down to: <strong>your reward system is broken, so you'll always be vulnerable.</strong> That framework has value, and it explains part of the picture. But it always felt like I was being handed the middle chapter of a story with no beginning.
-</p><p>What's rarely acknowledged are the forces shaping that vulnerability in the first place: the maladaptations of trauma, the long shadow of <a class="ry-hl" href="toxic-stress">chronic stress</a>, the fingerprints of <a class="ry-hl" href="epigenetics">epigenetics</a>, and even the metabolic differences that influence how each body responds to substances over time. These pieces don't excuse behaviour — they illuminate it. They explain why certain patterns take root so deeply and why the same substance hits one person like relief and another like ruin.</p>
-            <blockquote class="ry-pullquote">This information doesn&rsquo;t excuse our behaviour &mdash; but it does help <em>explain</em> it.</blockquote>
-<p>If we want recovery to be meaningful — and sustainable — we can't stop at hijacked circuits and <em>"bad choices."</em> <strong>We need an honest, holistic picture of pathology — one that honours how trauma, biology, and environment intertwine to create both risk and resilience.</strong> Without that fuller story, recovery education risks leaving people stuck in survival mode, white-knuckling against an engine they were never taught how to truly understand.
-</p><div class="md-h-550px sm-h-350px cover-background"></div>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/holistic.webp');"></div>
-        </section>
-
-        <!-- ==================== THE MECHANISM OF CHANGE ==================== -->
-        <section id="mechanism">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The Mechanism of Change: <a href="neuroplasticity"><strong>Neuroplasticity</strong></a></h2>
-                <div class="ry-prose">
-<p>The "hijacking" isn't just chemical — it's structural. What carves these powerful cravings into the brain is neuroplasticity: the nervous system's ability to rewire itself based on repeated experiences. The brain builds what it practices.
-</p><p>That's the double-edged sword. Neuroplasticity is the very mechanism that allows addiction to take hold. Every time you use, you strengthen the pathways of compulsion — turning a faint footpath into a four-lane highway. The brain physically learns addiction.</p>
-<p>But that same mechanism is also the path out. If the brain can learn addiction, it can learn its way toward something different — and build something healthier in its place. Every time you make a different choice, reach out instead of isolating, or practice a new coping skill, you fire and reinforce entirely new circuits. You are weakening the old highways and blazing new trails toward stability, connection, and freedom.</p>
-                  <p style="margin-bottom:0;"><a class="ry-btn" href="neuroplasticity">Learn More About Neuroplasticity</a></p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== FINAL WORD ==================== -->
-        <section class="ry-finalword" id="final-word">
-          <div class="ry-finalword__bg" style="background-image:url('images/webp/engine-brain.webp');"></div>
-          <div class="ry-finalword__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <div class="ry-finalword__panel ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> Final Word</span>
-                  <h2 class="ry-eyebrow-h">Reclaiming the Engine</h2>
-<p>This is the trap, but it's also the opportunity. <strong>Addiction is not proof of a defective brain — it's proof of an incredibly adaptive one.</strong> The same machinery that learned compulsion can learn liberation. Through therapy, community, mindfulness, and repeated new experiences, the survival drive itself can be reclaimed. And when we zoom out beyond the hijacked brain — when we include trauma, toxic stress, early development, epigenetics, and all the ways life reshapes biology — recovery stops being a battle against a broken self. It becomes the work of remodelling an adaptive brain to finally serve the life you actually want.
-</p><p>Your brain adapted to keep you alive. Now you can give it something new to adapt to. <strong>The more complete the picture we build — of mind, body, and history — the more powerful and sustainable that healing becomes.</strong></p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="trauma-addiction-evidence">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">The Reckoning</div>
-                    <p>The largest pooled study on co-occurring PTSD and addiction — and what it found about treating both together.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="brain-on-fire">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Brain on Fire</div>
-                    <p>How trauma and addiction hijack the brain — and why willpower can't fix it.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="disease-of-addiction">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Disease or Disorder?</div>
-                    <p>How understanding addiction evolved — and why the framework still matters.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="neuroplasticity">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Rewire the Brain</div>
-                    <p>Your brain can change — here's the science behind how recovery does it.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-volkow-morales-2015">Volkow, N. D., &amp; Morales, M. (2015). <strong>The brain on drugs: from reward to addiction.</strong> <em>Cell, 162</em>(4), 712–725. Comprehensive review of how addictive substances hijack the brain's reward circuitry, documenting that drugs of abuse produce dopamine surges 2–10× beyond those triggered by natural rewards — with stimulants like methamphetamine producing the highest spikes. Explains why substances override the brain's normal salience hierarchy, making everything else feel comparatively flat. <a href="https://doi.org/10.1016/j.cell.2015.07.046" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-berridge-robinson-1998">Berridge, K. C., &amp; Robinson, T. E. (1998). <strong>What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?</strong> <em>Brain Research Reviews, 28</em>(3), 309–369. Highly influential neuroscience paper establishing the critical distinction between "liking" (hedonic impact, mediated by opioid systems) and "wanting" (incentive salience, driven by dopamine). Demonstrated experimentally that dopamine creates the urgency to seek rewards — not the pleasure of receiving them — foundational to understanding why cravings can persist even as substances deliver diminishing satisfaction. <a href="https://doi.org/10.1016/S0165-0173(98)00019-8" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-koob-volkow">Koob, G. F., &amp; Volkow, N. D. (2016). <strong>Neurobiology of addiction: a neurocircuitry analysis.</strong> <em>Lancet Psychiatry, 3</em>(8), 760–773. Detailed three-stage neurocircuitry analysis of addiction (binge/intoxication, withdrawal/negative affect, preoccupation/anticipation), documenting the receptor downregulation, reduced dopamine sensitivity, and recruitment of stress systems that can make voluntary substance use increasingly feel like biological necessity. <a href="https://doi.org/10.1016/S2215-0366(16)00104-8" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-volkow-2016">Volkow, N. D., Koob, G. F., &amp; McLellan, A. T. (2016). <strong>Neurobiologic advances from the brain disease model of addiction.</strong> <em>New England Journal of Medicine, 374</em>(4), 363–371. Influential review documenting how repeated substance use progressively reduces prefrontal cortical activity — weakening inhibitory control, reducing impulse regulation, and impairing consequence evaluation — in ways that persist well into abstinence and reframe loss of control as neurological outcome rather than moral failure. <a href="https://doi.org/10.1056/NEJMra1511480" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-hyman-2006">Hyman, S. E., Malenka, R. C., &amp; Nestler, E. J. (2006). <strong>Neural mechanisms of addiction: the role of reward-related learning and memory.</strong> <em>Annual Review of Neuroscience, 29</em>, 565–598. Landmark paper explaining how dopamine links craving to environmental cues through synaptic plasticity — establishing the neurological mechanism by which people, places, and situations become triggers capable of driving compulsive use with diminishing input from conscious intention. <a href="https://doi.org/10.1146/annurev.neuro.29.051605.113009" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-everitt-robbins-2016">Everitt, B. J., &amp; Robbins, T. W. (2016). <strong>Drug addiction: updating actions to habits to compulsions ten years on.</strong> <em>Annual Review of Psychology, 67</em>, 23–50. Examines how the brain's learning and memory systems transform voluntary substance use into habitual compulsion — shifting control from goal-directed prefrontal circuits to automatic habit systems that operate below conscious awareness, helping explain why willpower alone is insufficient. <a href="https://pubmed.ncbi.nlm.nih.gov/26253543/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-lembke-2021">Lembke, A. (2021). <strong>Dopamine Nation: Finding Balance in the Age of Indulgence.</strong> Dutton. Written by Stanford's Chief of Addiction Medicine, this book translates the neuroscience of dopamine — including the wanting/liking distinction, hedonic adaptation, and the pleasure-pain balance — into clinical and human terms. Lembke's framework draws on the Berridge &amp; Robinson incentive salience model, explaining why the more we chase dopamine, the less we feel it, and why the brain of someone with addiction is not broken but recalibrated around a new biological set point. <a href="https://www.goodreads.com/book/show/55723020-dopamine-nation" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-mcewen-gianaros">McEwen, B. S., &amp; Gianaros, P. J. (2011). <strong>Stress- and allostasis-induced brain plasticity.</strong> <em>Annual Review of Medicine, 62</em>, 431–445. Describes how chronic stress reshapes the neural circuits involved in motivation, emotion, and self-regulation — providing the neurobiological bridge between early adversity and the kind of dysregulated reward-seeking that drives compulsive substance use. <a href="https://doi.org/10.1146/annurev-med-052209-100430" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-van-der-kolk">Van der Kolk, B. A. (2014). <strong>The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma.</strong> Viking Press. Connects trauma's neurobiology with compulsive behavior, emotional dysregulation, and somatic memory — explaining how the hijacked engine of addiction is often running on the fuel of unprocessed early adversity rather than pleasure-seeking alone. <a href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-mate-2008">Maté, G. (2008). <strong>In the Realm of Hungry Ghosts: Close Encounters with Addiction.</strong> Knopf Canada. Synthesizes trauma, neurobiology, and compassion-based recovery through clinical experience and lived insight — arguing that the compulsive wanting described in dopamine research is most fully understood through the lens of unmet developmental need and unprocessed pain. <a href="https://drgabormate.com/book/in-the-realm-of-hungry-ghosts/" rel="noopener" target="_blank">View on Dr. Maté's Site</a></li>
-                </ol>
-                <p class="ry-sources-note">These sources reflect the neuroscience and trauma perspectives behind this page — explaining how dopamine, stress, and memory intertwine to create craving, loss of control, and the possibility of neuroplastic recovery.</p>
-              </div>
-            </div>
-          </div>
-        </section>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Up next &nbsp; / &nbsp; Treating trauma and addiction together</div>
+            <h2><a href="trauma-addiction-evidence" class="ry-reveal" data-reveal="up">The Reckoning <span aria-hidden="true">→</span></a></h2>
+            <p>When someone is dealing with both PTSD and addiction, what happens if we treat both at the same time?</p>
+            <div class="v3-actions"><a href="brain-on-fire">Brain on Fire</a><a href="disease-of-addiction">Disease or Disorder?</a><a href="neuroplasticity">Rewire the Brain</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -748,155 +671,7 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
-  <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
+  <script src="assets/js/ry-v3.js"></script>
 
   <script>
     /* Privacy policy modal */

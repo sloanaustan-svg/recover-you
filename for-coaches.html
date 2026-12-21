@@ -13,24 +13,25 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>For Frontline Workers | You Already Know The Gap</title>
+  <title>For Frontline Workers | You Already Know the Gap | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="For counsellors, peer workers and frontline staff: something real to hand a client when your role runs out of room and they finally start asking why.">
+  <meta name="description" content="A free guide for peer workers, counsellors and frontline staff. Find a page to share about trauma and addiction, print take-home slips or download the two-page overview.">
   <meta name="keywords" content="for frontline workers, addiction counsellor resource, peer support worker, trauma psychoeducation, client handout, scope of practice">
 
-  <meta property="og:title" content="For Frontline Workers | You Already Know The Gap">
-  <meta property="og:description" content="Something real to hand a client in the moment they finally ask.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:title" content="For Frontline Workers | You Already Know the Gap | Recover-You">
+  <meta property="og:description" content="A free guide for peer workers, counsellors and frontline staff. Find a page to share about trauma and addiction, print take-home slips or download the two-page overview.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/trauma-session.webp">
+  <meta property="og:image:alt" content="Two people sitting across from each other in a quiet room.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/for-coaches">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="For Frontline Workers | You Already Know The Gap">
-  <meta name="twitter:description" content="Something real to hand a client in the moment they finally ask.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:title" content="For Frontline Workers | You Already Know the Gap | Recover-You">
+  <meta name="twitter:description" content="A free guide for peer workers, counsellors and frontline staff. Find a page to share about trauma and addiction, print take-home slips or download the two-page overview.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/trauma-session.webp">
 
   <link rel="canonical" href="https://recover-you.ca/for-coaches">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,14 +60,102 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .frontline .v3-hero {
+      --v3-title-size: clamp(70px,8.1vw,122px);
+      --fw-size: min(62vw,950px);
+      --v3-crop: calc(50% + min(20vw,310px)) 15% / var(--fw-size) var(--fw-size);
+      --v3-overlay: linear-gradient(0deg,#09090a 3%,transparent 35%,transparent 72%,#09090ae6),
+                    linear-gradient(90deg,#09090a 2%,#09090af2 11%,transparent 44%,transparent 87%,#09090a);
+      background: none var(--v3-crop) no-repeat, none var(--v3-crop) no-repeat, none var(--v3-crop) no-repeat, #09090a;
+    }
+    .frontline .v3-deck { max-width: 48%; margin-top: 20px; font-size: clamp(20px,1.7vw,26px); text-wrap: balance; }
+    .frontline .v3-intro { max-width: min(400px,45%); }
+    .frontline .v3-grid { --v3-columns: .83fr 1.17fr; }
+    .frontline .v3-punch { text-wrap: pretty; }
+    .frontline p a { font-size: inherit; }
+    .frontline .fw-dialogue strong { display: block; font-size: 14px; color: #ff8082; margin-bottom: 4px; }
+    .frontline .fw-dialogue p:nth-child(2) { padding-left: 24px; border-left: 2px solid #666; }
+    .frontline .fw-dialogue p:nth-child(2) strong { color: white; }
+    .frontline .fw-reply { margin-top: 32px; color: white; font-weight: 700; }
+    .frontline #what-clients-find { max-width: 880px; }
+    .frontline .fw-intro p { max-width: 65ch; }
+    .frontline .fw-intro .v3-actions { margin: 24px 0 36px; }
+    .frontline .fw-print, .frontline .fw-share button {
+      background: #c71920; color: white; border: none; border-radius: 3px; font: 700 16px/1.35 Lato,Arial,sans-serif; padding: 12px 18px;
+    }
+    .frontline .fw-print:hover, .frontline .fw-share button:hover { background: #a80f15; }
+    .frontline summary { font-size: clamp(17px,1.7vw,21px); letter-spacing: -.02em; padding: 24px 0; }
+    .frontline details[open] summary { color: #ff8587; }
+    .frontline .fw-slip { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 24px; background: #1b1c1e; padding: 26px 32px; }
+    .frontline .fw-slip a { font: 600 20px/1.48 Poppins,Arial,sans-serif; letter-spacing: -.02em; text-wrap: balance; }
+    .frontline .fw-slip p { margin: 8px 0 18px; }
+    .frontline .fw-slip img { width: 132px; height: auto; image-rendering: pixelated; }
+    .frontline .fw-share { display: flex; gap: 10px 16px; align-items: center; flex-wrap: wrap; font-size: 15px; color: #d9d9df; }
+    .frontline .fw-url { overflow-wrap: anywhere; user-select: all; }
+    .frontline .fw-share button { font-size: 15px; padding-inline: 16px; }
+    .frontline .fw-share [role="status"]:empty { display: none; }
+    .frontline .fw-follow { margin: 18px 0 0; }
+    .frontline .fw-follow strong { color: #ff8587; margin-right: 6px; }
+    .frontline .v3-callout { margin: 46px 0; }
+    .frontline .v3-quote { margin: 0 0 12px; }
+    .frontline figcaption { font: 700 16px/1.5 Lato,Arial,sans-serif; color: #bdbdc1; }
+    @media screen and (min-width: 761px) and (max-width: 1050px) {
+      .frontline .v3-hero { --fw-size: 70vw; min-height: 590px; }
+    }
+    @media screen and (max-width: 760px) {
+      .frontline .v3-hero {
+        min-height: 0; padding: calc(59vw + 50px) 0 24px;
+        --v3-overlay: linear-gradient(180deg,#09090a 50px,transparent calc(50px + 15vw),transparent calc(50px + 41vw),#09090a calc(50px + 71vw));
+        background: none center / cover no-repeat, none center calc(50px - 4vw) / 100% auto no-repeat, #09090a;
+      }
+      .frontline h1 { font-size: 15.3vw; }
+      .frontline .v3-intro, .frontline .v3-deck { max-width: 420px; }
+      .frontline .v3-links { grid-template-columns: 1.2fr 1fr; }
+      .frontline .v3-links a { padding: 6px; text-align: center; text-wrap: balance; }
+      .frontline .fw-slip { padding: 20px; gap: 16px; }
+    }
+    @media screen and (max-width: 560px) {
+      .frontline .fw-slip { grid-template-columns: 1fr; }
+      .frontline .fw-slip img { justify-self: center; }
+      .frontline .fw-slip a { font-size: 18px; }
+      .frontline .fw-intro .v3-actions { gap: 14px; }
+    }
+    @media print {
+      .frontline .fw-print, .frontline .fw-share button, .frontline .fw-share [role="status"], .frontline .v3-actions { display: none !important; }
+      .frontline .v3-deck, .frontline .v3-intro { max-width: none; }
+      .frontline h1 { font-size: 28pt; }
+      .frontline h1 br { display: none; }
+      .frontline .v3-section, .frontline .v3-hero { padding: 6pt 0; }
+      .frontline .v3-kicker { break-after: avoid; margin-bottom: 6pt; }
+      .frontline .v3-deck, .frontline .v3-punch { font: bold 13pt/1.3 Arial,sans-serif; margin: 6pt 0; }
+      .frontline .v3-grid > div:first-child { margin-bottom: 6pt; }
+      .frontline #statement, .frontline #scope, .frontline #how-to-share { break-inside: avoid; }
+      .frontline .v3-callout, .frontline .fw-reply { margin: 12pt 0; }
+      .frontline .fw-slip { display: grid; padding: 0; gap: 12pt; }
+      .frontline .fw-slip a { font: bold 13pt/1.2 Arial,sans-serif; text-decoration: none; }
+      .frontline .fw-slip img { width: 64pt; }
+      .frontline.slips-only .fw-slip img { width: 83pt; }
+      .frontline .fw-share { font-size: 10pt; }
+      .frontline .fw-slip p { margin: 4pt 0; }
+      .frontline .fw-follow { margin-top: 4pt; }
+      .frontline summary { font-size: 12pt; padding: 8pt 0; }
+      .frontline details[open] { padding: 0 0 8pt; }
+      .frontline.slips-only > :not(#what-clients-find), .frontline.slips-only .fw-intro,
+      .frontline.slips-only summary, .frontline.slips-only .fw-follow, .frontline.slips-only .fw-slip a span { display: none !important; }
+      .frontline.slips-only #what-clients-find { padding: 0; }
+      .frontline.slips-only details { padding: 9pt 6pt; border: 0; border-bottom: 1px dashed #888; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "For Frontline Workers | You Already Know The Gap",
-    "description": "Something real to hand a client in the moment they finally ask.",
+    "headline": "For Frontline Workers | You Already Know the Gap | Recover-You",
+    "description": "A free guide for peer workers, counsellors and frontline staff. Find a page to share about trauma and addiction, print take-home slips or download the two-page overview.",
     "url": "https://recover-you.ca/for-coaches",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -98,7 +187,7 @@
 
     <!-- Back to top button -->
     <div class="sk__back-to-top-wrap">
-      <a class="sk__back-to-top" href="#smooth-content"><span class="sk__back-to-top"></span></a>
+      <a class="sk__back-to-top" href="#smooth-content" aria-label="Back to top"><span class="sk__back-to-top"></span></a>
     </div>
 
     <!-- Mobile menu bar -->
@@ -183,7 +272,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -251,129 +339,198 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ======================== PLAIN HERO ======================== -->
-        <section class="ry-page-hero ry-hero--plain" id="page-hero">
-          <div class="container ry-page-hero__inner">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-ed-eyebrow">// For Frontline Workers</span>
-                <h1 class="ry-ed-title">You Already<br>Know <span>The Gap.</span></h1>
-                <p class="ry-ed-lead">Your client is sober, or getting there. They're asking the real questions for the first time. And your role has limits on how far you can go with them. This site is built for that moment.</p>
+        <article class="v3 frontline" aria-labelledby="frontline-title">
+          <header class="v3-hero" id="page-hero" style="background-image: var(--v3-overlay), url('images/webp/trauma-session.webp')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">For frontline workers <span>3 min read</span></div>
+              <h1 id="frontline-title">You already <br>know <em>the gap.</em></h1>
+              <p class="v3-deck">“I want to talk about my trauma.”</p>
+              <p class="v3-intro">Five minutes left in the session. You know what it took for them to say it. You also know how far your role lets you go.</p>
+              <nav class="v3-links" aria-label="Resources for workers">
+                <a href="#what-clients-find">Find a page to share <span aria-hidden="true">↓</span></a>
+                <a href="assets/Recover-you-summary.pdf" download="Recover-you-summary.pdf" target="_blank" rel="noopener">Handout (PDF) <span aria-hidden="true">↓</span></a>
+              </nav>
+            </div>
+          </header>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="the-situation" class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">The other chair</div>
+                <h2>I was that client once.</h2>
+                <p class="v3-punch">The only thing worse than hearing “Yeah, we don’t do that here” is hearing it with nothing to follow.</p>
+              </div>
+              <div>
+                <p>A 20-year-old clinical printout. A workbook written in a language that already lost them. A referral to a waitlist a month or more deep.</p>
+                <p><strong>These aren’t bridges. They’re dead ends dressed up as help.</strong></p>
+                <p>And a lot of you reading this already know what that sounds like. You came up through your own version of it. That’s part of why you do this work.</p>
+                <p>Maybe you’re a peer support worker. Maybe you’re an addictions counsellor who’d love to have that conversation and you don’t have the mandate, the clinical backing or the time.</p>
+                <p>What happens between the day somebody finally asks and the day that referral turns into an appointment?</p>
+              </div>
+            </section>
+          </div>
+
+          <section class="v3-band" id="statement">
+            <div class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">An example</div>
+                <h2>Five minutes left.</h2>
+                <p>Before you reach for a resource, find out what they meant by <em>talk.</em></p>
+              </div>
+              <div class="fw-dialogue">
+                <p><strong>Worker</strong>“I’m glad you told me. What were you hoping we could talk about today?”</p>
+                <p><strong>Client</strong>“I don’t want to get into what happened. I just want to know why I go blank every time somebody raises their voice.”</p>
+                <p><strong>Worker</strong>“We can leave the details alone. I know a page about freezing. Want to look at it together?”</p>
+                <p class="fw-reply">And if the answer’s no, put the phone down. They still wanted to talk to <em>you.</em></p>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ========================= THE SITUATION ========================= -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="the-situation">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-ed-label">// The situation</span>
-                <div class="ry-ed-rule"></div>
-                <div class="ry-ed-body">
-                  <p>A client gets stable. Or sober. Or honest for the first time. Then the questions start. Why do I keep reacting this way? Why does safety feel unfamiliar? Why does shame follow me everywhere, even when I'm trying? They're ready in a way they haven't been before.</p>
-                  <p>Sometimes it's less a question and more a statement. <em>I want to talk about my trauma.</em> Said plainly, out of nowhere, in the middle of a session about something else. You know what it took for them to say it. You also know what comes next isn't something you can fully meet.</p>
-                  <p>Not because you don't want to, but because you're working inside a scope that doesn't extend to trauma processing. You may not have the mandate, the clinical backing, or the session time to walk someone through what may be driving the addiction beneath the surface.</p>
-                  <p>So the conversation has to be handled carefully. The client, who finally feels safe enough to ask, needs more than silence, avoidance, or a referral they may not know how to use yet.</p>
-                  <p>I was that client once. The only thing worse than hearing <em>&ldquo;yeah, we don't do that here&rdquo;</em> is hearing it with nothing to follow. A 20-year-old clinical printout. A workbook written in a language that already lost them. A referral to a waitlist a month or more deep. These aren't bridges. They're dead ends dressed up as help.</p>
-                  <p>There's a level of understanding that only connects when it's spoken by someone who came up through the same fire. Not clinical distance. Not a worksheet. A voice that sounds like it knows, because it does.</p>
-                  <p>A lot of you reading this already know what that sounds like. You came up through your own version of it. That's part of why you do this work. This isn't a site written around you. It's written next to you &mdash; something you can hand a client when your role runs out of room, in the voice you'd use yourself if the session weren't ending.</p>
-                  <p>That's the gap. Recover-You is built to sit inside it. Not as a replacement for therapy, clinical care, or trauma processing, but as something real to hand someone in the moment they finally ask.</p>
-                </div>
+          <section id="what-clients-find" class="v3-wrap v3-section">
+            <div class="fw-intro">
+              <div class="v3-kicker">One page to share</div>
+              <h2>What did they ask?</h2>
+              <p>Pick the closest question. Read the page yourself first. If they want it, they can scan the code or you can copy the link. I’ve included a follow-up question for each one.</p>
+              <div class="v3-actions">
+                <button hidden type="button" class="fw-print">Print six take-home slips</button>
+                <a href="#how-to-share">Get the two-page overview <span aria-hidden="true">↓</span></a>
               </div>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+            <div class="fw-topics">
+              <details open>
+                <summary>“I got sober. Why do I feel worse?”</summary>
+                <div class="fw-slip">
+                  <div>
+                    <a href="when-sobriety-feels-worse">When Sobriety Feels Worse <span aria-hidden="true">→</span></a>
+                    <p>What can come up in early recovery when the substance is gone.</p>
+                    <div class="fw-share">
+                      <span class="fw-url">https://recover-you.ca/when-sobriety-feels-worse</span>
+                      <button hidden type="button" aria-label="Copy link to When Sobriety Feels Worse">Copy link</button>
+                      <span role="status"></span>
+                    </div>
+                  </div>
+                  <img alt="QR code for When Sobriety Feels Worse" src="images/frontline/when-sobriety-feels-worse.png" width="132" height="132">
+                </div>
+                <p class="fw-follow"><strong>Ask them</strong> “What’s been harder since you stopped using? Is anything easier?”</p>
+              </details>
+              <details>
+                <summary>“What’s my past got to do with my using?”</summary>
+                <div class="fw-slip">
+                  <div>
+                    <a href="brain-on-fire">Brain on Fire <span aria-hidden="true">→</span></a>
+                    <p>How stress, relief and substance use can get tangled up together.</p>
+                    <div class="fw-share">
+                      <span class="fw-url">https://recover-you.ca/brain-on-fire</span>
+                      <button hidden type="button" aria-label="Copy link to Brain on Fire">Copy link</button>
+                      <span role="status"></span>
+                    </div>
+                  </div>
+                  <img alt="QR code for Brain on Fire" src="images/frontline/brain-on-fire.png" width="132" height="132">
+                </div>
+                <p class="fw-follow"><strong>Ask them</strong> “Does any of that sound familiar, or is it different for you?”</p>
+              </details>
+              <details>
+                <summary>“Why do I go blank when someone raises their voice?”</summary>
+                <div class="fw-slip">
+                  <div>
+                    <a href="four-trauma-responses">The Four Trauma Responses <span aria-hidden="true">→</span></a>
+                    <p>A look at fight, flight, freeze and fawn in everyday life.</p>
+                    <div class="fw-share">
+                      <span class="fw-url">https://recover-you.ca/four-trauma-responses</span>
+                      <button hidden type="button" aria-label="Copy link to The Four Trauma Responses">Copy link</button>
+                      <span role="status"></span>
+                    </div>
+                  </div>
+                  <img alt="QR code for The Four Trauma Responses" src="images/frontline/four-trauma-responses.png" width="132" height="132">
+                </div>
+                <p class="fw-follow"><strong>Ask them</strong> “What do you wish people understood about those moments?”</p>
+              </details>
+              <details>
+                <summary>“Why am I so scared people will find out who I really am?”</summary>
+                <div class="fw-slip">
+                  <div>
+                    <a href="shame-grief-false-self">Shame &amp; the False Self <span aria-hidden="true">→</span></a>
+                    <p>What it costs to keep parts of yourself hidden.</p>
+                    <div class="fw-share">
+                      <span class="fw-url">https://recover-you.ca/shame-grief-false-self</span>
+                      <button hidden type="button" aria-label="Copy link to Shame &amp; the False Self">Copy link</button>
+                      <span role="status"></span>
+                    </div>
+                  </div>
+                  <img alt="QR code for Shame &amp; the False Self" src="images/frontline/shame-grief-false-self.png" width="132" height="132">
+                </div>
+                <p class="fw-follow"><strong>Ask them</strong> “Was there a part you recognised? Anything the author got wrong for you?”</p>
+              </details>
+              <details>
+                <summary>“EMDR, DBT… what the hell’s the difference?”</summary>
+                <div class="fw-slip">
+                  <div>
+                    <a href="types-of-therapy">Which Therapy Does What? <span aria-hidden="true">→</span></a>
+                    <p>A plain-language guide to EMDR, DBT and other approaches.</p>
+                    <div class="fw-share">
+                      <span class="fw-url">https://recover-you.ca/types-of-therapy</span>
+                      <button hidden type="button" aria-label="Copy link to Which Therapy Does What?">Copy link</button>
+                      <span role="status"></span>
+                    </div>
+                  </div>
+                  <img alt="QR code for Which Therapy Does What?" src="images/frontline/types-of-therapy.png" width="132" height="132">
+                </div>
+                <p class="fw-follow"><strong>Ask them</strong> “What would you want to ask a therapist before agreeing to anything?”</p>
+              </details>
+              <details>
+                <summary>“Who do I actually call in Alberta?”</summary>
+                <div class="fw-slip">
+                  <div>
+                    <a href="resources-alberta-health">Navigating Alberta Health <span aria-hidden="true">→</span></a>
+                    <p>Alberta intake numbers, support lines and what to say on the first call.</p>
+                    <div class="fw-share">
+                      <span class="fw-url">https://recover-you.ca/resources-alberta-health</span>
+                      <button hidden type="button" aria-label="Copy link to Navigating Alberta Health">Copy link</button>
+                      <span role="status"></span>
+                    </div>
+                  </div>
+                  <img alt="QR code for Navigating Alberta Health" src="images/frontline/resources-alberta-health.png" width="132" height="132">
+                </div>
+                <p class="fw-follow"><strong>Ask them</strong> “Would it help to look at the options together or make the call while you’re here?”</p>
+              </details>
+            </div>
+          </section>
 
-        <!-- ========================== TESTIMONY ========================== -->
-        <section id="statement">
-          <div class="container sk__py-m">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 col-xl-7">
-                <figure class="ry-testimony">
-                  <blockquote><p>This site explains the mechanics so you don't have to. The client reads why their brain works the way it does. They come back with better questions. You do the work you're there to do.</p></blockquote>
-                  <figcaption class="ry-testimony__attrib">Austan Sloan, Founder, Recover-You</figcaption>
-                </figure>
+          <section id="scope" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">Scope &amp; timing</div>
+                <h2>When to leave the page closed</h2>
+              </div>
+              <div>
+                <p>If someone’s in crisis, set the reading aside and follow your service’s crisis procedures. The <a href="resources-alberta-health#call-map-title">Alberta support guide</a> lists places to call.</p>
+                <p>Recover-You is psychoeducation. I write about trauma and addiction from lived experience and research. I can’t diagnose anyone, provide therapy or replace clinical care.</p>
+                <p>A client might recognise every word on a page. That still doesn’t tell either of us what happened to them. They get to decide what fits and how much they want to share.</p>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== WHAT CLIENTS WILL FIND ==================== -->
-        <section id="what-clients-find">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-ed-label">// What clients will find here</span>
-                <div class="ry-ed-rule"></div>
-                <div class="ry-ed-body">
-                  <p>Trauma theory, neuroscience, shame, survival responses, therapy options, and Alberta-specific pathways. Plain language, lived experience, grounded in research. No clinical jargon. No soft landings.</p>
-                </div>
-                <div class="ry-ed-grid">
-                  <div class="ry-ed-grid__item"><strong>Why trauma drives addiction</strong><p>How survival adaptations become substance use, and why abstinence alone so often fails to hold.</p></div>
-                  <div class="ry-ed-grid__item"><strong>What the nervous system is actually doing</strong><p>Fight, flight, freeze, fawn as biological responses. Not character defects.</p></div>
-                  <div class="ry-ed-grid__item"><strong>Shame and the false self</strong><p>How chronic shame shapes identity, and what shifts when someone finally sees the pattern.</p></div>
-                  <div class="ry-ed-grid__item"><strong>Why sobriety can feel worse before it feels better</strong><p>The neuroscience of early recovery, so clients don't read a normal stage as failure.</p></div>
-                  <div class="ry-ed-grid__item"><strong>What different therapies are designed to do</strong><p>EMDR, ART, DBT, IFS, somatic work. In plain language, so clients can ask informed questions.</p></div>
-                  <div class="ry-ed-grid__item"><strong>Alberta-specific pathways</strong><p>Programs, services, and trauma-informed supports across the province, broken down and accessible.</p></div>
-                </div>
+          <section class="v3-wrap v3-section" id="how-to-share">
+            <div class="v3-narrow">
+              <div class="v3-kicker">How to share it</div>
+              <h2>“You’ve been asking good questions. This might put some language to it.”</h2>
+              <p>That’s enough. No intake. No referral form. It’s a free website. Ask if they’d prefer a link, something on paper or a few minutes to read it with you.</p>
+              <p>And next time, if they tell you, “I read that thing you gave me and half of it was bullshit,” I’d be curious.</p>
+              <p class="v3-punch">Which half?</p>
+              <figure class="v3-callout">
+                <blockquote class="v3-quote">This isn’t a site written around you. It’s written next to you.</blockquote>
+                <figcaption>Austan Sloan, founder of Recover-You</figcaption>
+              </figure>
+              <div class="v3-actions">
+                <a href="assets/Recover-you-summary.pdf" download="Recover-you-summary.pdf" target="_blank" rel="noopener">Download the two-page overview (PDF) ↓</a>
+                <a href="start-here">Start Here <span aria-hidden="true">→</span></a>
+                <a class="v3-top" href="#page-hero">Back to top ↑</a>
+                <button hidden type="button" data-v3-print>Print the full guide</button>
               </div>
             </div>
-          </div>
-        </section>
-
-        <!-- ===================== WHAT THIS SITE IS NOT ===================== -->
-        <section id="scope">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-ed-label">// What this site is not</span>
-                <div class="ry-ed-rule"></div>
-                <div class="ry-ed-body" style="margin-bottom:32px;">
-                  <p>Some clients aren't ready for this yet. Newly sober, actively destabilized, in crisis &mdash; stabilization comes first. You know your clients. Use your judgment on timing.</p>
-                </div>
-                <div class="ry-scope-box">
-                  <p>Recover-You is <strong>not therapy</strong>. It doesn't diagnose, doesn't treat, and doesn't replace clinical care. It won't push someone into trauma processing before they're ready, and it's explicit about that.</p>
-                  <p>What it is: psychoeducation. Language, context, and direction, so clients can understand what's happening inside them and have better conversations with the people already supporting them.</p>
-                  <p><strong>The goal isn't to open everything at once. It's to make sure that when someone is ready to face it, they're not walking in blind.</strong></p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ========================= HOW TO SHARE ========================= -->
-        <section id="how-to-share">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-ed-label">// How to share it</span>
-                <div class="ry-ed-rule"></div>
-                <div class="ry-ed-body">
-                  <p>However feels right. There's no referral form, no intake process, no organization on the other end. It's a website. You can mention it, text the URL, leave the page open.</p>
-                  <p><em>&ldquo;You've been asking good questions. This might put some language to it.&rdquo;</em></p>
-                  <p>That's enough. The site will do the rest.</p>
-                  <p>If it helps to have something physical &mdash; a two-page overview you can print and leave with someone &mdash; <a href="assets/recover-you-summary.pdf" download>download the reference sheet here</a>.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ============================= CTA ============================= -->
-        <section class="ry-ed-cta">
-          <div class="container">
-            <h2>Free. No Sign-Up. No Agenda.</h2>
-            <p>A survivor-built resource for the people who are finally ready to ask why.</p>
-            <a class="ry-ed-cta__link" href="start-here">Explore the Site &rarr;</a>
-          </div>
-        </section>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -476,153 +633,38 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+      const guide = document.querySelector('.frontline');
+      const printSlips = guide.querySelector('.fw-print');
+      printSlips.hidden = false;
+      printSlips.addEventListener('click', function () {
+        guide.classList.add('slips-only');
+        window.print();
       });
-    })();
-  </script>
+      window.addEventListener('afterprint', function () { guide.classList.remove('slips-only'); });
 
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
+      // Always share the public address, even when previewing a local file.
+      guide.querySelectorAll('.fw-share').forEach(function (row) {
+        const button = row.querySelector('button');
+        const url = row.querySelector('.fw-url');
+        const status = row.querySelector('[role="status"]');
+        button.hidden = false;
+        button.addEventListener('click', async function () {
+          try {
+            await navigator.clipboard.writeText(url.textContent);
+            status.textContent = 'Link copied';
+          } catch {
+            const range = document.createRange();
+            range.selectNodeContents(url);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            status.textContent = 'Link selected. Use Copy on your device.';
           }
         });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
+      });
     })();
   </script>
 

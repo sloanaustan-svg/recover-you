@@ -13,23 +13,23 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>DSM vs ICD: Navigating the Diagnosis Gap | Recover-You</title>
+  <title>The Diagnostic Divide | DSM vs. ICD and Complex PTSD | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="The DSM rejected complex trauma twice. The ICD-11 recognised C-PTSD in 2022. What the two manuals disagree about, why it changes what care you can ask for, and how to use the language either way.">
+  <meta name="description" content="Austan Sloan on collecting diagnoses, finding Judith Herman’s work and why complex PTSD has its own entry in ICD-11 but not in DSM-5-TR.">
   <meta name="keywords" content="DSM vs ICD, ICD-11 complex PTSD, CPTSD diagnosis, DESNOS, developmental trauma disorder, DSM-5 criterion D, PTSD symptom clusters, Alberta ACE survey">
 
-  <meta property="og:title" content="The Diagnostic Divide">
-  <meta property="og:description" content="Why the DSM missed C-PTSD &mdash; and how the ICD finally caught up.">
+  <meta property="og:title" content="The Diagnostic Divide | DSM vs. ICD and Complex PTSD | Recover-You">
+  <meta property="og:description" content="Austan Sloan on collecting diagnoses, finding Judith Herman’s work and why complex PTSD has its own entry in ICD-11 but not in DSM-5-TR.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/dsm-explained">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="The Diagnostic Divide | Recover-You">
-  <meta name="twitter:description" content="Same phenomenon. Two frameworks. Only one gives complex trauma its own home.">
+  <meta name="twitter:title" content="The Diagnostic Divide | DSM vs. ICD and Complex PTSD | Recover-You">
+  <meta name="twitter:description" content="Austan Sloan on collecting diagnoses, finding Judith Herman’s work and why complex PTSD has its own entry in ICD-11 but not in DSM-5-TR.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/dsm-explained">
@@ -59,8 +59,146 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- DSM/ICD page layer (manuals, rulings, criteria diagram, scripts) -->
-  <link href="assets/css/ry-dsm.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
+  <style>
+    @media screen {
+      .divide [tabindex="-1"]:focus { outline:none; }
+      .divide .v3-hero { --v3-title-size:min(6.75vw,98px); position:relative; overflow:hidden; background:#09090a; min-height:clamp(610px,47vw,800px); }
+      .divide .v3-hero .ry-page-hero__bg { position:absolute; inset:52% 0 auto auto; width:min(61vw, calc(50% + 180px)); height:auto; aspect-ratio:16/9; background:center/cover no-repeat; transform:translateY(-50%); filter:brightness(1.12); mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(180deg,transparent,#000 13% 80%,transparent); mask-composite:intersect; }
+      .divide .v3-hero .v3-wrap { position:relative; z-index:2; }
+      .divide .v3-deck, .divide .v3-intro { max-width:40%; text-wrap:pretty; }
+      .divide .v3-links { width:fit-content; }
+      .divide .split { display:grid; grid-template-columns:1fr 1fr; gap:6%; align-items:center; }
+      .divide figure.ry-figure { max-width:540px; margin-inline:auto; }
+      .divide .ry-figure img { border-radius:4px; }
+      .divide .ry-zoom-btn { position:static; margin-top:12px; }
+      .divide .plan h3 { border-top:1px solid var(--line); padding-top:24px; margin-top:30px; }
+      .divide #how-to-use { position:relative; isolation:isolate; background:radial-gradient(ellipse 43% 72% at 0 32%,#a966251c,transparent),radial-gradient(ellipse 38% 68% at 100% 72%,#a5552c1a,transparent),#121315; }
+      .divide .room-light { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; }
+      .divide #how-to-use .ry-hero-particles-toggle { bottom:16px; right:clamp(72px,7vw,96px); top:auto; }
+      .divide #how-to-use .ry-hero-particles-toggle:not([hidden]) + .v3-wrap { padding-bottom:max(76px,clamp(64px,7vw,102px)); }
+      .divide p a { font-size:inherit; }
+      .divide #where-next h2 a { font:inherit; text-decoration:none; letter-spacing:inherit; display:inline-block; }
+      .divide #where-next h2 span { color:var(--accent); }
+      .divide .v3-punch, .divide .v3-quote { text-wrap:pretty; }
+    }
+    @media screen and (max-width:1100px) {
+      .divide .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+      .divide .v3-links a { justify-content:center; }
+      .divide .v3-links a:not(:first-child) { background:#212124; border-radius:3px; }
+    }
+    @media screen {
+      .divide #why .v3-lead { margin-bottom:1em; color:white; }
+      .divide #why .v3-punch { padding-left:22px; border-left:3px solid var(--accent); margin-block:32px; }
+      .divide .manuals { background:linear-gradient(105deg,#101b1e,#101112 52%,#21160f); }
+      .divide .books,.divide .comparison { display:grid; grid-template-columns:1fr 1fr; gap:clamp(22px,3.6vw,56px); }
+      .divide .dsm { --ink:#a7d9d5; --wash:#152828; --line-colour:#345352; }
+      .divide .icd { --ink:#efba81; --wash:#332316; --line-colour:#6c4930; }
+      .divide .books { gap:20px; }
+      .divide .book { position:relative; border-radius:4px 12px 12px 4px; background:linear-gradient(100deg,var(--wash),#10111366),var(--wash); border:1px solid var(--line-colour); padding:clamp(30px,3.6vw,52px) clamp(24px,3.2vw,42px) clamp(28px,3vw,40px) clamp(50px,5vw,70px); box-shadow:inset 12px 0 13px -13px #ffffff4d, 0 10px 18px #0003; }
+      .divide .book::before { content:""; position:absolute; top:0; bottom:0; left:5%; width:4px; background:linear-gradient(90deg,#0002,#0006 55%,#ffffff0d); }
+      .divide .book h3,.divide .comparison h3 { font:400 clamp(46px,4.3vw,64px)/1 'Bebas Neue',Impact,sans-serif; color:var(--ink); letter-spacing:0; margin:0; }
+      .divide .book .publisher,.divide .comparison h4 { font:700 13px/1.45 Lato,Arial,sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--ink); }
+      .divide .book .publisher { margin:10px 0 20px; padding:0 0 18px; border-bottom:1px solid var(--line-colour); }
+      .divide .canada { margin:38px auto 0; max-width:760px; }
+      .divide #said-no h2 em { color:#ff5557; font-style:normal; }
+      .divide #said-no h3 { margin-top:28px; font-size:21px; }
+      .divide .split > img { width:100%; height:auto; }
+      .divide .stamp { mask-image:radial-gradient(ellipse closest-side,#000 76%,transparent 100%); }
+      .divide .province { grid-column:1; grid-row:1; mask-image:radial-gradient(ellipse closest-side,#000 68%,transparent 100%); }
+      .divide .criteria-band { background:linear-gradient(#131416,#101112 42%,#141517); }
+      .divide #criteria { padding-top:clamp(84px,8vw,112px); max-width:1010px; margin:auto; }
+      .divide #criteria h2 { max-width:760px; margin-bottom:42px; }
+      .divide .comparison > div { padding-top:24px; border-top:2px solid var(--ink); }
+      .divide .comparison h4 { margin:23px 0 12px; }
+      .divide .comparison ul { margin:0; padding:0; list-style:none; }
+      .divide .comparison li { display:flex; align-items:center; gap:15px; margin-bottom:5px; padding:12px 16px; background:var(--wash); line-height:1.4; color:white; }
+      .divide .comparison b { color:var(--ink); width:24px; flex:none; font:600 18px/1.35 Poppins,Arial,sans-serif; }
+      .divide .comparison .criterion-d { box-shadow:inset 3px 0 var(--ink); background:#214041; }
+      .divide .comparison p { font-size:17px; margin:12px 0; }
+      .divide .scope { font-size:16px; margin-top:22px; border-top:1px solid var(--line); padding-top:20px; color:#c2c0bd; }
+      .divide .lettering { border-top:1px solid var(--line-colour); margin-top:22px; padding-top:5px; }
+      .divide .gate,.divide #about { margin-top:clamp(46px,5vw,70px); }
+      .divide .v3-deck span { white-space:nowrap; }
+      .divide .v3-hero .v3-deck { text-wrap:balance; }
+      .divide #about .v3-quote { margin-bottom:0; }
+      .divide #about,.divide #why-matter { scroll-margin-top:88px; }
+      .divide .v3-links { text-shadow:0 1px 5px #050506; }
+    }
+    @media screen and (max-width:800px) {
+      .divide .v3-hero { padding:calc(50vw + 48px) 0 24px; min-height:0; }
+      .divide .v3-hero .ry-page-hero__bg { top:46px; width:100%; transform:none; mask-image:linear-gradient(180deg,transparent,#000 15% 70%,transparent); }
+      .divide #page-hero .ry-hero-particles-toggle { top:calc(40vw + 24px); bottom:auto; }
+      .divide h1 { font-size:min(14.6vw,97px); }
+      .divide .v3-deck { max-width:520px; }
+      .divide .v3-links { width:100%; max-width:440px; }
+      .divide .v3-links a:first-child { padding:0 5px; }
+      .divide .split,.divide .books,.divide .comparison { grid-template-columns:1fr; gap:28px; }
+      .divide .split > img { max-width:410px; margin:auto; }
+      .divide .province { grid-column:auto; grid-row:auto; }
+      .divide .book { padding:28px 24px 28px 11%; }
+      .divide .comparison li { padding:12px; gap:7px; font-size:17px; }
+      .divide #criteria { padding-top:66px; }
+      .divide #criteria h2 { margin-bottom:25px; }
+      .divide .v3-hero .v3-kicker span { margin-left:5px; padding-left:7px; }
+      .divide .v3-hero .v3-kicker { letter-spacing:.08em; }
+      .divide .split:has(.ry-figure) .ry-figure { grid-row:1; }
+    }
+    @media screen and (max-width:370px) {
+      .divide .v3-hero .v3-kicker { font-size:10px; }
+      .divide .v3-links a { font-size:12.5px; }
+    }
+    @media print {
+      @page { margin:.65in .75in .7in; }
+      .divide #where-next,.divide .v3-actions,.divide .ry-zoom-btn,.divide .v3-hero .v3-kicker span,.divide br { display:none!important; }
+      .divide .v3-section,.divide .v3-hero,.divide #why { min-height:0; padding:0!important; }
+      .divide .v3-narrow { max-width:none; }
+      .divide .v3-kicker { font:bold 9pt/1.3 Arial,sans-serif; letter-spacing:.11em; margin-bottom:7pt; }
+      .divide h1 { font:bold 29pt/1.08 Arial,sans-serif; text-transform:none; margin:0 0 7pt; }
+      .divide h2 { font:bold 20pt/1.15 Arial,sans-serif; margin:0 0 10pt; }
+      .divide h3 { font:bold 14pt/1.15 Arial,sans-serif; margin:12pt 0 5pt; }
+      .divide p,.divide p a,.divide .v3-lead { font:11.5pt/1.35 Arial,sans-serif; margin:0 0 8pt; }
+      .divide .v3-quote,.divide .v3-punch { font:bold 14pt/1.25 Arial,sans-serif; margin:11pt 0; }
+      .divide .v3-callout { padding-left:12pt; border-color:#ab1619; }
+      .divide :is(#manuals,#said-no,#big-year,#across,#how-to-use,#sources) { break-before:page; }
+      .divide .v3-deck { font:bold 13pt/1.2 Arial,sans-serif; margin:0 0 4pt; }
+      .divide :is(#why,#fair-look,#alberta,#criteria,#about,#bottom-line) { margin-top:20pt; }
+      .divide .v3-hero .v3-wrap::before { content:""; display:block; height:102pt; margin-bottom:13pt; background:url('images/webp/dsm-hero.webp') center 9% / cover no-repeat!important; print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+      .divide #why p:not(.v3-punch) { font-size:11pt; line-height:1.29; margin-bottom:6pt; }
+      .divide .books,.divide .comparison { display:grid; grid-template-columns:1fr 1fr; gap:20pt; margin:14pt 0; }
+      .divide .books > div,.divide .comparison > div { border-top:2pt solid #666; }
+      .divide .books h3,.divide .comparison h3 { margin:7pt 0 4pt; }
+      .divide .books .publisher { font:bold 10pt/1.25 Arial,sans-serif; }
+      .divide .books p { font:11pt/1.29 Arial,sans-serif; }
+      .divide .canada { border-top:1px solid #aaa; padding-top:10pt; }
+      .divide #big-year p:not(.v3-punch) { font:10.6pt/1.23 Arial,sans-serif; margin-bottom:5pt; }
+      .divide #criteria { margin-top:14pt; }
+      .divide #criteria h2 { font-size:16pt; }
+      .divide .comparison { margin:8pt 0; }
+      .divide .comparison h3 { font-size:12pt; }
+      .divide .comparison h4 { font:bold 10pt/1.2 Arial,sans-serif; margin:6pt 0 3pt; text-transform:none; }
+      .divide .comparison ul { list-style:none; margin:0 0 5pt; padding:0; }
+      .divide .comparison li { font:10pt/1.18 Arial,sans-serif; display:flex; margin:0; padding:2pt 0; border-top:1px solid #ccc; }
+      .divide .comparison b { width:16pt; flex:none; }
+      .divide #big-year #criteria p { font-size:10pt; }
+      .divide #big-year .v3-punch { font-size:12pt; margin:6pt 0; }
+      .divide .lettering,.divide .gate { margin-top:8pt; }
+      .divide #across .split { display:grid; grid-template-columns:1fr 215pt; gap:18pt; align-items:center; }
+      .divide figure.ry-figure { display:block!important; }
+      .divide figure.ry-figure figcaption { font:9pt/1.2 Arial,sans-serif; margin:6pt 0 0; }
+      .divide #across .v3-punch { font-size:13pt; }
+      .divide #how-to-use p,.divide #how-to-use p a,.divide #bottom-line p:not(.v3-quote) { font:11pt/1.3 Arial,sans-serif; margin:0 0 6pt; }
+      .divide #how-to-use .v3-punch { font-weight:bold; }
+      .divide #sources * { background:transparent!important; }
+      .divide #sources summary { font:bold 13pt/1.15 Arial,sans-serif; padding:12pt 0 8pt; }
+      .divide #sources details[open] { padding-bottom:9pt; }
+      .divide #sources details p,.divide #sources details a { font:11.5pt/1.34 Arial,sans-serif; margin-bottom:7pt; }
+      .divide a,.divide #sources details a { text-decoration:underline; text-decoration-color:#777; text-underline-offset:2px; }
+      .divide a[href^="https"]::after { content:none; }
+      .divide :focus-visible { outline:none!important; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -68,7 +206,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "The Diagnostic Divide",
-    "description": "How the DSM and the ICD diverged over complex trauma, why the DSM rejected it twice, and what the ICD-11 recognition of C-PTSD changes for people seeking care.",
+    "description": "Austan Sloan on collecting diagnoses, finding Judith Herman’s work and why complex PTSD has its own entry in ICD-11 but not in DSM-5-TR.",
     "url": "https://recover-you.ca/dsm-explained",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -185,7 +323,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,483 +390,248 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/dsm-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Two Manuals</span>
-              <h1 class="ry-page-hero__title">The Diagnostic Divide</h1>
-              <p class="ry-page-hero__sub">Why the DSM missed C-PTSD &mdash; and how the ICD finally caught up.</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
+        <article class="v3 divide" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero" data-hero-particles="corridor" tabindex="-1">
+            <div class="ry-page-hero__bg v3-screen" style="background-image:url('images/webp/dsm-hero.webp')"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; DSM vs. ICD <span>10 min read</span></div>
+              <h1 id="article-title">The Diagnostic <br><em>Divide</em></h1>
+              <p class="v3-deck">Why the DSM missed <span>C-PTSD</span> and how the ICD finally caught up.</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#why">Start reading ↓</a><a href="#manuals">The manuals</a><a href="#criteria">PTSD vs. C-PTSD</a><a href="#sources">Sources &amp; PDF</a>
+              </nav>
+            </div>
+            <button type="button" class="ry-hero-particles-toggle v3-screen" hidden>Pause animation</button>
+          </header>
 
-        <!-- ==================== WHY C-PTSD CHANGED EVERYTHING ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+          <section id="why" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">On the receiving end</div>
+            <h2>Why C-PTSD changed everything</h2>
+            <p class="v3-lead">There’s a particular irony in the fact that I’m the one writing this.</p>
+            <p>I’ve spent most of my life on the receiving end of these manuals, collecting diagnoses the way some people collect parking tickets. ADHD here. Generalized anxiety there. Alcohol and substance use somewhere in the middle. Each one handed to me by someone who had presumably read the relevant pages with far more clinical composure than I ever could.</p>
+            <p class="v3-punch">I wasn’t reading the DSM. For most of my life, it had been reading and interpreting me.</p>
+            <p>So the fact that I’ve now spent genuine time pulling apart two international diagnostic frameworks, comparing their structures, tracing their disagreements, reading the footnotes, is not something I would have predicted. But here we are.</p>
+            <p>And being clinically overwhelmed by something for most of your life doesn’t strip you of the right to eventually look at it clearly. If anything, it earns you one.</p>
+            <p>Reading my diagnoses used to feel like reading a horoscope about myself. Half of it eerily accurate, the other half a confident swing and a miss. I’d catch myself trying to make the descriptions fit, convincing myself “yep, that must be me,” even when it didn’t register with me at all. Nothing explained the identity collapse, the chronic guilt, the emotional whiplash, or why recovery felt like something you performed.</p>
+            <p>Then I found Judith Herman’s work. Immense validation from start to finish. The experience was something like reading a lottery ticket number by number, growing more excited as each one matched. Except this lottery ticket offered no money. In a lot of ways, it offered something better. A framework for finally understanding yourself.</p>
+            <p>But validation and frustration arrived together. To read Herman and van der Kolk is to realize how long this understanding existed before it reached you. And then to learn how long the people who named your experience most accurately had been making the case for a diagnosis.</p>
+            <p>Their frustration and mine turned out to rhyme.</p>
+            <p>What follows is what I found when I started pulling on that thread.</p>
+          </section>
 
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">15 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/DSM-vs-ICD.pdf" download="DSM-vs-ICD-Recover-You.pdf" data-fathom-event="download-pdf-dsm-vs-icd" aria-label="Download the full The Diagnostic Divide page as a printable PDF, 7 pages, 356 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>7 pages</span><span>356 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <span class="ry-section-eyebrow"><i>//</i> Understanding the Systems Behind the Labels</span>
-                <h2 class="ry-eyebrow-h">In a World of Mental Health Labels<br><span class="ry-hl">Why C-PTSD Changed Everything</span></h2>
-                <div class="ry-prose">
-<p>There's a particular irony in the fact that I'm the one writing this.
-</p><p>I've spent most of my life on the receiving end of these manuals, collecting diagnoses the way some people collect parking tickets. ADHD here. Generalized Anxiety there. Alcohol and substance use somewhere in the middle. Each one handed to me by someone who had presumably read the relevant pages with far more clinical composure than I ever could. I wasn't reading the DSM. The opposite had been true. For all my life, it had been effectively reading and interpreting me.</p>
-<p>So the fact that I've now spent genuine time pulling apart two international diagnostic frameworks (comparing their structures, tracing their disagreements, reading the footnotes) is not something I would have predicted. But here we are. And being clinically overwhelmed by something for most of your life doesn't strip you of the right to eventually look at it clearly. If anything, <em>it earns you one.</em></p>
-<p>Reading my diagnoses used to feel like reading a Chinese horoscope about myself. Half of it eerily accurate, the other half a confident swing and a miss. I'd catch myself trying to make the descriptions fit, convincing myself <em>"yep, that must be me,"</em> even when it didn't register with me at all. Nothing explained the identity collapse, the chronic guilt, the emotional whiplash, or why recovery felt like something you performed.</p>
-<p>Then I found Judith Herman's work. Immense validation from start to finish. The experience was something like reading a lottery ticket number by number, growing more excited as each one matched. Except this lottery ticket offered no money. In a lot of ways, it offered something better: a framework for finally understanding yourself.</p>
-<p>But validation and frustration arrived together. To read Herman (and van der Kolk, who was pushing the same case) is to realize how long this understanding existed before it reached you. And then to learn that the DSM rejected their proposals. <em>Twice.</em> That the people who named your experience most accurately spent decades being told by the official record that the evidence wasn't sufficient. Their frustration and mine turned out to rhyme.</p>
-<p>What follows is what I found when I started pulling on that thread.</p>
+          <section id="manuals" class="manuals">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">A tale of two manuals</div>
+              <h2>DSM vs. ICD</h2>
+              <p class="v3-lead">Both manuals exist to standardize diagnosis. When it comes to complex trauma, they arrived at very different conclusions.</p>
+              <div class="books">
+                <div class="book dsm">
+                  <h3>DSM-5-TR</h3>
+                  <p class="publisher">American Psychiatric Association</p>
+                  <p>The <em>Diagnostic and Statistical Manual of Mental Disorders</em> is widely used by clinicians in Canada and the U.S.</p>
+                  <p>Its PTSD diagnosis covers a range of responses to trauma, including changes in how you see yourself and how connected you feel to other people.</p>
+                  <p><strong>You won’t find complex PTSD listed as a separate diagnosis.</strong></p>
                 </div>
-                <div class="ry-note" style="margin-top:30px;">
-                  <span class="ry-note__label">Where this leaves you</span>
-<p>In Alberta and most of North America, the DSM-5 still governs official diagnosis. But the <strong>ICD-11</strong>, the global standard, now recognizes <strong>C-PTSD</strong> as its own distinct condition. That shift matters more than it might sound. It means the problem was never you, your symptoms, or your story. It's that the system took decades to catch up to what survivors already knew.</p>
+                <div class="book icd">
+                  <h3>ICD-11</h3>
+                  <p class="publisher">World Health Organization</p>
+                  <p>The <em>International Classification of Diseases</em> covers physical and mental health conditions worldwide.</p>
+                  <p>The eleventh revision was adopted in 2019 and came into effect in 2022. It gives post-traumatic stress disorder and complex post-traumatic stress disorder their own entries.</p>
+                  <p><strong>PTSD is 6B40. Complex PTSD is 6B41.</strong></p>
                 </div>
               </div>
+              <p class="canada"><strong>Here in Canada,</strong> a clinician can use DSM language in an assessment while the health system uses ICD-10-CA for reporting. Canada hasn’t set a date for the switch to ICD-11.</p>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+          </section>
 
-        <!-- ==================== A TALE OF TWO MANUALS ==================== -->
-        <!-- The scales in this transparent PNG are solid black: on the page
-             background the beam and fulcrum disappeared and the drawing read
-             as two unrelated stacks of books. It needs the light plate. -->
-        <section id="manuals">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center">
-              <div class="col-12 col-lg-5 margin-30px-bottom">
-                <figure class="ry-figure" style="margin:0;">
-                  <div class="ry-sheet ry-sheet--plate">
-                    <img src="images/dsm-icd-books.png" alt="A set of scales tipped in favour of ICD-11, which wears a crown, over a smaller stack of DSM-5" width="800" height="800" loading="lazy" decoding="async">
+          <section id="fair-look" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">A fair look at the DSM</div>
+            <h2>It’s a diagnostic manual.</h2>
+            <p class="v3-punch">A very good one, for what it was built to handle.</p>
+            <p>The DSM isn’t the villain here. It describes symptoms clearly enough that clinicians, researchers and systems are all working from the same page.</p>
+            <p>If you bring your car to a mechanic after blowing the same tire on the same curb for the second time this year, they’ll replace the tire, maybe a tie rod, and send you on your way. Your mechanic isn’t handing you a pamphlet for driving classes. Nor are they asking why you keep clipping that curb.</p>
+            <p>The part got fixed. The reason it keeps failing didn’t come up.</p>
+            <p>That’s the limitation for trauma survivors. Symptoms can be catalogued, but the story that produced them often goes unspoken. Anxiety, depression and substance use disorders can all be correctly diagnosed while the chronic relational trauma underneath them goes completely unaddressed.</p>
+            <p>You leave with an accurate label and no map to what’s underneath it.</p>
+          </section>
+
+          <section id="said-no" class="v3-band">
+            <div class="v3-wrap v3-section split">
+              <div class="copy">
+                <div class="v3-kicker">Two proposals</div>
+                <h2>The DSM said “no.” <em>Twice.</em></h2>
+                <p>Two different proposals, nearly two decades apart. Neither made it into the manual as a separate diagnosis.</p>
+                <h3>DSM-IV &nbsp;·&nbsp; 1994</h3>
+                <p>Disorders of Extreme Stress, Not Otherwise Specified (DESNOS) was an early attempt to describe what we now call complex PTSD. In the field trials, most people who met the proposed criteria also met criteria for PTSD. The DSM included many of the features in its description of PTSD.</p>
+                <h3>DSM-5 &nbsp;·&nbsp; 2013</h3>
+                <p>Developmental Trauma Disorder was proposed specifically for children exposed to chronic interpersonal trauma. The proposal wasn’t accepted. The evidence and the boundaries of the diagnosis were still being debated.</p>
+                <p>These weren’t minor procedural debates. Depression here, anxiety there, substance use somewhere else. Still no single explanation for why all of those things were happening to the same person at the same time.</p>
+              </div>
+              <img class="stamp v3-screen" src="images/webp/dsm-denied.webp" width="1024" height="1024" loading="lazy" alt="Illustration of a red DENIED stamp on the proposed criteria for Developmental Trauma Disorder.">
+            </div>
+          </section>
+
+          <section id="alberta" class="v3-wrap v3-section split">
+            <div class="copy">
+              <div class="v3-kicker">Local connection &nbsp; / &nbsp; 2014</div>
+              <h2>Alberta was paying attention.</h2>
+              <p>While the DSM-5 decision was still fresh, two pieces of work came out of this province that I think are worth reading together.</p>
+              <p>In a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4032083/">commentary</a> from the University of Alberta and CASA’s Trauma and Attachment Program, A. Bremness and Wanda Polzin called the exclusion of Developmental Trauma Disorder a missed opportunity. They went further. If there were only going to be one trauma diagnosis, they argued, it would more accurately be developmental in nature.</p>
+              <p>That same year, the <a href="https://policywise.com/wp-content/uploads/resources/2016/07/345_ALBERTA_ADVERSE_CHILDHOOD_EXPERIENCES_SURVEY_FINAL_JULY_2014.pdf">Alberta Adverse Childhood Experiences Survey</a> published findings from 1,207 adults. The odds of reporting a mental health or substance dependence diagnosis were about 5½ times as high for those with three or more adverse childhood experiences as for those with none.</p>
+              <p>That survey can’t tell you what belongs in the DSM. It does make a pretty good case for asking about somebody’s childhood.</p>
+            </div>
+            <img class="province v3-screen" src="images/webp/icd-lens.webp" width="1024" height="1024" loading="lazy" alt="An illustrated clinician beside an outline of Alberta.">
+          </section>
+
+          <section id="big-year" class="criteria-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-narrow">
+                <div class="v3-kicker">My opinion &nbsp; / &nbsp; Criterion D</div>
+                <h2>2013 was a big year for the DSM.</h2>
+                <p>Something else happened in that same revision cycle that I haven’t been able to stop thinking about.</p>
+                <p>DSM-IV had grouped avoidance and emotional numbing together. DSM-5 separated them and expanded the criteria. PTSD went from three symptom clusters to four. It also got a dissociative subtype.</p>
+                <p>The cluster I keep coming back to is Criterion D. Negative changes in thinking and mood. Persistent negative beliefs about yourself. Distorted blame. Diminished interest. Feeling detached from other people. An inability to experience positive emotions.</p>
+                <p class="v3-punch">That should sound familiar by now.</p>
+                <p>In the same edition that left Developmental Trauma Disorder out, the DSM absorbed a portion of what trauma clinicians had been describing into the existing PTSD framework.</p>
+                <p>This is my opinion. I want to be clear about that. But it’s hard for me to read Criterion D as anything other than a half-measure. A way of acknowledging that the classical PTSD definition wasn’t capturing the full picture without actually recognizing C-PTSD as its own condition.</p>
+                <p>Whether that was a deliberate compromise, a limit of the evidence threshold, or just how large institutional frameworks evolve, I can’t say.</p>
+              </div>
+              <div id="criteria">
+                <div class="v3-kicker">The symptom clusters &nbsp; / &nbsp; Adults</div>
+                <h2>PTSD and C-PTSD across the manuals</h2>
+                <div class="comparison">
+                  <div class="dsm">
+                    <h3>DSM-5-TR</h3>
+                    <h4>PTSD</h4>
+                    <ul role="list">
+                      <li><b>B</b>Intrusions, such as memories or nightmares</li>
+                      <li><b>C</b>Avoidance</li>
+                      <li class="criterion-d"><b>D</b>Changes in thinking and mood</li>
+                      <li><b>E</b>Changes in arousal and reactivity</li>
+                    </ul>
+                    <p>Symptoms from all four groups are required. The 2022 text revision kept the DSM-5 criteria for PTSD.</p>
+                    <div class="lettering">
+                      <p>If you’ve read the DSM criteria closely, you’ll notice they run from A through H, which makes it look like far more than four categories. That confused me too. Only B, C, D and E are symptom clusters. A covers exposure. F, G and H cover duration, distress or impairment, and exclusions.</p>
+                      <p><strong>Four clusters. Eight letters. Classic DSM energy.</strong></p>
+                    </div>
                   </div>
-                </figure>
-              </div>
-              <div class="col-12 col-lg-6 offset-lg-1">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> A Tale of Two Manuals</span>
-                  <h2 class="ry-eyebrow-h">DSM vs. <strong>ICD</strong></h2>
-                </div>
-                <blockquote class="ry-pullquote">Both manuals exist to standardize diagnosis. When it comes to complex trauma, they arrived at very different conclusions.</blockquote>
-                <ul class="ry-manuals">
-                    <li class="ry-manual">
-                      <div class="ry-manual__head">
-                        <span class="ry-manual__name">DSM</span>
-                        <span class="ry-manual__scope">U.S.-based</span>
-                      </div>
-                      <p class="ry-manual__body">Produced by the American Psychiatric Association. It governs North American diagnosis and insurance billing, which means whatever the DSM recognizes or ignores doesn't just shape academic debate. It shapes whether people get the right treatment.</p>
-                    </li>
-                    <li class="ry-manual">
-                      <div class="ry-manual__head">
-                        <span class="ry-manual__name">ICD</span>
-                        <span class="ry-manual__scope">Global</span>
-                      </div>
-                      <p class="ry-manual__body">Published by the World Health Organization. It covers all medical and mental health conditions and is used by governments and public health systems worldwide, including a growing number of Canadian clinicians working outside strict billing constraints.</p>
-                    </li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h3 class="ry-band-title" style="font-size:clamp(22px,2.6vw,28px);margin:44px 0 0;">How they diverged around trauma</h3>
-                <div class="ry-spec-grid">
-                  <div class="ry-spec-card ry-reveal" data-reveal="up">
-                    <span class="ry-spec-card__name">Early editions</span>
-                    <div class="ry-prose ry-spec-card__body"><p>Both treated PTSD as a response to a single, discrete traumatic event. Combat, disaster, assault. There was no framework for trauma that was chronic, relational, or developmental. If your damage accumulated slowly over years, the manuals didn't have a box for you.</p></div>
-                  </div>
-                  <div class="ry-spec-card ry-reveal" data-reveal="up">
-                    <span class="ry-spec-card__name">DSM-5 (2013)</span>
-                    <div class="ry-prose ry-spec-card__body"><p>Expanded PTSD criteria and added a dissociative subtype. Genuine progress. But it still rejected both DESNOS and Developmental Trauma Disorder. In practice, that meant complex-trauma survivors continued collecting multiple separate diagnoses rather than one accurate one. The picture was there. Nobody connected the dots.</p></div>
-                  </div>
-                  <div class="ry-spec-card ry-reveal" data-reveal="up">
-                    <span class="ry-spec-card__name">ICD-11 (2022)</span>
-                    <div class="ry-prose ry-spec-card__body"><p>Formally recognized <span class="ry-hl"><strong>Complex PTSD (C-PTSD)</strong></span> as its own distinct diagnosis. Not a subtype of PTSD, not a personality disorder, but a condition that reflects what long-term, repeated, interpersonal trauma actually does to a person.</p></div>
+                  <div class="icd">
+                    <h3>ICD-11</h3>
+                    <h4>PTSD &nbsp; / &nbsp; 6B40</h4>
+                    <ul role="list">
+                      <li><b>1</b>Reliving the trauma in the present</li>
+                      <li><b>2</b>Avoidance</li>
+                      <li><b>3</b>A persistent sense of current threat</li>
+                    </ul>
+                    <h4>Complex PTSD &nbsp; / &nbsp; 6B41</h4>
+                    <p>All the PTSD requirements above, plus all three of the following, severe and persistent.</p>
+                    <ul role="list">
+                      <li><b>+</b>Difficulty regulating emotions</li>
+                      <li><b>+</b>A deeply negative view of yourself</li>
+                      <li><b>+</b>Difficulty feeling close to people and sustaining relationships</li>
+                    </ul>
                   </div>
                 </div>
-                <div class="ry-prose">
-<p>The global system caught up to what trauma clinicians and survivors had understood for decades. The North American system is still working on it.</p>
-                </div>
+                <p class="scope">These are symptom groups. A diagnosis also depends on the trauma history, how long symptoms have lasted and their impact on your life. In ICD-11, a person receives one of these diagnoses at a time.</p>
+              </div>
+              <div class="v3-narrow gate">
+                <p>Moving from three clusters to four changed who qualified. Some people who met the older criteria no longer met the newer ones. Others qualified under symptoms the older manual didn’t capture.</p>
+                <p class="v3-punch">It’s a different gate, with different people falling on either side.</p>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== A FAIR LOOK AT THE DSM ==================== -->
-        <section id="fair-look">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> A Fair Look at the DSM</span>
-                <h2 class="ry-eyebrow-h">The DSM Isn&rsquo;t Wrong &mdash; <strong>It&rsquo;s Just Not Built for the Whole Story</strong></h2>
-                <div class="ry-prose">
-<p>The DSM isn't the villain here. It does exactly what it was designed to do: <strong>describe symptoms clearly enough that clinicians, researchers, and systems are all working from the same page.</strong> In that respect, it earns its name. It is a <em>diagnostic</em> manual. A very good one, for what it was built to handle.
-</p><p>The problem isn't that it's broken. The problem is that <strong>people aren't machines.</strong> If you bring your car to a mechanic after blowing the same tire on the same curb for the second time this year, they'll replace the tire, maybe a tie rod, and send you on your way. Your mechanic isn't handing you a pamphlet for driving classes. Nor are they asking why you keep clipping that curb. Nobody looks at the pattern. The part got fixed. The reason it keeps failing didn't come up.</p>
-                </div>
-                <blockquote class="ry-pullquote">The DSM correctly identifies the part that failed.<br>
-It was never designed to ask <em>why</em> it keeps failing.</blockquote>
-                <div class="ry-prose">
-<p>That's the limitation for trauma survivors. <strong>Symptoms can be catalogued, but the story that produced them often goes unspoken.</strong> Anxiety, depression, substance use, emotional volatility, attention problems can all be "correctly" diagnosed using DSM criteria while the actual driver, chronic relational trauma, goes completely unaddressed. You leave with an accurate label for the symptom and no map to what's underneath it.
-</p><p>This isn't an indictment. It's a description of a design constraint. <strong>For most mental health challenges, DSM-style symptom mapping works well.</strong> But for developmental trauma (the kind that shapes identity, attachment, and how the nervous system calibrates to the world), a symptom checklist will never tell the full story. It can't. That's not what it was built for.</p>
-<p>That's what makes the ICD-11's recognition of C-PTSD significant. Not because the DSM got something wrong, but because trauma survivors finally have a diagnostic framework that that better reflects <em>what</em> is happening and <em>why</em> it started happening in the first place. That distinction is the difference between managing symptoms and actually treating the wound.</p>
-                </div>
+          <section id="across" class="v3-wrap v3-section">
+            <div class="split">
+              <div class="copy">
+                <div class="v3-kicker">To be clear about my position</div>
+                <p>I’m not arguing that the ICD gets everything right and the DSM gets everything wrong. My question is narrower.</p>
+                <h2>Why hasn’t the DSM picked up C-PTSD?</h2>
+                <p>The usual answer is symptom overlap, and the overlap is real. But look at the left side of that diagram long enough and you start to feel it. The weight of being handed five different explanations for the same person.</p>
+                <p>It leaves the door wide open for a particular and crushing conclusion.</p>
+                <p class="v3-punch">I am broken in multiple, compounding ways. I have a defective brain. The sum of all these labels is simply what I am.</p>
+              </div>
+              <figure class="ry-figure" data-ry-zoom="images/webp/dsm-vs-icd-comparison.webp" data-ry-zoom-alt="The author’s illustration of overlapping labels compared with the pattern he recognized in complex PTSD." data-ry-zoom-label="Enlarge illustration">
+                <img src="images/webp/dsm-vs-icd-comparison.webp" width="1400" height="1400" loading="lazy" alt="On the left, symptoms crisscross between diagnoses including ADHD, depression and anxiety. On the right, the same experiences are grouped under complex PTSD.">
+                <figcaption>How it felt to me. The manuals don’t dictate how the conditions in this illustration are treated.</figcaption>
+              </figure>
+            </div>
+            <div id="about" class="v3-narrow">
+              <h2>The pattern beneath the diagnoses</h2>
+              <p>The C-PTSD lens moves the frame entirely. It doesn’t look at the same picture and see malfunction. It sees adaptation. A nervous system that learned to survive the conditions it was given. Something was done to you, and you found a way to keep going anyway.</p>
+              <p>Those are two completely different animals. And which one you’re handed matters more than most people realize.</p>
+              <p>Sometimes those diagnoses are partial views of one connected pattern. Sometimes they’re genuine co-occurring conditions requiring their own treatment.</p>
+              <p>And here’s where I land. If the diagnoses are going to be kept separate, fine. That’s a defensible position. But the care has to be coordinated. Otherwise the symptoms can ruthlessly persist, because you’re managing the outputs of an injury nobody is naming or treating directly.</p>
+              <p id="why-matter" class="v3-quote v3-callout">Different offices. Different labels. Same story underneath.</p>
+            </div>
+          </section>
 
-                <div class="ry-callout ry-callout--red">
-                  <span class="ry-callout__eyebrow">Takeaway</span>
-                  <p>Where the DSM stops at symptoms, the ICD goes further by naming the deeper wounds to emotion, identity, and relationships that long-term trauma leaves behind.</p>
-                </div>
+          <section id="how-to-use" class="v3-band">
+            <canvas class="room-light v3-screen" aria-hidden="true"></canvas>
+            <button type="button" class="ry-hero-particles-toggle v3-screen" hidden>Pause animation</button>
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">Beyond the label</div>
+              <h2>How to use this knowledge</h2>
+              <p>Before the practical bit, one thing worth saying clearly. Many clinicians are just as frustrated by these gaps as you are. They’re working inside systems that constrain their time, their training and what they’re able to formally diagnose, even when they can see complex trauma plainly in front of them.</p>
+              <div class="plan">
+                <h3>In therapy</h3>
+                <p>“I’ve been reading about C-PTSD in the ICD-11, and it fits my experience of long-term relational trauma better than the current diagnosis does. Can we explore treatment through that lens?”</p>
+                <h3>Self-advocacy</h3>
+                <p>You don’t need the diagnosis in your file to use the language. “Difficulties with emotional regulation,” “negative self-concept connected to early trauma,” or “chronic relational trauma.” Use the parts that actually fit. That specificity changes the conversation.</p>
+                <h3>Choosing care</h3>
+                <p>When you’re evaluating a therapist or program, go a little further than “Do you treat PTSD?”</p>
+                <p class="v3-punch">“What is your approach to complex or developmental trauma?”</p>
+                <h3>Navigating Alberta’s system</h3>
+                <p>Trauma, addiction and mental health services here can feel like three entirely different conversations. Ask who’s coordinating your care. Ask whether the <a href="resources-trauma-therapy">trauma work</a> can start alongside <a href="trauma-addiction-evidence">addiction treatment</a>, and what that would actually look like.</p>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== DSM SAID NO (TWICE) ==================== -->
-        <section class="ry-split ry-split--reverse" id="said-no">
-          <div class="ry-split__media" style="background-image:url('images/webp/dsm-denied.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> Interesting Fact</span>
-            <h2 class="ry-eyebrow-h">DSM Said <strong>&ldquo;No&rdquo;</strong> (Twice)</h2>
-<p>C-PTSD didn't fail to appear in the DSM by accident or oversight. It was proposed. It was reviewed. It was rejected. Twice. By the same body. With decades of mounting evidence behind it each time. That's worth sitting with.
-</p>
-            <ul class="ry-rulings">
-                    <li class="ry-ruling">
-                      <div class="ry-ruling__head">
-                        <span class="ry-ruling__when">DSM-IV (1994)</span>
-                        <span class="ry-ruling__verdict">Rejected</span>
-                      </div>
-                      <p class="ry-ruling__body">The proposal for <em>DESNOS</em> (Disorders of Extreme Stress, Not Otherwise Specified), an early framework for what we now call C-PTSD, was rejected. The research supporting it was acknowledged. The diagnosis was not.</p>
-                    </li>
-                    <li class="ry-ruling">
-                      <div class="ry-ruling__head">
-                        <span class="ry-ruling__when">DSM-5 (2013)</span>
-                        <span class="ry-ruling__verdict">Rejected</span>
-                      </div>
-                      <p class="ry-ruling__body">Nearly two decades later, <em>Developmental Trauma Disorder (DTD)</em>, focused specifically on the effects of chronic relational trauma in children, was proposed again. Rejected again. The committee cited insufficient evidence, a conclusion that remains contested by the clinicians who submitted it.</p>
-                    </li>
-            </ul>
-<p>These weren't minor procedural debates. Each rejection meant millions of trauma survivors continued being scattered across multiple partial diagnoses. Depression here, anxiety there, substance use somewhere else. No single framework to explain why all of those things were happening to the same person at the same time. The ICD-11's recognition of C-PTSD in 2022 wasn't a new discovery. It was a correction that was thirty years overdue.</p>
-          </div>
-        </section>
+          <section id="bottom-line" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">If you’re waiting for the right label first</div>
+            <h2>The work doesn’t wait for the paperwork.</h2>
+            <p>You don’t need a perfectly worded diagnosis to begin healing. If your nervous system has been shaped by long-term trauma, you’re allowed to start recovering from it right now, whether or not anyone has written “C-PTSD” in your file.</p>
+            <p class="v3-quote v3-callout">If you were hoping for ammo to roast your doctor with a “Checkmate, DSM” speech — this ain’t that.</p>
+            <p>This is about building a bridge, not burning one to the ground.</p>
+            <p>The system is imperfect. The people inside it, mostly, are trying. The better your language, the better your odds of finding the ones who can actually help.</p>
+          </section>
 
-        <!-- ==================== ALBERTA WAS PAYING ATTENTION ==================== -->
-        <section class="ry-split" id="alberta">
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> Local Connection</span>
-            <h2 class="ry-eyebrow-h">Alberta Was <strong>Paying Attention</strong></h2>
-<p>In 2014, the same year the DSM-5 rejection of Developmental Trauma Disorder was still fresh, two separate bodies of work came out of this province that pointed in exactly the same direction.
-</p><p>A commentary from the University of Alberta's Trauma and Attachment Program called the DSM's exclusion of Developmental Trauma Disorder a significant oversight, and went further. They argued that if only one trauma diagnosis were to exist, it would more accurately be developmental in nature, given how chronic early trauma reshapes a person's biology, psychology, and social functioning across an entire lifetime. <strong><a class="ry-hl" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4032083/" target="_blank">Read the commentary here.</a></strong></p>
-<p>That same year, the Alberta Adverse Childhood Experiences Survey, the first provincial ACE study ever conducted here, published its findings from 1,200 Albertan adults. The numbers were hard to argue with. Albertans who had experienced three or more ACEs were <strong>six times more likely</strong> to be diagnosed with a mental health condition or substance dependence in adulthood. Nearly <strong>60% of all mental health and addiction diagnoses</strong> in the sample were attributable to early adverse childhood experiences. <strong><a class="ry-hl" href="https://policywise.com/wp-content/uploads/resources/2016/07/345_ALBERTA_ADVERSE_CHILDHOOD_EXPERIENCES_SURVEY_FINAL_JULY_2014.pdf" target="_blank">Read the Alberta ACE Survey here.</a></strong></p>
-            <blockquote class="ry-pullquote">Two different research teams. Two different methodologies. One province. The same conclusion: early trauma is the through-line &mdash; and the system wasn&rsquo;t built to name it.</blockquote>
-<p>I think they were right. Both of them.</p>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/icd-lens.webp');"></div>
-        </section>
-
-        <!-- ==================== 2013: A BIG YEAR ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="big-year">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Opinion</span>
-                <h2 class="ry-eyebrow-h">2013: A Big Year <strong>for the DSM</strong></h2>
-                <div class="ry-prose">
-<p>In 2013, the DSM-5 rejected Developmental Trauma Disorder for the second time, killing the closest thing to C-PTSD the manual had ever considered. But something else happened in that same revision cycle that I haven't been able to stop thinking about.
-</p><p>That same year, DSM-5 added a <strong>fourth symptom cluster</strong> to the classical definition of PTSD: <strong class="ry-hl">negative alterations in cognition and mood</strong>. For decades, PTSD had been built on three clusters. Re-experiencing, avoidance, and hyperarousal. The fourth covered territory that should sound familiar by now: persistent negative beliefs about oneself, distorted blame, diminished interest, feelings of detachment, an inability to experience positive emotions.</p>
-                </div>
-                <blockquote class="ry-pullquote">In the same year they rejected the diagnosis that would have named complex trauma directly, they quietly absorbed a portion of its symptom domain into the existing PTSD framework.</blockquote>
-                <div class="ry-prose">
-<p>This is my opinion. I want to be clear about that. But it's hard not to read Criterion D as a half-measure. A way of acknowledging that the classical PTSD definition wasn't capturing the full picture without actually recognizing C-PTSD as its own condition. The identity wounds, the relational instability, the chronic dysregulation. Those still don't have a home in the DSM. But the mood and cognition cluster gestures toward them.
-</p><p>Whether that was a deliberate compromise, a limit of the evidence threshold, or just how large institutional frameworks evolve, I can't say. What I can say is that the timing is worth noting. They knew something was missing. The fourth cluster is what they did about it.</p>
-<p>There's a second problem with that move that rarely gets discussed. Adding the fourth cluster didn't just fall short of recognizing C-PTSD. It quietly raised the bar for a classical PTSD diagnosis in the process. Under DSM-III, three clusters were required. Under DSM-5, all four have to be met simultaneously. Someone presenting with significant avoidance, a dysregulated nervous system, and a clear trauma history might not qualify anymore. Not because their experience is less real, but because the criteria got more demanding as they got more detailed.</p>
-<p>The ICD-11 went in the opposite direction. It kept the original three clusters intact and built C-PTSD on top of them as a separate diagnosis, requiring those three, plus three more. The classical definition of PTSD wasn't restructured to accommodate the revision. It was preserved, and the revision was added above it. The DSM expanded its criteria and captured less. The ICD held its criteria steady and captured more.</p>
-                </div>
-
-                <div class="ry-criteria">
-                  <svg viewBox="0 0 920 629" role="img" aria-label="A structural comparison of two sets of diagnostic criteria. The DSM column shows PTSD built on three symptom clusters under DSM-III and DSM-IV, with all three required; then DSM-5 in 2013 adding a fourth cluster, negative alterations in cognition and mood, and requiring all four. The ICD column shows the same three clusters left unchanged, with all three required; then ICD-11 in 2022 adding Complex PTSD as a separate diagnosis built on those three plus affect dysregulation, negative self-concept and relational disturbances, requiring all six. The DSM expanded its criteria and narrowed the gate to a single diagnosis. The ICD left its criteria alone and stacked a second diagnosis above them.">
-                    <text class="ry-crit__name" x="24" y="30">DSM</text>
-                    <text class="ry-crit__issuer" x="24" y="50">American Psychiatric Association</text>
-                    <line class="ry-crit__rule" x1="24" y1="64" x2="440" y2="64"/>
-                    <text class="ry-crit__stage" x="24" y="88">DSM-III / DSM-IV &#183; PTSD</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="24" y="98" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="40" y="117">Re-experiencing</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="24" y="135" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="40" y="154">Avoidance</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="24" y="172" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="40" y="191">Hyperarousal</text>
-                    <rect class="ry-crit__gate" x="24" y="214" width="152" height="26" rx="13"/>
-                    <text class="ry-crit__gatetext" x="100" y="231">ALL 3 REQUIRED</text>
-                    <line class="ry-crit__arrowline" x1="44" y1="266" x2="44" y2="288"/>
-                    <polygon class="ry-crit__arrowhead" points="39,287 49,287 44,296"/>
-                    <text class="ry-crit__year" x="60" y="288">2013</text>
-                    <text class="ry-crit__stage" x="24" y="318">DSM-5 &#183; PTSD</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="24" y="328" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="40" y="347">Re-experiencing</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="24" y="365" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="40" y="384">Avoidance</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="24" y="402" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="40" y="421">Hyperarousal</text>
-                    <rect class="ry-crit__block ry-crit__block--new" x="24" y="439" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="40" y="458">Negative alterations in cognition &amp; mood</text>
-                    <rect class="ry-crit__gate" x="24" y="481" width="152" height="26" rx="13"/>
-                    <text class="ry-crit__gatetext" x="100" y="498">ALL 4 REQUIRED</text>
-                    <text class="ry-crit__caption" x="24" y="537">Expanded the criteria. Narrowed the gate.</text>
-                    <text class="ry-crit__name" x="480" y="30">ICD</text>
-                    <text class="ry-crit__issuer" x="480" y="50">World Health Organization</text>
-                    <line class="ry-crit__rule" x1="480" y1="64" x2="896" y2="64"/>
-                    <text class="ry-crit__stage" x="480" y="88">ICD-10 / ICD-11 &#183; PTSD</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="480" y="98" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="496" y="117">Re-experiencing</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="480" y="135" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="496" y="154">Avoidance</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="480" y="172" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="496" y="191">Hyperarousal</text>
-                    <rect class="ry-crit__gate" x="480" y="214" width="152" height="26" rx="13"/>
-                    <text class="ry-crit__gatetext" x="556" y="231">ALL 3 REQUIRED</text>
-                    <line class="ry-crit__arrowline" x1="500" y1="266" x2="500" y2="288"/>
-                    <polygon class="ry-crit__arrowhead" points="495,287 505,287 500,296"/>
-                    <text class="ry-crit__year" x="516" y="288">2022</text>
-                    <text class="ry-crit__stage" x="480" y="318">ICD-11 &#183; C-PTSD</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="480" y="328" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="496" y="347">Re-experiencing</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="480" y="365" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="496" y="384">Avoidance</text>
-                    <rect class="ry-crit__block ry-crit__block--carried" x="480" y="402" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="496" y="421">Hyperarousal</text>
-                    <rect class="ry-crit__block ry-crit__block--new" x="480" y="439" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="496" y="458">Affect dysregulation</text>
-                    <rect class="ry-crit__block ry-crit__block--new" x="480" y="476" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="496" y="495">Negative self-concept</text>
-                    <rect class="ry-crit__block ry-crit__block--new" x="480" y="513" width="416" height="30" rx="5"/>
-                    <text class="ry-crit__blocktext" x="496" y="532">Relational disturbances</text>
-                    <rect class="ry-crit__gate" x="480" y="555" width="152" height="26" rx="13"/>
-                    <text class="ry-crit__gatetext" x="556" y="572">ALL 6 REQUIRED</text>
-                    <text class="ry-crit__caption" x="480" y="611">Kept the criteria. Added a diagnosis above them.</text>
-                  </svg>
-                  <p class="ry-criteria__note"><strong>What this shows.</strong> A structural comparison of two sets of published criteria &mdash; not data, and not a measurement of anything. The blocks are <em>symptom clusters</em>, not individual symptoms; each cluster has its own internal requirements. Criteria from <a href="https://www.ncbi.nlm.nih.gov/books/NBK207191/box/part1_ch3.box16/" rel="noopener" target="_blank">DSM-5 (NCBI)</a> and <a href="https://icd.who.int/browse/2025-01/mms/en#585833559" rel="noopener" target="_blank">ICD-11 (WHO)</a>.</p>
-                </div>
-
-                <div class="ry-scope-box" style="margin-top:40px;">
-                  <span class="ry-note__label"><i>//</i> To Be Clear About My Position</span>
-<p>I'm not arguing that the ICD gets everything right and the DSM gets everything wrong. That's not the point. My question is narrower: <em>why hasn't the DSM picked up C-PTSD?</em>
-</p><p>The usual answer is symptom overlap, and the overlap is real. C-PTSD shares the three original clusters with PTSD: re-experiencing, avoidance, and hyperarousal. But it also requires three additional clusters on top. Affect dysregulation, negative self-concept, and relational disturbances. And <strong>all six must be present</strong> for the diagnosis. That's not overlap. That's a higher, more specific threshold. Of course the conditions share symptoms. One contains the other, plus more.</p>
-<p>And here's where I land: if the DSM wants to keep them separate, fine. That's a defensible position. But if that's the approach, then the multiple discrete diagnoses it produces have to be treated as connected, coordinated, and focused on root cause. Otherwise the symptoms will ruthlessly persist, because you're managing the outputs of an injury that nobody is naming or treating directly.</p>
-                </div>
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Sources &amp; further reading</div>
+              <h2>Reading the footnotes</h2>
+              <details>
+                <summary>Judith Herman and the history of complex trauma</summary>
+                <p id="ref-herman-1992">Judith Herman’s <em>Trauma and Recovery</em> (1992) is where I’d start. That same year, she published <a href="https://doi.org/10.1002/jts.249005305">her paper on complex PTSD after prolonged and repeated trauma</a>.</p>
+                <p id="ref-vdk-2005">Bessel van der Kolk and colleagues published <a href="https://doi.org/10.1002/jts.20047">their findings on disorders of extreme stress</a> in 2005. The National Center for PTSD traces <a href="https://www.ptsd.va.gov/professional/treat/essentials/complex_ptsd.asp">the development of DESNOS and the two manuals’ different approaches</a>.</p>
+                <p id="ref-cloitre-2013">Marylène Cloitre and colleagues <a href="https://doi.org/10.3402/ejpt.v4i0.20706">tested the proposed distinction between PTSD and complex PTSD</a> in 2013. They found evidence for distinct symptom patterns.</p>
+              </details>
+              <details>
+                <summary>The manuals and the symptom clusters</summary>
+                <p id="ref-apa-dsm5">The American Psychiatric Association publishes the <a href="https://www.psychiatry.org/psychiatrists/practice/dsm">DSM</a>. The National Center for PTSD lays out <a href="https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp">criteria A through H</a>, the changes from DSM-IV and what those changes meant for who qualified.</p>
+                <p id="ref-who-icd11">The World Health Organization’s <a href="https://www.who.int/publications/i/item/9789240077263">ICD-11 clinical manual</a> covers PTSD (6B40) and complex PTSD (6B41). WHO also explains <a href="https://www.who.int/news/item/08-03-2024-new-manual-released-to-support-diagnosis-of-mental-behavioural-and-neurodevelopmental-disorders-added-in-icd-11">when ICD-11 took effect</a>.</p>
+                <p>Repeated interpersonal trauma is common in complex PTSD, but the history alone doesn’t establish the diagnosis. The National Center for PTSD explains <a href="https://www.ptsd.va.gov/professional/treat/txessentials/complex_ptsd_assessment.asp">assessment and treatment</a> and reviews <a href="https://www.ptsd.va.gov/professional/treat/cooccurring/tx_sud_va.asp">care for PTSD and substance use disorders together</a>.</p>
+              </details>
+              <details>
+                <summary>Alberta and the Canadian coding system</summary>
+                <p>Bremness and Polzin’s <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4032083/">2014 commentary on Developmental Trauma Disorder</a> makes the case for a developmental diagnosis in children.</p>
+                <p>The <a href="https://policywise.com/wp-content/uploads/resources/2016/07/345_ALBERTA_ADVERSE_CHILDHOOD_EXPERIENCES_SURVEY_FINAL_JULY_2014.pdf">Alberta survey report</a> gives the adjusted odds ratio in Table 20 (5.48 for three or more adverse childhood experiences compared with none). That’s a comparison of odds across groups. It can’t tell us what caused any one person’s diagnosis.</p>
+                <p>The Canadian Institute for Health Information tracks <a href="https://www.cihi.ca/en/icd-11">ICD-11 in Canada</a> and <a href="https://www.cihi.ca/en/icd-11/getting-ready-for-icd-11/implementation-planning-for-icd-11">planning for the transition from ICD-10-CA</a>.</p>
+              </details>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/DSM-vs-ICD.pdf" download="DSM-vs-ICD-Recover-You.pdf" data-fathom-event="download-pdf-dsm-vs-icd">Download the guide (PDF) ↓</a>
+                <button type="button" data-v3-print hidden>Print or save this article</button>
               </div>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ==================== PTSD AND C-PTSD ACROSS BOTH ==================== -->
-        <!-- The comparison graphic bakes in its own black/white split: the
-             fragmented reading is drawn on black, the coherent one on white.
-             That is the graphic's own argument, so it ships unaltered. -->
-        <section id="across">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center">
-              <div class="col-12 col-lg-5 margin-30px-bottom">
-                <figure class="ry-figure" style="margin:0;" data-ry-zoom="images/webp/dsm-vs-icd-comparison.webp" data-ry-zoom-alt="Comparison of DSM-5 and ICD-11 PTSD frameworks showing fragmentation in DSM and integration in ICD-11 with C-PTSD added in 2022." data-ry-zoom-label="Expand">
-                  <img src="images/webp/dsm-vs-icd-comparison.webp" alt="Comparison of DSM-5 and ICD-11 PTSD frameworks showing fragmentation in DSM and integration in ICD-11 with C-PTSD added in 2022." width="1400" height="1400" loading="lazy" decoding="async">
-                  <figcaption><strong>Same person, multiple diagnoses.</strong> The DSM fragments trauma; the ICD-11 integrates it.</figcaption>
-                </figure>
-              </div>
-              <div class="col-12 col-lg-6 offset-lg-1">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> Quick note on the manuals</span>
-                  <h2 class="ry-eyebrow-h">PTSD and C-PTSD <strong>Across DSM and ICD</strong></h2>
-                </div>
-                <blockquote class="ry-pullquote">Same phenomenon. Two frameworks. Only one gives complex trauma its own home.</blockquote>
-                <div class="ry-prose">
-<p>Look at the left side of that diagram long enough and you start to feel it. The weight of being handed five different explanations for the same person. What the DSM's fragmented approach does, beyond the clinical inconvenience, is leave the door wide open for a particular and crushing conclusion: <em>I am broken in multiple, compounding ways.</em> That I have a defective brain. That the sum of all these labels is simply what I am.
-</p><p>The C-PTSD lens moves the frame entirely. It doesn't look at the same picture and see malfunction. It sees <strong class="ry-hl">adaptation</strong>. A nervous system that learned to survive the conditions it was given. The symptoms aren't evidence that something went wrong with you. They're evidence that something was done to you, and that you found a way to keep going anyway. Those are two completely different animals. And which one you're handed matters more than most people realize.</p>
-                  <ul>
-                    <li>Both the DSM and ICD originally built PTSD around three symptom clusters: re-experiencing, avoidance, and hyperarousal.</li>
-                    <li>DSM-5 (2013) expanded those criteria, adding a fourth cluster and a dissociative subtype, but stopped short of recognizing complex trauma as its own condition.</li>
-                    <li>ICD-11 (2022) took a different path entirely: it introduced C-PTSD as its own separate diagnosis alongside PTSD, rather than expanding an existing one.</li>
-                    <li>C-PTSD, or its clinical predecessors, was proposed to the DSM twice. Denied both times.</li>
-                    <li>Even with the expanded criteria, the DSM still leaves key elements of complex trauma underrepresented: identity wounds, relational instability, and the chronic dysregulation that doesn't fit neatly into any single symptom category.</li>
-                  </ul>
-<p>Read the DSM (North America) PTSD criteria <a href="https://www.ncbi.nlm.nih.gov/books/NBK207191/box/part1_ch3.box16/" target="_blank"><strong class="ry-hl">here.</strong></a>
-</p><p>Read the ICD-11 (WHO) PTSD and C-PTSD overview <a href="https://icd.who.int/browse/2025-01/mms/en#585833559" target="_blank"><strong class="ry-hl">here.</strong></a></p>
-                </div>
-                <div class="ry-note" style="margin-top:26px;">
-                  <span class="ry-note__label">Note on symptom clusters</span>
-<p>If you've read the DSM criteria closely, you'll notice it runs from A through H, which makes it look like far more than four categories. That confused me too. Only B, C, D, and E are actual symptom clusters. The others, A, F, G, and H, cover exposure criteria, duration, functional impairment, and exclusions. So: four clusters. Eight letters. Classic DSM energy.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE PATTERN BENEATH ==================== -->
-        <section id="about">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Beyond the Label</span>
-                <h2 class="ry-eyebrow-h">The Pattern <strong>Beneath the Diagnoses</strong></h2>
-                <div class="ry-prose">
-<p>A diagnosis can be genuinely useful. It gives language to what you're experiencing and helps clinicians coordinate care. But it's still a tool. Not a verdict. Not an identity. And for a lot of people with complex trauma histories, it's a tool that's been consistently reaching for the wrong shelf.
-</p><p>Most survivors with chronic trauma don't get one diagnosis. They collect them. Depression, anxiety, substance use, personality disorders. Each one describing a slice of the picture without any of them naming what's underneath. You end up with a folder full of explanations and still no map to the thing that's actually driving all of it.</p>
-                </div>
-                <blockquote class="ry-pullquote">Different offices. Different labels. Same story underneath.</blockquote>
-                <div class="ry-prose">
-<p>For many survivors, that story finally starts to make sense when viewed through the lens of <strong class="ry-hl">Complex PTSD (ICD-11)</strong>. Not because it replaces every other diagnosis, but because it explains why so many symptoms cluster together in the same person, and why treatment keeps falling short when the trauma underneath goes unaddressed.
-</p>
-                </div>
-                <div class="ry-note" style="margin-top:26px;">
-                  <span class="ry-note__label">If you are waiting for the right label first</span>
-<p>That's not how it works. You don't need a perfectly worded diagnosis to begin healing. If your nervous system has been shaped by long-term trauma, you are allowed to start recovering from it right now, whether or not anyone has written "C-PTSD" in your file. The work doesn't wait for the paperwork.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== REFLECTION POINT ==================== -->
-        <section class="ry-interstitial" id="why-matter">
-          <div class="ry-interstitial__inner">
-            <p class="ry-interstitial__label">Reflection Point</p>
-            <h2 class="ry-interstitial__title">Why does this matter?</h2>
-            <div class="ry-interstitial__body">
-<p>Understanding where your experience sits in relation to DSM-5 and ICD-11 isn't an academic exercise. It changes what you ask for, what you expect from care, and how you talk about what's actually happened to you.
-</p><p class="mx-auto">Having the right language doesn't fix anything on its own. But it gets you into the right conversation — and the right conversation is where things start to shift.</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== HOW TO USE THIS KNOWLEDGE ==================== -->
-        <section class="ry-diptych-section" id="how-to-use">
-          <div class="ry-diptych-section__bg" style="background-image:url('images/webp/friend-and-foe.webp');"></div>
-          <div class="ry-diptych-section__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-band-title"><span class="ry-slash">//</span> How to Use This Knowledge</h2>
-                <div class="ry-prose">
-<p>Before the practical bit, one thing worth saying clearly: many clinicians are just as frustrated by these gaps as you are. They're working inside systems that constrain their time, their training, and what they're able to formally diagnose, even when they can see complex trauma plainly in front of them. This page isn't an indictment of individual therapists. It's about giving you, and the people trying to help you, better language to work with the reality you're both already navigating.
-</p>
-                </div>
-                <ul class="ry-use">
-                    <li class="ry-use__item ry-reveal" data-reveal="up">
-                      <span class="ry-use__when">In Therapy</span>
-                      <p class="ry-use__body">If you've been diagnosed with ADHD, GAD, depression, or a personality disorder, you don't have to accept that as the whole story. Try:</p>
-                      <p class="ry-use__script">"I've been reading about C-PTSD in the ICD-11, and it fits my experience of long-term relational trauma better than the current diagnosis does. Can we explore treatment through that lens?"</p>
-                      <p class="ry-use__body">Most trauma-informed clinicians will know exactly what you're pointing at.</p>
-                    </li>
-                    <li class="ry-use__item ry-reveal" data-reveal="up">
-                      <span class="ry-use__when">Self-Advocacy</span>
-                      <p class="ry-use__body">You don't need the diagnosis in your file to use the language. Phrases like "difficulties with emotional regulation," "negative self-concept connected to early trauma," or "chronic relational trauma" signal to the right clinicians that you understand what you're dealing with and what kind of help you're looking for. That specificity changes the conversation.</p>
-                    </li>
-                    <li class="ry-use__item ry-reveal" data-reveal="up">
-                      <span class="ry-use__when">Choosing Care</span>
-                      <p class="ry-use__body">When you're evaluating a therapist or program, don't just ask "do you treat PTSD?" Almost everyone will say yes. Ask:</p>
-                      <p class="ry-use__script">"What is your approach to complex or developmental trauma?"</p>
-                      <p class="ry-use__body">The answer will tell you quickly whether they're working at the symptom level or the root level. Those are very different things.</p>
-                    </li>
-                    <li class="ry-use__item ry-reveal" data-reveal="up">
-                      <span class="ry-use__when">Navigating Alberta's System</span>
-                      <p class="ry-use__body">Your clinician may diagnose you using broader DSM categories like <em>Unspecified Trauma- and Stressor-Related Disorder</em> even when what they're actually seeing is complex trauma. That's not a failure of the clinician. It's a constraint of the system. Those diagnoses can still fully support trauma-focused treatment. EMDR, ART, somatic work, regulation skills. The label doesn't have to be perfect for the care to be right. And trauma, addiction, and mental health services here are still largely siloed. Understanding the C-PTSD framework gives you language to bridge those silos yourself.</p>
-                    </li>
-                </ul>
-                <div class="ry-note">
-                  <span class="ry-note__label"><i>//</i> a note on PTSD vs. C-PTSD</span>
-<p>If your current diagnosis is <strong>PTSD</strong> rather than <strong>C-PTSD</strong>, the treatment approaches that actually help (EMDR, TF-CBT, DBT, IFS, somatic work, nervous system regulation, attachment-focused therapy) overlap heavily regardless of which label is in your file. The C-PTSD framework here is meant to give you clarity and language, not a reason to stall until someone updates your chart. Recovery doesn't require a specific diagnostic code. It requires showing up.</p>
-                </div>
-                <blockquote class="ry-pullquote">If you were hoping for ammo to roast your doctor with a &ldquo;Checkmate, DSM&rdquo; speech &mdash; this ain&rsquo;t that.<br>
-<strong>This is about building a bridge,</strong> <span class="ry-hl"><strong>not burning one to the ground.</strong></span><br>
-The system is imperfect. The people inside it, mostly, are trying. The better your language, the better your odds of finding the ones who can actually help.</blockquote>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="better-model-of-care">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">More Than Managed</div>
-                    <p>Why stabilizing symptoms isn't healing, and what trauma-aware care must add.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="misdiagnosed">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Wrong Diagnosis</div>
-                    <p>How trauma hides as ADHD, anxiety, and depression. Root cause matters.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="disease-of-addiction">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Disease or Disorder?</div>
-                    <p>How understanding addiction evolved, and why the framework still matters.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="cptsd-behaviours">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Trauma in Plain Sight</div>
-                    <p>How C-PTSD really appears. In thoughts, habits, relationships, daily life.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-apa-dsm5">American Psychiatric Association. (2013). <strong>Diagnostic and Statistical Manual of Mental Disorders</strong> (5th ed.). American Psychiatric Publishing. The current US diagnostic standard, which does not include Complex PTSD as a distinct diagnosis, instead subsuming its features across PTSD specifiers and personality disorder categories. Understanding its structure is essential to understanding why so many trauma survivors feel their experience isn't named in the system they encounter. <a href="https://www.psychiatry.org/psychiatrists/practice/dsm" rel="noopener" target="_blank">View at APA</a></li>
-                  <li id="ref-who-icd11">World Health Organization. (2019). <strong>International Classification of Diseases, 11th Revision (ICD-11): Post-Traumatic Stress Disorder (6B40) and Complex PTSD (6B41).</strong> WHO. The ICD-11 formally recognized C-PTSD in 2019 as a diagnosis distinct from PTSD, requiring the core PTSD criteria plus three additional clusters (affect dysregulation, persistent negative self-concept, relational disturbances) arising from prolonged, repeated trauma. Its inclusion validated decades of clinical observation and established a diagnostic framework that better fits the reality of developmental trauma survivors. <a href="https://icd.who.int/browse/2025-01/mms/en#585833559" rel="noopener" target="_blank">View ICD-11 Entry</a></li>
-                  <li id="ref-cloitre-2013">Cloitre, M., Garvert, D. W., Brewin, C. R., Bryant, R. A., &amp; Maercker, A. (2013). <strong>Evidence for proposed ICD-11 PTSD and complex PTSD: a latent profile analysis.</strong> <em>European Journal of Psychotraumatology, 4</em>(1), 20706. Landmark latent profile analysis providing empirical evidence that PTSD and C-PTSD are statistically distinct presentations, not points on a single continuum. Directly substantiates the ICD-11's decision to recognize them separately, and the clinical argument that the two require different treatment approaches. <a href="https://doi.org/10.3402/ejpt.v4i0.20706" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-vdk-2005">Van der Kolk, B. A., Roth, S., Pelcovitz, D., Sunday, S., &amp; Spinazzola, J. (2005). <strong>Disorders of extreme stress: the empirical foundation of a complex adaptation to trauma.</strong> <em>Journal of Traumatic Stress, 18</em>(5), 389–399. The empirical foundation paper for Disorders of Extreme Stress Not Otherwise Specified (DESNOS), documenting the symptom clusters arising from prolonged developmental trauma that the DSM's single-incident PTSD framework cannot adequately capture. A foundational argument for the C-PTSD diagnosis that the DSM-5 declined and the ICD-11 accepted. <a href="https://doi.org/10.1002/jts.20047" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-spinazzola-2018">Spinazzola, J., Van der Kolk, B. A., &amp; Ford, J. D. (2018). <strong>Complex trauma exposure and symptoms in children and adolescents: developmentally sensitive diagnostic considerations.</strong> <em>Journal of Nervous and Mental Disease, 206</em>(11), 873–880. Examines the case for Developmental Trauma Disorder, a proposed diagnosis for children and adolescents whose complex trauma presentations the existing DSM framework fails to capture, extending the C-PTSD argument into the paediatric context where the gap between diagnosis and clinical reality is most consequential. <a href="https://pubmed.ncbi.nlm.nih.gov/30338544/" rel="noopener" target="_blank">View via PubMed</a></li>
-                  <li id="ref-ford-2017">Ford, J. D. (2017). <strong>Complex PTSD: research directions for nosology, clinical assessment, and treatment.</strong> <em>European Journal of Psychotraumatology, 8</em>(sup7), 1323022. Reviews the state of complex PTSD research across nosology, assessment, and treatment, providing the clinical and scientific rationale for its recognition as a distinct condition and outlining the implications of that recognition for how treatment should be designed and delivered. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4439420/" rel="noopener" target="_blank">View via PubMed</a></li>
-                  <li id="ref-cloitre-2011">Cloitre, M., Courtois, C. A., Charuvastra, A., Carapezza, R., Stolbach, B. C., &amp; Green, B. L. (2011). <strong>Treatment of complex PTSD: results of the ISTSS expert clinician survey on best practices.</strong> <em>Journal of Traumatic Stress, 24</em>(6), 615–627. Expert consensus establishing phase-based, sequenced treatment as the clinical standard for C-PTSD, directly addressing what the diagnostic gap costs in practice: when the diagnosis is absent or misapplied, the treatment model that follows it is also misapplied. <a href="https://doi.org/10.1002/jts.20697" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-ford-courtois-2021">Ford, J. D., &amp; Courtois, C. A. (2021). <strong>Posttraumatic Stress Disorder: Scientific and Professional Dimensions</strong> (2nd ed.). Academic Press. Comprehensive academic and clinical reference covering PTSD and C-PTSD across nosology, neurobiology, assessment, and treatment, providing the scholarly scaffolding for understanding the full significance of the DSM/ICD divergence and its clinical downstream effects. <a href="https://www.goodreads.com/book/show/52283709-treating-complex-traumatic-stress-disorders-in-adults" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-herman-1992">Herman, J. L. (1992). <strong>Trauma and Recovery: The Aftermath of Violence — from Domestic Abuse to Political Terror.</strong> Basic Books. The text that first proposed Complex PTSD as a distinct diagnostic category, making the clinical and human argument that the DSM's single-incident framework was structurally inadequate for survivors of prolonged interpersonal trauma, decades before the ICD-11 formally validated that argument. <a href="https://www.goodreads.com/book/show/542700.Trauma_and_Recovery" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-samhsa-2014">SAMHSA. (2014). <strong>SAMHSA's Concept of Trauma and Guidance for a Trauma-Informed Approach.</strong> HHS Publication No. (SMA) 14-4884. Foundational federal policy document establishing the trauma-informed care framework, and implicitly acknowledging the diagnostic gap this page addresses: systemic recognition of trauma's role in behavioral health does not automatically produce diagnostic tools adequate to name it. <a href="https://www.nctsn.org/sites/default/files/resources/resource-guide/samhsa_trauma.pdf" rel="noopener" target="_blank">Download PDF</a></li>
-                </ol>
-                <p class="ry-sources-note">These references trace how the DSM-5 and ICD-11 diverged in defining trauma-related disorders, why C-PTSD was validated through ICD-11, and how clinicians and advocates are bridging the diagnostic gap for survivors of chronic trauma.</p>
-              </div>
-            </div>
-          </div>
-        </section>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Up next &nbsp; / &nbsp; Trauma care</div>
+            <h2><a class="ry-reveal" data-reveal="up" href="better-model-of-care">More Than Managed <span aria-hidden="true">→</span></a></h2>
+            <p>Why stabilizing symptoms isn’t healing, and what trauma-aware care must add.</p>
+            <div class="v3-actions"><a href="misdiagnosed">The Wrong Diagnosis</a><a href="disease-of-addiction">The Disease of Addiction</a><a href="cptsd-behaviours">Trauma in Plain Sight</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -738,9 +640,9 @@ The system is imperfect. The people inside it, mostly, are trying. The better yo
           </div></div>
         </section>
 
-        <script src="assets/js/ry-ash.js"></script>
-        <script src="assets/js/ry-zoom.js"></script>
+        <script src="assets/js/ry-hero-particles.js"></script>
         <script src="assets/js/ry-reveal.js"></script>
+        <script src="assets/js/ry-zoom.js"></script>
 
         <!-- ============================= -->
         <!-- FOOTER -->
@@ -834,153 +736,98 @@ The system is imperfect. The people inside it, mostly, are trying. The better yo
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
+    // Warm dust in the margins of the practical section. Share the hero's pause setting.
+    (() => {
+      const section = document.getElementById('how-to-use');
+      const canvas = section.querySelector('.room-light');
+      const ctx = canvas.getContext('2d');
+      if (!ctx || !window.IntersectionObserver || !window.ResizeObserver) return;
+      const toggle = section.querySelector('.ry-hero-particles-toggle');
+      const gallery = document.querySelector('#page-hero .ry-hero-particles-toggle');
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      let w, h, margin, motes = [], visible = false, paused = false;
+      let frame = 0, last = 0, time = 0;
 
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
+      const lights = ['255,186,101','255,231,193'].map(rgb => {
+        const sprite = document.createElement('canvas');
+        sprite.width = sprite.height = 48;
+        const pen = sprite.getContext('2d');
+        const glow = pen.createRadialGradient(24,24,0,24,24,24);
+        for (const [stop,alpha] of [[0,1],[.15,.94],[.28,.42],[.5,.12],[1,0]]) {
+          glow.addColorStop(stop, 'rgba(' + rgb + ',' + alpha + ')');
         }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+        pen.fillStyle = glow;
+        pen.fillRect(0,0,48,48);
+        return sprite;
       });
-    })();
-  </script>
 
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
+      function draw() {
+        ctx.clearRect(0,0,w,h);
+        for (const p of motes) {
+          const y = ((p.y * h - time * p.speed) % h + h) % h;
+          const x = p.x * w + 13 * Math.sin(time * .45 + p.phase);
+          const edge = Math.min(x,w-x);
+          const fade = Math.max(0,Math.min(1,edge/12,y/60,(h-y)/60));
+          const side = Math.max(0,Math.min(1,(margin + 30 - edge) / Math.min(90,margin+18)));
+          const flicker = .78 + .22 * Math.sin(time * .8 + p.phase);
+          ctx.globalAlpha = fade * flicker * (.13 + .8 * side) * p.alpha;
+          ctx.drawImage(p.light,x-p.r,y-p.r,2*p.r,2*p.r);
         }
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
 
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
+      function tick(now) {
+        if (!last || now-last >= 32) {
+          if (last) time += Math.min(.08,(now-last)/1000);
+          last = now;
+          draw();
+        }
+        frame = requestAnimationFrame(tick);
+      }
 
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
+      function sync() {
+        toggle.hidden = reduced.matches;
+        toggle.textContent = paused ? 'Resume animation' : 'Pause animation';
+        if (frame) cancelAnimationFrame(frame);
+        frame = last = 0;
+        if (reduced.matches) ctx.clearRect(0,0,w,h);
+        else if (visible && !paused && !document.hidden && motes.length) frame = requestAnimationFrame(tick);
+      }
+
+      function resize() {
+        w = section.clientWidth;
+        h = section.clientHeight;
+        if (!w || !h || reduced.matches) return sync();
+        margin = (w - section.querySelector('.v3-wrap').clientWidth) / 2;
+        const dpr = Math.min(devicePixelRatio || 1,1.6,Math.sqrt(3400000/(w*h)));
+        canvas.width = Math.round(w*dpr);
+        canvas.height = Math.round(h*dpr);
+        ctx.setTransform(dpr,0,0,dpr,0,0);
+        const count = Math.min(185,Math.max(48,Math.round(w*h/8300)));
+        motes.length = Math.min(count,motes.length);
+        while (motes.length < count) {
+          const near = Math.random(), soft = Math.random() < .14;
+          const edge = Math.random() * (margin + 12) / w;
+          motes.push({
+            x: Math.random() < .55 ? Math.random() : Math.random() < .5 ? edge : 1-edge,
+            y: Math.random(), phase: Math.random()*Math.PI*2, speed: 5 + near*12,
+            r: (2.4 + near*near*4.8) * (soft ? 1.9 : 1),
+            alpha: (.52 + near*.4) * (soft ? .28 : 1),
+            light: lights[Math.random() < .7 ? 0 : 1]
+          });
+        }
+        draw();
+        sync();
+      }
+
+      gallery.addEventListener('click', () => { paused = !paused; sync(); });
+      toggle.addEventListener('click', () => gallery.click());
+      document.addEventListener('visibilitychange',sync);
+      reduced.addEventListener('change',resize);
+      new ResizeObserver(resize).observe(section);
+      new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(section);
+      resize();
     })();
   </script>
 

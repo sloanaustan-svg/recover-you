@@ -13,24 +13,24 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>Epigenetics | The Biology of Memory and Survival</title>
+  <title>Epigenetics | Genes, Trauma and Addiction</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="How early adversity leaves biological fingerprints on genes like NR3C1, SLC6A4 and DRD2 — and why epigenetic change means predisposition is not destiny.">
+  <meta name="description" content="Austan Sloan explores how cells use DNA, what research can tell us about trauma in families, and why recovery counts even when you can’t measure it in blood.">
   <meta name="keywords" content="epigenetics, DNA methylation, NR3C1, SLC6A4, DRD2, trauma biology, intergenerational trauma, addiction neuroscience, DunedinPACE">
 
-  <meta property="og:title" content="Epigenetics | The Biology of Memory and Survival">
-  <meta property="og:description" content="Your DNA is the sheet music. It is not your destiny. How lived experience switches genes on and off — and what that means for recovery.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:title" content="Epigenetics | Genes, Trauma and Addiction">
+  <meta property="og:description" content="Austan Sloan explores how cells use DNA, what research can tell us about trauma in families, and why recovery counts even when you can’t measure it in blood.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/epigenetics-hero.webp">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/epigenetics">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Epigenetics | Recover-You">
-  <meta name="twitter:description" content="Real switches in the body, flipped by real experience — and the evidence they can be flipped back.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:description" content="Austan Sloan explores how cells use DNA, what research can tell us about trauma in families, and why recovery counts even when you can’t measure it in blood.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/epigenetics-hero.webp">
 
   <link rel="canonical" href="https://recover-you.ca/epigenetics">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -60,14 +60,135 @@
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
   <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .epi .v3-hero {
+      position:relative; overflow:hidden; background:#080b0e; padding:154px 0 100px;
+      --v3-title-size:clamp(64px,8vw,122px); --v3-mobile-title:16.3vw;
+    }
+    .epi .ry-page-hero__bg { left:27%; background-position:50% 45%; transform:none; }
+    .epi .v3-hero::before { content:""; position:absolute; inset:0; z-index:1;
+      background:linear-gradient(0deg,#000,transparent 31%,transparent 77%,#000a),linear-gradient(90deg,#080b0e 28%,#080b0eeb 37%,#080b0e00 68%); }
+    .epi .ep-head { position:relative; z-index:2; }
+    .epi .v3-deck { max-width:min(50%,460px); text-wrap:balance; }
+    .epi .v3-intro { max-width:min(46%,445px); text-wrap:pretty; }
+    .epi .v3-links { gap:10px 22px; margin-top:24px; }
+    .epi .v3-links a { text-shadow:0 1px 6px #000; }
+    .epi .v3-section, .epi #phone, .epi section[id] { scroll-margin-top:74px; }
+    .epi .v3-media { --v3-columns:1.2fr .8fr; gap:6%; }
+    .epi .ep-left, .epi #bbc-video { --v3-columns:.86fr 1.14fr; }
+    .epi .v3-media img { border-radius:5px; }
+    .epi p a { font-size:inherit; }
+    .epi #where-next h2 a { font:inherit; text-decoration:none; }
+    .epi #where-next h2 span { color:var(--accent); }
+    .epi .ep-phone {
+      display:grid; grid-template-columns:minmax(0,1.4fr) minmax(290px,1fr); align-items:center;
+      gap:21px 6%; margin:56px 0 46px; padding:clamp(24px,4vw,66px);
+      background:radial-gradient(ellipse at 88% 65%,#264257,transparent 67%),#0b1821;
+      border:1px solid #324956; border-radius:8px;
+    }
+    .epi .ep-instructions { align-self:end; }
+    .epi .ep-instructions h3 { font-size:clamp(28px,2.7vw,41px); margin-bottom:16px; }
+    .epi .ep-instructions .v3-kicker { color:#ffc987; }
+    .epi .ep-instructions p { color:#e1eaf0; }
+    .epi .ep-choices p { font-size:16px; margin-bottom:13px; }
+    .epi .ep-buttons { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+    .epi .ep-buttons button { padding:11px 2px; min-height:48px; border-radius:5px; background:#172e3f; border:1px solid #557083; font:700 16px/1.25 Lato,Arial,sans-serif; color:white; }
+    .epi .ep-buttons button:hover { border-color:#ffc987; }
+    .epi .ep-buttons button[aria-pressed=true] { background:#ffc987; color:#152634; border-color:#ffc987; }
+    .epi .ep-response { align-self:start; }
+    .epi .ep-response strong { font-size:20px; color:#ffc987; }
+    .epi .ep-response p { color:#f4f4f4; margin-top:5px; }
+    .epi .ep-device {
+      grid-area:1 / 2 / 3 / 3; border-radius:39px; padding:7px; border:2px solid #81929c;
+      background:#08090a; width:min(302px,100%); margin:auto; box-shadow:0 15px 35px #0007;
+    }
+    .epi .ep-glass { background:linear-gradient(180deg,#0d2237,#275979 26%,#f09665 53%,#172a3a 75%); position:relative; padding:34px 12px 45px; border-radius:31px; overflow:hidden; }
+    .epi .ep-glass::before, .epi .ep-glass::after { position:absolute; left:50%; transform:translateX(-50%); content:""; border-radius:14px; }
+    .epi .ep-glass::before { top:8px; height:14px; width:72px; background:#050606; }
+    .epi .ep-glass::after { bottom:10px; height:4px; width:88px; background:#dae2e9; }
+    .epi .ep-glass svg { position:absolute; left:0; width:100%; bottom:54px; }
+    .epi .ep-clock { text-align:center; color:#fff; font:400 56px/1.1 Lato,Arial,sans-serif; letter-spacing:-2px; margin-bottom:108px; position:relative; z-index:1; }
+    .epi .ep-notice { position:relative; padding:12px; border-radius:13px; color:#101d29; background:#f4f8fcf2; font:400 15px/1.35 Lato,Arial,sans-serif; margin-top:8px; }
+    .epi .ep-notice b { display:flex; justify-content:space-between; align-items:center; margin-bottom:3px; }
+    .epi .ep-notice small { font:700 12px/1.4 Lato,Arial,sans-serif; color:#205b50; letter-spacing:.08em; text-transform:uppercase; }
+    .epi .ep-phone[data-mode="1"] .ep-notice, .epi .ep-phone[data-mode="2"] .ep-chat { background:#20364bf5; color:#f3f7ff; }
+    .epi .ep-phone .ep-notice.is-muted small { color:#c6d8e6; }
+    @media (prefers-reduced-motion:no-preference) {
+      .epi .ep-notice { transition:background .24s,color .24s; }
+      .epi .ep-notice.buzz { animation:ep-buzz .34s ease-out; }
+      @keyframes ep-buzz { 25% { transform:translateX(-4px) } 50% { transform:translateX(3px) } 75% { transform:translateX(-2px) } }
+    }
+    @media screen {
+      .epi .active .ep-response { display:grid; }
+      .epi .active .ep-response > div { grid-area:1/1; }
+      .epi .active .ep-response > div[hidden] { display:block !important; visibility:hidden; }
+    }
+    .epi .ep-genes { margin-top:42px; }
+    .epi .ep-genes h3 { margin-bottom:20px; }
+    .epi .ep-download { display:inline-block; padding:14px 22px; background:#bf1b20; color:white; text-decoration:none; border-radius:4px; }
+    .epi .ep-download:hover { background:#97161c; color:white; }
+    .epi #bbc-video { padding-block:65px; }
+    @media screen and (min-width:601px) and (max-width:990px) {
+      .epi .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:8px; width:min(380px,62%); }
+      .epi .v3-links a { justify-content:center; }
+      .epi .v3-links a:not(:first-child) { background:#20272c; }
+      .epi .ry-page-hero__bg { left:37%; }
+      .epi .v3-intro, .epi .v3-deck { max-width:57%; }
+    }
+    @media screen and (max-width:800px) {
+      .epi .v3-media figure { width:min(100%,365px); margin:auto; }
+      .epi .v3-media { gap:24px; }
+      .epi .ep-phone { grid-template-columns:1fr; margin:32px 0; gap:19px; padding:26px; }
+      .epi .ep-device { grid-area:2 / 1; width:min(283px,100%); }
+      .epi .ep-glass { padding:23px 10px 26px; }
+      .epi .ep-clock { font-size:40px; margin-bottom:48px; }
+      .epi .ep-glass svg { bottom:0; }
+      .epi .ep-notice { padding:9px 11px; }
+    }
+    @media screen and (max-width:600px) {
+      .epi .v3-hero { padding:clamp(207px,54vw,290px) 0 24px; min-height:0; }
+      .epi .ry-page-hero__bg { inset:0 0 auto; height:clamp(290px,80vw,430px); background-position:center; }
+      .epi .v3-hero::before { background:linear-gradient(180deg,#000a,transparent 16%,#080b0e55 28%,#080b0e 45%); }
+      .epi .ry-hero-particles-toggle { top:78px; bottom:auto; right:14px; background:#000c; }
+      .epi .v3-intro, .epi .v3-deck { max-width:100%; }
+      .epi .v3-links { gap:9px; }
+      .epi .ep-phone { padding:18px 14px; gap:14px; margin-inline:-2%; }
+      .epi .ep-instructions h3 { font-size:24px; }
+      .epi .ep-buttons { gap:5px; }
+      .epi .ep-buttons button { font-size:14px; }
+      .epi .ep-notice { font-size:14px; }
+      .epi .ep-response strong { font-size:18px; }
+    }
+    @media print {
+      .epi .ry-page-hero__bg, .epi .v3-hero::before, .epi .ep-device, .epi .ep-choices, .epi #where-next, .epi .ry-hero-particles-toggle { display:none !important; }
+      .epi .ry-ashfield, .epi .ry-ashfield > section { position:static; }
+      .epi .ep-phone, .epi .ep-response > div[hidden] { display:block !important; }
+      .epi .ep-phone { padding:9pt; margin:9pt 0; break-inside:avoid; }
+      .epi .v3-section, .epi .v3-hero, .epi #why, .epi #bbc-video, .epi .v3-band > .v3-section, .epi .v3-grid.v3-media { padding:7pt 0 !important; }
+      .epi .ep-head > *, .epi .v3-deck { max-width:none; }
+      .epi .ep-genes { margin-top:10pt; }
+      .epi .ep-genes h3, .epi .v3-kicker { break-after:avoid; }
+      .epi #sources { break-before:page; }
+      .epi .v3-kicker, .epi h2, .epi h3, .epi .ep-genes h3 { break-after:avoid; margin-bottom:5pt; }
+      .epi .ep-instructions h3 { font-size:14pt; margin-bottom:4pt; }
+      .epi p, .epi .ep-response strong, .epi .v3-punch, .epi .v3-quote, .epi .v3-intro { font:11pt/1.4 Arial,sans-serif; margin:0 0 6pt; }
+      .epi .ep-response strong { font-weight:bold; }
+      .epi details p, .epi details a { font:10.5pt/1.3 Arial,sans-serif; margin-bottom:4pt; }
+      .epi summary { padding:5pt 0; }
+      .epi details[open] { padding-bottom:5pt; }
+      .epi a { text-decoration-color:#666; text-underline-offset:2px; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "The Biology of Memory and Survival",
-    "description": "How early adversity leaves biological fingerprints that recovery can rewire.",
+    "headline": "Epigenetics | Genes, Trauma and Addiction",
+    "description": "Austan Sloan explores how cells use DNA, what research can tell us about trauma in families, and why recovery counts even when you can’t measure it in blood.",
+    "image": "https://recover-you.ca/images/webp/epigenetics-hero.webp",
     "url": "https://recover-you.ca/epigenetics",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -184,7 +305,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -251,487 +371,236 @@
     <!-- /.sk__menu -->
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
-
-        <!-- ============================= -->
-        <!-- HERO -->
-        <!-- ============================= -->
-        <section class="ry-page-hero" id="page-hero" data-hero-particles="helix">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/epigenetics-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
-          <div class="container ry-page-hero__inner">
-            <div class="row">
-              <div class="col-12 col-lg-9">
-                <span class="ry-hero-eyebrow">Brain &amp; Body</span>
-                <h1 class="ry-page-hero__title">The Biology of Memory and Survival</h1>
-                <p class="ry-page-hero__sub">Early adversity leaves biological fingerprints that recovery can rewire.</p>
-              </div>
+        <article class="v3 epi" aria-labelledby="article-title">
+          <header class="v3-hero" id="page-hero" data-hero-particles="helix" tabindex="-1">
+            <div class="ry-page-hero__bg" style="background-image:url('images/webp/epigenetics-hero.webp')"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap ep-head">
+              <div class="v3-kicker">Brain &amp; body <span>5 min read</span></div>
+              <h1 id="article-title"><em>Epi</em>genetics</h1>
+              <p class="v3-deck">How much of my addiction was in my genes?</p>
+              <p class="v3-intro">“I didn’t want that excuse sitting on the shelf for me to reach for.”</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#why">My story ↓</a><a href="#phone">Try the phone</a><a href="#how-it-works">The science</a><a href="#flipping-back">Recovery</a>
+              </nav>
             </div>
+            <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
+          </header>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="why" class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; The biology of memory and survival</div>
+              <h2>I came into this with one goal.</h2>
+              <p>To disprove any connection between my addiction and my genetics.</p>
+              <p>I’m no doctor or geneticist. I’m somebody who spent decades living inside a body that did things I didn’t fully understand. What I found was unsettling and clarifying in equal measure.</p>
+              <p>Turns out I couldn’t rule genetics out. Inherited differences can influence the chances of developing an addiction. So can the conditions you grow up in and what you have to deal with along the way. <a href="https://health.nih.gov/health-topics-a-z/substance-use-disorder">Both show up in the research.</a></p>
+              <p class="v3-punch">That still leaves a pretty big question. What the hell does any of it tell me about <em>me</em>?</p>
+            </section>
           </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-          <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
-        </section>
 
-        <!-- ============================================================ -->
-        <!-- ASH FIELD — carries across the author's note and the opener  -->
-        <!-- ============================================================ -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+          <section id="what-is-epigenetics" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">The short version</div>
+                <h2>Same sheet music. Wildly different performances.</h2>
+                <p>Think of your DNA sequence as the notes on the page. A skin cell and a nerve cell carry much the same score. How come one ends up on your elbow and the other can help you feel somebody touch it?</p>
+                <p>Part of the answer is which instructions each cell uses, when and how much. That’s <strong>gene expression</strong>.</p>
+                <p><strong>Epigenetics</strong> looks at one layer of that process. Chemical marks on DNA and the proteins it wraps around can help regulate how a cell uses those instructions without changing the letters of the DNA itself.</p>
+                <p><a href="https://www.genome.gov/genetics-glossary/Epigenome">More on the epigenome ↗</a></p>
+              </div>
+              <figure class="ry-reveal" data-reveal="up"><img loading="lazy" src="images/webp/epigenetic-switches.webp" width="1024" height="1024" alt="A glowing DNA helix with a house and a tree in the background."></figure>
+            </div>
+          </section>
 
-        <!-- ============================= -->
-        <!-- AUTHOR'S NOTE -->
-        <!-- ============================= -->
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-note ry-prose">
-                  <span class="ry-note__label">A Note Before We Go Deeper</span>
-                  <p><span class="ry-hl">I am not a doctor, or a geneticist.</span> What follows is not a prescription or a clinical evaluation. It's my best attempt to make sense of what I found in the research, the clinical literature, and my own experience of living inside a body that spent decades doing things I didn't fully understand. I came into this with one goal: to <em>disprove</em> any connection between my addiction and my genetics. I didn't want that excuse sitting on the shelf for me to reach for.</p>
-                  <p>What I found instead was unsettling and clarifying in equal measure. The science didn't point to a fate carved in stone. It pointed to <strong>levers</strong>. Real, tangible, biological ones, that can be pulled in either direction. The hand we were dealt isn't fixed. What we do with it, consistently and over time, is still very much up to us.</p>
-                </div>
+          <section id="drive-for-balance" class="v3-wrap v3-section">
+            <div class="v3-grid v3-media ep-left">
+              <figure class="ry-reveal" data-reveal="up"><img loading="lazy" src="images/webp/phone-pop-chaos.webp" width="1024" height="1024" alt="A brand new phone launches out of its box."></figure>
+              <div>
+                <div class="v3-kicker">The cell phone analogy</div>
+                <h2>Assuming it survives the unboxing.</h2>
+                <p>You know that vacuum-sealed packaging that makes you hold your breath because you already know it’s going to pop at exactly the wrong moment and launch your brand new phone across the room?</p>
+                <p>Once it lands, what do you open first? <strong>Settings.</strong></p>
+                <p>Brightness. Volume. Notifications. Do Not Disturb schedules for the people you love but cannot deal with after 9 p.m.</p>
+                <p>Now trade phones with somebody. The font is either microscopic or aggressively enormous. Where you had Tinder, there’s now Grindr, or vice versa. That’s assuming you can get past the passcode, which you absolutely cannot, because they went biometric and your face is not their face.</p>
               </div>
             </div>
-          </div>
-        </section>
-
-        <!-- ============================= -->
-        <!-- OPENER + PDF -->
-        <!-- ============================= -->
-        <section id="what-is-epigenetics">
-          <div class="container sk__py-m">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-
-                <span class="ry-readtime">18 min read</span>
-
-                <a class="ry-pdf-card" href="assets/website-pdfs/Epigenetics.pdf" download="Epigenetics-Recover-You.pdf" data-fathom-event="download-pdf-epigenetics" aria-label="Download the full page as a printable PDF, 8 pages, 363 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta">
-                      <span>PDF</span><span>8 pages</span><span>363 KB</span><span>Free</span>
-                    </span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> So, exactly what is <strong>Epigenetics</strong>?</h2>
-
-                  <blockquote class="ry-pullquote">
-                    <p><em>You were born with a genetic blueprint. That blueprint is not your destiny.</em></p>
-                  </blockquote>
-
-                  <p>Think of your DNA as the sheet music for a song. The notes on the page, the actual DNA sequence, never change. But how that song gets played, loudly or softly, with certain sections skipped entirely or others repeated on loop, depends completely on the conductor. <strong>In the story of your life, the conductor is everything you've lived through: stress, trauma, nutrition, the relationships that felt safe,</strong> and <strong class="ry-hl">the work of healing.</strong> Same sheet music. Wildly different performances.</p>
-
-                  <p><strong>Epigenetics</strong> is the study of how lived experience can switch genes &ldquo;on&rdquo; or &ldquo;off&rdquo; without changing the underlying DNA sequence itself. These changes, called <em>epigenetic modifications</em>, <strong>can be temporary, like a dimmer on a light switch. Or they can persist for years. In some cases, they've been shown to echo into the next generation.</strong> Not a guarantee. A possibility worth taking seriously.</p>
-                </div>
-
-              </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ============================= -->
-        <!-- SPLIT: HOW IT WORKS (image left) -->
-        <!-- ============================= -->
-        <section class="ry-split ry-split--reverse" id="how-it-works">
-          <div class="ry-split__media" style="background-image:url('images/webp/epigenetic-switches.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> How It <strong>Works.</strong><br>(Without the Jargon)</h2>
-            <p>Every gene carries instructions for building and running your body. Epigenetics works by adding or removing tiny chemical tags on or around your DNA. The most common type is called a methyl group (and no, not that kind of meth). It's a carbon-and-hydrogen molecule whose entire job is <em>silencing genes instead of people.</em> Significantly less dramatic. Arguably more consequential.</p>
-            <p>Think of these methyl tags as sticky notes slapped onto a filing cabinet. In some cases, an actual padlock. Some notes say &ldquo;read this.&rdquo; Some say &ldquo;skip it entirely and don't ask why.&rdquo;</p>
-            <ul>
-              <li><strong class="ry-hl">Gene On &rarr;</strong> The instruction is accessible. The cell can read it, follow it, and do exactly what it was designed to do.</li>
-              <li><strong class="ry-hl">Gene Off &rarr;</strong> A methyl tag physically blocks access. The gene is <em>&ldquo;silenced.&rdquo;</em> The instruction is still there, it just can't be read. Like a library book that's been checked out permanently by someone who will never return it.</li>
-            </ul>
-            <p><strong>The critical point: these switches aren't random. They're placed and removed in direct response to signals from your environment.</strong> Your experiences, including the ones you had no say in, have been quietly annotating your genome this entire time. And because these tags can be added, research suggests many of them can also be removed. Not guaranteed. Not overnight. But possible, with the right conditions and consistent work.</p>
-          </div>
-        </section>
-
-        <!-- ============================= -->
-        <!-- WHY YOUR BRAIN DOES THIS -->
-        <!-- ============================= -->
-        <section id="drive-for-balance">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Why Your Brain Does This: The <strong>Drive</strong> for <strong>Balance</strong></h2>
-                  <h3>The Cell Phone Calibration Analogy</h3>
-
-                  <figure class="ry-figure ry-figure--side">
-                    <img src="images/webp/phone-pop-chaos.webp" alt="A man opening a vacuum-sealed phone box as it violently pops open, the phone flying upward" loading="lazy" width="900" height="600">
-                  </figure>
-
-                  <p>Think of it like getting a new phone. Every device rolls off the assembly line with the same <strong>factory settings</strong>. Same hardware, same operating system, same default everything. Same box too, complete with that vacuum-sealed packaging that makes you hold your breath because you already know, it's going to pop at exactly the wrong moment and launch your brand new phone across the room before you've even turned it on.</p>
-
-                  <p>But the second it survives the unboxing? What do you open first?<br><strong>Settings.</strong></p>
-
-                  <p>Brightness. Volume. Notifications. Privacy. Accessibility. Sleep mode. Focus filters. App permissions. Do Not Disturb schedules for the people you love but cannot deal with after 9pm. Within minutes, that generic device stops being a phone and becomes <em>your</em> phone, shaped entirely by your habits, your routines, and the specific chaos of the life it has to fit into.</p>
-
-                  <div class="ry-clear"></div>
-
-                  <p><strong>And here's where the analogy actually earns its keep.</strong></p>
-
-                  <p>Take two identical phones and swap them between two people. Same device. Same specs. Same everything that came in the box. Suddenly nothing works right. You can't find anything. The volume is either deafening or completely off. The font is either microscopic or aggressively enormous. Notifications are either erupting every thirty seconds or so silent you'd think the thing was broken. Where you had Tinder, there's now Grindr, or vice versa, and the whole experience just feels profoundly, uncomfortably <em>wrong.</em> That's assuming you can get past the passcode, which you absolutely cannot, because they went biometric and your face is not their face.</p>
-
-                  <p><strong>Identical hardware. Completely different human experience.</strong><br>What separates them isn't the design. It's how each device was calibrated to the specific person living inside it.</p>
-
-                  <p>That's exactly how early development works.</p>
-
-                  <p>We arrive with a biological set of <em>&ldquo;factory settings,&rdquo;</em> but the calibration starts earlier than most people realize. Sometimes before we've even drawn our first breath <em><a href="dohad">(Learn more: DOHaD).</a></em> From the womb onward, the environment <strong>shapes the system:</strong> the stress, the safety, the connection, the chaos, the presence or absence of someone who gave a damn. It determines which alarms stay permanently on, which circuits stay hot, which filters open or clamp shut, and which survival apps get pinned to the home screen whether you wanted them there or not.</p>
-
-                  <p>And just like your phone, with time, intention, and consistent effort:</p>
-
-                  <ul>
-                    <li>You can <strong>turn off settings</strong> that no longer serve you.</li>
-                    <li>You can <strong>silence old survival notifications</strong> that fire for threats that no longer exist.</li>
-                    <li>You can <strong>update an outdated operating system</strong> that was built for a world you no longer live in.</li>
-                    <li>You can <strong>delete apps</strong> that once kept you alive but are now doing more damage than good.</li>
-                    <li>You can <strong>download new tools</strong> and slowly build healthier default patterns.</li>
-                    <li>You can even <strong>reset parts of the system</strong> without losing who you actually are underneath it.</li>
-                  </ul>
-
-                  <p>Nothing was broken. The device calibrated itself to survive the environment and the handler it had at the time. It did exactly what it was designed to do.</p>
-
-                  <p>Healing is <strong>re-calibration</strong>. It's updating the settings that kept you alive so they can help you actually live.</p>
-
-                  <p>That's not just a metaphor. Your brain's primary job is survival. It works constantly to keep your internal environment stable, a process called <strong>homeostasis</strong>. When life pushes too hard through chronic stress, fear, or substance use, <em>the brain <strong>doesn't break. <span class="ry-hl">It adapts.</span></strong></em> Epigenetics is one of the most powerful tools it has for making that adaptation, quietly, efficiently, and without asking your permission.</p>
-
-                  <blockquote class="ry-pullquote">
-                    <p>In a life built around threat, your brain may flip an epigenetic switch that dials down the gene responsible for cortisol's off-switch. In the short term? Brilliant. Keeps you sharp, alert, ready to move at a moment's notice. In the long term? The alarm stays on even after the emergency has passed.</p>
-                  </blockquote>
-
-                  <p>The catch is that <strong>your brain can get stuck there.</strong> Settings built for survival in an unsafe world can persist long after the danger has gone, quietly fueling anxiety, inflammation, and chronic illness. The system isn't malfunctioning. It just hasn't received consistent enough signals that it's safe to stand down. That's what healing is for.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11">
-                <figure class="ry-figure">
-                  <img src="images/webp/epigenetics-enzyme.webp" alt="Illustration of an enzyme acting on a strand of DNA" loading="lazy" width="1200" height="600">
-                </figure>
-              </div>
-            </div>
-
-            <!-- ====== three genes ====== -->
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Genetic Levers:<br><strong>Three Key Examples</strong></h2>
-
-                  <p>When people say trauma affects our genetics, it tends to stay abstract. A phrase that lands with weight but seemingly has no clear explanation. <strong><em>Epigenetics makes it concrete: real switches in the body, flipped by <span class="ry-hl">real experience.</span></em></strong></p>
-
-                  <p>I chose these three genes deliberately. Together they regulate <strong>stress, mood, and reward</strong>. The systems that determine how safe the world feels, how stable we feel inside it, and how motivated or depleted we feel trying to move through it.</p>
-
-                  <p>When early adversity recalibrates these systems, the baseline shifts. Stress runs louder. Mood sits lower. Natural reward feels muted, like the volume on ordinary life has been quietly turned down. <strong>Nothing is &ldquo;broken,&rdquo; but the nervous system is primed, often without any conscious awareness, to go looking for relief.</strong></p>
-
-                  <blockquote class="ry-pullquote">
-                    <p><strong>Predisposition is not destiny, but it does change the starting conditions.</strong> And starting conditions matter.</p>
-                  </blockquote>
-
-                  <p>The trap can be set by both nature and nurture long before a substance ever enters the picture. And when one finally does, something that powerfully quiets stress, lifts mood, or floods reward pathways that have been running on empty, <strong>it doesn't just feel good. It feels like a correction. Like finally breathing normally after years of not quite getting enough air.</strong></p>
-
-                  <p>These three examples show what it actually means when we say trauma alters biology. Not metaphor. Measurable shifts in how the brain and body regulate <strong>stress, mood, and motivation</strong>. The three systems sitting at the center of both trauma and addiction.</p>
-                </div>
-
-                <div class="ry-spec-grid">
-
-                  <article class="ry-spec-card">
-                    <span class="ry-spec-card__name">NR3C1</span>
-                    <span class="ry-spec-card__role">The Cortisol &ldquo;Off-Switch&rdquo;</span>
-                    <dl>
-                      <dt>System</dt>
-                      <dd>Stress Regulation (HPA Axis)</dd>
-                      <dt>What it does</dt>
-                      <dd>Builds glucocorticoid receptors, the system responsible for telling your body, <em>&ldquo;You're safe now. Stand down.&rdquo;</em></dd>
-                      <dt>When altered by stress</dt>
-                      <dd>Methylation can reduce receptor availability, weakening that shutdown signal. The result isn't just &ldquo;stress.&rdquo; It's a system that struggles to turn off. Hypervigilance becomes baseline. The body stays braced. Anxiety shows up without a clear reason, because the system never got the message that the danger passed.</dd>
-                      <dt>Healing direction</dt>
-                      <dd>Repeated, real experiences of safety, not just insight, help rebuild this signal over time. This is where trauma-focused therapy and consistent environments matter: they don't just change how you think, they retrain when your body is allowed to relax.</dd>
-                    </dl>
-                  </article>
-
-                  <article class="ry-spec-card">
-                    <span class="ry-spec-card__name">SLC6A4</span>
-                    <span class="ry-spec-card__role">The Serotonin Recycler</span>
-                    <dl>
-                      <dt>System</dt>
-                      <dd>Mood Regulation</dd>
-                      <dt>What it does</dt>
-                      <dd>Regulates the serotonin transporter, controlling how long serotonin stays active in the space between brain cells.</dd>
-                      <dt>When altered by stress</dt>
-                      <dd>Epigenetic shifts can disrupt that balance. Serotonin doesn't land or linger the way it should, and mood becomes less stable as a result. This can show up as low baseline mood, increased sensitivity to stress, or emotional reactions that feel stronger than the situation calls for. Not because you're overreacting, but because the system is under-supported.</dd>
-                      <dt>Healing direction</dt>
-                      <dd>Stability matters here more than intensity. Consistent routines, therapeutic support, and environments that feel predictable help restore rhythm to this system, not instantly, but gradually, as the brain relearns what &ldquo;regulated&rdquo; actually feels like.</dd>
-                    </dl>
-                  </article>
-
-                  <article class="ry-spec-card">
-                    <span class="ry-spec-card__name">DRD2</span>
-                    <span class="ry-spec-card__role">The Reward Sensitivity Regulator</span>
-                    <dl>
-                      <dt>System</dt>
-                      <dd>Motivation &amp; Reward</dd>
-                      <dt>What it does</dt>
-                      <dd>Builds dopamine D2 receptors, key components of the brain's reward system and the circuitry that drives motivation, reinforcement, and meaning.</dd>
-                      <dt>When altered by stress</dt>
-                      <dd>Chronic adversity can blunt dopamine signaling and receptor sensitivity, flattening the reward system. Everyday life starts to feel dull, effortful, or pointless. When a substance floods that same system, the effect isn't just pleasure. It can feel like relief, clarity, or finally &ldquo;coming online.&rdquo; That contrast is what makes the pull so powerful.</dd>
-                      <dt>Healing direction</dt>
-                      <dd>This system rebuilds slowly. Consistent engagement, physical movement, meaningful goals, and safe relationships help restore sensitivity over time, but this is measured in months and years, not quick fixes.</dd>
-                    </dl>
-                  </article>
-
-                </div>
-
-                <!-- ====== the critique ====== -->
-                <div class="ry-callout ry-callout--red ry-prose">
-                  <span class="ry-callout__eyebrow">The Recover-You Critique</span>
-                  <h3 class="ry-callout__title">The Systemic Silence</h3>
-                  <p>We have known about the methylation of <strong>NR3C1</strong> and the blunting of <strong>DRD2</strong> receptors for decades. This is not fringe theory. It is foundational neurobiology.</p>
-                  <p>And yet, most treatment models still walk you into a room and treat your <strong>hypervigilance</strong> as a lack of faith, your <strong>depletion</strong> as a lack of effort, and your <strong>cravings</strong> as a moral defect. They ask you to change the &ldquo;performance&rdquo; of your life while completely ignoring the biological <strong>conductors</strong>, trauma and toxic stress, still standing at the podium and frantically waving the baton.</p>
-                  <div class="ry-callout__inner">
-                    <p><strong>The logic is simple:</strong> If the system doesn't name the lever (epigenetics), it can't help you pull it. By keeping you in the dark about your own biology, the system ensures that when you struggle, you blame yourself instead of the calibration. Recover-You exists to turn the lights on.</p>
+            <div id="phone" class="ep-phone" data-mode="0">
+              <div class="ep-instructions">
+                <div class="v3-kicker">Try it &nbsp; / &nbsp; An imagined evening</div>
+                <h3>It’s 10:14. Who gets through?</h3>
+                <p>You’re waiting for Sam to reply. Meanwhile, the group chat is on its 47th picture of somebody’s dog.</p>
+                <div class="ep-choices" hidden>
+                  <p>Try each setting. The demo is silent.</p>
+                  <div class="ep-buttons" role="group" aria-label="Allow alerts from">
+                    <button type="button" aria-controls="all-alerts" aria-pressed="true">Everyone</button>
+                    <button type="button" aria-controls="silent" aria-pressed="false">Nobody</button>
+                    <button type="button" aria-controls="sam" aria-pressed="false">Just Sam</button>
                   </div>
                 </div>
-
-                <!-- ====== testing ====== -->
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Testing, Measurement, and <strong>Misinterpretation</strong></h2>
-
-                  <p>As the science of epigenetics has evolved, so has the attempt to measure it. One of the more significant developments came out of the <a href="dunedin-study">Dunedin Study</a>. Researchers used decades of longitudinal health data to build something genuinely useful: a way to estimate not just how old a person is, but <strong>how fast their body is aging.</strong></p>
-
-                  <p>That work produced <a href="https://elifesciences.org/articles/73420" rel="noopener" target="_blank"><strong>DunedinPACE (Pace of Aging)</strong></a>, a DNA methylation-based measure designed to quantify the rate at which multiple biological systems are changing in real time. Access is still limited, not yet part of standard medical care in Canada, typically available through private longevity clinics or third-party labs, and relatively expensive. Like much of this field, it's still evolving in how it should be interpreted. Which brings us to the part that matters most.</p>
-
-                  <p>Recovery doesn't happen one variable at a time. The substance stops. Sleep stabilizes. Food improves. Therapy begins. Structure, connection, and environment shift together, all at once, all interacting. There is no clean way to isolate what caused what. The system is changing as a whole, and no test is going to disaggregate that for you.</p>
-
-                  <p>What these markers <em>can</em> offer is something more modest, and more genuinely useful: <strong>a directional signal.</strong> Not proof that one specific intervention produced a specific outcome. Not a verdict on whether you're &ldquo;fixed.&rdquo; A signal that the system is responding. That something, across the broader pattern of your life, is moving differently.</p>
-
-                  <p>That matters, especially in recovery, where a person's self-assessment can lag behind real progress, get distorted by shame, or swing with mood. Biological markers, behavioural indicators, and external life measures can serve as useful supplementary evidence that change is occurring even when you can't feel it yet. They don't replace lived experience. They anchor it in something outside of moment-to-moment perception.</p>
-
-                  <p>Used well, these tools offer something recovery rarely comes with: <strong>evidence that the needle is moving.</strong> Used poorly, they create false certainty or reinforce the exact black-and-white thinking that recovery is trying to dismantle. The difference is in what you ask of them. Ask for a direction. Not a diagnosis.</p>
-                </div>
-
               </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ============================= -->
-        <!-- VIDEO -->
-        <!-- ============================= -->
-        <section id="bbc-video">
-          <div class="container sk__py-m">
-            <div class="row align-items-center justify-content-center g-5">
-              <div class="col-12 col-lg-6">
-                <a class="ry-video-card" href="https://www.youtube.com/watch?v=n1Ew9jUCZLU" rel="noopener" target="_blank" aria-label="Watch: BBC — How Life Experiences Shape Your Genes on YouTube">
-                  <img src="https://img.youtube.com/vi/n1Ew9jUCZLU/hqdefault.jpg" alt="BBC — How Life Experiences Shape Your Genes" loading="lazy" width="480" height="360">
-                  <span class="ry-video-card__play" aria-hidden="true"></span>
-                  <span class="ry-video-card__bar">Watch on YouTube</span>
-                </a>
-                <p class="ry-video-caption"><em>This short BBC feature visualizes what the science on this page describes: how experiences, environment, and even healing can modify which genes are active or silent. It's a clear, accessible look at epigenetic change in real time.</em></p>
-              </div>
-              <div class="col-12 col-lg-6">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> From Science to Story</span>
-                  <h2 class="ry-eyebrow-h">The biology of change, in motion, not theory</h2>
-                  <p>Up to this point, you've read about the molecular &ldquo;switches&rdquo; that regulate how genes like <strong>NR3C1</strong> and <strong>SLC6A4</strong> respond to stress, nurture, and recovery. The BBC video beside this section translates that same concept visually, showing how signals from our daily lives instruct the body to activate or silence genes.</p>
-                  <p>What makes this powerful is that it closes the gap between abstract science and lived experience. Whether those signals come from trauma, nutrition, or connection, each one is shaping the symphony of gene expression happening beneath your awareness. Biology doesn't take a day off. It's always listening.</p>
-                  <p>It's also a reminder that healing isn't only psychological. Every time you practice safety, compassion, or regulation, you are sending new biological instructions. Epigenetics makes visible what recovery feels like from the inside: a rewiring of the song itself.</p>
-                  <blockquote class="ry-pullquote">
-                    <p>Our bodies have an incredible ability to adapt, to turn on or off parts of the genome according to our habits, our experiences, and the environments in which we live.</p>
-                    <cite>BBC Epigenetics Feature</cite>
-                  </blockquote>
+              <div class="ep-device" aria-hidden="true">
+                <div class="ep-glass">
+                  <div class="ep-clock">10:14</div>
+                  <svg viewBox="0 0 300 260" focusable="false">
+                    <circle cx="224" cy="63" r="34" fill="#fbd499"/>
+                    <path fill="#456e82" d="M0 119 34 104 60 112 136 48 161 77 176 65 241 120 300 86V260H0Z"/>
+                    <path fill="#a8c3cf" d="M85 91 136 48 161 77 176 65 206 91 180 79 164 95 140 68 124 87 120 77Z"/>
+                    <path fill="#25455b" d="M0 75 44 94 54 92 109 122 144 111 198 141 300 100V260H0Z"/>
+                    <path fill="#14293c" d="M0 134 75 164 113 150 139 155 300 117V260H0Z"/>
+                  </svg>
+                  <div class="ep-notice ep-chat"><b>Group chat <small>Alert</small></b>Alex sent a photo.</div>
+                  <div class="ep-notice ep-sam"><b>Sam <small>Alert</small></b>Still up. Want me to call?</div>
                 </div>
               </div>
+              <div class="ep-response" aria-live="polite" aria-atomic="true">
+                <div id="all-alerts"><strong>Everyone · Two alerts</strong><p>Another dog picture. Then Sam texts, “Still up. Want me to call?” Both messages make the phone buzz.</p></div>
+                <div id="silent"><strong>Nobody · No alerts</strong><p>Sam offers to call. The photo arrives too. You could lie there for an hour thinking Sam never wrote back.</p></div>
+                <div id="sam"><strong>Just Sam · One alert</strong><p>Sam’s offer to call gets your attention. The dog can wait until morning.</p></div>
+              </div>
             </div>
-          </div>
-        </section>
+            <div class="v3-narrow">
+              <p class="v3-punch">Two messages came in every time. What changed was which ones got your attention.</p>
+              <p>That’s the part worth borrowing. The instructions can still be there even when the cell makes very little use of them.</p>
+              <p>Here’s where the analogy runs out. A phone has a menu. A cell has thousands of things going on at once. There’s no setting labelled “childhood” you can open to see what happened, and no factory reset for the years you lived through.</p>
+            </div>
+          </section>
 
-        <!-- ============================= -->
-        <!-- SPLIT: PUTTING IT TOGETHER (image right) -->
-        <!-- ============================= -->
-        <section class="ry-split" id="putting-it-together">
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Putting It <strong>All</strong> Together: Trauma, Addiction, and <strong>Recovery</strong></h2>
-            <p>Epigenetics helps explain what most people can feel but struggle to articulate: why history doesn't stay in the past, and why biology isn't just something you were handed at birth. It connects what happened to you with what's happening inside your body right now.</p>
-            <ul>
-              <li><strong>Predisposition vs. Destiny:</strong> You may carry certain genetic vulnerabilities, but genes rarely act alone. It's often the environment that pulls the trigger. The risk was loaded. The conditions fired it. Those are two very different things.</li>
-              <li><strong>Transgenerational Impact:</strong> Trauma doesn't always stop with the person who experienced it. A parent's unresolved trauma can alter the epigenetic markings passed to their children, potentially pre-setting a stress response system that's already braced for threat before the child has encountered any. You can inherit the biological echo of something you never directly lived through. That's not an excuse. It's context. And it matters.</li>
-              <li><strong>Hope in Recovery:</strong> This is not a story of permanent damage. Healing environments, consistent relationships, nutrition, movement, and trauma-focused therapy can send the nervous system new signals, signals it may, over time, begin to trust. Recovery is, on a molecular level, a sustained act of biological renovation. Slow. Nonlinear. And more possible than most people are ever told.</li>
-            </ul>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/dna-healing.webp');"></div>
-        </section>
-
-        <!-- ============================= -->
-        <!-- SPLIT: FLIPPING THE SWITCHES BACK (image left) -->
-        <!-- ============================= -->
-        <section class="ry-split ry-split--reverse" id="flipping-back">
-          <div class="ry-split__figure">
-            <img src="images/webp/robot-flipping-switches.webp" alt="A robot methodically flipping a wall of switches back on" width="600" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> The Positive Counterpoint</span>
-            <h2 class="ry-eyebrow-h">Flipping the Switches Back</h2>
-            <p>The same pathways that allowed trauma to leave its mark can also be worked with, gradually, deliberately, for repair. Healing isn't about <em>&ldquo;trying to feel better.&rdquo;</em> It's about sending consistent biological signals to your nervous system that say, over and over, until the body starts to believe it: <em>the danger has passed. It's time to rebuild.</em></p>
-            <ul>
-              <li><strong>Trauma-focused therapies</strong> like EMDR, ART, and Somatic Experiencing don't just help you reframe what happened. They work at the level where fear and stress became physically embedded, helping to rewire circuits that have been running the same emergency protocol for years.</li>
-              <li><strong>Consistent movement, restorative sleep, and nutrition</strong> aren't lifestyle suggestions. They are biological signals, instructions to the brain and body to repair, regulate, and gradually restore a baseline that chronic stress has been quietly dismantling.</li>
-              <li><strong>Safe, consistent relationships</strong> that allow for co-regulation act as an external nervous system, teaching your body through repeated experience what safety actually feels like, until it can begin to hold that state on its own.</li>
-              <li><strong>Mind-body practices like meditation, yoga, and breathwork</strong> work at the root of the stress response, gradually strengthening the systems that govern resilience and giving an overactivated nervous system permission to stand down.</li>
-            </ul>
-            <p>Your genes influence the starting conditions. Your daily choices influence what happens next. Healing isn't erasing the script trauma wrote. It's returning to the page, again and again, with new information about safety, capacity, and what's actually possible now. <strong>That work can always begin. It's rarely linear. And it's worth doing.</strong></p>
-          </div>
-        </section>
-
-        <!-- ============================= -->
-        <!-- QUICK FAQ -->
-        <!-- ============================= -->
-        <section id="faq">
-          <div class="container sk__py-m">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Quick FAQ</span>
-                <div class="ry-faq">
-
-                  <details open>
-                    <summary><span class="ry-faq__n">01</span><span class="ry-faq__q">Is epigenetics permanent?</span></summary>
-                    <div class="ry-faq__body">Some epigenetic changes are highly stable. They bed in deep and persist. But many are dynamic, responsive, and capable of shifting with the right conditions. Think of it less like permanent marker and more like a whiteboard that someone wrote on in a hurry during a very bad year. The marks are real. They're not necessarily forever.</div>
-                  </details>
-
-                  <details>
-                    <summary><span class="ry-faq__n">02</span><span class="ry-faq__q">Can I test my epigenetics?</span></summary>
-                    <div class="ry-faq__body">Commercial tests exist, but the science is still developing and they're not yet reliable enough to drive personal clinical decisions. The more useful truth is this: the most powerful levers for change don't require a test to access. Lifestyle, environment, relationships, and healing work are available right now, and the evidence behind them is considerably stronger than anything a consumer kit can currently offer.</div>
-                  </details>
-
-                  <details>
-                    <summary><span class="ry-faq__n">03</span><span class="ry-faq__q">Does this mean my trauma or family history is my fate?</span></summary>
-                    <div class="ry-faq__body">No. And the science actually argues the opposite. Epigenetics is the study of how we adapt, which means it's also the study of how adaptation can continue to happen. <strong>What you do matters. What you choose consistently, over time, matters most.</strong> It gives a biological foundation to something recovery has always known: that change from the inside out is not just possible. It's what the system was built for.</div>
-                  </details>
-
+          <section id="how-it-works" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-grid v3-media">
+                <div>
+                  <div class="v3-kicker">DNA methylation</div>
+                  <h2>So what can you actually measure?</h2>
+                  <p>One thing scientists can look for is a tiny chemical tag called a methyl group. And no, not that kind of meth.</p>
+                  <p>Adding one of these tags to DNA is called <strong>methylation</strong>. Near the start of some genes, more methylation often goes along with less activity. Elsewhere the relationship can be different.</p>
+                  <p>Researchers have found links between early adversity and methylation in some groups of people. What do those differences mean?</p>
+                  <p>You need to know where the tag is and which cells you’re looking at. Finding a difference in blood cells leaves a big question open about what’s happening in the brain.</p>
                 </div>
+                <figure class="ry-reveal" data-reveal="up"><img src="images/webp/epigenetics-enzyme.webp" width="1536" height="1024" loading="lazy" alt="Illustration of an enzyme approaching a strand of DNA."></figure>
+              </div>
+              <div class="ep-genes">
+                <h3>Three names you’ll see in the research</h3>
+                <details><summary>NR3C1 &nbsp; / &nbsp; Stress</summary>
+                  <p>This gene carries instructions for a receptor that responds to cortisol. It’s one part of the feedback system that helps regulate the stress response.</p>
+                  <p>In a study of 99 adults, researchers found links between some early experiences and methylation at particular sites in this gene in white blood cells. They couldn’t tell you why you were wide awake at three this morning.</p>
+                  <p><a id="ref-tyrka-2012" href="https://pubmed.ncbi.nlm.nih.gov/22295073/">Tyrka and colleagues, 2012 ↗</a> &nbsp; <a id="ref-romens-2015" href="https://pubmed.ncbi.nlm.nih.gov/25056599/">Romens and colleagues on early stress in children ↗</a></p>
+                </details>
+                <details><summary>SLC6A4 &nbsp; / &nbsp; Serotonin</summary>
+                  <p>This gene codes for a transporter that takes serotonin back into cells. Kang and colleagues found an association between early adversity and methylation near this gene in people with depression. The findings didn’t reliably predict treatment outcomes once the researchers accounted for the number of comparisons they made.</p>
+                  <p><a id="ref-kang-2013" href="https://pubmed.ncbi.nlm.nih.gov/23333376/">Read the depression study ↗</a></p>
+                </details>
+                <details><summary>DRD2 &nbsp; / &nbsp; Dopamine</summary>
+                  <p>DRD2 carries instructions for the dopamine D2 receptor. Measuring the availability of receptors in a brain scan and measuring methylation in DNA are two different experiments. Neither can tell you how much pleasure you’re supposed to get out of a Tuesday afternoon.</p>
+                  <p><a href="https://www.ncbi.nlm.nih.gov/gene/1813/">The D2 receptor in the NCBI Gene database ↗</a></p>
+                </details>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ============================= -->
-        <!-- FINAL WORD -->
-        <!-- ============================= -->
-        <section class="ry-finalword" id="final-word">
-          <div class="ry-finalword__bg" style="background-image:url('images/webp/cbt-hero.webp');"></div>
-          <div class="ry-finalword__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <div class="ry-finalword__panel ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Final Word</h2>
-                  <p>Epigenetics reframes the story, not from brokenness to perfection, but from misalignment to adaptation. It doesn't promise you'll get back exactly what was taken. It offers something more honest: evidence that the same system shaped by pain can be reshaped by healing. Slowly. With effort. Over time.</p>
-                  <p>Your DNA is the sheet music. But you are the conductor. And conductors interpret, adjust, and find new ways to play what's in front of them. The song may have started in chaos. That doesn't mean it has to stay there. With new rhythms, new refrains, and enough repetition, the performance can change in ways that matter.</p>
-                  <p><strong>Not just for you. For whoever comes after you.</strong><br>That part isn't metaphor. It's molecular.</p>
-                </div>
+          <section id="putting-it-together" class="v3-wrap v3-section v3-grid v3-media ep-left">
+            <figure class="ry-reveal" data-reveal="up"><img src="images/webp/dna-healing.webp" width="1536" height="1024" loading="lazy" alt="Two strands of DNA, one in shadow and one lit up in orange."></figure>
+            <div>
+              <div class="v3-kicker">Addiction &amp; relief</div>
+              <h2>What if it felt like a correction?</h2>
+              <p>If you’ve been wound up for years and a substance finally quiets everything down, “it felt good” hardly covers it.</p>
+              <p class="v3-punch">Like finally breathing normally after years of not quite getting enough air.</p>
+              <p>Now imagine walking into a treatment room and having your hypervigilance treated as a lack of faith, your depletion as a lack of effort and your cravings as a moral defect.</p>
+              <p>You shouldn’t have to produce a blood sample to get somebody to ask what the substance was doing for you. Or what kind of help you’ll need when you take it away.</p>
+              <p><a href="when-sobriety-feels-worse">When Sobriety Feels Worse →</a></p>
+            </div>
+          </section>
+
+          <section id="faq" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">Family history</div>
+                <h2>Did I pass this on to my kids?</h2>
+                <p>It’s a hell of a leap from “researchers found a difference” to “I did this to my child.”</p>
+                <p>What happened in one generation can affect the next. Think about what people learn to keep quiet about at the dinner table. Or who feels safe asking for help.</p>
+                <p>In humans, researchers haven’t established that a parent’s trauma gets passed on through an epigenetic mark in sperm or eggs. Shared living conditions, <a href="dohad">experiences before birth</a> and the care people receive are among the other possibilities researchers have to consider.</p>
+                <p><a href="#sources">Read the family research ↓</a></p>
+                <details><summary>Are these marks permanent?</summary><p>Some patterns last through many rounds of cell division. Others change. The fact that a mark can change doesn’t mean there’s an exercise that will remove it or that you need it gone to feel better.</p></details>
+                <details><summary>Can a test tell me if I’m getting better?</summary><p>The <a href="dunedin-study">Dunedin Study</a> helped researchers develop <a href="https://elifesciences.org/articles/73420">DunedinPACE</a>. It uses methylation patterns in blood to estimate the pace of biological ageing. It wasn’t designed to measure recovery from addiction, identify a trauma or tell you whether your therapy is working.</p></details>
+              </div>
+              <figure class="ry-reveal" data-reveal="up"><img loading="lazy" src="images/webp/robot-flipping-switches.webp" width="600" height="600" alt="A tiny robot faces a huge wall of switches and says, “Shit.”"></figure>
+            </div>
+          </section>
+
+          <section id="flipping-back" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">Recovery &nbsp; / &nbsp; Back to the phone</div>
+            <h2>What would count as a change?</h2>
+            <p>Recovery doesn’t happen one variable at a time. Sleep, food, treatment, money, who’s around and where you’re living can all change together. Some of that is well outside your control.</p>
+            <p>Go back to that phone for a minute. Imagine last month you sat there staring at it, trying to work out how to tell someone you wanted to use. Tonight you get as far as typing it.</p>
+            <p class="v3-quote v3-callout">“I’m having a rough night. Have you got ten minutes? I could use the company.”</p>
+            <p>Maybe you send it. Maybe you and a friend agree ahead of time that a single full stop means “Can you call me?” Maybe the first job is finding <a href="resources-alberta-health">someone safe to contact</a> in the first place.</p>
+            <div class="v3-actions v3-screen"><a class="ep-download" href="assets/website-pdfs/Epigenetics-Worksheet.pdf" download>Make a plan for a rough night · 1-page PDF ↓</a></div>
+          </section>
+
+          <section id="final-word" class="v3-band">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">Final word</div>
+              <h2>About that excuse on the shelf.</h2>
+              <p>There’s a difference between asking what made it so damn hard to stop and deciding there’s no point trying.</p>
+              <p>Think about what had to happen for that message to go through. Maybe Sam answered the last three times. Maybe once, when you said you were thinking about using, Sam sat there and listened without giving you a bloody lecture.</p>
+              <p class="v3-punch">If you can ask for help tonight and you couldn’t last month, that counts. Even if nobody ever finds out what happened to a single methyl group.</p>
+            </div>
+          </section>
+          <section id="bbc-video" class="v3-wrap v3-section v3-grid v3-media">
+            <a class="v3-video" href="https://www.youtube.com/watch?v=n1Ew9jUCZLU" aria-label="Watch the BBC World Service video on YouTube"><img src="images/webp/cbt-hero.webp" alt="" width="1920" height="1080" loading="lazy"><span aria-hidden="true">▶</span></a>
+            <div>
+              <div class="v3-kicker">Watch &nbsp; / &nbsp; BBC World Service</div>
+              <h2>Can we change our genes?</h2>
+              <p>As you watch, listen for the difference between changing a DNA sequence and changing how a cell uses it.</p>
+              <a id="ref-bbc-epigenetics" href="https://www.youtube.com/watch?v=n1Ew9jUCZLU">Watch on YouTube ↗</a>
+            </div>
+          </section>
+
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; further reading</div>
+              <h2>What did they actually find?</h2>
+              <details>
+                <summary>How do we know where a mark matters?</summary>
+                <p>Researchers compare methylation at specific locations with gene activity. A mark near the start of a gene can mean something quite different from one further along. It’s also possible for a change in gene activity to come first.</p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/22641018/">Jones on the location of DNA methylation ↗</a></p>
+                <p><a id="ref-szyf-2011" href="https://pubmed.ncbi.nlm.nih.gov/21484196/">Szyf on early environments and gene regulation ↗</a></p>
+              </details>
+              <details>
+                <summary>What did the rat studies show?</summary>
+                <p>Weaver and colleagues found differences in the brains of rat pups that received different amounts of licking and grooming. Moving pups between mothers helped separate the effects of care from those of being born to a particular mother. This was a study of care after birth.</p>
+                <p><a id="ref-weaver-2004" href="https://pubmed.ncbi.nlm.nih.gov/15220929/">Weaver and colleagues on maternal care in rats ↗</a></p>
+                <p><a id="ref-meaney-2005" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3181727/">Meaney and Szyf on the stress response ↗</a></p>
+              </details>
+              <details>
+                <summary>Can we tell how trauma travelled through a family?</summary>
+                <p>A small study of Holocaust survivors and their adult children found differences in methylation near a gene called FKBP5 compared with other families. At one site the differences went in opposite directions in the two generations. The study couldn’t establish how they arose or show that a mark passed from parent to child at conception.</p>
+                <p><a id="ref-yehuda-2016" href="https://pubmed.ncbi.nlm.nih.gov/26410355/">Yehuda and colleagues on FKBP5 ↗</a></p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/30192087/">Yehuda and Lehrner on what human studies can establish ↗</a></p>
+                <p><a id="ref-bale-2015" href="https://pubmed.ncbi.nlm.nih.gov/25921815/">Bale on research across generations ↗</a></p>
+              </details>
+              <details>
+                <summary>Can we measure trauma or recovery in blood?</summary>
+                <p>A review of studies on childhood maltreatment found that many researchers asked adults to recall past experiences and took a sample at one point in time. That makes it hard to work out when a difference appeared or what caused it.</p>
+                <p>Perroud and colleagues looked at methylation near BDNF during psychotherapy in people with borderline personality disorder. Changes were associated with treatment response. We can’t conclude that changing those marks caused improvement or that the same pattern would show up in addiction recovery.</p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/32081689/">Cecil and colleagues on childhood maltreatment and methylation ↗</a></p>
+                <p><a id="ref-berens-2017" href="https://pubmed.ncbi.nlm.nih.gov/28724431/">Berens and colleagues on the biology of early adversity ↗</a></p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/23422958/">Perroud and colleagues on psychotherapy and BDNF ↗</a></p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/35029144/">Belsky and colleagues on the DunedinPACE measure ↗</a></p>
+              </details>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/Epigenetics.pdf" download="Epigenetics-Recover-You.pdf" data-fathom-event="download-pdf-epigenetics">Original longer guide · 8-page PDF ↓</a>
+                <button type="button" data-v3-print hidden>Print or save this article</button>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Up next</div>
+            <h2><a href="trauma-does-not-expire">Trauma Can Endure <span aria-hidden="true">→</span></a></h2>
+            <div class="v3-actions"><a href="critical-window">Critical Windows</a><a href="toxic-stress">Toxic Stress</a><a href="dohad">Your First 1,000 Days</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+          </section>
+        </article>
 
-        <!-- ============================= -->
-        <!-- WHERE TO NEXT -->
-        <!-- ============================= -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center text-center">
-              <div class="col-12 col-lg-8">
-                <h2 class="ry-eyebrow-h" style="margin-bottom:12px;">Where to Next?</h2>
-                <p class="ry-lede" style="color:rgba(255,255,255,0.66) !important;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-
-                  <a class="ry-next-card ry-next-card--up" href="trauma-does-not-expire">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">Trauma Can Endure</div>
-                    <p>What the science says happens when trauma goes unaddressed across a lifetime &mdash; and why the window matters.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-
-                  <a class="ry-next-card" href="critical-window">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Critical Window</div>
-                    <p>Why early development shapes the nervous system in ways time alone can't undo.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-
-                  <a class="ry-next-card" href="toxic-stress">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Toxic Stress</div>
-                    <p>How chronic adversity rewires the developing brain from the inside out.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-
-                  <a class="ry-next-card" href="dohad">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Your First 1,000 Days</div>
-                    <p>How the prenatal environment permanently shapes your lifelong health blueprint.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ============================= -->
-        <!-- SOURCES -->
-        <!-- ============================= -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-
-                  <li id="ref-meaney-2005">Meaney, M. J., &amp; Szyf, M. (2005). <strong>Environmental programming of stress responses through DNA methylation: life at the interface between a dynamic environment and a fixed genome.</strong> <em>Dialogues in Clinical Neuroscience, 7</em>(2), 103&ndash;123. Groundbreaking McGill University research showing that maternal care in rodents causes epigenetic changes &mdash; specifically methylation of the glucocorticoid receptor gene NR3C1 &mdash; that alter stress reactivity across the lifespan and can be passed to offspring. Established the biological mechanism for intergenerational transmission of stress vulnerability. <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3181727/" rel="noopener" target="_blank">View on PMC</a></li>
-
-                  <li id="ref-weaver-2004">Weaver, I. C. G., et al. (2004). <strong>Epigenetic programming by maternal behavior.</strong> <em>Nature Neuroscience, 7</em>(8), 847&ndash;854. Demonstrates how maternal care in rats directly influences NR3C1 methylation patterns, altering offspring stress regulation in ways that persist into adulthood &mdash; a cornerstone study in trauma-epigenetic science showing how relationship quality leaves a measurable molecular signature. <a href="https://pubmed.ncbi.nlm.nih.gov/15220929/" rel="noopener" target="_blank">View on PubMed</a></li>
-
-                  <li id="ref-tyrka-2012">Tyrka, A. R., et al. (2012). <strong>Childhood adversity and epigenetic modulation of the leukocyte glucocorticoid receptor: preliminary findings in healthy adults.</strong> <em>PLoS ONE, 7</em>(1), e30148. Human study examining DNA methylation in adults with childhood abuse or neglect histories. Found significant hypermethylation of the NR3C1 (glucocorticoid receptor) gene compared to controls &mdash; establishing that early adversity programs long-term HPA axis sensitivity at the epigenetic level in humans, not only in animal models. <a href="https://pubmed.ncbi.nlm.nih.gov/22295073/" rel="noopener" target="_blank">View on PubMed</a></li>
-
-                  <li id="ref-kang-2013">Kang, H. J., Kim, J. M., et al. (2013). <strong>Association of SLC6A4 methylation with early adversity, characteristics and outcomes in depression.</strong> <em>Progress in Neuro-Psychopharmacology &amp; Biological Psychiatry, 44</em>, 23&ndash;28. Human study linking early adversity with methylation of the SLC6A4 serotonin transporter gene &mdash; connecting disrupted serotonin regulation directly to trauma history and establishing a molecular basis for the depression vulnerability described on this page. <a href="https://pubmed.ncbi.nlm.nih.gov/23333376/" rel="noopener" target="_blank">View on PubMed</a></li>
-
-                  <li id="ref-yehuda-2016">Yehuda, R., et al. (2016). <strong>Holocaust exposure induced intergenerational effects on FKBP5 methylation.</strong> <em>Biological Psychiatry, 80</em>(5), 372&ndash;380. Also: Perroud, N., et al. (2014). <strong>Response to psychotherapy in borderline personality disorder and methylation status of the BDNF gene.</strong> <em>Translational Psychiatry, 4</em>(1), e423. Yehuda et al. demonstrated that Holocaust survivors and their children showed altered FKBP5 methylation &mdash; evidence of intergenerational epigenetic transmission. Perroud et al. found that psychotherapy produced measurable changes in BDNF gene methylation correlated with symptom improvement &mdash; providing direct evidence that epigenetic modifications are not fixed destiny and can respond to healing interventions. <a href="https://pubmed.ncbi.nlm.nih.gov/26410355/" rel="noopener" target="_blank">View Yehuda et al.</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/23422958/" rel="noopener" target="_blank">View Perroud et al.</a></li>
-
-                  <li id="ref-bale-2015">Bale, T. L. (2015). <strong>Epigenetic and transgenerational reprogramming of brain development.</strong> <em>Nature Reviews Neuroscience, 16</em>(6), 332&ndash;344. Review of how parental stress and environmental exposures shape offspring neurodevelopment via epigenetic signaling &mdash; providing the mechanistic framework for understanding how a parent's unresolved trauma can pre-set a child's stress response before the child has encountered adversity directly. <a href="https://pubmed.ncbi.nlm.nih.gov/25921815/" rel="noopener" target="_blank">View on PubMed</a></li>
-
-                  <li id="ref-berens-2017">Berens, A. E., Jensen, S. K. G., &amp; Nelson, C. A. (2017). <strong>Biological embedding of childhood adversity: from physiological mechanisms to clinical implications.</strong> <em>BMC Medicine, 15</em>(1), 135. Comprehensive review summarizing how adversity alters neuroendocrine, immune, and epigenetic pathways across development &mdash; and what those changes mean for clinical care, reinforcing why a biologically informed approach to recovery is not optional but necessary. <a href="https://bmcmedicine.biomedcentral.com/articles/10.1186/s12916-017-0895-4" rel="noopener" target="_blank">View Article</a></li>
-
-                  <li id="ref-romens-2015">Romens, S. E., et al. (2015). <strong>Associations between early life stress and gene methylation in children.</strong> <em>Child Development, 86</em>(1), 303&ndash;309. Human data directly linking childhood adversity with methylation of stress-response genes in children &mdash; reinforcing that epigenetic programming by early experience is not a theoretical concept but a measurable biological reality occurring in real time during development. <a href="https://pubmed.ncbi.nlm.nih.gov/25056599/" rel="noopener" target="_blank">View on PubMed</a></li>
-
-                  <li id="ref-szyf-2011">Szyf, M. (2011). <strong>DNA methylation, the early-life social environment and behavioural disorders.</strong> <em>Journal of Neurodevelopmental Disorders, 3</em>, 238&ndash;249. Foundational theoretical paper connecting social experience to lifelong biological adaptation through methylation &mdash; arguing that the social environment is not merely psychological but operates as a direct regulator of gene expression in ways that drive neurodevelopmental and behavioral outcomes. <a href="https://pubmed.ncbi.nlm.nih.gov/21772123/" rel="noopener" target="_blank">View on PubMed</a></li>
-
-                  <li id="ref-bbc-epigenetics">BBC. (2019). <strong>How life experiences shape your genes.</strong> Animated explainer illustrating how habits, environment, and experience influence gene expression and health outcomes &mdash; a clear, accessible visualization of the molecular science described on this page. <a href="https://www.youtube.com/watch?v=n1Ew9jUCZLU" rel="noopener" target="_blank">Watch on YouTube</a></li>
-
-                </ol>
-                <p class="ry-sources-note">These sources provide the empirical foundation for this page's content &mdash; spanning molecular studies on NR3C1 and SLC6A4, intergenerational inheritance research, and the emerging evidence that recovery and safety can reverse stress-related epigenetic changes. Together, they highlight how trauma, addiction, and healing all leave measurable biological traces &mdash; and how those traces can be rewritten.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ============================= -->
-        <!-- CRISIS TICKER -->
-        <!-- ============================= -->
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker">
             <div class="ry-ticker-track">
@@ -743,6 +612,7 @@
 
         <script src="assets/js/ry-ash.js"></script>
         <script src="assets/js/ry-hero-particles.js"></script>
+        <script src="assets/js/ry-reveal.js"></script>
 
         <!-- ============================= -->
         <!-- FOOTER -->
@@ -837,152 +707,29 @@
   <script src="assets/js/ry-nav-fit.js"></script>
 
   <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
+      const phone = document.getElementById('phone');
+      const buttons = Array.from(phone.querySelectorAll('.ep-buttons button'));
+      const alerts = phone.querySelectorAll('.ep-notice');
+      function select(index) {
+        phone.dataset.mode = index;
+        buttons.forEach(function (button, i) {
+          button.setAttribute('aria-pressed', String(i === index));
+          document.getElementById(button.getAttribute('aria-controls')).hidden = i !== index;
         });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
+        alerts.forEach(function (notice, i) {
+          const muted = index === 1 || (index === 2 && i === 0);
+          notice.classList.toggle('is-muted', muted);
+          notice.querySelector('small').textContent = muted ? 'Silent' : 'Alert';
+          notice.classList.toggle('buzz', !muted);
+        });
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
+      buttons.forEach((button, i) => button.addEventListener('click', () => select(i)));
+      select(0);
+      phone.classList.add('active');
+      phone.querySelector('.ep-choices').hidden = false;
     })();
   </script>
 

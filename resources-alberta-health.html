@@ -16,21 +16,21 @@
   <title>Navigating Alberta Addiction &amp; Mental Health Care | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
   <meta name="description" content="A practical guide to Alberta's current addiction and mental health access lines, regional intake routes, crisis support, and what to expect when you call.">
   <meta name="keywords" content="Recovery Alberta access, Alberta mental health intake, Alberta addiction helpline, Access Mental Health Calgary, Access 24/7 Edmonton, Alberta crisis support">
 
   <meta property="og:title" content="Navigating Alberta Addiction &amp; Mental Health Care">
   <meta property="og:description" content="The current entry points for Recovery Alberta care, including regional intake, 24/7 support, and crisis pathways.">
-  <meta property="og:image" content="images/webp/resource-hero-bg-2.webp">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/resource-hero-bg-2.webp">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://recover-you.ca/resources-alberta-health">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Navigating Alberta Addiction &amp; Mental Health Care | Recover-You">
   <meta name="twitter:description" content="Current Recovery Alberta intake numbers, crisis lines, and practical guidance for making the first call.">
-  <meta name="twitter:image" content="images/webp/resource-hero-bg-2.webp">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/resource-hero-bg-2.webp">
 
   <link rel="canonical" href="https://recover-you.ca/resources-alberta-health">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,10 +59,143 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Resources page layer -->
-  <link href="assets/css/ry-resources.css" rel="stylesheet">
-  <!-- Navigating Alberta Health page layer -->
-  <link href="assets/css/ry-alberta-health.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    @media screen {
+      .access { --gold:#f6c68d; --line:#39393c; --accent:#ff6667 }
+      .access .sheet,.access [hidden] { display:none!important }
+      .access [id] { scroll-margin-top:96px }
+      .access [tabindex="-1"]:focus { outline:none }
+      .access .v3-hero { position:relative; isolation:isolate; min-height:0; padding:clamp(116px,9vw,154px) 0 clamp(45px,5vw,78px); background:#111013; overflow:hidden }
+      .access .ry-page-hero__bg,.access .lines { position:absolute; inset:0; height:100%; width:100%; z-index:-1; background-size:cover; background-position:center; opacity:.38; pointer-events:none }
+      .access .lines { opacity:.85; mask-image:linear-gradient(90deg,#0002 8%,#0004 27%,#000 47%,#0005 70%,#000) }
+      .access .cover { display:grid; grid-template-columns: .95fr 1.05fr; align-items:center; gap:6% }
+      .access .v3-hero .v3-kicker { color:var(--gold) }
+      .access .v3-kicker a { font:inherit; color:inherit }
+      .access h1 { font-size:clamp(54px,6.2vw,89px); line-height:.98; margin-bottom:23px }
+      .access .cover>div p { font:600 clamp(18px,1.48vw,22px)/1.48 Poppins,Arial,sans-serif; max-width:445px; color:white; letter-spacing:-.025em; margin-bottom:30px }
+      .access .primary { display:inline-flex; align-items:center; justify-content:center; color:white; padding:11px 19px; min-height:46px; background:#be1e25; border-radius:5px; text-decoration:none; font-weight:900 }
+      .access .primary:hover { background:#dd2229 }
+      .access .phones { padding:23px clamp(20px,2vw,32px) 8px; border:1px solid #5f4b43; background:linear-gradient(150deg,#291d1bf7,#111114fa 70%); border-radius:12px; box-shadow:0 20px 54px #0005 }
+      .access .phones h2,.access .phones>div { display:flex; align-items:center; justify-content:space-between; gap:12px }
+      .access .phones h2 { font-size:clamp(23px,2vw,30px); margin:0 0 16px }
+      .access .phones h2 span { font:900 14px/1 Lato,Arial,sans-serif; letter-spacing:.09em; color:var(--gold) }
+      .access .phones>div { padding:15px 0; border-top:1px solid #ffffff32 }
+      .access .phones h3 { font-size:18px; margin:0 0 4px; letter-spacing:-.02em }
+      .access .phones p,.access .directory small { line-height:1.36; font-size:15px; color:#d8d4d2 }
+      .access .phones a { display:flex; align-items:center; justify-content:center; min-width:112px; min-height:44px; white-space:nowrap; padding:5px 10px; border:1px solid #806251; border-radius:5px; font-size:17px; font-weight:900; color:var(--gold); text-decoration:none }
+      .access .phones .urgent a { background:#bd1b24; border-color:#f24042; color:white; font-size:20px }
+      .access .phones a:hover { background:#f7c48e; border-color:transparent; color:#110d0c }
+      .access .two { display:flex; gap:7px }
+      .access .phones .start211 { display:block }
+      .access .phones .ways { display:flex; gap:7px; margin-top:12px; flex-wrap:wrap }
+      .access .phones .ways a { min-width:0; flex:1 0 auto; padding-inline:9px; font-size:16px }
+      .access .phones a,.access .two { flex-shrink:0 }
+      .access .jump { border-block:1px solid #5f3638; background:#251718 }
+      .access .jump .v3-wrap { display:flex; align-items:center; justify-content:space-between; gap:0 14px; flex-wrap:wrap; padding-block:10px }
+      .access .jump a,.access .jump button { display:inline-flex; gap:8px; align-items:center; min-height:44px; text-decoration:none; margin:0 }
+      .access .jump a:hover,.access .jump button:hover,.access .directory a:hover b { text-decoration:underline }
+      .access .jump span { color:var(--gold); font:400 20px/1 "Bebas Neue",Impact,sans-serif }
+      .access .jump button { color:var(--gold) }
+      .access p a { font-size:inherit }
+      .access .v3-section h2 { max-width:23ch }
+      .access .directory>a { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:15px 0; border-top:1px solid var(--line); text-decoration:none; font:600 18px/1.4 Poppins,Arial,sans-serif; letter-spacing:-.02em }
+      .access .directory small { display:block; font-family:Lato,Arial,sans-serif; margin-top:3px; letter-spacing:0; font-weight:400 }
+      .access .directory b,.access .more a { white-space:nowrap; color:var(--gold); font:900 19px/1.35 Lato,Arial,sans-serif; letter-spacing:0; font-variant-numeric:tabular-nums }
+      .access .directory p { border-top:1px solid var(--line); padding-top:14px; font-size:15px; line-height:1.5 }
+      .access .more { display:grid; grid-template-columns:1fr 1fr 1.2fr; margin-top:50px; padding:32px 0; border-top:1px solid var(--line) }
+      .access .more>div { padding-inline:26px; border-left:1px solid var(--line) }
+      .access .more>div:first-child { padding-left:0; border-left:0 }
+      .access .more>div:last-child { padding-right:0 }
+      .access .more h3 { font-size:20px }
+      .access .more p { font-size:16px; line-height:1.5; margin-bottom:8px }
+      .access .more a { display:inline-flex; min-height:44px; align-items:center }
+      .access #why { padding-top:36px; border-top:1px solid var(--line) }
+      .access #why h3 { margin-bottom:14px }
+      .access details[open] summary { margin-bottom:10px }
+      .access #before { background:radial-gradient(ellipse at 86% 15%,#3c2122,transparent 60%),#131316 }
+      .access .prep { background:#121113; padding:clamp(22px,3vw,40px); border:1px solid #634744; border-radius:9px }
+      .access .prep h3,.access .v3-punch,.access .say strong { color:var(--gold) }
+      .access .prep p,.access li { font-size:17px; line-height:1.5 }
+      .access .prep ul { padding:0 0 0 20px }
+      .access .prep li { margin-bottom:8px }
+      .access .prep li::marker { color:var(--accent) }
+      .access #ahs-accordion { max-width:870px }
+      .access .scripts summary { min-height:74px; font-size:20px; letter-spacing:-.016em }
+      .access .scripts blockquote { border:0; margin:0 0 20px; padding:20px 26px; background:#221819; border-left:3px solid var(--accent); font:600 18px/1.52 Poppins,Arial,sans-serif; color:#ffe8cf }
+      .access .scripts blockquote::before,.access .scripts blockquote::after { content:none }
+      .access .scripts p { max-width:76ch; font-size:18px }
+      .access #where-next { max-width:900px }
+      .access .say { margin:32px 0 }
+      .access .say p { display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding:12px 0; margin:0; border-top:1px solid var(--line) }
+      .access .say p:last-child { border-bottom:1px solid var(--line) }
+      .access .say strong { white-space:nowrap; font:600 19px Poppins,Arial,sans-serif }
+      .access #sources { margin-top:35px }
+    }
+    @media screen and (max-width:1060px) {
+      .access .cover { grid-template-columns:.8fr 1fr; gap:4% }
+      .access .two { flex-direction:column }
+      .access .phones>div { padding:12px 0 }
+      .access .phones a { font-size:16px; min-width:97px }
+      .access .jump a,.access .jump button { font-size:15px }
+    }
+    @media screen and (max-width:920px) {
+      .access .cover { grid-template-columns:1fr; gap:32px; max-width:630px }
+      .access .v3-hero { padding:100px 0 34px }
+      .access h1 { font-size:clamp(52px,10.5vw,78px); margin-bottom:14px }
+      .access .cover>div p { max-width:530px; margin-bottom:18px }
+      .access .lines { mask-image:linear-gradient(90deg,#0001,#0004 50%,#000); left:14%; width:86%; top:-10% }
+      .access .jump .v3-wrap { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); max-width:630px }
+      .access .jump button { grid-column:1/-1 }
+      .access .two { flex-direction:row }
+      .access .v3-grid { grid-template-columns:1fr; gap:28px }
+      .access .v3-wrap { max-width:680px }
+      .access .more { margin-top:32px }
+      .access .more>div { padding-inline:15px }
+    }
+    @media screen and (max-width:700px) {
+      .access h1 { font-size:clamp(45px,13vw,72px) }
+      .access .v3-hero { padding-top:88px }
+      .access .cover { gap:26px }
+      .access .phones { padding:18px 15px 4px }
+      .access .phones h3 { font-size:16px }
+      .access .phones p { font-size:14px }
+      .access .phones>div { gap:8px }
+      .access .phones a { font-size:15px; min-width:85px; padding-inline:7px }
+      .access .phones .urgent a { font-size:17px }
+      .access .two { flex-direction:column; gap:4px }
+      .access .more { display:block; padding:0; border:0 }
+      .access .more>div,.access .more>div:first-child { border:0; border-top:1px solid var(--line); padding:20px 0 12px }
+      .access .more p { margin:0 }
+      .access .directory>a { font-size:16px }
+      .access .directory b { font-size:17px }
+      .access .directory small { font-size:14px }
+      .access .scripts summary { font-size:17px }
+      .access .scripts blockquote { font-size:17px; padding:16px 18px }
+      .access .say strong { font-size:16px }
+      .access .jump a { gap:5px; font-size:14px }
+    }
+    @media screen and (max-width:460px) {
+      .access .phones .ways { display:grid; grid-template-columns:1fr 1.5fr }
+      .access .phones .ways a { font-size:15px; padding-inline:4px }
+      .access .phones .ways a:last-child { grid-column:1/-1 }
+    }
+    @media screen and (max-width:365px) {
+      .access .phones>div:nth-last-child(-n+2),.access .directory>a { display:grid; gap:5px }
+      .access .directory>a { padding-block:12px }
+    }
+    @media print {
+      @page { margin:.55in .68in .66in }
+      .access>:not(.sheet),.access .sheet a::after { display:none!important }
+      .access .sheet h2 { font:bold 23pt/1.15 Arial,sans-serif; margin:0 0 4pt }
+      .access .sheet h3 { font:bold 13pt/1.2 Arial,sans-serif; margin:12pt 0 5pt }
+      .access .sheet p,.access .sheet a,.access dt,.access dd { font:10.7pt/1.3 Arial,sans-serif; margin:0 0 5pt }
+      .access dl { display:grid; grid-template-columns:1fr auto; margin:0 0 5pt }
+      .access dt,.access dd { padding:3pt 0; border-top:.5pt solid #999; margin:0 }
+      .access dd { font-weight:bold; text-align:right }
+      .access .sheet .write { padding-bottom:21pt; border-bottom:.5pt solid #777; margin:0 0 7pt }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -77,6 +210,14 @@
     "isPartOf": { "@type": "WebSite", "name": "Recover-You", "url": "https://recover-you.ca" }
   }
   </script>
+  <noscript>
+    <style>
+      .sk__master-curtain, #main-nav, .sk__mobile-menu-bar, .sk__back-to-top-wrap { display:none!important }
+      html, body, #primary, #smooth-wrapper, #smooth-content { opacity:1!important; visibility:visible!important; position:static!important; height:auto!important; overflow:visible!important }
+      body { overflow-x:hidden!important }
+      .access .v3-hero { padding-top:42px }
+    </style>
+  </noscript>
 </head>
 
 <body class="sk__article-page dark-shade-1-bg ry-article-page ry-resources-page ry-health-page">
@@ -187,7 +328,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -254,287 +394,270 @@
     <!-- /.sk__menu -->
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero ry-health-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/resource-hero-bg-2.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-10">
-              <span class="ry-hero-eyebrow">Public Care, Without the Guesswork</span>
-              <h1 class="ry-page-hero__title">Navigating Alberta Health</h1>
-              <p class="ry-page-hero__sub">The current entry points for addiction and mental health care across Alberta</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
-
-        <!-- ============================= START HERE ============================= -->
-        <section id="why" class="ry-health-intro">
-          <div class="container">
-            <div class="row justify-content-center"><div class="col-12 col-lg-10">
-              <span class="ry-section-eyebrow"><i>//</i> Start With the Right Door</span>
-              <h2>Getting help should not require understanding the whole system first.</h2>
-              <p class="ry-health-lede">This page exists for one reason, to help you access publicly funded addiction and mental health care in Alberta without spending your last reserves guessing where to begin.</p>
-
-              <div class="ry-health-shift">
-                <div class="ry-health-shift__copy">
-                  <span>What changed</span>
-                  <h3>AHS is still familiar. Recovery Alberta now delivers most addiction and mental health care.</h3>
-                  <p>From the outside, that shift can feel unclear. The names changed, but the practical challenge did not. You still need to know who to call, what kind of help that line provides, and what happens after you make contact.</p>
-                  <p>This guide focuses on the access points that route you into care. It is not a complete program directory. Programs, locations, hours, and intake rules change more often than the main access lines do.</p>
-                </div>
-                <div class="ry-health-shift__mark">
-                  <img src="images/webp/recovery-alberta-logo.webp" alt="Recovery Alberta">
-                  <small>Current provincial provider of addiction, mental health, and correctional health services</small>
-                </div>
+        <article class="v3 access" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero">
+            <div class="ry-page-hero__bg" style="background-image:url('images/webp/resource-hero-bg-2.webp')"></div>
+            <svg class="lines" aria-hidden="true" viewBox="0 0 1440 670" preserveAspectRatio="xMidYMid slice" fill="none">
+          <defs>
+            <path id="atlas-curve" d="M-110 701Q-40 459 197 535T504 428C557 341 498 332 654 259S690 99 765 -28S971 10 1025 -218"/>
+            <g id="atlas-band">
+              <use href="#atlas-curve" transform="translate(0 0)"/>
+              <use href="#atlas-curve" transform="translate(10 6)"/>
+              <use href="#atlas-curve" transform="translate(20 12)"/>
+              <use href="#atlas-curve" transform="translate(30 18)"/>
+              <use href="#atlas-curve" transform="translate(40 24)"/>
+              <use href="#atlas-curve" transform="translate(50 30)"/>
+              <use href="#atlas-curve" transform="translate(60 36)"/>
+            </g>
+            <radialGradient id="pin-halo"><stop stop-color="#ff665f" stop-opacity=".76"/><stop offset="1" stop-color="#fa3535" stop-opacity="0"/></radialGradient>
+            <g id="pin"><circle r="48" fill="url(#pin-halo)"/><circle r="18" stroke="#ff8165" stroke-opacity=".62"/><circle r="6" fill="#ffb386"/></g>
+          </defs>
+          <g stroke="#e4ae81" stroke-opacity=".23" stroke-width=".85">
+            <use href="#atlas-band" transform="translate(-280 -168)"/>
+            <use href="#atlas-band" transform="translate(-210 -126)"/>
+            <use href="#atlas-band" transform="translate(-140 -84)"/>
+            <use href="#atlas-band" transform="translate(-70 -42)"/>
+            <use href="#atlas-band" transform="translate(0 0)"/>
+            <use href="#atlas-band" transform="translate(70 42)"/>
+            <use href="#atlas-band" transform="translate(140 84)"/>
+            <use href="#atlas-band" transform="translate(210 126)"/>
+            <use href="#atlas-band" transform="translate(280 168)"/>
+            <use href="#atlas-band" transform="translate(350 210)"/>
+            <use href="#atlas-band" transform="translate(420 252)"/>
+            <use href="#atlas-band" transform="translate(490 294)"/>
+          </g>
+          <g transform="translate(-80 -48)"><use href="#atlas-curve" stroke="#ff9c7a" stroke-width="1.7" stroke-dasharray="4 6"/><use href="#pin" x="654" y="259"/><use href="#pin" x="504" y="428"/></g>
+        </svg>
+            <div class="v3-wrap cover">
+              <div>
+                <div class="v3-kicker"><a href="resources" data-url="recover-you.ca/resources">Resources Hub</a> &nbsp; / &nbsp; Public care</div>
+                <h1 id="article-title">Navigating<br><em>Alberta Health</em></h1>
+                <p>Getting help for addiction or mental health shouldn’t require understanding the whole system first.</p>
+                <a class="primary" href="#regional-intake">Find my local intake number ↓</a>
               </div>
-
-              <p>If you have a family doctor, start there when you can. It may be uncomfortable to say what is really happening out loud, but medically they often know you better than anyone else in the system. They can make referrals when needed and provide documentation, including medical leave notes, while you stabilize.</p>
-              <p>If you have benefits, use them. Counselling or psychology benefits often do not require a referral. If you are in acute distress, unstable, or unsure about safety, the public access points below are still the correct place to start.</p>
-
-              <div class="ry-health-call-map" aria-labelledby="call-map-title">
-                <div class="ry-health-call-map__intro">
-                  <span>Choose by urgency</span>
-                  <h3 id="call-map-title">Four different calls. Four different jobs.</h3>
-                  <p>Do not worry about choosing perfectly. Pick the closest match. Redirection is part of the system, not a failure on your part.</p>
+              <section id="crisis" class="phones" aria-labelledby="call-map-title">
+                <h2 id="call-map-title">Help right now <span>24 / 7</span></h2>
+                <div class="urgent">
+                  <div><h3>Immediate danger</h3><p>Overdose, severe withdrawal or an immediate threat to life or safety.</p></div>
+                  <a href="tel:911">Call 911</a>
                 </div>
-                <div class="ry-health-call-map__grid">
-                  <a class="ry-health-call-card ry-health-call-card--urgent" href="tel:911">
-                    <span class="ry-health-call-card__number">911</span>
-                    <strong>Immediate danger</strong>
-                    <p>Overdose, severe withdrawal, psychosis, violence, or an immediate threat to life or safety.</p>
-                    <em>Call emergency services</em>
-                  </a>
-                  <a class="ry-health-call-card" href="tel:988">
-                    <span class="ry-health-call-card__number">988</span>
-                    <strong>Suicide crisis</strong>
-                    <p>Call or text anywhere in Canada if you are thinking about suicide or worried about someone else.</p>
-                    <em>Available 24/7</em>
-                  </a>
-                  <a class="ry-health-call-card" href="tel:18773032642">
-                    <span class="ry-health-call-card__number">1-877-303-2642</span>
-                    <strong>Mental health support</strong>
-                    <p>Confidential support, information, and referrals from Alberta mental health professionals.</p>
-                    <em>Available 24/7</em>
-                  </a>
-                  <a class="ry-health-call-card" href="tel:18663322322">
-                    <span class="ry-health-call-card__number">1-866-332-2322</span>
-                    <strong>Addiction support</strong>
-                    <p>Support, information, and referrals for alcohol, drug, and gambling concerns.</p>
-                    <em>Available 24/7</em>
-                  </a>
+                <div>
+                  <div><h3>Suicide crisis</h3><p>For you or someone you’re worried about, anywhere in Canada.</p></div>
+                  <div class="two"><a href="tel:988">Call 988</a><a href="sms:988">Text 988</a></div>
                 </div>
+                <div class="start211">
+                    <div><h3>Not sure where to start?</h3><p>211 Alberta can help you find mental health and addiction services.</p></div>
+                    <div class="ways"><a href="tel:211">Call 211</a><a href="sms:211">Text INFO to 211</a><a href="https://ab.211.ca/chat/" aria-label="Live chat with 211 Alberta">Live chat</a></div>
+                  </div>
+                  <div>
+                  <div><h3>Mental health</h3><p>Confidential support and referrals.</p></div>
+                  <a href="tel:+18773032642">1-877-303-2642</a>
+                </div>
+                <div>
+                  <div><h3>Addiction</h3><p>Alcohol, drugs or gambling.</p></div>
+                  <a href="tel:+18663322322">1-866-332-2322</a>
+                </div>
+              </section>
+            </div>
+          </header>
+          <nav class="jump" aria-label="Guide sections">
+            <div class="v3-wrap">
+              <a href="#regional-intake"><span>01</span> Local intake</a>
+              <a href="#before"><span>02</span> Before you call</a>
+              <a href="#ahs-accordion"><span>03</span> What to say</a>
+              <a href="#follow-up"><span>04</span> Following up</a>
+              <button type="button" hidden data-v3-print>Print the one-page call sheet</button>
+            </div>
+          </nav>
+          <section class="v3-wrap v3-section" id="regional-intake">
+            <div class="v3-grid">
+              <div>
+                <div class="v3-kicker">Assessment &amp; appointments</div>
+                <h2>Who do I call where I live?</h2>
+                <p>For ongoing care, you can call intake yourself. Tell them where you live and what’s going on. If it’s both addiction and mental health, say both.</p>
+                <p>Need help finding a service? Call <a href="tel:211">211</a>. Unsure which intake area you’re in? Call <a href="tel:811">811</a> and ask for the addiction and mental health team.</p>
               </div>
-
-              <div class="ry-health-intake" id="regional-intake">
-                <div class="ry-health-intake__heading">
-                  <span class="ry-section-eyebrow"><i>//</i> Non-Urgent Intake and Appointments</span>
-                  <h3>For assessment, service navigation, and entry into ongoing care.</h3>
-                  <p>These are the regional front doors for addiction and mental health services. A self-referral is accepted through the access routes listed below.</p>
-                </div>
-                <div class="ry-health-intake__grid">
-                  <a href="tel:14039431500"><span>Calgary Zone</span><strong>403-943-1500</strong><small>Access Mental Health</small></a>
-                  <a href="tel:17804242424"><span>Edmonton Adults</span><strong>780-424-2424</strong><small>Access 24/7</small></a>
-                  <a href="tel:18254026799"><span>Edmonton Child + Youth</span><strong>825-402-6799</strong><small>Child and adolescent intake</small></a>
-                  <a href="tel:18885940211"><span>North, Central + South</span><strong>1-888-594-0211</strong><small>Access Addiction &amp; Mental Health</small></a>
-                </div>
-                <div class="ry-health-intake__secondary">
-                  <a href="tel:811"><strong>811 Health Link</strong><span>Health advice and direction, 24/7</span></a>
-                  <a href="tel:211"><strong>211 Alberta</strong><span>Community and social-service navigation, 24/7</span></a>
-                  <a href="tel:18449444744"><strong>Indigenous Support Line</strong><span>1-844-944-4744 or 811</span></a>
-                </div>
+              <div class="directory">
+                <a href="tel:+14039431500"><span>Calgary &amp; area<small>Access Mental Health · All ages</small></span><b>403-943-1500</b></a>
+                <a href="tel:+17804242424"><span>Edmonton &amp; area<small>Adults · Access 24/7</small></span><b>780-424-2424</b></a>
+                <a href="tel:+18254026799"><span>Edmonton &amp; area<small>Child &amp; adolescent intake</small></span><b>825-402-6799</b></a>
+                <a href="tel:+18885940211"><span>North, Central &amp; South<small>Access Addiction &amp; Mental Health</small></span><b>1-888-594-0211</b></a>
+                <p>Intake hours vary. For Edmonton youth I’ve used the <a href="https://www.albertahealthservices.ca/amh/Page18671.aspx">local AHS listing</a>. If you can’t get through, call <a href="tel:811">811</a> for help finding the right service.</p>
               </div>
-
-              <div class="ry-health-before-call">
-                <div class="ry-health-before-call__title"><span>30 seconds</span><h3>Before you call</h3></div>
+            </div>
+            <div class="more">
+              <div><h3>Health Link</h3><p>Health advice if you’re unsure how urgent this is. Available 24/7.</p><a href="tel:811">Call 811</a></div>
+              <div><h3>211 Alberta</h3><p>Mental health and addiction services, plus help finding food, housing and other community supports, 24/7.</p><a href="tel:211">Call 211</a></div>
+              <div><h3>Indigenous Support Line</h3><p>Help navigating care for First Nations, Métis and Inuit families. Mon–Fri, 10 am–6 pm.</p><a href="tel:+18449444744">1-844-944-4744</a> or <a href="tel:811">811</a></div>
+            </div>
+            <div id="why" class="v3-grid">
+              <div>
+                <h3>What happened to AHS?</h3>
+                <p>If you’re looking for AHS, you’re in the right place. Recovery Alberta now delivers public addiction and mental health services. You’ll still find a lot of the phone numbers on the AHS website.</p>
+              </div>
+              <div>
+              <p><strong>If you have a family doctor, I’d start there when you can.</strong> It may be uncomfortable to say what’s really happening out loud. Medically, though, they may know you better than anyone else in the system. They can make referrals and help with documentation, including a medical leave note while you stabilize.</p>
+              <p>If you have benefits, use them. Check whether your plan covers counselling or psychology, whose credentials it accepts and whether you need a referral. You can still call intake directly. If you need help now, <a href="#crisis">don’t wait for an appointment</a>.</p>
+              </div>
+            </div>
+          </section>
+          <section id="before" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">A note from Austan Sloan</div>
+                <h2>I’ve been on this call.</h2>
+                <p>I minimized. Out of shame, habit, and not wanting to be seen as clearly as I actually was.</p>
+                <p class="v3-punch">It cost me.</p>
+                <p>The care you receive is shaped by what you disclose. They can’t assess what they don’t know.</p>
+                <p>Once there’s a real person on the line, resist the instinct to soften it. <strong>Honesty is leverage here.</strong></p>
+              </div>
+              <aside class="prep">
+                <h3>Give yourself 30 seconds.</h3>
+                <p>If it helps, jot these down before you call.</p>
                 <ul>
-                  <li>Name, date of birth, and Alberta Health Care number if handy</li>
-                  <li>Your current city or town</li>
-                  <li>Main concern: addiction, mental health, or both</li>
-                  <li>Any immediate safety risk today</li>
-                  <li>Current substances and approximate last use, if relevant</li>
-                  <li>Current medications or diagnosis history, if known</li>
+                  <li>Any immediate risk to your safety. <strong>Say that first.</strong></li>
+                  <li>Your name, date of birth and Alberta Health Care number if it’s handy.</li>
+                  <li>The city or town you’re in.</li>
+                  <li>What’s happening and how it’s affecting you.</li>
+                  <li>What you’ve used, how much and roughly when you last used it, if that applies.</li>
+                  <li>Medications and past diagnoses, if you know them.</li>
                 </ul>
-                <p><strong>It is okay if this is the first time you have said some of this out loud.</strong> You do not need to explain everything perfectly. Start where you are.</p>
-              </div>
-
-              <div class="ry-health-pathways-heading">
-                <span class="ry-section-eyebrow"><i>//</i> Situation by Situation</span>
-                <h3>Open the closest match.</h3>
-                <p>The detail below explains which line fits, what to say, and what to expect next.</p>
-              </div>
-
-              <div class="panel-group accordion-event accordion-style3" id="ahs-accordion">
-                <div class="panel panel-default" id="immediate-danger">
-                  <div class="panel-heading">
-                    <a class="accordion-toggle collapsed" aria-expanded="false" aria-controls="ahs-One" data-bs-toggle="collapse" href="#ahs-One">
-                      <div class="panel-title"><span>When Someone Is in Immediate Danger</span><i class="icon-angle-down" aria-hidden="true"></i></div>
-                    </a>
-                  </div>
-                  <div class="panel-collapse collapse" id="ahs-One">
-                    <div class="panel-body">
-                      <p><strong>Use this pathway when there is an immediate threat to life, health, or safety.</strong> This includes overdose, dangerous withdrawal, severe intoxication, psychosis, active violence, or an inability to stay safe.</p>
-                      <div class="ry-health-script"><span>What to do</span><p>Call <strong>911</strong> and state clearly: “This is a mental health and/or substance use crisis.” Follow the operator’s instructions.</p></div>
-                      <p>If suicide is part of the concern but there is not an immediate physical emergency, call or text <strong>988</strong>. If you are unsure whether the situation has crossed into immediate danger, 988 can help assess the next step.</p>
-                      <p><strong>Worried about drugs being present?</strong> Canada’s Good Samaritan Drug Overdose Act provides limited legal protection for people who seek emergency help during an overdose. It can protect against simple possession charges and certain breaches related to simple possession. It is not blanket immunity for other offences. Do not let fear prevent a life-saving call.</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="panel panel-default" id="mental-health-intake">
-                  <div class="panel-heading">
-                    <a class="accordion-toggle collapsed" aria-expanded="false" aria-controls="ahs-Two" data-bs-toggle="collapse" href="#ahs-Two">
-                      <div class="panel-title"><span>Mental Health Support and Assessment</span><i class="icon-angle-down" aria-hidden="true"></i></div>
-                    </a>
-                  </div>
-                  <div class="panel-collapse collapse" id="ahs-Two">
-                    <div class="panel-body">
-                      <p><strong>Use the 24/7 Mental Health Helpline for support, information, and referral.</strong> Call <a href="tel:18773032642">1-877-303-2642</a>. For non-urgent assessment, appointments, or entry into ongoing services, use the regional intake number listed above.</p>
-                      <div class="ry-health-script"><span>Start here</span><p>“I am looking for mental health assessment and next steps. My main concern is <strong>[brief symptom or issue]</strong>. It is affecting my <strong>[work, sleep, functioning, or safety]</strong>. I live in <strong>[city or town]</strong>.”</p></div>
-                      <div class="ry-health-experience">
-                        <span>A note from experience</span>
-                        <p>I have been on this call. I minimized, out of shame, habit, and not wanting to be seen as clearly as I actually was. It cost me. The care you receive is shaped by what you disclose. They cannot assess what they do not know.</p>
-                        <strong>Once there is a real person on the line, resist the instinct to soften it. Honesty is leverage here.</strong>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="panel panel-default" id="addiction-support">
-                  <div class="panel-heading">
-                    <a class="accordion-toggle collapsed" aria-expanded="false" aria-controls="ahs-Three" data-bs-toggle="collapse" href="#ahs-Three">
-                      <div class="panel-title"><span>Addiction and Substance Use Support</span><i class="icon-angle-down" aria-hidden="true"></i></div>
-                    </a>
-                  </div>
-                  <div class="panel-collapse collapse" id="ahs-Three">
-                    <div class="panel-body">
-                      <p><strong>Use this pathway when alcohol, drugs, or gambling are the primary concern.</strong> This includes active use, relapse, early sobriety, or concern about losing control.</p>
-                      <p>The <strong>Addiction Helpline at <a href="tel:18663322322">1-866-332-2322</a></strong> is available 24/7 for support, information, and referrals. To enter non-urgent local services, use your regional intake number above.</p>
-                      <p>If stopping alcohol, benzodiazepines, or another substance may cause dangerous withdrawal, do not rely on a general counselling appointment. Seek medical advice and use the <a href="resources-detox">Alberta detox guide</a> to understand the safer options.</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="panel panel-default" id="concurrent-care">
-                  <div class="panel-heading">
-                    <a class="accordion-toggle collapsed" aria-expanded="false" aria-controls="ahs-Four" data-bs-toggle="collapse" href="#ahs-Four">
-                      <div class="panel-title"><span>Mental Health and Addiction Together</span><i class="icon-angle-down" aria-hidden="true"></i></div>
-                    </a>
-                  </div>
-                  <div class="panel-collapse collapse" id="ahs-Four">
-                    <div class="panel-body">
-                      <p>If mental health and substance use are both present, say that clearly. Recovery Alberta describes its services as concurrent capable, meaning staff should consider both concerns rather than force you to decide which came first.</p>
-                      <div class="ry-health-script"><span>What to say</span><p>“I am dealing with both mental health and substance use concerns. I am not sure which is driving things more right now, but together they are affecting my functioning and safety. I need assessment and next steps for both.”</p></div>
-                      <p>If substance use feels secondary to trauma, anxiety, or another mental health concern, say so. You do not need to diagnose the relationship yourself. Intake staff need the full picture to route you appropriately.</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="panel panel-default" id="crisis">
-                  <div class="panel-heading">
-                    <a class="accordion-toggle collapsed" aria-expanded="false" aria-controls="ahs-Five" data-bs-toggle="collapse" href="#ahs-Five">
-                      <div class="panel-title"><span>High Distress, but Not an Immediate Emergency</span><i class="icon-angle-down" aria-hidden="true"></i></div>
-                    </a>
-                  </div>
-                  <div class="panel-collapse collapse" id="ahs-Five">
-                    <div class="panel-body">
-                      <p>Use this pathway when distress is high, symptoms are escalating, or you are unsure what level of care is needed, but there is no immediate threat to life or safety.</p>
-                      <ul>
-                        <li><strong>Mental health distress:</strong> call <a href="tel:18773032642">1-877-303-2642</a></li>
-                        <li><strong>Suicide-related concern:</strong> call or text <a href="tel:988">988</a></li>
-                        <li><strong>General health advice:</strong> call <a href="tel:811">811</a></li>
-                        <li><strong>Community and social supports:</strong> call <a href="tel:211">211</a></li>
-                      </ul>
-                      <p>If the risk changes while you wait or talk, say so immediately. If you call the wrong number, you have not failed. Redirection is part of the process.</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="panel panel-default" id="helping-someone">
-                  <div class="panel-heading">
-                    <a class="accordion-toggle collapsed" aria-expanded="false" aria-controls="ahs-Six" data-bs-toggle="collapse" href="#ahs-Six">
-                      <div class="panel-title"><span>Helping a Friend or Loved One</span><i class="icon-angle-down" aria-hidden="true"></i></div>
-                    </a>
-                  </div>
-                  <div class="panel-collapse collapse" id="ahs-Six">
-                    <div class="panel-body">
-                      <p>You can call an access line to share concerns and ask for guidance even when the person has not initiated care. Privacy rules may limit what staff can disclose back to you, but they can still receive information and explain possible next steps.</p>
-                      <p>This is one of the harder positions to be in. You may see what is happening clearly while the person you care about cannot, or is not ready to act on it.</p>
-                      <div class="ry-health-script"><span>What to say</span><p>“I am calling about someone I am concerned about. They have not made this call themselves. I am worried about their safety and I do not know the right next step. Can you help me understand what I can do from here?”</p></div>
-                      <p>Describe what you have observed, including changes in behaviour, substance use, functioning, threats, or safety concerns. You do not need to offer a diagnosis.</p>
-                      <p>If there is an active overdose, self-harm, psychosis, violence, or an inability to stay safe, call <strong>911</strong>.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div></div>
-          </div>
-        </section>
-
-        <!-- ============================= BEFORE YOU CLOSE ============================= -->
-        <section class="ry-health-close">
-          <div class="container"><div class="row justify-content-center"><div class="col-12 col-lg-9">
-            <span class="ry-section-eyebrow"><i>//</i> Before You Close This Page</span>
-            <h2>The first call may start a process, not finish one.</h2>
-            <p>You may be screened, placed on a callback list, given an appointment, directed elsewhere, or asked to call again if something changes. That is not always dismissal. Intake often happens in stages.</p>
-            <p>If nothing seems to happen, or your situation worsens, call again. Write things down beforehand if it helps. Ask staff to slow down. Ask them to hold while you take notes. Persistence is often part of accessing care.</p>
-            <div class="ry-health-say-it">
-              <span>Do not soften the details that affect risk.</span>
-              <ul>
-                <li>Having thoughts of self-harm? <strong>Say it.</strong></li>
-                <li>Concerned for your safety from yourself or someone else? <strong>Say it.</strong></li>
-                <li>Feeling severely unstable or unpredictable? <strong>Say it.</strong></li>
-                <li>Using more than people around you know? <strong>Say it.</strong></li>
-              </ul>
+                <p>You don’t need all of this in front of you to make the call.</p>
+              </aside>
             </div>
-            <blockquote>If this feels overwhelming, that does not mean you are doing it wrong. It means you are doing something hard and important.</blockquote>
-            <p>You do not need the right words. You do not need to know which service fits best. You do not need to get it right on the first try. Starting is the hardest part, and if you are reading this, you have already started.</p>
-          </div></div></div>
-        </section>
-
-        <!-- ============================= SOURCES ============================= -->
-        <section class="ry-health-sources" id="sources">
-          <div class="container"><div class="row justify-content-center"><div class="col-12 col-lg-10">
-            <span class="ry-section-eyebrow"><i>//</i> Sources + Review Notes</span>
-            <div class="ry-health-sources__panel">
-              <p>The access routes above were checked against current Alberta Health Services, Recovery Alberta, Government of Alberta, and Government of Canada information.</p>
-              <ul>
-                <li><strong>Reviewed:</strong> August 2026</li>
-                <li><strong>Regional access:</strong> Calgary 403-943-1500; Edmonton adult 780-424-2424; Edmonton child and adolescent 825-402-6799; North, Central, and South 1-888-594-0211</li>
-                <li><strong>24/7 support:</strong> Mental Health Helpline 1-877-303-2642; Addiction Helpline 1-866-332-2322; 988 Suicide Crisis Helpline; 211 Alberta; Health Link 811</li>
-                <li><strong>Always confirm:</strong> current hours, eligibility, location, wait time, and the next action staff want you to take</li>
-              </ul>
-              <div class="ry-health-source-links">
-                <a href="https://www.albertahealthservices.ca/amh/amh.aspx" rel="noopener" target="_blank">AHS access directory &rarr;</a>
-                <a href="https://recoveryalberta.ca/" rel="noopener" target="_blank">Recovery Alberta &rarr;</a>
-                <a href="https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html" rel="noopener" target="_blank">Canada crisis resources &rarr;</a>
-                <a href="https://www.canada.ca/en/health-canada/services/opioids/about-good-samaritan-drug-overdose-act.html" rel="noopener" target="_blank">Good Samaritan Act &rarr;</a>
-              </div>
-              <p class="ry-health-sources__note">This page is practical navigation guidance, not medical, legal, or crisis assessment. Follow the current instructions given by emergency responders, health professionals, and the service you contact.</p>
+          </section>
+          <section class="v3-wrap v3-section" id="ahs-accordion">
+            <div class="v3-kicker">What to say</div>
+            <h2>If you’re stuck, read it off the page.</h2>
+            <p class="v3-lead">It’s okay if this is the first time you’ve said some of this out loud.</p>
+            <div class="scripts">
+              <details id="immediate-danger">
+                <summary>Someone’s in immediate danger.</summary>
+                <div id="ahs-One">
+                  <p>Call <a href="tel:911">911</a> now for a suspected overdose, severe withdrawal, active violence or an immediate threat to life or safety. Tell the dispatcher where you are and what’s happening. Follow their instructions.</p>
+                  <blockquote>“I’m at [address or location]. I think someone’s overdosing.”</blockquote>
+                  <p><strong>Worried about drugs being there?</strong> Canada’s <a href="https://www.canada.ca/en/health-canada/services/opioids/about-good-samaritan-drug-overdose-act.html">Good Samaritan Drug Overdose Act</a> can protect people seeking emergency help during an overdose, and others there when help arrives, from simple possession charges and certain related breaches. It doesn’t cover every offence. Please don’t let that fear stop you from calling.</p>
+                </div>
+              </details>
+              <details id="mental-health-intake">
+                <summary>I need a mental health assessment.</summary>
+                <div id="ahs-Two">
+                  <blockquote>“I live in [town]. I’m looking for a mental health assessment. [What’s happening] is affecting my [sleep, work, relationships or safety]. What’s the next step?”</blockquote>
+                  <p>Call <a href="#regional-intake">your local intake line</a> for assessment and ongoing care. If you need someone to talk to now, the Mental Health Helpline is available around the clock at <a href="tel:+18773032642">1-877-303-2642</a>.</p>
+                </div>
+              </details>
+              <details id="addiction-support">
+                <summary>I’m worried about my drinking, drug use or gambling.</summary>
+                <div id="ahs-Three">
+                  <blockquote>“I’m calling because I’m losing control of [what’s happening]. This is how often it’s happening. I need help figuring out what to do next.”</blockquote>
+                  <p>Whether you’re still using, you’ve relapsed or you’re newly sober, you can call the Addiction Helpline at <a href="tel:+18663322322">1-866-332-2322</a>. For an appointment, call <a href="#regional-intake">local intake</a>.</p>
+                  <p><strong>Worried about withdrawal?</strong> Say what you’re taking and when you last took it. Stopping alcohol or benzodiazepines suddenly can be dangerous. Get medical advice before stopping. Call <a href="tel:811">811</a> for guidance or <a href="tel:911">911</a> for severe symptoms. A counselling appointment won’t manage dangerous withdrawal.</p>
+                  <a href="resources-detox" data-url="recover-you.ca/resources-detox">Detox &amp; Stabilization →</a>
+                </div>
+              </details>
+              <details id="concurrent-care">
+                <summary>It’s both. I don’t know which came first.</summary>
+                <div id="ahs-Four">
+                  <blockquote>“I’m dealing with both mental health and substance use. I don’t know which is driving things more right now. I need help with both. Can you assess both?”</blockquote>
+                  <p>You may hear the term <a href="https://www.albertahealthservices.ca/info/Page14889.aspx">“concurrent capable”</a>. In plain English, they should be prepared to talk to you about both concerns on the same call.</p>
+                  <p>If the substance use feels secondary to the trauma, anxiety or whatever else is going on, tell them that. You don’t have to diagnose the relationship yourself. Ask <a href="#regional-intake">intake</a> who’ll be helping you with each piece and how they’ll work together.</p>
+                </div>
+              </details>
+              <details id="distress">
+                <summary>I’m barely holding it together. How urgent is this?</summary>
+                <div id="ahs-Five">
+                  <blockquote>“Things are getting worse. I’m not sure how safe I am, and I don’t know if this can wait.”</blockquote>
+                  <p>If you can’t stay safe, call <a href="tel:911">911</a>. If you’re thinking about suicide or worried about someone else, <a href="tel:988">call 988</a> or <a href="sms:988">text 988</a>.</p>
+                  <p>For mental health support call <a href="tel:+18773032642">1-877-303-2642</a>. For health advice call <a href="tel:811">811</a>. If the risk changes while you’re talking, say so immediately.</p>
+                </div>
+              </details>
+              <details id="helping-someone">
+                <summary>I’m calling about someone I love.</summary>
+                <div id="ahs-Six">
+                  <blockquote>“They haven’t made this call themselves. I’m worried about their safety and I don’t know what to do. Can I tell you what I’m seeing?”</blockquote>
+                  <p>This is one of the harder positions to be in. You may see what’s happening clearly while the person you care about can’t, or isn’t ready to act on it.</p>
+                  <p>You can <a href="#crisis">call for guidance</a>. Privacy rules may limit what staff can tell you about someone’s care. You can still tell them what you’ve seen. Describe changes in behaviour, substance use, daily functioning, threats or safety. You don’t need to offer a diagnosis.</p>
+                  <p>For an overdose or immediate danger, call <a href="tel:911">911</a>.</p>
+                </div>
+              </details>
             </div>
-          </div></div></div>
+          </section>
+          <section id="follow-up" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">Before you hang up</div>
+                <h2>“Am I calling you, or are you calling me?”</h2>
+                <p>Ask them to slow down. Ask them to hold while you write it down.</p>
+                <div class="v3-callout">
+                  <p><strong>Who am I waiting to hear from? By when? If I haven’t heard anything by then, who do I call?</strong></p>
+                </div>
+              </div>
+              <div>
+                <p>You might get an appointment, a screening, a spot on a callback list or another number to call. It’s easy to feel dismissed at that point. Sometimes intake happens in stages.</p>
+                <p>If they’re sending you somewhere else, get the name of the service and the direct number. Ask whether they’ve actually sent a referral or whether you’re expected to call.</p>
+                <p>If nothing happens, call again. If things get worse, <a href="#crisis">get help sooner</a>. Tell them what’s changed. Getting redirected doesn’t mean you did anything wrong.</p>
+              </div>
+            </div>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">One last thing</div>
+            <h2>Don’t soften the details that affect risk.</h2>
+            <div class="say">
+              <p>Having thoughts of self-harm? <strong>Say it.</strong></p>
+              <p>Worried you might hurt yourself or someone might hurt you? <strong>Say it.</strong></p>
+              <p>Feeling severely unstable or unpredictable? <strong>Say it.</strong></p>
+              <p>Using more than the people around you know? <strong>Say it.</strong></p>
+            </div>
+            <p>If this feels overwhelming, it doesn’t mean you’re doing it wrong. You don’t need the right words. You don’t need to know which service fits best. You don’t need to get it right on the first try.</p>
+            <p><strong>Starting is the hardest part. And if you’re reading this, you’ve already started.</strong></p>
+            <details id="sources">
+              <summary>Sources &amp; review notes</summary>
+              <p>Reviewed December 2026. Confirm hours, eligibility, wait times and the next step with the service you contact. This guide is here to help you find care. Follow the instructions of emergency responders and health professionals.</p>
+              <p><a href="https://www.albertahealthservices.ca/amh/amh.aspx">AHS regional directory</a> · <a href="https://www.recoveryalberta.ca/page14060.aspx">Recovery Alberta</a> · <a href="https://www.albertahealthservices.ca/amh/Page18671.aspx">Edmonton intake</a>. The provincial and Edmonton listings differ for youth. The number above comes from the Edmonton directory.</p>
+              <p><a href="https://www.albertahealthservices.ca/findhealth/Service.aspx?serviceAtFacilityID=1047134">Mental Health Helpline &amp; 811</a> · <a href="https://www.albertahealthservices.ca/findhealth/service.aspx?Id=1008399&amp;facilityId=1011654">Addiction Helpline</a> · <a href="https://ab.211.ca/contact/">211 Alberta</a> · <a href="https://www.alberta.ca/alberta-recovery-oriented-system-of-care">Alberta’s guide to 211</a> · <a href="https://social.albertahealthservices.ca/Page14185.aspx">Indigenous Support Line</a> · <a href="https://988.ca/">9-8-8 Suicide Crisis Helpline</a></p>
+              <p><a href="https://myhealth.alberta.ca/alberta/Pages/safe-withdrawal-from-alcohol-and-other-drugs.aspx">Safe withdrawal</a> · <a href="https://www.canada.ca/en/health-canada/services/substance-use/controlled-illegal-drugs/benzodiazepines.html">Benzodiazepines</a> · <a href="https://www.canada.ca/en/health-canada/services/opioids/about-good-samaritan-drug-overdose-act.html">Good Samaritan Drug Overdose Act</a></p>
+            </details>
+            <div class="v3-actions"><a href="resources-detox" data-url="recover-you.ca/resources-detox">Detox &amp; Stabilization</a><a href="resources-treatment-centres" data-url="recover-you.ca/resources-treatment-centres">Treatment Centres</a><a href="resources-trauma-therapy" data-url="recover-you.ca/resources-trauma-therapy">Finding a Trauma Therapist</a><a href="resources" data-url="recover-you.ca/resources">Resources Hub</a><a href="#page-hero">Back to top ↑</a></div>
+          </section>
+          <section class="sheet">
+          <h2>My first call</h2>
+          <p>Alberta addiction &amp; mental health care  /  Reviewed December 2026</p>
+          <h3>Help right now · 24/7</h3>
+          <dl>
+            <dt>Immediate danger, overdose or severe withdrawal</dt><dd>Call 911</dd>
+            <dt>Suicide crisis, for you or someone else</dt><dd>Call or text 988</dd>
+            <dt>Mental health, addiction &amp; community services</dt><dd>Call 211</dd>
+            <dt>211 Alberta · Text support</dt><dd>Text INFO to 211</dd>
+            <dt>Live chat with 211 Alberta</dt><dd><a href="https://ab.211.ca/chat/">ab.211.ca/chat</a></dd>
+            <dt>Mental Health Helpline</dt><dd>1-877-303-2642</dd>
+            <dt>Addiction Helpline, including gambling</dt><dd>1-866-332-2322</dd>
+            <dt>Health Link · Health advice or unsure where to start</dt><dd>811</dd>
+          </dl>
+          <h3>Local intake · Assessments and appointments</h3>
+          <dl>
+            <dt>Calgary &amp; area · All ages</dt><dd>403-943-1500</dd>
+            <dt>Edmonton &amp; area · Adults</dt><dd>780-424-2424</dd>
+            <dt>Edmonton &amp; area · Child and adolescent intake (AHS)</dt><dd>825-402-6799</dd>
+            <dt>North, Central &amp; South</dt><dd>1-888-594-0211</dd>
+          </dl>
+          <p>Intake hours vary. If you can’t reach the right service, call 811.</p>
+          <p><b>Indigenous Support Line</b> · Mon-Fri, 10 am-6 pm · 1-844-944-4744 or 811</p>
+          <h3>If I’m stuck for words</h3>
+          <p>“I live in ____________. I’m calling because _____________________________. It’s affecting my ___________________. Can you help me figure out what to do next?”</p>
+          <p>Say any immediate safety concerns first. Mention medications, what you’ve used and when you last used it, if relevant. If it’s both addiction and mental health, say both.</p>
+          <h3>Before I hang up</h3>
+          <p class="write">Who did I speak to? What service and direct number?</p>
+          <p class="write">Did they send a referral? Who calls whom, and by when?</p>
+          <p class="write">Who do I call if I haven’t heard back or things get worse?</p>
+          <p><b>Ask them to slow down. Ask them to hold while you write it down.</b></p>
+          <p>Updated numbers and call scripts at <a href="https://recover-you.ca/resources-alberta-health">recover-you.ca/resources-alberta-health</a></p>
         </section>
-
-        <!-- ============================= WHERE NEXT ============================= -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center text-center"><div class="col-12 col-lg-9">
-              <h2 class="ry-band-title">Where to Next?</h2>
-              <p class="ry-lede">Once you know which door to use, the next step is matching the level of care to what is happening now.</p>
-            </div></div>
-            <div class="row justify-content-center"><div class="col-12 col-lg-11"><div class="ry-next-grid">
-              <a class="ry-next-card ry-next-card--up" href="resources-detox"><span class="ry-next-card__label">Medical First Step</span><div class="ry-next-card__title">Detox &amp; Stabilization</div><p>Understand when withdrawal needs medical support and where Alberta detox services fit.</p><span class="ry-next-card__arrow">Open the detox guide &rarr;</span></a>
-              <a class="ry-next-card" href="resources-treatment-centres"><span class="ry-next-card__label">Structured Care</span><div class="ry-next-card__title">Treatment Centres</div><p>Compare Alberta residential, day-treatment, and intensive outpatient options.</p><span class="ry-next-card__arrow">Explore treatment centres &rarr;</span></a>
-              <a class="ry-next-card" href="resources-trauma-therapy"><span class="ry-next-card__label">Mental Health Care</span><div class="ry-next-card__title">Finding a Trauma Therapist</div><p>Learn how to assess credentials, trauma training, fit, cost, and access.</p><span class="ry-next-card__arrow">Use the therapist guide &rarr;</span></a>
-              <a class="ry-next-card" href="resources"><span class="ry-next-card__label">Return</span><div class="ry-next-card__title">All Recovery Resources</div><p>Return to the full resource map and choose the need in front of you.</p><span class="ry-next-card__arrow">View the resource hub &rarr;</span></a>
-            </div></div></div>
-          </div>
-        </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
-            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
-            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
           </div></div>
         </section>
 
@@ -564,7 +687,7 @@
                 <a href="sitemap">Site Map</a>
               </div>
               <div class="col-lg-4 mb-3 mb-lg-0 text-center">
-                <span class="ry-footer-copy">&copy; 2025 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
+                <span class="ry-footer-copy">&copy; 2025–2026 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
               </div>
               <div class="col-lg-4 text-lg-end">
                 <span class="ry-footer-copy">Calgary, Alberta</span>
@@ -590,9 +713,10 @@
         <button type="button" class="privacy-modal__close" aria-label="Close privacy policy" data-close-policy="">&times;</button>
       </div>
       <div class="privacy-modal__body">
-        <p><strong>Last updated:</strong> March 2026</p>
+        <p><strong>Last updated:</strong> December 2026</p>
         <p>If you reach out through the contact form, I'll collect your name, email, and message &mdash; nothing more. That information is used only to get back to you. It's not shared, sold, or used for anything else.</p>
-        <p>This site uses two analytics tools to help me understand how people find and use it. Google Analytics is only active if you choose to allow analytics cookies. Netlify Web Analytics runs quietly in the background using general server data &mdash; no cookies, no individual tracking.</p>
+        <p>I use Fathom Analytics to see how people find and use this site. Fathom runs without analytics cookies. My hosting provider, Netlify, may also compile traffic statistics from server logs through Netlify Web Analytics.</p>
+        <p>Google Analytics loads with analytics cookies turned off by default. If you decline, Google can still receive measurements without those cookies. If you accept, Google can also use analytics cookies.</p>
         <p>A few third-party services help keep the site running &mdash; things like hosting and the contact form. Some of these are based outside Canada, so your information may be processed there. I've chosen providers I trust, but I want you to know.</p>
         <p>Please don't share anything urgent or crisis-related through the contact form &mdash; it's not monitored in real time. If you're in immediate distress, please reach out to a crisis line or emergency services.</p>
         <p>Questions about this policy, or want to see or correct something I have about you? You can reach me through the contact page &mdash; I'm happy to help.</p>
@@ -604,7 +728,7 @@
   <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent banner" aria-live="polite">
     <div class="cookie-banner-inner">
       <p class="cookie-banner-text">
-        <strong>Optional analytics:</strong> I use optional analytics to understand how people use the site, where pages lose people, and what needs improvement. You can decline and still use the site normally. If you decline, I may ask again later in case your preferences change.
+        <strong>Analytics cookies</strong> · Can Google Analytics use cookies to help me understand how people use this site? You can decline and still use the site normally. Cookieless analytics can still run either way. I may ask again later.
       </p>
       <div class="cookie-banner-actions">
         <button id="cookie-decline" class="cookie-btn cookie-btn-decline" type="button">Decline</button>
@@ -630,160 +754,35 @@
 
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
-
-  <!-- Subtle visual atmosphere used behind the opening section -->
-  <script src="assets/js/ry-ash.js"></script>
-
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.getElementById('page-hero');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
+    (() => {
+      const root = document.querySelector('article.access');
+      const get = id => document.getElementById(id);
+      // Keep native history and the scroll offset for the fixed menu.
+      root.addEventListener('click', event => {
+        const a = event.target.closest('a[href^="#"]');
+        if (!a || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        const target = get(a.hash.slice(1));
+        if (!target) return;
+        if (target.matches('details')) target.open = true;
+        target.tabIndex = -1;
+        event.stopPropagation();
+      },true);
+      function reveal() {
+        const target = get(location.hash.slice(1));
+        if (!target || !root.contains(target)) return;
+        const panel=target.closest('details');
+        if (panel) panel.open=true;
+        requestAnimationFrame(() => {
+          const top = target.getBoundingClientRect().top;
+          if (top > -30 && top < 64) target.scrollIntoView({behavior:'instant'});
         });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
+      window.addEventListener('pageshow', event => { if (!event.persisted) reveal(); });
+      window.addEventListener('hashchange',reveal);
     })();
   </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
-
   <script>
     /* Privacy policy modal */
     (function () {

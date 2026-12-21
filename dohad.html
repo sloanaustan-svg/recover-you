@@ -13,24 +13,24 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>DOHaD: How the First 1,000 Days Wire Your Biology | Recover-You</title>
+  <title>Your First 1,000 Days (DOHaD) | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="The Developmental Origins of Health and Disease framework: how nutrition, stress and environment in the first 1,000 days physically calibrate metabolism, immunity and the stress response for life.">
+  <meta name="description" content="Austan Sloan explores the first 1,000 days, the Dutch famine studies and what early development can tell us about addiction and recovery.">
   <meta name="keywords" content="DOHaD, developmental origins of health and disease, first 1000 days, Barker hypothesis, fetal programming, epigenetic inheritance, intergenerational trauma, developmental plasticity">
 
-  <meta property="og:title" content="Developmental Origins of Health &amp; Disease">
-  <meta property="og:description" content="How the first 1,000 days shape health for a lifetime.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:title" content="Your First 1,000 Days (DOHaD)">
+  <meta property="og:description" content="Austan Sloan explores the first 1,000 days, the Dutch famine studies and what early development can tell us about addiction and recovery.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/dohad-hero.webp">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/dohad">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="DOHaD | Recover-You">
-  <meta name="twitter:description" content="Your body isn't broken by accident. It was shaped to survive a specific kind of world.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:title" content="Your First 1,000 Days (DOHaD) | Recover-You">
+  <meta name="twitter:description" content="Austan Sloan explores the first 1,000 days, the Dutch famine studies and what early development can tell us about addiction and recovery.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/dohad-hero.webp">
 
   <link rel="canonical" href="https://recover-you.ca/dohad">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,16 +59,114 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- DOHaD page layer (domain cards, the F-generation nesting) -->
-  <link href="assets/css/ry-dohad.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .origins .v3-hero {
+      --v3-crop:left 32vw center / max(72vw,1150px) auto; --v3-shade:#060709 34%,#07070944 58%,transparent 75%;
+      --v3-title-size:clamp(76px,8.6vw,132px); --v3-mobile-title:16.5vw;
+      --v3-mobile-space:clamp(198px,56vw,320px); --v3-mobile-crop:center top / auto 57%;
+      padding-block:142px 85px;
+    }
+    .origins h1 em { display:block; }
+    .origins .v3-deck { max-width:min(51%,490px); text-wrap:balance; }
+    .origins .v3-intro { max-width:min(48%,446px); text-wrap:pretty; }
+    .origins .v3-links { gap:10px 22px; margin-top:26px; }
+    .origins .v3-links a { text-shadow:0 1px 6px #000; }
+    .origins [id] { scroll-margin-top:74px; }
+    .origins .v3-media { --v3-columns:1.2fr .8fr; gap:6%; }
+    .origins #takeaway { --v3-columns:.86fr 1.14fr; }
+    .origins .v3-media img { border-radius:4px; }
+    .origins p a { font-size:inherit; }
+    .origins .dh-pair { display:grid; grid-template-columns:1fr 1fr; gap:6%; max-width:900px; margin:36px auto 28px; }
+    .origins .dh-pair > div { padding-top:22px; border-top:2px solid #79bee2; }
+    .origins .dh-pair > div + div { border-color:#ffb47f; }
+    .origins .dh-pair h3 { margin-bottom:14px; }
+    .origins p.dh-more { margin-bottom:0; }
+    .origins .dh-columns { display:grid; grid-template-columns:1fr 1.12fr; gap:6%; align-items:center; margin:36px 0 46px; }
+    .origins #domain-3 h2, .origins #domain-5 h2 { max-width:890px; }
+    .origins #domain-4 h3 { font-size:clamp(25px,2.25vw,32px); margin-bottom:16px; }
+    .origins .dh-figure { width:100%; max-width:560px; margin:auto; border-radius:6px; padding:clamp(22px,2.5vw,38px); background:#101923; border:1px solid #344554; }
+    .origins .dh-figure .v3-kicker { color:#88cff2; margin-bottom:12px; }
+    .origins .dh-figure p { font-size:16px; line-height:1.42; color:#cbd5db; }
+    .origins .dh-figure h3 { font-size:clamp(22px,1.8vw,26px); }
+    .origins .dh-figure figcaption { font:400 15px/1.55 Lato,Arial,sans-serif; color:#c9d2d7; margin:0; }
+    .origins #heart-study { --label:93px; --pct:55px; --gap:14px; }
+    .origins .dh-scale { display:flex; justify-content:space-between; margin:25px calc(var(--pct) + var(--gap)) 0 calc(var(--label) + var(--gap)); font-size:14px; line-height:1.2; color:#c0cad4; }
+    .origins .dh-scale span { width:0; display:flex; justify-content:center; }
+    .origins #heart-study ul { margin:0 0 22px; padding:0; list-style:none; }
+    .origins #heart-study li { display:grid; grid-template-columns:var(--label) 1fr var(--pct); align-items:center; gap:var(--gap); margin:12px 0; font-size:16px; line-height:1.32; color:#fff; font-weight:bold; }
+    .origins #heart-study li:last-child { border-top:1px solid #41515f; padding-top:13px; }
+    .origins #heart-study small { display:block; font-size:14px; font-weight:400; color:#c4cfd8; }
+    .origins #heart-study strong { font-size:21px; text-align:right; font-variant-numeric:tabular-nums; }
+    .origins #heart-study svg { width:100%; height:21px; }
+    .origins .ry-gen__chart { width:100%; display:block; margin:18px 0; }
+    .origins .ry-gen__chart text { font:700 19px Lato,Arial,sans-serif; }
+    .origins .v3-hero .v3-kicker { color:#ff8689; text-shadow:0 1px 4px #050506; }
+    .origins #where-next h2 a { font:inherit; text-decoration:none; }
+    .origins #where-next h2 span { color:var(--accent); }
+    .origins #sources .v3-actions { gap:16px 24px; }
+    @media screen and (min-width:601px) and (max-width:1000px) {
+      .origins .v3-hero { --v3-crop:left 31vw center / auto 100%; --v3-shade:#060709 34%,#060709d6 46%,transparent 76%; }
+      .origins .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:8px; width:min(370px,58%); }
+      .origins .v3-links a { justify-content:center; }
+      .origins .v3-links a:not(:first-child) { background:#20272c; }
+      .origins .v3-intro, .origins .v3-deck { max-width:57%; }
+    }
+    @media screen and (max-width:1000px) {
+      .origins .dh-columns { grid-template-columns:1fr; gap:25px; max-width:720px; margin:28px auto 36px; }
+    }
+    @media screen and (max-width:800px) {
+      .origins .v3-media figure { width:min(100%,420px); margin:auto; }
+      .origins .dh-pair, .origins .v3-media { grid-template-columns:1fr; gap:26px; }
+      .origins #takeaway figure { order:2; }
+    }
+    @media screen and (max-width:600px) {
+      .origins .v3-hero { --v3-overlay:linear-gradient(0deg,#09090a 0%,#09090a 44%,#09090ac9 62%,transparent 80%,#000a); padding-block:var(--v3-mobile-space) 25px; }
+      .origins .v3-intro, .origins .v3-deck { max-width:100%; }
+      .origins .v3-links { gap:9px; }
+      .origins .dh-figure { padding:19px 14px; margin-inline:-2%; width:104%; }
+      .origins #heart-study { --label:76px; --pct:40px; --gap:10px; }
+      .origins #heart-study li { font-size:14px; }
+      .origins #heart-study small, .origins .dh-scale { font-size:13px; }
+      .origins #heart-study strong { font-size:16px; }
+      .origins #heart-study svg { height:17px; }
+      .origins .ry-gen__chart text { font-size:21px; }
+    }
+    @media print {
+      .origins #dohad-recovery, .origins #takeaway { break-inside:avoid; }
+      .origins #where-next, .origins #takeaway .v3-actions { display:none !important; }
+      .origins .dh-columns, .origins .dh-pair { display:block; margin:7pt 0; }
+      .origins .dh-pair > div { padding:3pt 0; border:none; }
+      .origins .v3-section, .origins .v3-hero, .origins #why, .origins .v3-band > .v3-section, .origins .v3-grid.v3-media { padding:7pt 0 !important; }
+      .origins h1 em { display:inline; }
+      .origins .v3-deck { max-width:none; }
+      .origins .v3-kicker, .origins h2, .origins h3, .origins .dh-pair h3 { break-after:avoid; margin-bottom:5pt; }
+      .origins .dh-figure h3, .origins #domain-4 h3 { font-size:14pt; margin-bottom:4pt; }
+      .origins p, .origins .dh-figure p, .origins .v3-punch, .origins .v3-intro, .origins .dh-figure figcaption { font:11pt/1.35 Arial,sans-serif; margin:0 0 5pt; }
+      .origins .dh-figure { break-inside:avoid; padding:8pt; margin:7pt auto; max-width:none; }
+      .origins #heart-study ul, .origins #heart-study li, .origins .dh-scale { margin-block:4pt; }
+      .origins #heart-study li, .origins #heart-study strong { font-size:11pt; }
+      .origins #heart-study li:last-child { padding-top:4pt; }
+      .origins #heart-study small { font-size:9pt; }
+      .origins #heart-study svg { height:13pt; }
+      .origins .ry-gen__chart { width:275pt; margin:6pt auto; }
+      .origins .ry-gen__chart circle { fill:#fff; stroke:#333; }
+      .origins .ry-gen__chart text { fill:#111; }
+      .origins details p, .origins details a { font:10.5pt/1.28 Arial,sans-serif; margin-bottom:4pt; }
+      .origins summary { padding:4pt 0; }
+      .origins details[open] { padding-bottom:4pt; }
+      .origins a { text-decoration-color:#666; text-underline-offset:2px; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Developmental Origins of Health & Disease (DOHaD)",
-    "description": "How early-life nutrition, stress and environment calibrate lifelong biology, and what that means for trauma and addiction recovery.",
+    "headline": "Your First 1,000 Days (DOHaD)",
+    "description": "Austan Sloan explores the first 1,000 days, the Dutch famine studies and what early development can tell us about addiction and recovery.",
+    "image": "https://recover-you.ca/images/webp/dohad-hero.webp",
     "url": "https://recover-you.ca/dohad",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -185,7 +283,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -252,400 +349,233 @@
     <!-- /.sk__menu -->
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
+        <article class="v3 origins" aria-labelledby="article-title">
+          <header class="v3-hero" id="page-hero" tabindex="-1" style="background-image:var(--v3-overlay),url('images/webp/dohad-hero.webp')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">Brain &amp; body &nbsp; / &nbsp; DOHaD <span>5 min read</span></div>
+              <h1 id="article-title">Your First <em>1,000 Days</em></h1>
+              <p class="v3-deck">What can pregnancy and infancy tell us about addiction decades later?</p>
+              <p class="v3-intro">Most of what I’d been taught in treatment about addiction came down to dopamine. Then I started reading about pregnancy.</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#why">My story ↓</a><a href="#domain-3">The study</a><a href="#domain-5">Generations</a><a href="#dohad-recovery">Recovery</a>
+              </nav>
+            </div>
+          </header>
+          <section id="why" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">Austan Sloan</div>
+            <h2>It upset me and liberated me at the same time.</h2>
+            <p>DOHaD was the first thing I really dug into after reading about toxic stress. Up to that point I’d heard a lot about what happens to the brain when you use a substance. I’d heard a hell of a lot less about what happens to a person before they ever use one.</p>
+            <p>I saw my own life reflected in so many of the conditions tied to poor outcomes, and that hurt.</p>
+            <p>Recovery can be full of cliché and metaphor, but that language could only carry me so far. The science gave me something sturdier. It began to break through the belief that I was somehow hopelessly, inexplicably wrong.</p>
+          </section>
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/dohad-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Brain &amp; Body</span>
-              <h1 class="ry-page-hero__title">Developmental Origins of Health &amp; Disease</h1>
-              <p class="ry-page-hero__sub">How the first 1,000 days shape health for a lifetime.</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
-
-        <!-- ==================== THE BIOLOGY OF BEGINNINGS ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">11 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/DOHaD.pdf" download="DOHaD-Recover-You.pdf" data-fathom-event="download-pdf-dohad" aria-label="Download the full DOHaD page as a printable PDF, 7 pages, 358 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>7 pages</span><span>358 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The Biology of Beginnings: <strong>DOHaD and the First 1,000 Days</strong></h2>
-                <div class="ry-prose">
-<p>framework starts with one deceptively simple question: <em>how do early experiences become lifelong biology?</em> The ACE Study shows that early adversity predicts later health risks. DOHaD explains <strong>how</strong>. It looks at the ways nutrition, stress, and environment, especially during the <strong>first 1,000 days from conception through age two</strong>, physically shape the systems the body will rely on for the rest of its life.
-</p><p>During this window, the body isn't simply growing. It is interpreting. Maternal cortisol, glucose availability, sleep patterns, environmental toxins, and even parental health before conception all become signals about the world ahead. Is it safe or dangerous? Predictable or chaotic? Abundant or scarce? The developing system takes notes and begins calibrating accordingly.</p>
-<p>
-            Think of it as a biological bet placed before the outcome is known.
-            The developing system doesn't wait to see the world before calibrating for it.
-            it reads the incoming signals and builds accordingly.
-            Stress hormones, nutrient availability, caregiver responsiveness:
-            each one is interpreted as a data point about what's coming.
-            The metabolism, immune system, and stress response tune themselves
-            to the projected environment rather than a confirmed one.
-            It is, by any reasonable measure, one of the most sophisticated pieces of engineering in existence.
-            It also has a significant design flaw: the forecast can be wrong.
-          </p>
-<p>When the projection is accurate, those calibrations protect us. The body arrives prepared for the world it enters. When the projection is wrong, the same adaptations can become liabilities. Scarcity signaled in the womb followed by abundance in childhood, for example, can increase the risk of obesity, diabetes, cardiovascular disease, anxiety, attention dysregulation, and heightened stress sensitivity. This is how trauma and early environment <strong>get under the skin.</strong> Not as metaphor. As measurable biological change.</p>
-<p>DOHaD is one pillar in a broader and increasingly convergent scientific argument. Alongside the <strong>ACE Study</strong>, the <strong>Critical Window (0–7)</strong>, and the <strong>Dunedin Longitudinal Study</strong>, it forms a message that the evidence has made impossible to dismiss:</p><p>
-<strong>Early development matters. Its effects can be profound, measurable, and lifelong.</strong></p>
-<p>Each framework approaches the question from a different angle. ACEs looks at population-level risk. DOHaD looks at biological programming. Critical Window explores neurodevelopment and attachment, while Dunedin tracks outcomes across a lifetime. All four arrive at the same place: <strong>the conditions we are born into shape our biology, behavior, resilience, and vulnerability far more deeply and far more lastingly than we once had the science to understand.</strong></p>
+          <section id="dohad" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div id="domain-0" class="v3-narrow">
+                <div class="v3-kicker">Developmental Origins of Health and Disease</div>
+                <h2>When do the 1,000 days start?</h2>
+                <p>At conception. Count roughly nine months of pregnancy and the two years that follow birth. That gets you to a child’s second birthday.</p>
+                <p><strong>DOHaD</strong> is the field of research that asks how conditions during early development influence health years later. The <a href="https://www.unicef.org/nutrition/early-childhood-nutrition">first 1,000 days</a> are a particularly important period for nutrition and growth. Researchers also study what happens before pregnancy and long after that birthday.</p>
+              </div>
+              <div class="dh-pair">
+                <div id="domain-1">
+                  <h3>During pregnancy</h3>
+                  <p>The nutrients available to a fetus can influence how its organs grow. What matters for one organ at a particular stage may matter at a different time for another. What a pregnant person can eat depends partly on what they can afford, what’s available and whether they’re well enough to eat it.</p>
                 </div>
-
-                <div class="ry-note" style="margin:34px 0;">
-                  <span class="ry-note__label">Personal note &middot; Why this became personal for me</span>
-                  <blockquote class="ry-pullquote" style="margin-top:0;">It upset me and liberated me at the same time.</blockquote>
-                  <div class="ry-prose">
-<p>DOHaD was my first deeper dive into the science beyond toxic stress. Until then, most of what I had been taught in treatment narrowed addiction to the dopamine hijack. That mattered, but it was myopic. DOHaD gave me my first real glimpse into epigenetics and intergenerational trauma. It helped me see the whole person and how developmental conditions can shape what happens much later in life.
-</p><p>None of it felt academic. I saw my own life reflected in so many of the conditions tied to poor outcomes, and that hurt. Recovery can be full of cliché and metaphor, but that language could only carry me so far. The science gave me something sturdier. It helped explain why I am the way I am and began to break through the belief that I was somehow <em>hopelessly, inexplicably wrong.</em></p>
-                  </div>
-                </div>
-
-                <p class="ry-lede" style="margin-bottom:14px;">Three other frameworks arrive at the same place from different directions:</p>
-                <div class="ry-cta-wrap" style="display:flex;flex-wrap:wrap;gap:12px;">
-                  <a class="ry-btn ry-btn--ghost" href="critical-window">Critical Window (0&ndash;7 Years)</a>
-                  <a class="ry-btn" href="aces-high">ACEs: Population-Level Risk</a>
-                  <a class="ry-btn ry-btn--ghost" href="dunedin-study">Dunedin Study (45-Year Outcomes)</a>
+                <div id="domain-2">
+                  <h3>From birth to age two</h3>
+                  <p>Feeding, illness and care all matter as a child grows. Think of a baby turning away from a spoon. Someone notices, pauses and gives them a chance to signal whether they’ve had enough. That’s one ordinary example of responsive care.</p>
                 </div>
               </div>
+              <p class="v3-narrow dh-more">Different abilities develop on different schedules. There’s more on timing and what continues to change in <a href="critical-window">Critical Windows</a>.</p>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+          </section>
 
-        <!-- ==================== THE SIX DOMAINS ==================== -->
-        <section id="dohad">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> The Framework</span>
-                <h2 class="ry-band-title" style="margin-bottom:6px;">Six core domains</h2>
-                <p class="ry-lede">Exposures &rarr; mechanisms &rarr; outcomes &rarr; timing &rarr; generations &rarr; the recovery lens.</p>
-                <ul class="ry-jumpnav">
-                  <li><a href="#domain-1">Early-Life Exposures and Nutrition</a></li>
-                  <li><a href="#domain-2">Biological Mechanisms and Programming</a></li>
-                  <li><a href="#domain-3">Long-Term Health Outcomes</a></li>
-                  <li><a href="#domain-4">Critical Developmental Windows</a></li>
-                  <li><a href="#domain-5">Intergenerational and Transgenerational Effects</a></li>
-                  <li><a href="#domain-6">Recovery, Repair and Prevention</a></li>
+          <section id="domain-3" class="v3-wrap v3-section">
+            <div class="v3-kicker">The Netherlands &nbsp; / &nbsp; 1944–45</div>
+            <h2>How do you study a pregnancy fifty years later?</h2>
+            <div class="dh-columns">
+              <div>
+                <p>During the last winter of the Second World War, people in the western Netherlands faced a severe famine. The authorities kept records of daily food rations. A hospital in Amsterdam kept detailed birth records.</p>
+                <p>Decades later, researchers used those records to estimate which part of each pregnancy overlapped with the famine. They then looked at who had signs of coronary heart disease around age 50.</p>
+                <p>The highest proportion was in the group exposed early in pregnancy. Look at how few people that involved.</p>
+                <p class="v3-punch">Six people out of 68.</p>
+              </div>
+              <figure class="dh-figure" id="heart-study">
+                <div class="v3-kicker">Amsterdam &nbsp; / &nbsp; 736 adults</div>
+                <h3>Coronary heart disease at age 50</h3>
+                <p>Grouped by timing of famine exposure during pregnancy</p>
+                <div class="dh-scale" aria-hidden="true"><span>0%</span><span>5%</span><span>10%</span></div>
+                <ul>
+                  <li><span>Early<small>6 of 68</small></span>
+                    <svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <rect width="100" height="12" fill="#343b44"/>
+                      <rect width="88" height="12" fill="#7ac9ef"/>
+                      <path stroke="#0f1822" stroke-width=".55" d="M50 0V12"/>
+                    </svg><strong>8.8%</strong></li>
+                  <li><span>Middle<small>1 of 108</small></span>
+                    <svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <rect width="100" height="12" fill="#343b44"/>
+                      <rect width="9" height="12" fill="#7ac9ef"/>
+                      <path stroke="#0f1822" stroke-width=".55" d="M50 0V12"/>
+                    </svg><strong>0.9%</strong></li>
+                  <li><span>Late<small>3 of 120</small></span>
+                    <svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <rect width="100" height="12" fill="#343b44"/>
+                      <rect width="25" height="12" fill="#7ac9ef"/>
+                      <path stroke="#0f1822" stroke-width=".55" d="M50 0V12"/>
+                    </svg><strong>2.5%</strong></li>
+                  <li><span>Unexposed<small>14 of 440</small></span>
+                    <svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <rect width="100" height="12" fill="#343b44"/>
+                      <rect width="32" height="12" fill="#ffb47f"/>
+                      <path stroke="#0f1822" stroke-width=".55" d="M50 0V12"/>
+                    </svg><strong>3.2%</strong></li>
                 </ul>
-              </div>
+                <figcaption>“Unexposed” means born before the famine or conceived after it. <a href="https://pubmed.ncbi.nlm.nih.gov/11083734/">Roseboom and colleagues, 2000 ↗</a></figcaption>
+              </figure>
             </div>
+            <div id="domain-4" class="v3-narrow">
+              <h3>How much can six cases tell us?</h3>
+              <p>One more case would have moved that figure from 8.8% to 10.3%. One fewer would have brought it down to 7.4%. That’s a fair bit of movement for one person.</p>
+              <p>The timing was worth investigating. The exact size of the difference was uncertain. Ration records couldn’t tell the researchers what each person actually ate, and families were living through a war.</p>
+              <p>There’s another detail that matters if you’re reading this as a parent. Nobody in that study was comparing the effects of two slightly different grocery lists.</p>
+            </div>
+          </section>
 
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-domains">
-                <article class="ry-domain ry-domain--intro" id="domain-0">
-                  <span class="ry-domain__n">The model</span>
-                  <h2 class="ry-domain__title">Developmental Origins of <strong>Health and Disease</strong></h2>
-                  <hr class="ry-domain__rule">
-                  <div class="ry-prose">
-<p>At its core, DOHaD can be understood in three moves. Early conditions signal what kind of world is coming. The body calibrates itself around that forecast. Those adaptations can protect us early and create vulnerabilities later.</p>
-<p>For people navigating trauma, addiction, and chronic illness, DOHaD offers something most systems never provide: <strong>context.</strong> Your body isn't broken by accident or by character. It was shaped, often before you drew your first breath, to survive a specific kind of world. Whether that is the world you eventually entered is another question entirely.</p>
-                  </div>
-                  <ul class="ry-moves">
-                    <li class="ry-moves__item">
-                      <span class="ry-moves__term">Signal</span>
-                      <p class="ry-moves__body">early-life conditions send biological messages about what kind of world to expect.</p>
-                    </li>
-                    <li class="ry-moves__item">
-                      <span class="ry-moves__term">Calibration</span>
-                      <p class="ry-moves__body">the body uses epigenetics and organ development to adapt to that forecast before it has ever seen the world it's preparing for.</p>
-                    </li>
-                    <li class="ry-moves__item">
-                      <span class="ry-moves__term">Trade-offs</span>
-                      <p class="ry-moves__body">those adaptations can protect in the short term and increase risk significantly over the long run.</p>
-                    </li>
-                  </ul>
-                </article>
-                <article class="ry-domain" id="domain-1">
-                  <span class="ry-domain__n">Domain 1 of 6</span>
-                  <h2 class="ry-domain__title">Early-Life Exposures and <strong>Nutrition</strong></h2>
-                  <hr class="ry-domain__rule">
-                  <div class="ry-prose">
-<p>The earliest inputs, including food, stress, toxins, and parental health, act as <strong>biological forecasts.</strong> They tell the developing system what to expect: scarcity or abundance, threat or safety, inflammation or calm. The body calibrates energy storage, stress reactivity, and organ development around that prediction before it has any way to know whether the prediction is accurate.</p>
-<ul>
-<li><strong>Maternal nutrition:</strong> famine, obesity, or micronutrient deficits can shape infant metabolism, appetite regulation, and future cardiometabolic risk.</li>
-<li><strong>Paternal factors:</strong> the father's diet, weight, and stress before conception can leave epigenetic marks on sperm that influence how the offspring develops.</li>
-<li><strong>Stress and mental health:</strong> maternal anxiety, depression, or trauma during pregnancy can alter fetal stress reactivity through elevated cortisol and inflammatory signaling.</li>
-<li><strong>Environmental toxins:</strong> BPA, phthalates, tobacco, and alcohol disrupt hormonal signaling and, in some cases, neural wiring and immune calibration.</li>
-<li><strong>Microbiome and infection:</strong> maternal gut health, infections, and antibiotic use influence the infant's microbiome, a major regulator of metabolism and immunity.</li>
-</ul>
-<p>When the forecast is wrong, the mismatch can increase the risk of obesity, diabetes, and cardiovascular disease. A body prepared for scarcity may struggle when it encounters abundance in childhood. The system did its best with the information it had. The problem is that the information changed.</p>
-                  </div>
-                </article>
-                <article class="ry-domain" id="domain-2">
-                  <span class="ry-domain__n">Domain 2 of 6</span>
-                  <h2 class="ry-domain__title">Biological Mechanisms and <strong>Programming</strong></h2>
-                  <hr class="ry-domain__rule">
-                  <div class="ry-prose">
-<p>Once exposures happen, the body needs a way to make them stick. <strong>Epigenetics</strong> and early organ development convert early signals into long-term settings. In effect, they install the operating parameters before the system goes live.</p>
-<ul>
-<li><strong>DNA methylation:</strong> chemical tags that silence or activate genes in response to environmental conditions.</li>
-<li><strong>Histone modification:</strong> changes in how tightly DNA is packaged, which affects which genes can be accessed.</li>
-<li><strong>Metabolic programming:</strong> the establishment of set points for insulin sensitivity, fat storage, and appetite regulation.</li>
-</ul>
-<ul>
-<li><strong>Organ fine-tuning:</strong> the heart, brain, pancreas, kidneys, and liver are calibrated in the womb.</li>
-<li><strong>Stress-system setup:</strong> HPA-axis sensitivity and autonomic balance are partly established before birth.</li>
-<li><strong>Neural connectivity:</strong> synapse growth and pruning prioritize the circuits needed for threat detection or learning, depending on what the incoming signals predict.</li>
-</ul>
-<p>This is survival logic at its most elegant: <strong>the developing body is learning the world before it meets it.</strong> When the world matches the prediction, those settings can be genuinely protective. When it doesn't, the same adaptations that once served as preparation become sources of vulnerability.</p>
-                  </div>
-                </article>
-                <article class="ry-domain" id="domain-3">
-                  <span class="ry-domain__n">Domain 3 of 6</span>
-                  <h2 class="ry-domain__title">Long-Term <strong>Health Outcomes</strong></h2>
-                  <hr class="ry-domain__rule">
-                  <div class="ry-prose">
-<p>The adaptations that protect us early can carry a cost later. This is where DOHaD connects directly to the adult conditions seen in clinics worldwide, including patterns of mental health and addiction that were rarely understood as developmental in origin.</p>
-<p><strong>Bottom line:</strong> the seeds of adult health and vulnerability are planted before birth. They continue interacting with every environment we move through for the rest of our lives.</p>
-                  </div>
-                  <div class="ry-spec-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
-                    <article class="ry-spec-card">
-                      <span class="ry-spec-card__name">Cardiometabolic</span>
-                      <div class="ry-prose ry-spec-card__body">
-<p>The <strong><u><a href="https://pubmed.ncbi.nlm.nih.gov/16441686/" target="_blank">Barker Hypothesis</a></u></strong> first demonstrated that low birth weight predicts hypertension, type 2 diabetes, and coronary heart disease in adulthood. A body calibrated for scarcity struggles when it meets abundance.</p>
-                      </div>
-                    </article>
-                    <article class="ry-spec-card">
-                      <span class="ry-spec-card__name">Brain and Mental Health</span>
-                      <div class="ry-prose ry-spec-card__body">
-<p>Prenatal stress and nutritional deficits are linked to altered neural connectivity, ADHD risk, depression, and anxiety. Circuits tuned for survival can look indistinguishable from psychiatric symptoms to anyone who doesn't know to look upstream.</p>
-                      </div>
-                    </article>
-                    <article class="ry-spec-card">
-                      <span class="ry-spec-card__name">Immune and Respiratory</span>
-                      <div class="ry-prose ry-spec-card__body">
-<p>Early exposures calibrate immune tolerance and can shape the risk of asthma, allergies, and some autoimmune conditions. A system trained to expect infection or inflammation may overreact to otherwise harmless triggers.</p>
-                      </div>
-                    </article>
-                    <article class="ry-spec-card">
-                      <span class="ry-spec-card__name">Reproductive</span>
-                      <div class="ry-prose ry-spec-card__body">
-<p>The developmental environment can affect puberty timing, hormone balance, and fertility, especially when combined with later stress and nutritional patterns.</p>
-                      </div>
-                    </article>
-                  </div>
-                </article>
-                <article class="ry-domain" id="domain-4">
-                  <span class="ry-domain__n">Domain 4 of 6</span>
-                  <h2 class="ry-domain__title">Critical Developmental <strong>Windows</strong></h2>
-                  <hr class="ry-domain__rule">
-                  <div class="ry-prose">
-<p>In DOHaD, <strong>when</strong> an exposure happens is as important as <strong>what</strong> happens. Some systems are highly plastic for only a narrow window. During that time, small inputs can have outsized and lasting effects. This is why the <strong>first 1,000 days</strong> keep appearing across the research. The number isn't arbitrary. This is when calibration has the greatest reach.</p>
-<ul>
-<li><strong>Preconception:</strong> parental nutrition, metabolic health, substance use, and stress already influence outcomes before conception occurs.</li>
-<li><strong>Gestation:</strong> each trimester programs different organs and neural circuits during a construction phase that runs continuously and in parallel.</li>
-<li><strong>Perinatal:</strong> the newborn transitions to air, feeding, and self-regulation. It is high-stakes physiology compressed into hours and days.</li>
-<li><strong>Infancy to age two:</strong> peak brain growth, immune calibration, and microbiome formation; caregiving patterns get wired in during this window in ways that persist long after it closes.</li>
-</ul>
-<p>This is the same period discussed on the <a class="ry-hl text-decoration-underline" href="critical-window">Critical Window</a> page. DOHaD explains much of the biology behind that early sensitivity. Meaningful plasticity continues beyond childhood, but the foundational calibration happens here.</p>
-                  </div>
-                </article>
-                <article class="ry-domain" id="domain-5">
-                  <span class="ry-domain__n">Domain 5 of 6</span>
-                  <h2 class="ry-domain__title">Intergenerational and <strong>Transgenerational</strong> Effects</h2>
-                  <hr class="ry-domain__rule">
-                  <div class="ry-prose">
-<p>DOHaD doesn't stop at one lifetime. A mother's environment during pregnancy can influence not only her child (<strong>F1</strong>), but potentially her grandchild (<strong>F2</strong>), because the F2 generation's egg cells are already forming inside the fetus during pregnancy. In some research contexts, effects have been observed even further out.</p>
-                  </div>
-                  <figure class="ry-gen">
-                <svg class="ry-gen__chart" viewBox="0 0 530 400" role="img" aria-label="Three nested circles. The outermost is F0, the exposed parent. Inside it is F1, the offspring in the womb. Inside that is F2, the grandchild generation, whose germ cells are already present. A fourth circle, F3, sits outside the nesting and is drawn with a dashed outline.">
-                  <circle class="ry-gen__ring ry-gen__ring--f0" cx="172.0" cy="200.0" r="152.0"/>
-                  <circle class="ry-gen__ring ry-gen__ring--f1" cx="172.0" cy="200.0" r="99.0"/>
-                  <circle class="ry-gen__ring ry-gen__ring--f2" cx="172.0" cy="200.0" r="45.0"/>
-                  <line class="ry-gen__link" x1="330.0" y1="200.0" x2="387.0" y2="200.0"/>
-                  <polygon class="ry-gen__arrow" points="397.0,200.0 387.0,195.0 387.0,205.0"/>
-                  <circle class="ry-gen__ring ry-gen__ring--f3" cx="448.0" cy="200.0" r="47.0"/>
-                  <text class="ry-gen__tag" x="172.0" y="74.0" text-anchor="middle">F0</text>
-                  <text class="ry-gen__tag" x="172.0" y="126.0" text-anchor="middle">F1</text>
-                  <text class="ry-gen__tag ry-gen__tag--f2" x="172.0" y="207.0" text-anchor="middle">F2</text>
-                  <text class="ry-gen__tag ry-gen__tag--f3" x="448.0" y="207.0" text-anchor="middle">F3</text>
+          <section class="v3-band">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">A separate study in Rotterdam</div>
+              <h2>Did anyone look at addiction?</h2>
+              <p>They did. A different research team started with people who’d received treatment for addiction in Rotterdam. They compared them with other people born around the same time.</p>
+              <p>Exposure to famine during the first trimester was more common among the people who received treatment. The researchers didn’t find a clear difference for the second or third trimester.</p>
+              <p>Think about who’s missing from a list of people who got treatment. Everyone who needed it and couldn’t get in, for a start.</p>
+              <p>That limits what we can say about everyone else. It also leaves my original question open. How much did my own early life have to do with my addiction?</p>
+              <p><a href="https://pubmed.ncbi.nlm.nih.gov/18190668/">Read the Rotterdam study ↗</a></p>
+            </div>
+          </section>
+
+          <section id="domain-5" class="v3-wrap v3-section">
+            <div class="v3-kicker">Three generations in one pregnancy</div>
+            <h2>What could my grandmother’s pregnancy have to do with me?</h2>
+            <div class="dh-columns dh-family">
+              <div>
+                <p>Suppose your grandmother was pregnant with your mother during that winter. Your grandmother experienced the famine. Your mother was developing inside her. Inside your mother’s ovaries, immature egg cells were forming too.</p>
+                <p>One of those eggs could eventually have become part of you.</p>
+                <p>That’s why a finding in a grandchild can be so hard to interpret. The cells that helped create that grandchild could have been exposed during the original pregnancy.</p>
+              </div>
+              <figure class="dh-figure" id="family-study">
+                <div class="v3-kicker">Exposure during pregnancy</div>
+                <h3>Who could be directly exposed?</h3>
+                <svg class="ry-gen__chart" viewBox="0 0 430 260" role="img" aria-label="Your grandmother, your mother as a fetus and the developing egg cell that could become part of you are nested together. Your child is outside the original exposure.">
+                  <circle cx="132" cy="130" r="126" fill="#132b40" stroke="#659aca" stroke-width="2"/>
+                  <circle cx="132" cy="159" r="89" fill="#1d425a" stroke="#7ac9ef" stroke-width="2"/>
+                  <circle cx="132" cy="184" r="54" fill="#93d5f6"/>
+                  <circle cx="354" cy="130" r="69" fill="none" stroke="#ffb47f" stroke-dasharray="5 5" stroke-width="2"/>
+                  <g text-anchor="middle" fill="#fff">
+                    <text x="132" y="39">F0</text><text x="132" y="60">Grandmother</text>
+                    <text x="132" y="97">F1</text><text x="132" y="119">Mother</text>
+                    <text x="132" y="180" fill="#102438">F2</text><text x="132" y="202" fill="#102438">Egg cell</text>
+                    <text x="354" y="124" fill="#ffbf91">F3</text><text x="354" y="147" fill="#ffbf91">Your child</text>
+                  </g>
                 </svg>
-                    <ul class="ry-gen__key">
-                      <li class="ry-gen__item">
-                        <span class="ry-gen__label">F0</span>
-                        <span class="ry-gen__text">original parent(s) exposed.</span>
-                      </li>
-                      <li class="ry-gen__item">
-                        <span class="ry-gen__label">F1</span>
-                        <span class="ry-gen__text">direct offspring who were in the womb during exposure.</span>
-                      </li>
-                      <li class="ry-gen__item">
-                        <span class="ry-gen__label">F2</span>
-                        <span class="ry-gen__text">the grandchild generation, whose germ cells were present during F0 exposure.</span>
-                      </li>
-                      <li class="ry-gen__item">
-                        <span class="ry-gen__label">F3</span>
-                        <span class="ry-gen__text">the great-grandchild generation and the threshold for true transgenerational inheritance.</span>
-                      </li>
-                    </ul>
-                  </figure>
-                  <div class="ry-prose">
-<p>This is how the biology of adversity, and potentially healing, can echo across generations. Epigenetic inheritance isn't destiny. It is <strong>potential.</strong> Safer environments, regulated caregivers, and improved nutrition can send new biological signals: the world is different now from the one your parents survived.</p>
-                  </div>
-                  <p class="ry-gen__caption">Structure only. What each generation is, and where the human evidence stops supporting the claim, are stated in words beside and below this &mdash; the drawing is not the argument.</p>
-                  <div class="ry-note" style="margin-top:26px;">
-                    <span class="ry-note__label">Scientific Note</span>
-<p>The <strong>core DOHaD finding is well established in human research:</strong> early-life environments shape later health. Barker's work on birth weight, the Dutch Hunger Winter cohorts, and studies of maternal obesity and smoking all provide robust, replicated evidence.
-</p><p><strong>Multigenerational epigenetic inheritance in humans is a different and still-evolving question.</strong> Animal studies demonstrate it clearly. Human data remain largely observational. The findings are compelling, but they do not yet establish direct causal chains across three or four generations.</p>
-<p>The honest position is that early experience gets under the skin. That much is established. How far the biological echo travels across generations is still being worked out. We can respect both the evidence and its limits without losing the significance of either.</p>
-                  </div>
-                </article>
-                <article class="ry-domain" id="domain-6">
-                  <span class="ry-domain__n">Domain 6 of 6</span>
-                  <h2 class="ry-domain__title">Recovery, <strong>Repair</strong> and Prevention</h2>
-                  <hr class="ry-domain__rule">
-                  <div class="ry-prose">
-<p>DOHaD can feel like a lot to absorb, and for good reason. What it describes is a system that was being shaped before you had any awareness, agency, or say. Part of recognizing that is realizing the table was tilted against a lot of us before we even got started. It's unfair, but it's real.</p>
-<p>That realization does not have to end in hopelessness. For me, understanding the science brought some relief from the shame of not knowing why I felt compelled to do what I did. The unfairness was still there, but it stopped being the whole story once I no longer treated it as proof that something was wrong with me. The science did not change what happened. It changed what I believed it said about me.</p>
-<ul>
-<li><strong>Preconception and pregnancy care:</strong> supporting nutrition, mental health, and substance use treatment in would-be parents lowers biological risk before a child is even conceived. The intervention that starts earliest reaches furthest.</li>
-<li><strong>Early caregiving and attachment:</strong> consistent, responsive caregiving helps recalibrate stress systems toward safety, even after a difficult start. The nervous system is still listening.</li>
-<li><strong>Lifestyle and metabolic health:</strong> movement, sleep, and anti-inflammatory nutrition can meaningfully shift cardiometabolic risk, especially when combined with sustained stress reduction.</li>
-<li><strong>Trauma-focused therapy:</strong> EMDR, ART, somatic work, CBT, and other evidence-based approaches can quiet chronic threat responses and support the development of healthier neural patterns.</li>
-<li>
-<strong>Nervous system regulation:</strong> breathwork, grounding, and body-based tools (see <a class="ry-hl text-decoration-underline" href="regulation-tools">Regulation Tools</a>) reinforce calmer, safer patterns through consistent repetition. Repetition is how the nervous system updates.
-              </li>
-</ul>
-<p>
-              You cannot rewrite the conditions you were programmed in.
-              But you can absolutely influence how that programming plays out from here.
-              Recovery work, values, and safer environments are all ways of sending your biology
-              an updated memo about the world you live in today.
-              This is also why shifting the focus from addiction as a disease to be managed
-              toward the upstream developmental dysregulation that drives it
-              tends to produce better long-term outcomes.
-              You're finally working on the system that was miscalibrated,
-              not just the behaviour it produced.
-            </p>
-<p><strong>What's done is done. So what do we do now?</strong></p>
-                  </div>
-                </article>
-                </div>
-              </div>
+                <figcaption>F2 is your generation. The diagram shows the developing egg cell that could later become part of you. F3 is the first generation outside this exposure.</figcaption>
+              </figure>
             </div>
-          </div>
-        </section>
+            <div class="v3-narrow">
+              <p>Even when researchers study the great-grandchildren, there’s still the question of what else families share. They can share housing, income, access to care and the effects of losing those things.</p>
+              <p>Finding a pattern in a family doesn’t tell you how it got there. That distinction matters when someone tells you that you inherited trauma through <a href="epigenetics">epigenetics</a>.</p>
+            </div>
+          </section>
 
-        <!-- ==================== WHY IT MATTERS FOR RECOVERY ==================== -->
-        <section class="ry-split ry-split--reverse" id="dohad-recovery">
-          <div class="ry-split__media" style="background-image:url('images/webp/dohad-storm-shelter.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Why DOHaD <strong>Matters for Recovery</strong></h2>
-<p>The DOHaD model does something most clinical frameworks don't. It reframes what we've been calling "disorder" as <strong>adaptation.</strong> Not malfunction. Not moral failure. A body doing what it learned to do under the conditions it was handed. For people in recovery, that reframe matters enormously. The biology isn't broken. It's <em>trained for a world that no longer exists.</em>
-</p><p>Through this lens, addiction, anxiety, and hypervigilance are not random defects or character flaws. They are echoes of early calibration. The nervous system is still following instructions that may once have been accurate but were never updated. The environment changed. The programming didn't. That gap is where so much of the suffering lives.</p>
-            <blockquote class="ry-pullquote">Sobriety without trauma work can feel like tearing down the shelter in the middle of the storm.</blockquote>
-<p>DOHaD points toward something more useful than diagnosis: if the body once <strong>learned survival,</strong> it can also <strong>learn safety.</strong> That same argument runs through <a class="ry-hl text-decoration-underline" href="aces-high">ACEs</a>, <a class="ry-hl text-decoration-underline" href="critical-window">critical window development</a>, <a class="ry-hl text-decoration-underline" href="dunedin-study">Dunedin,</a> and trauma recovery. Different fields are looking at the same terrain and arriving at the same conclusion.
-</p><p>Protecting and nurturing the first 1,000 days can reshape the course of an entire life. For those of us already on the recovery path, this science offers something most treatment models never do. It replaces shame with context and self-blame with a more accurate account of what happened. That changes what comes next.</p>
-            <p style="margin-bottom:0;"><a class="ry-btn" href="why-traditional-treatment-falls-short">Better Model of Care</a></p>
-          </div>
-        </section>
+          <section id="dohad-recovery" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div id="domain-6">
+                <div class="v3-kicker">Recovery &nbsp; / &nbsp; Asking better questions</div>
+                <h2>What’s done is done. So what do we do now?</h2>
+                <p>You may know very little about your first two years. You may have good reasons to leave it that way.</p>
+                <p>Imagine telling someone in treatment that you’re having trouble eating regularly. They ask when you last ate, then tell you how important it is to eat three meals a day.</p>
+                <p>Fair enough. Now ask whether there’s food in the fridge. Or whether there’s a fridge.</p>
+                <p class="v3-punch">The answer changes what help looks like.</p>
+                <p>Maybe it’s help getting groceries. Maybe nausea has made it hard to eat and you want to talk to a clinician. Maybe you’d like somebody to sit down and have dinner with you.</p>
+              </div>
+              <figure><img src="images/webp/dohad-storm-shelter.webp" width="1536" height="1024" loading="lazy" alt="A small house with a single light on during a storm."></figure>
+            </div>
+          </section>
 
-        <!-- ==================== THE TAKEAWAY ==================== -->
-        <section class="ry-finalword" id="takeaway">
-          <div class="ry-finalword__bg" style="background-image:url('images/webp/hope.webp');"></div>
-          <div class="ry-finalword__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <div class="ry-finalword__panel ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The Takeaway</h2>
-<p>The first 1,000 days aren't a countdown. They are a <strong>conversation between biology and environment</strong> that begins before the person being shaped has any awareness of it. Every signal received, from stress and nourishment to connection or its absence, writes a few more lines of code into a system that may run them for the rest of a life.
-</p><p>When we understand this, healing stops being about fixing something broken. It becomes the work of <strong>updating something that once worked under different conditions, in a different world.</strong> The biology of survival is not the enemy. It is the mechanism. With the right inputs and enough time, that same mechanism can move toward safety, trust, and connection.</p>
-                  <p class="ry-pill-statement">Change the inputs early enough, and you change the entire script.<br><span>Change them later, and you change what the script produces. That&rsquo;s still worth doing.</span></p>
-                </div>
-              </div>
+          <section id="takeaway" class="v3-wrap v3-section v3-grid v3-media">
+            <figure><img src="images/webp/hope.webp" width="1480" height="1197" loading="lazy" alt="A person looking across a sunlit mountain valley."></figure>
+            <div>
+              <div class="v3-kicker">What changed for me</div>
+              <h2>Some of the shame started to ease.</h2>
+              <p>For me, understanding the science brought some relief from the shame of not knowing why I felt compelled to do what I did.</p>
+              <p>The unfairness was still there. It stopped being the whole story once I no longer treated it as proof that something was wrong with me.</p>
+              <p class="v3-punch">The science did not change what happened. It changed what I believed it said about me.</p>
+              <div class="v3-actions"><a href="why-traditional-treatment-falls-short">A Better Model of Care</a><a href="regulation-tools">Regulation Tools</a></div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; further reading</div>
+              <h2>How sure can we be?</h2>
+              <details>
+                <summary>Where did the idea come from?</summary>
+                <p>David Barker and colleagues linked records of early growth with heart disease in adulthood. Birth weight was a starting point because it had been recorded decades earlier. Many factors affect birth weight, so a single number can’t tell us what happened in a pregnancy.</p>
+                <p><a id="ref-barker-1995" href="https://www.bmj.com/content/311/6998/171">Barker on the early origins of coronary disease ↗</a></p>
+                <p><a id="ref-barker-1997" href="https://pubmed.ncbi.nlm.nih.gov/9290095/">Barker on nutrition and later health ↗</a></p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/16441686/">A review of the Barker hypothesis ↗</a></p>
+              </details>
+              <details>
+                <summary>Who was included in each Dutch study?</summary>
+                <p>The heart study compared 736 people born at one Amsterdam hospital. Researchers counted angina identified by questionnaire, certain ECG findings or a history of procedures to restore blood flow to the heart. The comparison group included people born before the famine or conceived after it.</p>
+                <p>The Rotterdam researchers used treatment records and a local comparison group. They estimated the odds of prior famine exposure in the two groups. Those odds can’t give you the probability of developing an addiction after exposure.</p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/11083734/">Roseboom and colleagues on coronary heart disease, 2000 ↗</a></p>
+                <p><a id="ref-franzek-2008" href="https://pubmed.ncbi.nlm.nih.gov/18190668/">Franzek and colleagues on addiction treatment, 2008 ↗</a></p>
+                <p><a id="ref-painter-2005" href="https://pubmed.ncbi.nlm.nih.gov/15893910/">Painter and colleagues on later disease ↗</a></p>
+                <p><a id="ref-roseboom-2006" href="https://pubmed.ncbi.nlm.nih.gov/16876341/">Roseboom and colleagues on timing ↗</a></p>
+                <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7934722/">How the Amsterdam cohort was assembled ↗</a></p>
+              </details>
+              <details>
+                <summary>How could early conditions affect health years later?</summary>
+                <p>Researchers study how organs develop, how the body handles glucose and how cells regulate gene activity. For example, a separate Dutch study measured how adults handled a glucose drink after different periods of prenatal famine exposure. The timing that mattered for glucose differed from the pattern in the heart study.</p>
+                <p>One hypothesis is that some early adaptations become less helpful when living conditions change later on. There are several possible explanations for the patterns researchers see.</p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/9449872/">Ravelli and colleagues on glucose tolerance ↗</a></p>
+                <p><a id="ref-bateson-2004" href="https://pubmed.ncbi.nlm.nih.gov/15269759/">Bateson and colleagues on developmental plasticity ↗</a></p>
+                <p><a id="ref-gluckman-hanson-2004" href="https://pubmed.ncbi.nlm.nih.gov/15240866/">Gluckman and Hanson on possible mechanisms ↗</a></p>
+                <p><a id="ref-gluckman-2007" href="https://pubmed.ncbi.nlm.nih.gov/17160980/">Gluckman and colleagues on later disease ↗</a></p>
+                <p><a id="ref-hanson-gluckman-2014" href="https://pubmed.ncbi.nlm.nih.gov/25287859/">Hanson and Gluckman on adaptation and disease ↗</a></p>
+                <p><a id="ref-heindel-vandenberg-2015" href="https://pubmed.ncbi.nlm.nih.gov/25635586/">Heindel and Vandenberg on prevention ↗</a></p>
+              </details>
+              <details>
+                <summary>What counts as evidence of inheritance?</summary>
+                <p>For an exposure during pregnancy, researchers would need to look at least as far as the great-grandchildren to get beyond the three directly exposed generations. They would still need to separate inherited effects from shared environments, ongoing exposure and differences in DNA sequence.</p>
+                <p>The often cited study of responses to an odour was done in mice. It’s interesting. It tells us nothing certain about your family.</p>
+                <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4784256/">A review of the evidence for inheritance across generations ↗</a></p>
+                <p><a id="ref-dias-2014" href="https://pubmed.ncbi.nlm.nih.gov/24292232/">Dias and Ressler on responses to an odour in mice ↗</a></p>
+                <p><a id="ref-wadhwa-2009" href="https://pubmed.ncbi.nlm.nih.gov/19711246/">Wadhwa and colleagues on DOHaD and epigenetics ↗</a></p>
+              </details>
+              <details>
+                <summary>What helps families during the early years?</summary>
+                <p>Reliable access to food, healthcare, safe housing and support for caregivers all matter. If a family can’t afford food, telling a parent what to buy does very little on its own.</p>
+                <p><a href="https://www.who.int/publications/i/item/9789241514064">WHO, UNICEF and World Bank on nurturing care ↗</a></p>
+                <p><a href="https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html">Recognising hunger and fullness in young children ↗</a></p>
+                <p><a id="ref-who-2015" href="https://pubmed.ncbi.nlm.nih.gov/26420806/">Moore and colleagues on unequal access to resources ↗</a></p>
+                <p><a id="ref-shonkoff-2009" href="https://pubmed.ncbi.nlm.nih.gov/19491187/">Shonkoff and colleagues on childhood and health disparities ↗</a></p>
+              </details>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/DOHaD-Research.pdf" download>Both graphics · 1-page PDF ↓</a>
+                <a href="assets/website-pdfs/DOHaD.pdf" download="DOHaD-Recover-You.pdf" data-fathom-event="download-pdf-dohad">Original DOHaD guide · 7-page PDF ↓</a>
+                <button type="button" data-v3-print hidden>Print or save this article</button>
               </div>
             </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="metabolism">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">Know Your Machinery</div>
-                    <p>How your genetic blueprint shapes substance metabolism, and why that matters.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="epigenetics">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Trauma's Biological Fingerprint</div>
-                    <p>How adversity rewires gene expression, and how recovery can influence it.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="critical-window">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Critical Window</div>
-                    <p>Why early development shapes the nervous system in ways time alone can't undo.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="aces-high">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Your Invisible Score</div>
-                    <p>How childhood adversity leaves a measurable, lifelong imprint on behaviour.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-barker-1995">Barker, D. J. P. (1995). <strong>Fetal origins of coronary heart disease.</strong> <em>BMJ, 311</em>(6998), 171–174. The original statement of the Barker Hypothesis — demonstrating that conditions in the womb predict adult cardiovascular disease risk, establishing the core principle that development programs later health. <a href="https://www.bmj.com/content/311/6998/171" rel="noopener" target="_blank">View Article</a></li>
-                  <li id="ref-barker-1997">Barker, D. J. P. (1997). <strong>Maternal nutrition, fetal nutrition, and disease in later life.</strong> <em>Nutrition, 13</em>(9), 807–813. Established the "Thrifty Phenotype" hypothesis — that early nutritional environment physically programs metabolic function in ways that persist across a lifetime, forming one of the two pillars of the DOHaD framework alongside the stress programming work. <a href="https://pubmed.ncbi.nlm.nih.gov/9290095/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-gluckman-hanson-2004">Gluckman, P. D., &amp; Hanson, M. A. (2004). <strong>Developmental origins of disease paradigm: a mechanistic and evolutionary perspective.</strong> <em>Pediatric Research, 56</em>(3), 311–317. Extended the Barker framework to stress programming — showing that the developing organism calibrates its physiological systems to match predicted environmental conditions based on signals from the mother, creating a biological "forecast" mechanism with lifelong consequences. <a href="https://pubmed.ncbi.nlm.nih.gov/15240866/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-bateson-2004">Bateson, P., et al. (2004). <strong>Developmental plasticity and human health.</strong> <em>Nature, 430</em>(6998), 419–421. Influential Nature paper formalizing the "predictive adaptive response" concept — that developmental calibrations are made based on forecast rather than confirmed environment. When the forecast proves inaccurate, the mismatch creates heightened risk for metabolic and cardiovascular disease, directly explaining why early-programmed systems become liabilities in a different adult environment. <a href="https://pubmed.ncbi.nlm.nih.gov/15269759/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-hanson-gluckman-2014">Hanson, M. A., &amp; Gluckman, P. D. (2014). <strong>Early developmental conditioning of later health and disease: physiology or pathophysiology?</strong> <em>Physiological Reviews, 94</em>(4), 1027–1076. The definitive comprehensive review of the DOHaD field — synthesizing decades of animal and human evidence to establish that early environmental influences operate through the physiological processes of developmental plasticity rather than pathophysiology, and that epigenetic mechanisms are central to how these effects are transmitted across the lifespan and between generations. <a href="https://pubmed.ncbi.nlm.nih.gov/25287859/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-roseboom-2006">Roseboom, T., de Rooij, S., &amp; Painter, R. (2006). <strong>The Dutch famine and its long-term consequences for adult health.</strong> <em>Early Human Development, 82</em>(8), 485–491. Definitive summary of the Dutch Hunger Winter birth cohort findings — demonstrating that in utero famine exposure predicted adult coronary heart disease, glucose intolerance, obesity, hypertension, and disrupted stress response decades later, providing the most replicated human evidence that prenatal nutrition programs lifelong metabolic and cardiovascular biology. <a href="https://pubmed.ncbi.nlm.nih.gov/16876341/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-painter-2005">Painter, R. C., Roseboom, T. J., &amp; Bleker, O. P. (2005). <strong>Prenatal exposure to the Dutch famine and disease in later life: an overview.</strong> <em>Reproductive Toxicology, 20</em>(3), 345–352. Systematic overview of the full range of health conditions associated with prenatal famine exposure — documenting effects across reproductive, cardiovascular, metabolic, and psychiatric domains and establishing timing of exposure as a critical determinant of which systems are most affected. <a href="https://pubmed.ncbi.nlm.nih.gov/15893910/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-franzek-2008">Franzek, E. J., Sprangers, N., Janssens, A. C., Van Duijn, C. M., &amp; Van De Wetering, B. J. (2008). <strong>Prenatal exposure to the Dutch 'hunger winter' and addiction later in life.</strong> <em>Addiction, 103</em>(3), 433–438. Directly links in utero famine exposure to elevated rates of addiction in adulthood — providing human cohort evidence that prenatal nutritional and stress programming shapes vulnerability to substance use disorders, connecting the DOHaD framework directly to the recovery context of this site. <a href="https://pubmed.ncbi.nlm.nih.gov/18190668/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-wadhwa-2009">Wadhwa, P. D., Buss, C., Entringer, S., &amp; Swanson, J. M. (2009). <strong>Developmental origins of health and disease: focus on epigenetic mechanisms.</strong> <em>Seminars in Reproductive Medicine, 27</em>(5), 358–368. Comprehensive DOHaD review focused specifically on the epigenetic mechanisms through which early environmental exposures — particularly prenatal stress — leave lasting marks on gene expression and biological set points. <a href="https://pubmed.ncbi.nlm.nih.gov/19711246/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-gluckman-2007">Gluckman, P. D., Hanson, M. A., &amp; Beedle, A. S. (2007). <strong>Early life events and their consequences for later disease: an evolutionary perspective.</strong> <em>American Journal of Human Biology, 19</em>(1), 1–19. Places DOHaD within an evolutionary framework — arguing that developmental plasticity is an adaptive biological strategy, and that the mismatch between predicted and actual adult environments is the primary mechanism by which early-life programming becomes disease risk in modern populations. <a href="https://pubmed.ncbi.nlm.nih.gov/17160980/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-dias-2014">Dias, B. G., &amp; Ressler, K. J. (2014). <strong>Parental olfactory experience influences behavior and neural structure in subsequent generations.</strong> <em>Nature Neuroscience, 17</em>(1), 89–96. Experimental evidence that specific learned experiences can be transmitted across generations via epigenetic mechanisms — providing a biological basis for the transgenerational dimension of the DOHaD framework and the concept that a parent's environmental history can pre-shape their offspring's stress response. <a href="https://www.nature.com/articles/nn.3594" rel="noopener" target="_blank">View Article</a></li>
-                  <li id="ref-shonkoff-2009">Shonkoff, J. P., Boyce, W. T., &amp; McEwen, B. S. (2009). <strong>Neuroscience, molecular biology, and the childhood roots of health disparities.</strong> <em>JAMA, 301</em>(21), 2252–2259. Landmark JAMA paper bridging DOHaD, neuroscience, and public health — demonstrating how early adversity becomes embedded in biological systems in ways that drive long-term health disparities, and arguing for early intervention as the highest-leverage point for disease prevention. <a href="https://pubmed.ncbi.nlm.nih.gov/19491187/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-heindel-vandenberg-2015">Heindel, J. J., &amp; Vandenberg, L. N. (2015). <strong>Developmental origins of health and disease: a paradigm for understanding disease cause and prevention.</strong> <em>Current Opinion in Pediatrics, 27</em>(2), 248–253. Review of the DOHaD paradigm emphasizing altered nutrition and environmental chemical exposures during development as drivers of lifelong health risk — expanding the framework beyond nutrition to include the full range of prenatal environmental influences. <a href="https://pubmed.ncbi.nlm.nih.gov/25635586/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-who-2015">World Health Organization. (2015). <strong>Early childhood development and the social determinants of health inequalities.</strong> WHO Commission Report. Documents how early childhood conditions — shaped by social, nutritional, and environmental determinants — translate into measurable biological differences that drive health inequalities across the lifespan, situating DOHaD within a global public health framework. <a href="https://pubmed.ncbi.nlm.nih.gov/26420806/" rel="noopener" target="_blank">View on PubMed</a></li>
-                </ol>
-                <p class="ry-sources-note">These references represent the core scientific foundation of DOHaD — including metabolic programming, epigenetics, developmental timing, transgenerational transmission, and major population studies including the Dutch Hunger Winter cohort. Educational, not medical advice.</p>
-              </div>
-            </div>
-          </div>
-        </section>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Up next &nbsp; / &nbsp; Metabolism and addiction</div>
+            <h2><a href="metabolism">Know Your Machinery <span aria-hidden="true">→</span></a></h2>
+            <div class="v3-actions"><a href="epigenetics">Epigenetics</a><a href="critical-window">Critical Windows</a><a href="aces-high">ACEs High</a><a href="dunedin-study">The Dunedin Study</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -654,8 +584,6 @@
           </div></div>
         </section>
 
-        <script src="assets/js/ry-ash.js"></script>
-        <script src="assets/js/ry-reveal.js"></script>
 
         <!-- ============================= -->
         <!-- FOOTER -->
@@ -750,154 +678,7 @@
   <script src="assets/js/ry-nav-fit.js"></script>
 
   <!-- Recover-You custom scripts -->
-  <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
+  <script src="assets/js/ry-v3.js"></script>
 
   <script>
     /* Privacy policy modal */

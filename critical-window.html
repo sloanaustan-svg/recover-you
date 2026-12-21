@@ -16,21 +16,21 @@
   <title>Critical Windows: The Architecture of the Developing Brain | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="How the brain is built from birth to age seven: critical and sensitive periods, serve and return, and why early adversity becomes structural rather than remembered.">
+  <meta name="description" content="Austan Sloan explores how early relationships shape development, what critical and sensitive periods mean, and how people can reconnect after a missed cue.">
   <meta name="keywords" content="critical window, sensitive periods, brain development, serve and return, early childhood adversity, developing brain, attachment, toxic stress, allostatic load">
 
-  <meta property="og:title" content="The Critical Window">
-  <meta property="og:description" content="When &quot;just get over it&quot; never works, and science explains why.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:title" content="Critical Windows">
+  <meta property="og:description" content="Austan Sloan explores how early relationships shape development, what critical and sensitive periods mean, and how people can reconnect after a missed cue.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/critical-window-hero.webp">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/critical-window">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="The Critical Window | Recover-You">
-  <meta name="twitter:description" content="The brain wasn't broken by what happened. It was built by it.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:title" content="Critical Windows | Recover-You">
+  <meta name="twitter:description" content="Austan Sloan explores how early relationships shape development, what critical and sensitive periods mean, and how people can reconnect after a missed cue.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/critical-window-hero.webp">
 
   <link rel="canonical" href="https://recover-you.ca/critical-window">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,16 +59,141 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Critical Window page layer (timeline, periods, serve/return, shame buster) -->
-  <link href="assets/css/ry-cw.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .cw .v3-hero {
+      --v3-title-size:clamp(58px,7.7vw,114px); --v3-mobile-title:11.1vw;
+      background:radial-gradient(ellipse at 75% 38%,#462319 0,transparent 52%),#09090a;
+      min-height:0; padding:145px 0 74px;
+    }
+    .cw .cw-cover { display:grid; grid-template-columns: .85fr 1.15fr; align-items:center; gap:5%; }
+    .cw h1 em { display:block; }
+    .cw .v3-intro { text-wrap:pretty; max-width:420px; }
+    .cw .v3-links { gap:8px 22px; margin-top:23px; }
+    .cw .cw-cover figure { transform:rotate(1.4deg); box-shadow:0 12px 45px #0008; }
+    .cw .v3-media { --v3-columns:1.2fr .8fr; gap:6%; }
+    .cw #rewriting, .cw #blueprint-warps, .cw .cw-exchange { --v3-columns:.82fr 1.18fr; }
+    .cw .v3-media img { border-radius:4px; }
+    .cw .v3-lead { max-width:810px; margin-bottom:26px; }
+    .cw section[id], .cw #from-here, .cw #long-shadow { scroll-margin-top:70px; }
+    .cw p a { font-size:inherit; }
+    .cw #where-next h2 a { font:inherit; text-decoration:none; }
+    .cw #where-next h2 span { color:var(--accent); }
+    .cw .cw-window {
+      display:grid; grid-template-columns:1.2fr 1fr; align-items:center; gap:24px 4%;
+      background:#1b1b1c; border:1px solid #443b33; padding:clamp(22px,3vw,42px);
+      margin:36px 0 60px; border-radius:6px;
+    }
+    .cw .cw-scene { grid-area:1 / 1; align-self:end; overflow:hidden; border-radius:3px; }
+    .cw .cw-scene svg { display:block; width:100%; }
+    .cw .cw-bus { transform:translateX(0); }
+    .cw .cw-window:not([data-step="0"]) .cw-bus { transform:translateX(610px); }
+    .cw .cw-truck { transform:translateX(-240px); }
+    .cw .cw-window[data-step="2"] .cw-truck { transform:translateX(270px); }
+    @media (prefers-reduced-motion:no-preference) {
+      .cw .cw-bus, .cw .cw-truck { transition:transform .68s cubic-bezier(.4,0,.2,1); }
+      .cw .cw-window[data-step="2"] .cw-truck, .cw .cw-window[data-step="0"] .cw-bus { transition-delay:.2s; }
+    }
+    .cw .cw-buttons:not([hidden]) { display:grid; grid-template-columns:repeat(3,1fr); gap:7px; grid-area:2 / 1; align-self:start; }
+    .cw .cw-buttons button { min-height:49px; font:700 16px/1.3 Lato,Arial,sans-serif; padding:10px 5px; border:1px solid #615750; border-radius:4px; color:white; background:#2a2827; }
+    .cw .cw-buttons button:hover { border-color:#f3bc7b; }
+    .cw .cw-buttons button[aria-pressed=true] { background:#ffca83; color:#211a14; border-color:#ffca83; }
+    .cw .cw-lines { grid-area:1 / 2 / 3 / 3; }
+    .cw .cw-lines h3 { color:#ffca83; font-size:clamp(24px,2.2vw,34px); }
+    .cw .cw-lines p { font-size:clamp(18px,1.55vw,21px); color:#faf5eb; }
+    .cw .cw-lines > div + div { margin-top:20px; }
+    @media screen {
+      .cw .active .cw-lines { display:grid; }
+      .cw .active .cw-lines > div { grid-area:1 / 1; align-self:center; margin:0; }
+      .cw .active .cw-lines > div[hidden] { display:block !important; visibility:hidden; }
+    }
+    .cw .cw-exchange { padding:0; }
+    .cw .cw-exchange h3 { font-size:clamp(25px,2.5vw,34px); }
+    .cw .cw-parent { margin:44px auto 0; max-width:790px; border-left:3px solid #ffba76; padding-left:22px; font-size:20px; }
+    .cw .cw-pair { display:grid; grid-template-columns:1fr 1fr; gap:5%; margin-top:38px; }
+    .cw .cw-pair > div { border-top:2px solid #e85854; padding-top:22px; }
+    .cw .cw-pair > div + div { border-color:#77c7c4; }
+    .cw .cw-pair h3 { margin-bottom:14px; }
+    .cw .v3-quote { max-width:880px; margin-bottom:20px; }
+    .cw #timeline { margin:38px 0 60px; max-width:900px; background:#0c0d0e; border:1px solid #373737; padding:clamp(18px,3vw,38px); border-radius:6px; }
+    .cw #timeline h3 { font-size:20px; letter-spacing:-.01em; }
+    .cw .cw-bars { list-style:none; margin:24px 0; padding:0; }
+    .cw .cw-bars li { display:grid; grid-template-columns:98px 1fr 54px; gap:18px; align-items:center; margin:18px 0; color:#f4f3ec; }
+    .cw .cw-bars svg { width:100%; height:24px; }
+    .cw .cw-bars strong { text-align:right; font-size:21px; }
+    .cw #timeline figcaption { font:16px/1.55 Lato,Arial,sans-serif; margin:0; color:#c5c4c1; }
+    .cw #miracle { padding:0; }
+    .cw .cw-pause { padding:0; margin:32px 0; list-style:none; counter-reset:step; }
+    .cw .cw-pause li { counter-increment:step; position:relative; padding:24px 0 24px 58px; margin:0; border-top:1px solid var(--line); }
+    .cw .cw-pause li::before { content:counter(step,decimal-leading-zero); position:absolute; top:20px; left:0; color:#ff786c; font:32px/1.2 'Bebas Neue',Impact,sans-serif; }
+    .cw .cw-download { display:inline-block; padding:14px 22px; background:#bf1b20; color:white; text-decoration:none; border-radius:4px; }
+    .cw .cw-download:hover { background:#97161c; color:white; }
+    @media screen and (min-width:801px) and (max-width:1100px) {
+      .cw .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+      .cw .v3-links a { justify-content:center; }
+      .cw .v3-links a:not(:first-child) { background:#242325; }
+      .cw .cw-buttons button { font-size:14px; }
+    }
+    @media screen and (max-width:800px) {
+      .cw .cw-cover, .cw .cw-pair, .cw .cw-window, .cw .v3-media { grid-template-columns:1fr; gap:26px; }
+      .cw .v3-hero { padding:100px 0 42px; background:radial-gradient(ellipse at 50% 23%,#462319,transparent 57%),#09090a; }
+      .cw .cw-cover figure { order:-1; width:min(90%,410px); margin:auto; transform:none; }
+      .cw h1 em { display:inline; }
+      .cw .v3-intro { max-width:100%; }
+      .cw .v3-media figure { width:min(100%,370px); margin:auto; }
+      .cw .cw-window { gap:16px; margin:24px 0 42px; padding:18px; }
+      .cw .cw-lines { grid-area:3 / 1; }
+      .cw .active .cw-lines > div { align-self:start; }
+      .cw .cw-parent { font-size:18px; margin-top:30px; }
+      .cw #rewriting figure, .cw #blueprint-warps figure { order:2; }
+    }
+    @media screen and (max-width:600px) {
+      .cw .v3-hero { padding:82px 0 24px; }
+      .cw .cw-cover figure { width:94%; }
+      .cw .v3-links { gap:9px; }
+      .cw .cw-buttons button { font-size:14px; }
+      .cw .cw-window { padding:13px; margin-inline:-2%; }
+      .cw .cw-lines { padding:6px; }
+      .cw .cw-lines p { font-size:17px; }
+      .cw .cw-lines h3 { font-size:22px; }
+      .cw .cw-bars li { grid-template-columns:74px 1fr 41px; gap:8px; font-size:15px; }
+      .cw .cw-bars strong { font-size:17px; }
+      .cw .cw-bars svg { height:18px; }
+      .cw .cw-pause li { padding-left:42px; }
+    }
+    @media print {
+      .cw .cw-scene, .cw .cw-buttons, .cw #where-next { display:none !important; }
+      .cw .cw-cover, .cw .cw-window, .cw .cw-pair, .cw .cw-lines > div[hidden] { display:block !important; }
+      .cw .ry-ashfield, .cw .ry-ashfield > section { position:static; }
+      .cw .v3-section, .cw .v3-hero, .cw .v3-media { padding:7pt 0 !important; }
+      .cw h1 em { display:inline; }
+      .cw .v3-kicker, .cw h2, .cw h3 { break-after:avoid; margin-bottom:5pt; }
+      .cw .cw-window, .cw #timeline, .cw .cw-pair, .cw .cw-pause li, .cw .cw-parent { padding:8pt; break-inside:avoid; margin:8pt 0; }
+      .cw .cw-lines > div + div { margin-top:6pt; }
+      .cw .cw-lines h3, .cw .cw-exchange h3, .cw .cw-pause h3, .cw .cw-bars strong { font-size:13pt; }
+      .cw p, .cw .cw-lines p, .cw .v3-punch, .cw .v3-quote, .cw .cw-parent, .cw .v3-lead, .cw #timeline figcaption { font:11pt/1.4 Arial,sans-serif; margin:0 0 6pt; }
+      .cw .cw-pair > div { border:none; padding:0; }
+      .cw .cw-pause li { padding-left:32pt; }
+      .cw .cw-pause li::before { top:6pt; font-size:18pt; }
+      .cw .cw-bars, .cw .cw-bars li { margin:6pt 0; font-size:11pt; }
+      .cw .cw-bars svg { height:14pt; }
+      .cw summary { padding:6pt 0; }
+      .cw details[open] { padding-bottom:6pt; }
+      .cw #sources p, .cw #sources a { font:10.5pt/1.32 Arial,sans-serif; margin-bottom:4pt; }
+      .cw #sources details[open] { padding-bottom:3pt; }
+      .cw #sources summary { padding:4pt 0; }
+      .cw a { text-decoration-color:#666; text-underline-offset:2px; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "The Critical Window",
-    "description": "How experience becomes biology in the first seven years, why critical and sensitive periods matter, and what that means for recovery.",
+    "headline": "Critical Windows",
+    "description": "Austan Sloan explores how early relationships shape development, what critical and sensitive periods mean, and how people can reconnect after a missed cue.",
+    "image": "https://recover-you.ca/images/webp/critical-window-hero.webp",
     "url": "https://recover-you.ca/critical-window",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -93,7 +218,7 @@
       <div class="mcurtain ry-mcurtain-single">
         <div class="ry-curtain-inner">
           <img class="ry-curtain-logo" src="images/webp/recover-you-logo-white.webp" alt="Recover-You" width="600" height="200">
-          <span class="ry-curtain-title">CRITICAL WINDOW</span>
+          <span class="ry-curtain-title">CRITICAL WINDOWS</span>
         </div>
       </div>
     </section>
@@ -185,7 +310,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,466 +377,295 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/critical-window-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Brain &amp; Body</span>
-              <h1 class="ry-page-hero__title">The Critical Window</h1>
-              <p class="ry-page-hero__sub">When &ldquo;just get over it&rdquo; never works, and science explains why.</p>
-            </div></div>
+        <article class="v3 cw" aria-labelledby="article-title">
+          <header class="v3-hero" id="page-hero" tabindex="-1">
+            <div class="v3-wrap cw-cover">
+              <div>
+                <div class="v3-kicker">Brain &amp; body <span>5 min read</span></div>
+                <h1 id="article-title">Critical <em>Windows</em></h1>
+                <p class="v3-deck">What if the years that mattered most were the years you had the least control over?</p>
+                <p class="v3-intro">How early experiences shape what we expect from people, and what happens when somebody comes back.</p>
+                <nav class="v3-links" aria-label="On this page">
+                  <a href="#intro">My story ↓</a>
+                  <a href="#serve-and-return">The bus</a>
+                  <a href="#windows">Timing</a>
+                  <a href="#rewriting">Recovery</a>
+                </nav>
+              </div>
+              <figure><img src="images/webp/critical-window-hero.webp" alt="Vintage science poster of a researcher holding up a drawing of a child’s brain. When experience becomes biology." width="1536" height="1024" fetchpriority="high"></figure>
+            </div>
+          </header>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="intro" class="v3-wrap v3-section v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; The first blueprint</div>
+                <h2>Before that, it just looked like me being broken.</h2>
+                <p>These patterns didn’t arrive for me through academic papers or graphs. <strong>They arrived as my life.</strong></p>
+                <p>Anxiety. PTSD features. Trouble regulating my attention. Chronic stress responses. Addiction.</p>
+                <p>By the time I got around to reading the research on <a href="aces-high">adverse childhood experiences</a>, I was pretty damn familiar with the subject matter.</p>
+                <p>Seeing my lived experience reflected in the data wasn’t a devastating moment. It was clarifying. It gave me a way to look at that list and ask what I’d learned to do to get through the day.</p>
+              </div>
+              <figure class="ry-reveal" data-reveal="up">
+                <img src="images/webp/brain-being-constructed.webp" width="1024" height="1024" loading="lazy" alt="An illustrated brain surrounded by cranes, workers and scaffolding.">
+              </figure>
+            </section>
           </div>
-          <a class="ry-scroll-cue" href="#intro" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
 
-        <!-- ============ ASH FIELD + THE FIRST BLUEPRINT ============ -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="intro">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">15 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/The-Critical-Window.pdf" download="The-Critical-Window-Recover-You.pdf" data-fathom-event="download-pdf-the-critical-window" aria-label="Download the full The Critical Window page as a printable PDF, 8 pages, 347 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>8 pages</span><span>347 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The First Blueprint: <strong>How Experience Becomes Biology</strong></h2>
-<p>From conception through roughly age seven, the human brain is in the most dynamic period of development it will ever experience. By around age seven it has reached roughly 90 to 95 percent of its adult volume. That sounds like the hard work is mostly done. It isn't. Size is the least interesting part of the story. What matters is the wiring: the formation and pruning of neural circuits that will determine, for the rest of a person's life, how efficiently they process emotion, regulate stress, and connect with other human beings.
-</p><p>This is not about blame. It's about biology. The environment a child develops in, emotionally, socially, and physically, becomes the first architect of the nervous system, operating under a single directive written into its design from the start: <strong>adapt for survival.</strong> Not for flourishing. Not for happiness. For survival, whatever the current environment requires that to mean.</p>
-<p>Every moment of nurture or neglect is being transcribed into the developing system. Not as memory, not as narrative, but as structural wiring that will run silently beneath conscious awareness for decades. This is the blueprint. And most people never get to see it.</p>
-<p>
-          Seeing the blueprint doesn't mean you're locked into it. It means you finally have something you can work with.
-          </p>
+          <section id="serve-and-return" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Serve and return &nbsp; / &nbsp; An imagined moment</div>
+              <h2>“Buh!”</h2>
+              <p class="v3-lead">A toddler points out the kitchen window. There’s a yellow bus going by. You’re up to your elbows in dishwater.</p>
+              <div class="cw-window" id="bus" data-step="0">
+                <div class="cw-scene">
+                  <svg viewBox="0 0 720 270" aria-hidden="true" focusable="false">
+                    <defs>
+                      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#80bbbf"/><stop offset="1" stop-color="#f8e8bd"/></linearGradient>
+                      <pattern id="bus-glass" width="36" height="40" patternUnits="userSpaceOnUse"><rect width="32" height="40" rx="4" fill="#293840"/><path d="M4 5h23v23H4z" fill="#77a5ab"/><path d="M6 26L25 6" stroke="#aacbd0" stroke-width="3"/></pattern>
+                      <g id="wheel"><circle r="21" fill="#202529"/><circle r="11" fill="#89918c"/><circle r="6" fill="#272c2d"/></g>
+                      <g id="tree"><path d="M0 0V-72" stroke="#523d32" stroke-width="7"/><path d="M-29-35L0-115l29 80z" fill="#2c6053"/><path d="M0-115v80h29z" fill="#1d493f"/></g>
+                      <g id="home"><rect width="112" height="64" y="5" fill="#d58c60"/><path d="M-12 8L56-39l68 47z" fill="#813c2d"/><path fill="#ffdc91" d="M11 19h22v26H11zm67 0h22v26H78z"/><path fill="#39494b" d="M45 24h21v45H45z"/></g>
+                    </defs>
+                    <rect width="720" height="270" fill="url(#sky)"/>
+                    <circle cx="545" cy="55" r="33" fill="#ffedbd"/>
+                    <path d="M0 112L89 44l45 42 48-35 117 74 96-77 50 44 36-20 76 42 108-75 55 53v74H0z" fill="#74989a"/>
+                    <path d="M0 130L98 89l49 23 44-16 124 44 60-39 57 20 113-29 58 19 117-40v91H0z" fill="#476f69"/>
+                    <use href="#home" x="95" y="97"/><use href="#home" x="463" y="97"/>
+                    <use href="#tree" x="31" y="174"/><use href="#tree" x="75" y="178"/><use href="#tree" x="235" y="168"/><use href="#tree" x="443" y="170"/><use href="#tree" x="635" y="171"/><use href="#tree" x="684" y="174"/>
+                    <path d="M0 166h720v104H0z" fill="#465456"/>
+                    <path d="M0 172h720" stroke="#dac7a5" stroke-width="11"/>
+                    <path d="M0 245h720" stroke="#efe3b5" stroke-width="4" stroke-dasharray="43 28"/>
+                    <g class="cw-bus">
+                      <ellipse cx="329" cy="224" rx="196" ry="10" fill="#1a292970"/>
+                      <path d="M148 202v-92q0-14 14-14h261q18 0 26 14l20 47 31 5q10 2 10 13v30H148z" fill="#ffbf29" stroke="#462f24" stroke-width="4"/>
+                      <rect x="157" y="111" width="246" height="36" rx="5" fill="url(#bus-glass)"/>
+                      <path d="M412 111h28l17 40h-45z" fill="#345866"/>
+                      <path d="M150 157h252M150 168h252M150 191h359" stroke="#46372c" stroke-width="5"/>
+                      <path d="M143 203h373" stroke="#222d30" stroke-width="9"/>
+                      <rect x="498" y="173" width="12" height="11" rx="3" fill="#fff3bb"/>
+                      <path d="M401 152v47h32v-47" fill="#444849" stroke="#352f28" stroke-width="3"/>
+                      <use href="#wheel" x="219" y="208"/><use href="#wheel" x="467" y="208"/>
+                    </g>
+                    <g class="cw-truck">
+                      <path d="M0 199v-37h100v-35h62l27 34 30 6v33z" fill="#c84332" stroke="#572923" stroke-width="4"/>
+                      <path d="M110 135h47l20 26h-67z" fill="#354d56"/>
+                      <path d="M-4 198h227" stroke="#252d30" stroke-width="7"/>
+                      <use href="#wheel" x="42" y="201"/><use href="#wheel" x="176" y="201"/>
+                    </g>
+                    <path d="M0 0h720v13H0zm0 254h720v16H0zM0 0h16v270H0zm704 0h16v270h-16z" fill="#503321"/>
+                    <path d="M82 0v260M607 0v260" stroke="#553924" stroke-width="11"/>
+                    <path d="M0 253h720" stroke="#d39c68" stroke-width="6"/>
+                  </svg>
+                </div>
+                <div class="cw-buttons" role="group" aria-label="Choose how the adult responds" hidden>
+                  <button type="button" aria-controls="notice">You notice</button>
+                  <button type="button" aria-controls="miss">You miss it</button>
+                  <button type="button" aria-controls="repair">You come back</button>
+                </div>
+                <div class="cw-lines" aria-live="polite" aria-atomic="true">
+                  <div id="notice">
+                    <h3>“Yeah! A yellow bus!”</h3>
+                    <p>You look out the window together. The kid looks back at you, grins and says it again. “Buh!” Now it’s your turn.</p>
+                  </div>
+                  <div id="miss">
+                    <h3>“Hang on a second.”</h3>
+                    <p>The tap’s running. A plate slips. By the time you look up, the bus has disappeared around the corner. The kid’s gone quiet.</p>
+                  </div>
+                  <div id="repair">
+                    <h3>“I missed it. Can you show me?”</h3>
+                    <p>You dry your hands and crouch down beside them. A red truck goes by. A little finger goes up again. This time you’re looking.</p>
+                  </div>
                 </div>
               </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ==================== CONSTRUCTION PHASE ==================== -->
-        <section class="ry-split ry-split--reverse" id="construction">
-          <div class="ry-split__media" style="background-image:url('images/webp/brain-being-constructed.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The Brain&rsquo;s Construction Phase: <strong>Birth to Age Seven</strong></h2>
-<p>Picture the most ambitious construction project in the known universe: scaffolding rising, wiring going in at a pace that would make any contractor weep with envy, and zero lunch breaks.
-</p>
-            <ul class="ry-health-list">
-                    <li>At birth, the brain is approximately <strong>25%</strong> of its adult size, which is remarkable considering it already runs the entire operation.</li>
-                    <li>By age three it has surged to <strong>80%</strong>, and by age five to <strong>90%</strong>.</li>
-                    <li>During this window, the brain forms <strong>over one million new synaptic connections per second</strong>. It will never come close to that rate again.</li>
-            </ul>
-<p>These connections aren't random. They're activity-dependent, built and reinforced by experience, pruned away by the absence of it. Every interaction does this work. A smile, a soothing voice, a touch that says <em>you are safe and you matter</em>: each one activates specific circuits and signals the brain to invest in them. Every absence of those signals sends a different message entirely. In this sense, experience isn't just something that happens to a child. It is <strong>nutritional input</strong> for the developing brain. And like nutrition, both its presence and its quality determine what gets built.
-</p>
-          </div>
-        </section>
-
-        <!-- ==================== THE TIMELINE ==================== -->
-        <section id="timeline">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <span class="ry-section-eyebrow"><i>//</i> What That Looks Like on a Clock</span>
-                <h2 class="ry-band-title" style="margin-bottom:8px;">Most of it is already built before you can remember any of it.</h2>
-                <figure class="ry-timeline">
-              <svg class="ry-timeline__chart" viewBox="0 0 760 320" role="img" aria-label="Brain volume as a share of adult size: about 25 percent at birth, 80 percent by age three, 90 percent by age five, and 90 to 95 percent by age seven. A shaded band marks the serve-and-return window at ten to eighteen months, which opens and closes during the steepest part of the rise.">
-                <defs>
-                  <linearGradient id="ryCwFade" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#ff2f6e" stop-opacity="0.26"/>
-                    <stop offset="100%" stop-color="#ff2f6e" stop-opacity="0"/>
-                  </linearGradient>
-                </defs>
-                <line class="ry-timeline__grid" x1="74.0" y1="199.5" x2="706.0" y2="199.5"/>
-                <text class="ry-timeline__axlabel" x="64.0" y="203.0" text-anchor="end">25%</text>
-                <line class="ry-timeline__grid" x1="74.0" y1="149.0" x2="706.0" y2="149.0"/>
-                <text class="ry-timeline__axlabel" x="64.0" y="152.5" text-anchor="end">50%</text>
-                <line class="ry-timeline__grid" x1="74.0" y1="98.5" x2="706.0" y2="98.5"/>
-                <text class="ry-timeline__axlabel" x="64.0" y="102.0" text-anchor="end">75%</text>
-                <line class="ry-timeline__grid" x1="74.0" y1="48.0" x2="706.0" y2="48.0"/>
-                <text class="ry-timeline__axlabel" x="64.0" y="51.5" text-anchor="end">100%</text>
-                <rect class="ry-timeline__band" x="144.9" y="48.0" width="57.2" height="202.0"/>
-                <line class="ry-timeline__band-edge" x1="144.9" y1="48.0" x2="144.9" y2="250.0"/>
-                <line class="ry-timeline__band-edge" x1="202.1" y1="48.0" x2="202.1" y2="250.0"/>
-                <text class="ry-timeline__bandlabel" x="173.5" y="272" text-anchor="middle">Serve and return</text>
-                <text class="ry-timeline__bandsub" x="173.5" y="288" text-anchor="middle">10-18 months</text>
-                <path class="ry-timeline__fill" d="M 74.0 199.5 C 116.7 181.0 259.0 110.3 330.2 88.4 C 401.4 66.5 444.1 72.4 501.0 68.2 C 558.0 64.0 643.4 64.0 671.8 63.1 L 671.8 250.0 L 74.0 250.0 Z"/>
-                <line class="ry-timeline__axis" x1="74.0" y1="250.0" x2="706.0" y2="250.0"/>
-                <path class="ry-timeline__line" d="M 74.0 199.5 C 116.7 181.0 259.0 110.3 330.2 88.4 C 401.4 66.5 444.1 72.4 501.0 68.2 C 558.0 64.0 643.4 64.0 671.8 63.1"/>
-                <circle class="ry-timeline__dot" cx="74.0" cy="199.5" r="4.5"/>
-                <text class="ry-timeline__value" x="84.0" y="194.5" text-anchor="start">25%</text>
-                <line class="ry-timeline__grid" x1="74.0" y1="208.5" x2="74.0" y2="250.0"/>
-                <text class="ry-timeline__tick" x="74.0" y="272" text-anchor="middle">Birth</text>
-                <circle class="ry-timeline__dot" cx="330.2" cy="88.4" r="4.5"/>
-                <text class="ry-timeline__value" x="330.2" y="72.4" text-anchor="middle">80%</text>
-                <line class="ry-timeline__grid" x1="330.2" y1="97.4" x2="330.2" y2="250.0"/>
-                <text class="ry-timeline__tick" x="330.2" y="272" text-anchor="middle">Age 3</text>
-                <circle class="ry-timeline__dot" cx="501.0" cy="68.2" r="4.5"/>
-                <text class="ry-timeline__value" x="501.0" y="52.2" text-anchor="middle">90%</text>
-                <line class="ry-timeline__grid" x1="501.0" y1="77.2" x2="501.0" y2="250.0"/>
-                <text class="ry-timeline__tick" x="501.0" y="272" text-anchor="middle">Age 5</text>
-                <line class="ry-timeline__range" x1="671.8" y1="68.2" x2="671.8" y2="58.1"/>
-                <line class="ry-timeline__range" x1="665.8" y1="68.2" x2="677.8" y2="68.2"/>
-                <line class="ry-timeline__range" x1="665.8" y1="58.1" x2="677.8" y2="58.1"/>
-                <circle class="ry-timeline__dot" cx="671.8" cy="63.1" r="3.2"/>
-                <text class="ry-timeline__value" x="671.8" y="47.1" text-anchor="middle">90-95%</text>
-                <line class="ry-timeline__grid" x1="671.8" y1="72.1" x2="671.8" y2="250.0"/>
-                <text class="ry-timeline__tick" x="671.8" y="272" text-anchor="middle">Age 7</text>
-                <polygon class="ry-timeline__arrow" points="79.0,20.0 75.0,28.0 83.0,28.0"/>
-                <text class="ry-timeline__axlabel" x="91.0" y="29.0" text-anchor="start">Share of adult brain volume</text>
-                <polygon class="ry-timeline__arrow" points="706.0,300 698.0,296 698.0,304"/>
-                <text class="ry-timeline__axlabel" x="691.0" y="304" text-anchor="end">Age</text>
-              </svg>
-                  <figcaption class="ry-timeline__caption">Brain volume as a share of adult size, at the four ages named on this page. The line between those points is drawn smooth for legibility &mdash; it is not itself measured, and growth is not actually even between them. Age seven is a range in the source (90 to 95 percent) and is drawn as one. The shaded band is the ten-to-eighteen-month window described below.</figcaption>
+              <div class="v3-grid v3-media cw-exchange">
+                <figure class="ry-reveal" data-reveal="up">
+                  <img src="images/webp/serve-and-return.webp" width="1024" height="1024" alt="An illustration takes serve and return literally, with a baby and an adult on a tennis court." loading="lazy">
                 </figure>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE MIRACLE MACHINE ==================== -->
-        <section id="miracle">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The Miracle Machine: <strong>The Brain in Early Development</strong></h2>
-                <div class="ry-prose">
-<p>Full nerd disclosure: the brain is one of the most genuinely astonishing things I have ever spent time reading about. And I say that as someone who has spent a considerable amount of time reading about things that were trying to kill me. Three pounds. Slightly wrinkled. Runs on glucose, electricity, and chemistry. Contains roughly <strong>86 billion neurons</strong> (billion with a B), each one capable of forming thousands of individual connections, all shaped by experiences so specific to you that no two brains on the planet are wired identically. These cells communicate through electrochemical signals traveling at up to <strong>~250 mph</strong>, producing thought, movement, emotion, and memory in simultaneous coordination. You think fingerprints are rare? I'd argue brains are, by several orders of magnitude.
-</p>
-                  <figure class="ry-figure ry-figure--side">
-                    <img src="images/webp/survival-growth.webp" alt="Two brain diagrams side by side: one lit in orange labelled Survival, the other in green labelled Regulated" width="1024" height="1024" loading="lazy" decoding="async">
-                    <figcaption>Different wiring for different environments.<br>Neither is wrong. Both are adaptive.</figcaption>
-                  </figure>
-<p>Think of it like a computer, except this one is biological, self-programming, and doing the programming while simultaneously running every other process that keeps you alive. The core architecture arrives pre-built, but the operating system gets written in real time as the brain encounters the world, constantly updating, installing new software, and patching vulnerabilities, all in service of one goal: keeping you alive.
-</p><p>What makes early development remarkable isn't just the brain's complexity. It's its <strong>radical adaptability.</strong> In early childhood, the brain exists in a state of open possibility: a vast network of roads being built at once, where every experience determines which routes get paved into highways and which get quietly abandoned. This is neuroplasticity at its most extreme. It never operates at this intensity again.</p>
-<p>Most people assume children learn faster simply because they're newer to everything: empty containers absorbing skills through repetition. The truth is far more interesting. A child's brain isn't just less experienced. It's more fluid, more <strong>malleable</strong>, and genuinely less constrained by pre-existing patterns, because most of those patterns haven't been laid yet. The main roads aren't paved. Which means creativity, flexibility, and imagination can move freely across the whole landscape. It isn't innocence that makes childhood remarkable. It's the architecture.</p>
-                  <div class="ry-clear"></div>
-<p>But that same openness cuts both ways. When early experiences are nurturing (consistent care, attunement, safety, repair after rupture), the brain wires for curiosity, connection, and confidence. When those experiences are chaotic, frightening, or absent, the brain wires for survival. Not because anything went wrong with the brain. Because the brain did exactly what it was designed to do. It adapted instantly to the environment it was given, without waiting for permission or better options. And without intentional repair later in life, that survival wiring persists, quietly shaping perception and behavior long after the original conditions are gone.
-</p><p>The very quality that makes the brain miraculous, its capacity to adapt to almost anything, is precisely what makes early adversity so hard to undo. The brain wasn't broken by what happened. It was built by it. And built things require deliberate work to rebuild.</p>
+                <div>
+                  <h3>What did the kid want?</h3>
+                  <p>Probably wasn’t a comprehensive explanation of public transit. They wanted you to look at the bus <em>with them</em>.</p>
+                  <p>The point, the sound, the glance in your direction. That’s the <strong>serve</strong>. You look where they’re looking, say something back and give them a chance to answer. That’s the <strong>return</strong>.</p>
+                  <p>Over time, those little exchanges give a child practice sharing attention, communicating and finding comfort with someone else.</p>
+                  <p class="v3-punch">You can miss the bus and still come back to the kid.</p>
                 </div>
               </div>
+              <p class="cw-parent">If you’re reading this as a parent and mentally counting every time you were distracted, give yourself a minute. Everybody misses cues. There’s a world of difference between finishing the dishes and a child repeatedly having nobody to turn to.</p>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== SERVE AND RETURN ==================== -->
-        <section class="ry-split" id="serve-and-return">
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Serve and Return: <strong>The Dance that Builds the Mind</strong></h2>
-<p>Development isn't automatic. It's relational. It happens in the space between one person and another. Specifically, between a baby and whoever shows up for them.
-</p>
-            <ul class="ry-serve">
-                  <li class="ry-serve__item ry-serve__item--serve">
-                    <span class="ry-serve__term">Serve</span>
-                    <p class="ry-serve__body">When a baby babbles, reaches, smiles, or cries, that&rsquo;s a <strong>serve.</strong></p>
-                  </li>
-                  <li class="ry-serve__item ry-serve__item--return">
-                    <span class="ry-serve__term">Return</span>
-                    <p class="ry-serve__body">When a caregiver responds with eye contact, words, touch, or soothing, that&rsquo;s a <strong>return.</strong></p>
-                  </li>
-            </ul>
-<p>These exchanges (thousands of them, daily, across years) form the brain's first working model of how the world operates. They build the neural architecture that supports emotional regulation, stress tolerance, attention, language, and the capacity to trust another person. Part of what is being shaped here is the <strong>right orbitofrontal cortex</strong>, a region heavily involved in reading emotional cues, making sense of internal states, and learning how to regulate in relationship. In other words, serve and return is how a child learns <strong>that people are safe and that they themselves matter.</strong> No classroom required. Just someone who keeps showing up.
-</p><p>When those returns are absent, inconsistent, hostile, or frightening, the brain reorganizes its priorities without asking permission. Instead of wiring for curiosity and connection, it wires for <strong>survival.</strong> The nervous system concludes, from available evidence, that the world is unpredictable, that comfort is unreliable, and that constant vigilance is the only rational response. This is the root of <strong>insecure attachment</strong>: not a character flaw, not a personality defect, but a completely logical developmental adaptation to an environment that couldn't reliably provide safety.</p>
-            <div class="ry-note">
-              <span class="ry-note__label">Critical Window</span>
-<p>The brain does not treat all periods of development equally. Research into neuroplasticity points to a particularly sensitive window, roughly <strong>ten to eighteen months</strong>, when the relational circuitry shaped by serve and return is most vulnerable to disruption. The patterns laid down here don't just influence early childhood. They become the load-bearing architecture everything else is built on top of. <strong>Miss the window, and you're not just missing warmth. You're missing the foundational wiring for how safety, connection, and self-worth get encoded.</strong>
-</p>
-            </div>
-<p>And here is the part most people never consider: <strong>the effects do not stay in childhood.</strong> These early relational rhythms, or their absence, become the unconscious templates carried into adulthood. They shape how we seek closeness, how we handle conflict, how we read ambiguous signals from other people, and how we try to soothe ourselves when the nervous system decides the emergency is back on. <strong>The dance that built the mind becomes the dance we keep performing, until someone finally teaches us a different one.</strong>
-</p>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/serve-and-return.webp');"></div>
-        </section>
-
-        <!-- ==================== SURVIVAL MODE ==================== -->
-        <section class="ry-split ry-split--reverse" id="survival-mode">
-          <div class="ry-split__media" style="background-image:url('images/webp/brain-rewired.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Survival Mode: <strong>When Old Programs Keep Running</strong></h2>
-<p>After childhood trauma, the brain reorganizes around <strong>one overriding priority: avoid threat.</strong> <span class="ry-hl">The problem is that this survival wiring has no interest in your conscious goals. It doesn't care about your sobriety, your relationships, or the life you're trying to build. It cares about one thing: getting you away from pain as fast as possible, by whatever route it already knows works.</span>
-</p><p>So it keeps running the old scripts. The ones that once brought relief, even when that relief came packaged as self-destruction. These patterns don't update automatically with time, insight, or good intentions. They persist until something deliberately interrupts them. The brain isn't being stubborn. It's being efficient, executing the fastest available path to relief based on decades of confirmed results.</p>
-<p>This is why the cognitive work in recovery is non-negotiable. The brain will actively resist updating its old patterns because within those patterns lies the route it knows: the familiar thought loops that function as open doorways back to whatever once numbed the pain. Closing those doors requires more than willpower. It requires building new routes compelling enough to compete with the ones that have been reinforced for years.</p>
-<p>This is why recovery feels brutal. You are refusing what your own brain has classified as safety: rewriting survival contracts that were written before you had any say in the terms. You are teaching a system calibrated for emergency that safety can exist without escape. That stillness is not the same as surrender. That staying is not the same as being trapped. The gap between craving and choice is narrow, exhausting, often invisible. It is where the actual work happens. And where real change becomes possible.</p>
-          </div>
-        </section>
-
-        <!-- ==================== SHAME BUSTER ==================== -->
-        <section id="shame-buster">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-buster">
-                  <span class="ry-buster__eyebrow">// Shame Buster</span>
-                  <h2 class="ry-buster__title">It&rsquo;s less a moral battle than a biological one.</h2>
-                  <div class="ry-prose">
-<p>If you've ever asked yourself "Why can't I stop thinking this way?" the answer is that your brain is not working against you. It is working to protect you, using the only tools it was ever given, executing a threat-reduction protocol built long before you had any say in the design. That's not weakness. That's adaptation doing exactly what it was built to do.
-</p><p>This is also why a brain can keep you stuck in patterns that are quietly destroying everything you're trying to build. Its goal isn't sabotage. It's protection, aimed at the wrong target. Over time, the brain can confuse <strong>relief</strong> with <strong>safety</strong> and keep steering you back toward what hurts, genuinely convinced it's doing its job. That confusion, between what feels safe and what actually is, is what makes recovery so difficult. And what makes continuing anyway so significant.</p>
-                  </div>
-                  <ul class="ry-buster__steps">
-                    <li class="ry-buster__step">
-                      <div>
-                        <span class="ry-buster__label">Name the loop</span>
-                        <p class="ry-buster__body">&ldquo;This is my threat-and-relief script running. Not reality.&rdquo;</p>
-                      </div>
-                    </li>
-                    <li class="ry-buster__step">
-                      <div>
-                        <span class="ry-buster__label">Label the need</span>
-                        <p class="ry-buster__body">&ldquo;My brain is asking for safety. Not a substance. Safety.&rdquo;</p>
-                      </div>
-                    </li>
-                    <li class="ry-buster__step">
-                      <div>
-                        <span class="ry-buster__label">Choose one tiny opposite action</span>
-                        <p class="ry-buster__body">60 to 90 seconds of paced breathing, cold water on your face or hands, or a single text to a safe person. The action doesn&rsquo;t have to be large. It has to be different.</p>
-                      </div>
-                    </li>
-                  </ul>
-                  <div class="ry-prose">
-<p>Recovery means interrupting the loop, not punishing yourself for having one. Every time you resist an old pattern, you are not white-knuckling your way through willpower. You are giving your brain the evidence it needs to build a new pathway. One refusal at a time.
-</p>
-                  </div>
-                </div>
+          <section id="windows" class="v3-wrap v3-section">
+            <div class="v3-kicker">Critical and sensitive periods</div>
+            <h2>So when does the window close?</h2>
+            <p class="v3-lead">Which window? We’re talking about a whole brain here. Different parts develop on different schedules.</p>
+            <div class="cw-pair">
+              <div>
+                <h3>A critical period</h3>
+                <p>A particular experience is essential for a particular capacity to develop typically. Some aspects of vision depend on clear input early in life. If that input is missing for too long, later improvements can be limited.</p>
+              </div>
+              <div>
+                <h3>A sensitive period</h3>
+                <p>Experience has an especially strong influence during this time. Learning can continue afterwards. Early care matters enormously for <a href="attachment">attachment</a>, and relationships can still change as children grow.</p>
               </div>
             </div>
-          </div>
-        </section>
+            <p class="v3-quote v3-callout">There’s no single stretch between ten and eighteen months that decides whether you’ll ever feel safe with another human being.</p>
+            <a href="#sources">What researchers actually studied ↓</a>
+          </section>
 
-        <!-- ==================== CRITICAL vs SENSITIVE ==================== -->
-        <section id="windows">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Critical Windows: <strong>Timing Is Everything</strong></h2>
-                <div class="ry-prose">
-<p>The brain develops on a biological timetable: a sequence of <strong>critical</strong> and <strong>sensitive periods</strong> when specific systems must be built, reinforced, or calibrated. These windows function like construction phases: miss them, and what gets built in their place is always a workaround.
-</p>
-                </div>
-                <div class="ry-period">
-                  <div class="ry-period__item ry-period__item--critical">
-                    <h3 class="ry-period__name">Critical periods</h3>
-                    <span class="ry-period__shape">Narrow. Non-negotiable.</span>
-                    <p class="ry-period__body"><strong>Critical periods</strong> are narrow, non-negotiable windows when the brain is uniquely primed to form specific capacities: secure attachment, visual processing, early language structures. <strong>If the right input is absent during this window, full function may be permanently limited, or require significant compensatory work to approximate later.</strong></p>
-                  </div>
-                  <div class="ry-period__item ry-period__item--sensitive">
-                    <h3 class="ry-period__name">Sensitive periods</h3>
-                    <span class="ry-period__shape">Longer. Still open, at a cost.</span>
-                    <p class="ry-period__body"><strong>Sensitive periods</strong> are longer spans of high plasticity: the years when emotional regulation, language fluency, and social learning develop most naturally. These capacities can still be built after the window closes, but with considerably more effort and rarely with the same ease.</p>
-                  </div>
-                </div>
-                <div class="ry-prose">
-<p>When the right input is missing, the brain doesn't stop. It adapts. It builds alternative routes to manage what it can't process directly. Those routes work. They carry hidden costs. And those costs travel forward into adulthood without a label that explains where they came from.
-</p>
-                  <ul class="ry-health-list">
-                    <li>A child who learns that soothing is unreliable develops <strong>hypervigilance</strong> in its place, because constant alertness is more reliable than hope.</li>
-                    <li>A child who learns that love is conditional wires <strong>performance-based worth</strong> into their identity, because earning approval is more survivable than risking rejection.</li>
-                  </ul>
-<p>These aren't character flaws. They're engineering solutions: brilliant, costly, and poorly suited to the adult life they eventually have to navigate. Understanding the timing of these windows explains why early support is so powerful, and why later healing, while always possible, is work rather than recovery. You aren't returning to something. You're building something that was never there to begin with.
-</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== WHEN THE BLUEPRINT WARPS ==================== -->
-        <section class="ry-split" id="blueprint-warps">
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> When the Blueprint Warps: <strong>Trauma and the Developing Brain</strong></h2>
-<p>When safety is replaced with chaos, neglect, or chronic fear, the body's stress system, the <strong>HPA axis</strong>, stays switched on. Cortisol and adrenaline, designed for short controlled bursts, become the default operating conditions. The system was never built to run at that level continuously. It runs anyway.
-</p><p>This chronic stress lands on a brain that is not just highly active. It's extraordinarily <strong>fragile.</strong> The systems being built right now (attachment, emotional regulation, threat detection, learning) are under construction. They are not yet complete. They are receiving live inputs and building around them in real time. If you had to name the single worst moment to subject a developing brain to prolonged relational trauma, it would be exactly this one, while the blueprint is still being drawn.</p>
-<p>Chronic stress chemistry disrupts that construction in three areas that will shape everything else:</p>
-            <ul class="ry-harm">
-                    <li class="ry-harm__item">
-                      <span class="ry-harm__name">Prefrontal cortex</span>
-                      <p class="ry-harm__body">weakened executive function, impulse control, and the capacity to pause before reacting</p>
-                    </li>
-                    <li class="ry-harm__item">
-                      <span class="ry-harm__name">Amygdala</span>
-                      <p class="ry-harm__body">heightened threat sensitivity, a hair-trigger alarm system that fires early and often</p>
-                    </li>
-                    <li class="ry-harm__item">
-                      <span class="ry-harm__name">Hippocampus</span>
-                      <p class="ry-harm__body">disrupted memory consolidation, learning, and the ability to place emotions in accurate context</p>
-                    </li>
-            </ul>
-<p>The result isn't "bad behavior." It's a nervous system that was calibrated, correctly, for a dangerous world. A child who lives in constant threat learns to scan continuously, mistrust calm, and treat safety as a setup. What looks like defiance, self-sabotage, or addiction years later is often this early blueprint still executing faithfully, doing exactly what it was trained to do in conditions that no longer exist.
-</p><p>This isn't a counsel of hopelessness. It's an honest account of cause and effect. When early environments are unstable, the impact is deep, structural, and long-lasting. That makes your current struggles <strong>predictable,</strong> not personal. The same brain that adapted to survive chaos can be guided, over time and with the right conditions, to adapt toward safety. It is slower going than we'd like. It is not the same as impossible.</p>
-<div class="md-h-550px sm-h-350px cover-background"></div>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/trauma-warps.webp');"></div>
-        </section>
-
-        <!-- ==================== THE LONG SHADOW ==================== -->
-        <section id="long-shadow">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> From Development to Destiny: <strong>The Long Shadow of Early Stress</strong></h2>
-                <div class="ry-prose">
-<p>research confirmed what neurobiology had been building toward for decades: early adversity doesn't stay in the past. It leaves structural fingerprints (in the immune system, the endocrine system, the nervous system) that persist long after the original conditions are gone.
-</p>
-                </div>
-                <ul class="ry-outcome">
-                    <li class="ry-outcome__item">
-                      <span class="ry-outcome__system">Body</span>
-                      <p class="ry-outcome__body">Increased risk of heart disease, diabetes, and autoimmune illness</p>
-                    </li>
-                    <li class="ry-outcome__item">
-                      <span class="ry-outcome__system">Mind</span>
-                      <p class="ry-outcome__body">Higher rates of anxiety, depression, PTSD, ADHD, and addiction</p>
-                    </li>
-                    <li class="ry-outcome__item">
-                      <span class="ry-outcome__system">Time</span>
-                      <p class="ry-outcome__body">Shortened lifespan from the accumulated biological wear of chronic stress <em>(allostatic load)</em></p>
-                    </li>
+          <section id="construction" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">The brain under construction</div>
+              <h2>What does 83% mean?</h2>
+              <p class="v3-lead">In one MRI study, the average brain volume at age two was about 83% of the adult comparison average. Try finishing that sentence with “83% of my personality” and you can see where this gets ridiculous.</p>
+              <figure id="timeline">
+                <h3>Average brain volume compared with adults</h3>
+                <ul class="cw-bars">
+                  <li><span>2–4 weeks</span><svg aria-hidden="true" focusable="false" viewBox="0 0 100 10" preserveAspectRatio="none">
+                    <defs><linearGradient id="ryCwFade"><stop stop-color="#d6553d"/><stop offset="1" stop-color="#ffca82"/></linearGradient></defs>
+                    <rect width="100" height="10" fill="#303134"/><rect width="36" height="10" fill="url(#ryCwFade)"/>
+                  </svg><strong>36%</strong></li>
+                  <li><span>1 year</span><svg aria-hidden="true" focusable="false" viewBox="0 0 100 10" preserveAspectRatio="none">
+                    
+                    <rect width="100" height="10" fill="#303134"/><rect width="72" height="10" fill="url(#ryCwFade)"/>
+                  </svg><strong>72%</strong></li>
+                  <li><span>2 years</span><svg aria-hidden="true" focusable="false" viewBox="0 0 100 10" preserveAspectRatio="none">
+                    
+                    <rect width="100" height="10" fill="#303134"/><rect width="83" height="10" fill="url(#ryCwFade)"/>
+                  </svg><strong>83%</strong></li>
                 </ul>
-                <div class="ry-prose">
-<p><strong>Trauma is not just remembered. It is embodied.</strong> It lives in the body's systems, not just in memory, running quietly beneath conscious awareness long after the danger has passed.
-</p><p>I can say this with unsettling personal clarity: these patterns didn't arrive for me through academic papers or graphs. They arrived as my life. My own inventory of diagnoses, symptoms, and health issues reads almost like a direct transcription from the outcomes identified in the original ACE Study: anxiety, PTSD features, attention dysregulation, chronic stress responses, addiction. All of it present. All of it named, finally, only after I understood where it came from. Before that, it just looked like me being broken.</p>
-<p>Seeing my lived experience reflected in the data wasn't a devastating moment. It was clarifying. It meant the problem wasn't a defect in my character. It meant my early environment had shaped my biology in exactly the ways the research predicted. And if a brain can adapt that powerfully in one direction, it can, with the right conditions and deliberate effort, adapt in another. That's not optimism. That's the same mechanism, redirected.</p>
+                <figcaption>Approximate group averages from <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2884385/">Knickmeyer and colleagues (2008)</a>. Each full bar represents the adult comparison average. Volume measures size. It can’t tell us how much learning a child has left to do.</figcaption>
+              </figure>
+              <div id="miracle" class="v3-grid v3-media">
+                <div>
+                  <h3>Full nerd disclosure</h3>
+                  <p>The brain is one of the most genuinely astonishing things I have ever spent time reading about. And I say that as someone who has spent a considerable amount of time reading about things that were trying to kill me.</p>
+                  <p>Picture scaffolding rising, wiring going in at a pace that would make any contractor weep with envy, and zero lunch breaks.</p>
+                  <p>Even as growth in size slows, connections keep changing. So do the skills we rely on to pay attention, manage stress and work out what the hell just happened between us and another person.</p>
                 </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== REWRITING THE BLUEPRINT ==================== -->
-        <section id="rewriting">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Rewriting the Blueprint: <strong>What This Means for Recovery</strong></h2>
-                <div class="ry-prose">
-<p>The part most people resist accepting: the influence of early development doesn't stop at the border of childhood. It extends, quietly and structurally, into every decade that follows. Not because recovery is hopeless, but because the patterns built during critical and sensitive periods become the brain's default operating system. And default systems don't tend to update themselves just because circumstances improve. <strong>They keep running until something deliberately replaces them.</strong>
-</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="row align-items-center justify-content-center" style="margin-top:10px;">
-              <div class="col-12 col-lg-6">
-                <div class="ry-prose">
-<p>We prefer the story where growing up means growing out of the past, where maturity arrives on its own with wisdom, stability, and the quiet dissolution of everything that formed us under duress. Human development doesn't operate on fairy-tale logic. When early conditions are nurturing, the nervous system builds naturally toward connection, regulation, and resilience. When they aren't, it adapts for survival instead. And those survival adaptations do not spontaneously correct when the calendar says we're adults. They tend to persist.
-</p><p>
-                Without new experiences and healthier models to build on, we don't evolve into better versions of ourselves. We repeat what we absorbed early, sometimes with variations, rarely in a meaningfully better direction. <strong>Adults don't override their wiring through good intentions. They live out the blueprint they were given until they do the deliberate work of rebuilding it.</strong>
-</p>
-<p>
-                This reframes what recovery actually is. Not a battle against weakness. Not a test of character. The process of finishing a development that was interrupted before it could complete. Learning the regulation skills, relational patterns, and emotional capacities the early environment never provided. You're not repairing a broken system. <strong>You're finally giving your brain the conditions it needed in the first place and never got.</strong>
-</p>
-                </div>
-              </div>
-              <div class="col-12 col-lg-6 margin-30px-bottom">
-                <figure class="ry-figure" style="margin:0;">
-                  <img src="images/webp/redraw-the-blueprint.webp" alt="A hand erasing chalk words - fear, anger, doubt, memory, instinct - from a dark board" width="1024" height="1024" loading="lazy" decoding="async">
+                <figure class="ry-reveal" data-reveal="up">
+                  <img src="images/webp/survival-growth.webp" width="1024" height="1024" alt="An orange network labelled Survival and a green one labelled Regulated." loading="lazy">
+                  <figcaption>Two states one person can move between. The drawings are illustrations.</figcaption>
                 </figure>
               </div>
             </div>
+          </section>
 
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-<p>This is where neuroplasticity stops being a concept and becomes a lifeline. The same mechanism that once wired you for survival in a dangerous world can now be directed toward stability, connection, and growth. Not because time has passed. Not because you've finally decided to try hard enough. But because you are creating, deliberately and consistently, the conditions for healing that were never present before. That's not magic. That's the brain doing what it has always done: adapting to its environment. <strong>You're just finally in charge of what that environment is.</strong>
-</p>
-                </div>
-              </div>
+          <section id="blueprint-warps" class="v3-wrap v3-section v3-grid v3-media">
+            <figure class="ry-reveal" data-reveal="up">
+              <img src="images/webp/trauma-warps.webp" width="1024" height="1024" alt="A vintage diagram highlights the prefrontal cortex, amygdala and hippocampus." loading="lazy">
+            </figure>
+            <div>
+              <div class="v3-kicker">When staying alert makes sense</div>
+              <h2>Whose footsteps are those?</h2>
+              <p>Imagine a kid who can tell from the sound of somebody coming down the hall what kind of evening it’s going to be. How useful is it for that kid to be able to stop listening?</p>
+              <p>When danger keeps showing up and dependable help is hard to find, paying close attention to the slightest change in somebody’s mood can make a lot of sense.</p>
+              <p>Repeated or prolonged stress without enough support can affect development and health. Having someone reliable in your corner can help buffer that stress.</p>
+              <details>
+                <summary>What’s happening in the brain?</summary>
+                <p>Researchers study networks involved in learning about danger, remembering context and choosing a response. The amygdala, hippocampus and parts of the prefrontal cortex all play a role.</p>
+                <p>A person’s behaviour can’t tell us which brain regions changed, what their cortisol level is or what happened to them as a child.</p>
+                <a href="brain-on-fire">Explore these systems in Brain on Fire →</a>
+              </details>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== WHERE TO GO FROM HERE ==================== -->
-        <section class="ry-statement" id="from-here">
-          <div class="container sk__py-m">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9">
-                <div class="ry-statement__inner">
-                  <span class="ry-section-eyebrow"><i>//</i> Where to Go From Here</span>
-                  <p>The blueprint was written under conditions you didn&rsquo;t choose.<br><strong>The rewrite happens under conditions you do.</strong></p>
-                </div>
-                <div class="ry-prose" style="margin-top:26px;">
-<p>Understanding this doesn't make the work easier — but it changes what the work actually <em>is</em>. Not managing symptoms indefinitely. Not performing recovery. Building, for the first time, the conditions your nervous system needed from the beginning: safety, honest connection, and a self you can act from rather than hide. The pages below go deeper into each piece of that.</p>
-                </div>
+          <section id="survival-mode" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">Years later &nbsp; / &nbsp; An example</div>
+                <h2>Now it’s your kitchen.</h2>
+                <p>Your partner comes home, puts their keys down a little harder than usual and heads straight upstairs. You’re already going through the day trying to figure out what you did wrong.</p>
+                <p>Maybe they’re angry. Maybe they’re late for a call. Maybe you’ve got good reason to be concerned about what happens next. Your safety matters before any exercise on this page.</p>
+                <p>If you’re safe and you recognise that rush to make the feeling stop, you might also recognise why a drink could look like a solution.</p>
+                <p class="v3-punch">What brings relief and what makes you safe can be two very different things.</p>
               </div>
+              <figure class="ry-reveal" data-reveal="up">
+                <img src="images/webp/brain-rewired.webp" width="1024" height="1024" loading="lazy" alt="A branching brain illustration lit in red and warm white.">
+              </figure>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="epigenetics">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">Trauma&rsquo;s Biological Fingerprint</div>
-                    <p>Adversity rewires gene expression &mdash; and recovery can change it back.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="toxic-stress">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Toxic Stress</div>
-                    <p>How chronic adversity rewires the developing brain from the inside out.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="aces-high">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Your Invisible Score</div>
-                    <p>How childhood adversity leaves a measurable, lifelong imprint on behaviour.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="dohad">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Your First 1,000 Days</div>
-                    <p>How the prenatal environment permanently shapes your lifelong health blueprint.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+          <section id="shame-buster" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">A pause you can practise</div>
+            <h2>What do I know so far?</h2>
+            <p>The gap between craving and choice can be narrow, exhausting and almost invisible. Here’s what trying something different could sound like in that kitchen.</p>
+            <ol class="cw-pause">
+              <li><h3>Name what happened.</h3><p>“I heard the keys hit the counter. I’m already rehearsing an apology and I don’t know what I’m apologising for.”</p></li>
+              <li><h3>Ask what you need.</h3><p>“I want to know if we’re okay. I could use a little company while I figure out what to do.”</p></li>
+              <li><h3>Make one small move.</h3><p>“Can I call you for five minutes? I’m having a rough night and I’m thinking about drinking.”</p></li>
+            </ol>
+            <p>Use the support you already have. If you need help finding someone, try <a href="resources-alberta-health">Alberta support services</a>.</p>
+            <div class="v3-actions v3-screen"><a class="cw-download" href="assets/website-pdfs/Critical-Windows-Worksheet.pdf" download>Download the one-page worksheet ↓</a></div>
+          </section>
 
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-knickmeyer-2008">Knickmeyer, R. C., et al. (2008). <strong>A structural MRI study of human brain development from birth to 2 years.</strong> <em>Journal of Neuroscience, 28</em>(47), 12176–12182. MRI study tracking brain development in 98 children from birth to age 2 — documenting that the brain nearly doubles in volume in the first year of life, with the most rapid structural changes in the first 24 months. Provides the neuroimaging basis for the developmental trajectory of 25% adult volume at birth, 80% by age 3, and 90% by age 5 cited on this page. <a href="https://pubmed.ncbi.nlm.nih.gov/19020011/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-nscdc-2004">National Scientific Council on the Developing Child. (2004). <strong>Young children develop in an environment of relationships.</strong> Working Paper 1. Harvard Center on the Developing Child. Synthesizes research on serve-and-return interactions — demonstrating that responsive caregiving literally activates and reinforces neural circuits associated with emotional regulation, language, and social cognition, while absence of those signals leaves those circuits under-developed. The relational basis of brain architecture in direct scientific terms. <a href="https://developingchild.harvard.edu/resources/young-children-develop-in-an-environment-of-relationships/" rel="noopener" target="_blank">View Working Paper</a></li>
-                  <li id="ref-harvard-dev-child">Center on the Developing Child at Harvard University. (n.d.). <strong>Key concepts: brain architecture, toxic stress, serve and return.</strong> The foundational public-facing resource hub for critical period research, relational development, and the stress biology of early childhood — synthesizing the science behind brain architecture and sensitive periods in accessible form. <a href="https://developingchild.harvard.edu/" rel="noopener" target="_blank">Access Harvard Resource</a></li>
-                  <li id="ref-shonkoff-2012">Shonkoff, J. P., Garner, A. S., et al. (2012). <strong>The lifelong effects of early childhood adversity and toxic stress.</strong> <em>Pediatrics, 129</em>(1), e232–e246. Gold-standard overview — authored by the Harvard Center on the Developing Child — documenting how early adversity alters neural, endocrine, and immune systems in ways that persist across the lifespan, and distinguishing positive, tolerable, and toxic stress responses based on the presence or absence of a buffering caregiver relationship. <a href="https://pubmed.ncbi.nlm.nih.gov/22201156/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-knudsen-sensitive-periods">Knudsen, E. I. (2004). <strong>Sensitive periods in the development of the brain and behavior.</strong> <em>Journal of Cognitive Neuroscience, 16</em>(8), 1412–1425. Core scientific work defining and distinguishing critical and sensitive periods — establishing that specific neural circuits are highly plastic for only a narrow developmental window, and that experiences during these windows have disproportionate and lasting effects on brain organization. <a href="https://doi.org/10.1162/0898929042304796" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-mcewen-allostatic-load">McEwen, B. S., &amp; Stellar, E. (1993). <strong>Stress and the individual: mechanisms leading to disease.</strong> <em>Archives of Internal Medicine, 153</em>(18), 2093–2101. The original formulation of allostasis and allostatic load — establishing that the cumulative biological cost of chronic stress disrupts multiple body systems and drives disease, providing the physiological foundation for understanding how toxic stress in the critical window produces measurable long-term health consequences. <a href="https://doi.org/10.1001/archinte.1993.00410180039004" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-felitti-1998">Felitti, V. J., Anda, R. F., et al. (1998). <strong>Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults.</strong> <em>American Journal of Preventive Medicine, 14</em>(4), 245–258. The original ACE Study — connecting early adversity to adult mental and physical health outcomes across more than 17,000 participants, establishing the dose–response relationship that gives the critical window framework its clinical urgency. <a href="https://doi.org/10.1016/S0749-3797(98)00017-8" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-bremner-2006">Bremner, J. D. (2006). <strong>Traumatic stress: effects on the brain.</strong> <em>Dialogues in Clinical Neuroscience, 8</em>(4), 445–461. Documents how chronic stress and trauma during development produce measurable structural changes in the prefrontal cortex, amygdala, and hippocampus — the three brain regions most directly implicated in the "blueprint warps" described on this page, and the neurological basis for why early adversity alters emotional regulation, threat detection, and memory across a lifetime. <a href="https://pubmed.ncbi.nlm.nih.gov/17290802/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-vdk-body-keeps">Van der Kolk, B. A. (2014). <strong>The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma.</strong> Viking. Seminal synthesis of trauma's effects on the developing mind and body — describing how early adverse experience becomes encoded in somatic and neural systems, and why healing requires working with those systems directly rather than through cognitive approaches alone. <a href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-burke-harris-deepest-well">Burke Harris, N. (2018). <strong>The Deepest Well: Healing the Long-Term Effects of Childhood Adversity.</strong> Houghton Mifflin Harcourt. Brings ACEs, toxic stress, and the biology of the critical window into modern clinical medicine — translating the research on early adversity into a framework for understanding why adult health problems so often have childhood roots. <a href="https://www.goodreads.com/book/show/33413909-the-deepest-well" rel="noopener" target="_blank">View on Goodreads</a></li>
-                </ol>
-                <p class="ry-sources-note">These references reflect the core scientific foundations of early brain development, sensitive periods, toxic stress, and the long-term health impacts identified in the ACE Study. They support the educational content on this page and are not a substitute for medical or clinical advice.</p>
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="rewriting" class="v3-wrap v3-section v3-grid v3-media">
+              <figure class="ry-reveal" data-reveal="up">
+                <img src="images/webp/redraw-the-blueprint.webp" width="1024" height="1024" loading="lazy" alt="A hand wipes words about fear, anger and memory from a chalkboard.">
+              </figure>
+              <div>
+                <div class="v3-kicker">Where to go from here</div>
+                <h2>What if this lands as grief?</h2>
+                <p>There’s something real to grieve in learning that the years when it mattered most were the years you had the least control over.</p>
+                <p>Sometimes you aren’t returning to something. You’re building something that was never there to begin with.</p>
+                <p id="from-here">And if you’re thinking about your own kids, you can start with something as ordinary as, “You were trying to tell me something earlier and I didn’t listen. I’ve got time now if you still want to tell me.”</p>
+                <p>They might say no. Let them. You can still be there tomorrow.</p>
+                <p class="v3-punch">The bus is long gone. You’re still here.</p>
+              </div>
+            </section>
+          </div>
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; further reading</div>
+              <h2>How far can we take the evidence?</h2>
+              <details>
+                <summary>Does attachment have a deadline?</summary>
+                <p>In the Bucharest Early Intervention Project, children who had experienced institutional care were randomly assigned to foster care or care as usual. At 42 months, secure attachment was more common in the foster care group. Within that group, earlier placement was linked to a better chance of secure attachment.</p>
+                <p>The timing of placement itself wasn’t randomised. The study looked at severe deprivation and a specific intervention. Its findings can’t tell a family that they’ve missed their chance to connect.</p>
+                <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4098033/">Smyke and colleagues on foster placement and attachment ↗</a></p>
+                <p id="ref-knudsen-sensitive-periods"><a href="https://pubmed.ncbi.nlm.nih.gov/15509387/">Knudsen on critical and sensitive periods ↗</a></p>
+                <p><a href="https://www.ncbi.nlm.nih.gov/books/NBK10892/">How timing affects early visual development ↗</a></p>
+              </details>
+              <details>
+                <summary>Do caregivers have to get it right every time?</summary>
+                <p>When researchers slow down recordings of babies and caregivers, they see both missed signals and moments of reconnection. The bus story is an illustration of this back and forth. A single exchange tells us very little about a relationship.</p>
+                <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3135310/">Tronick and Beeghly on mismatches and repair ↗</a></p>
+                <p id="ref-harvard-dev-child"><a href="https://developingchild.harvard.edu/resources/guide/5-steps-for-brain-building-serve-and-return/">Harvard’s five steps for serve and return ↗</a></p>
+                <p id="ref-nscdc-2004"><a href="https://developingchild.harvard.edu/resources/working-paper/wp1/">How young children develop through relationships ↗</a></p>
+              </details>
+              <details>
+                <summary>Where did the brain volumes come from?</summary>
+                <p id="ref-knickmeyer-2008">Knickmeyer and colleagues used MRI scans to estimate total brain volume at three ages, then compared those estimates with a separate group of adults. The chart rounds the percentages as reported in the paper. It doesn’t extend the measurements to age seven.</p>
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2884385/">Read the 2008 MRI study and its methods ↗</a>
+              </details>
+              <details id="long-shadow">
+                <summary>Can early stress tell me what will happen to my health?</summary>
+                <p>Across groups, greater childhood adversity is associated with higher rates of some physical and mental health problems and substance use. An ACE score does a poor job of predicting which individuals will develop a problem. It leaves out much of what made life harder or helped you get through it.</p>
+                <p id="ref-felitti-1998"><a href="https://doi.org/10.1016/S0749-3797(98)00017-8">Felitti and colleagues, the original ACE study ↗</a></p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/33492366/">Baldwin and colleagues on the limits of individual prediction ↗</a></p>
+                <p id="ref-shonkoff-2012"><a href="https://pubmed.ncbi.nlm.nih.gov/22201156/">Shonkoff and colleagues on adversity and toxic stress ↗</a></p>
+                <p id="ref-mcewen-allostatic-load"><a href="https://doi.org/10.1001/archinte.1993.00410180039004">McEwen and Stellar on the cumulative cost of stress ↗</a></p>
+                <p id="ref-bremner-2006"><a href="https://pubmed.ncbi.nlm.nih.gov/17290802/">Bremner’s review of traumatic stress and the brain ↗</a></p>
+              </details>
+              <details>
+                <summary>Books from the original guide</summary>
+                <p id="ref-vdk-body-keeps">Bessel van der Kolk, <cite>The Body Keeps the Score</cite> (2014).</p>
+                <p id="ref-burke-harris-deepest-well">Nadine Burke Harris, <cite>The Deepest Well</cite> (2018).</p>
+              </details>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/The-Critical-Window.pdf" download="The-Critical-Window-Recover-You.pdf" data-fathom-event="download-pdf-the-critical-window">Original longer guide · 8-page PDF ↓</a>
+                <button type="button" data-v3-print hidden>Print or save this article</button>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Up next</div>
+            <h2><a href="epigenetics">Epigenetics <span aria-hidden="true">→</span></a></h2>
+            <div class="v3-actions"><a href="toxic-stress">Toxic Stress</a><a href="aces-high">ACEs High</a><a href="dohad">Your First 1,000 Days</a><a href="neuroplasticity">Neuroplasticity</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -817,152 +770,24 @@
   <script src="assets/js/ry-nav-fit.js"></script>
 
   <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
+      const windowScene = document.getElementById('bus');
+      const controls = windowScene.querySelector('.cw-buttons');
+      const buttons = Array.from(controls.querySelectorAll('button'));
+      const scenes = buttons.map(button => document.getElementById(button.getAttribute('aria-controls')));
+      function show(index) {
+        windowScene.dataset.step = index;
+        buttons.forEach(function (button, i) {
+          button.setAttribute('aria-pressed', String(i === index));
+          scenes[i].hidden = i !== index;
         });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
+      buttons.forEach((button, i) => button.addEventListener('click', () => show(i)));
+      show(0);
+      windowScene.classList.add('active');
+      controls.hidden = false;
     })();
   </script>
 

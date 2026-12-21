@@ -13,24 +13,24 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>ACEs High | The Invisible Score</title>
+  <title>ACEs High | The Invisible Score | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="Adverse Childhood Experiences, the CDC-Kaiser and Alberta studies, what the odds ratios actually say, and why a score is a starting point rather than a sentence.">
+  <meta name="description" content="Austan Sloan on adverse childhood experiences, the Alberta and CDC–Kaiser studies, and what an ACE count misses. Includes ten optional questions for adults.">
   <meta name="keywords" content="ACEs, adverse childhood experiences, ACE score, ACE test, CDC Kaiser study, Alberta ACE survey, toxic stress, childhood trauma, addiction risk">
 
-  <meta property="og:title" content="ACEs High | The Invisible Score">
-  <meta property="og:description" content="Understanding your past, shaping your future. What the ACE research shows, and what it does not.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:title" content="ACEs High | The Invisible Score | Recover-You">
+  <meta property="og:description" content="Austan Sloan on adverse childhood experiences, the Alberta and CDC–Kaiser studies, and what an ACE count misses. Includes ten optional questions for adults.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/aces-hero.webp">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/aces-high">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ACEs High | Recover-You">
-  <meta name="twitter:description" content="A score is a starting point for understanding. It is not a ceiling.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:description" content="Austan Sloan on adverse childhood experiences, the Alberta and CDC–Kaiser studies, and what an ACE count misses. Includes ten optional questions for adults.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/aces-hero.webp">
 
   <link rel="canonical" href="https://recover-you.ca/aces-high">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -60,6 +60,7 @@
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
   <!-- ACEs page layer (the self-test) -->
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
   <link href="assets/css/ry-aces.css" rel="stylesheet">
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
@@ -68,7 +69,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "ACEs High: The Invisible Score",
-    "description": "Adverse Childhood Experiences research, the odds ratios, and why an ACE score is a risk gradient rather than a destiny.",
+    "description": "Austan Sloan on adverse childhood experiences, the Alberta and CDC–Kaiser studies, and what an ACE count misses. Includes ten optional questions for adults.",
     "url": "https://recover-you.ca/aces-high",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -100,7 +101,7 @@
 
     <!-- Back to top button -->
     <div class="sk__back-to-top-wrap">
-      <a class="sk__back-to-top" href="#smooth-content"><span class="sk__back-to-top"></span></a>
+      <a class="sk__back-to-top" href="#smooth-content" aria-label="Back to top"><span class="sk__back-to-top"></span></a>
     </div>
 
     <!-- Mobile menu bar -->
@@ -185,7 +186,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -260,915 +260,426 @@
           </a>
           <div class="ry-anchornav__scroll">
             <ul>
-              <li><a data-section="why" href="#why">What Are ACEs</a></li>
-              <li><a data-section="about" href="#about">The Data</a></li>
-              <li><a data-section="anav-causes" href="#anav-causes">Cause &amp; Effect</a></li>
-              <li><a data-section="anav-risk" href="#anav-risk">The Numbers</a></li>
-              <li><a data-section="anav-myscore" href="#anav-myscore">My Score</a></li>
-              <li><a data-section="ace-tool" href="#ace-tool">Take the Quiz</a></li>
-              <li><a data-section="anav-brain" href="#anav-brain">Brain &amp; Body</a></li>
-              <li><a data-section="anav-destiny" href="#anav-destiny">Not Destiny</a></li>
+              <li><a data-section="why" href="#why">My story</a></li>
+              <li><a data-section="anav-myscore" href="#anav-myscore">My count</a></li>
+              <li><a data-section="ted-talk" href="#ted-talk">TED Talk</a></li>
+              <li><a data-section="about" href="#about">Studies</a></li>
+              <li><a data-section="anav-causes" href="#anav-causes">One point</a></li>
+              <li><a data-section="ace-tool" href="#ace-tool">Questions</a></li>
+              <li><a data-section="rewrites" href="#rewrites">Body &amp; mind</a></li>
+              <li><a data-section="anav-destiny" href="#anav-destiny">Box eleven</a></li>
               <li><a data-section="sources" href="#sources">Sources</a></li>
             </ul>
             <div class="ry-anchornav__fade" aria-hidden="true"></div>
           </div>
         </nav>
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/aces-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Trauma Foundations</span>
-              <h1 class="ry-page-hero__title">ACEs High: The Invisible Score</h1>
-              <p class="ry-page-hero__sub">Understanding Your Past, Shaping Your Future</p>
-            </div></div>
+        <article class="v3 ace" aria-labelledby="ace-title">
+          <header class="v3-hero" id="page-hero" style="background-image: var(--v3-overlay), url('images/webp/aces-hero.webp')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">Trauma foundations <span>6 min read</span></div>
+              <h1 id="ace-title">ACEs <em>High</em></h1>
+              <p class="v3-deck">Seven. Possibly eight.</p>
+              <p class="v3-intro">That’s how many boxes I could tick about my childhood. There’s a reason I can’t give you an exact number.</p>
+              <nav class="v3-links" aria-label="On this page">
+                <a href="#why">My story <span aria-hidden="true">↓</span></a>
+                <a href="#anav-causes">What the score misses <span aria-hidden="true">↓</span></a>
+                <a href="#ace-tool">Optional questions <span aria-hidden="true">↓</span></a>
+              </nav>
+            </div>
+          </header>
+
+          <div id="why" class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">The invisible score &nbsp; / &nbsp; Austan Sloan</div>
+                <h2>“Oh yeah, we know about that.”</h2>
+                <p>Before my first session of Accelerated Resolution Therapy (ART), I did what I always do. I researched.</p>
+                <p>That’s how I stumbled across the Adverse Childhood Experiences study. ACEs are things that happen before you turn eighteen, like abuse, neglect or living with someone who struggles with substance use.</p>
+                <p>My first reaction was a wave of validation. Somebody had finally put science behind something I’d felt in my gut for years.</p>
+                <p><strong>The second was anger. It hasn’t fully left.</strong></p>
+              </div>
+              <div>
+                <p>“Why is no one talking about this in treatment centres?”</p>
+                <p>When I asked clinicians about ACEs, that casual “oh yeah, we know about that” floored me.</p>
+                <p class="v3-punch">You know about it. And you’re still not leading with it.</p>
+                <p>Why was I thirty-something years into my own story before anyone pointed me toward the beginning of it?</p>
+                <p>For years the question was “Why the hell can’t I just stop?” Now there was another question worth asking. What had I been trying to get relief from in the first place?</p>
+              </div>
+            </section>
           </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
 
-        <!-- ================= ASH FIELD + WHAT ARE ACES ================= -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+          <section class="v3-band" id="anav-myscore">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">My ACE score</div>
+              <h2>About that eighth box.</h2>
+              <p>The person who could have confirmed it is dead. So my answer is seven, possibly eight. That’s as honest as I can be.</p>
+              <p>The number didn’t surprise me. Seeing my childhood distilled into a single digit still landed like a punch to the gut.</p>
+              <p>I thought about my mother. I suspect her count would’ve been higher than mine. I can’t fill it in for her. She carried many of the same afflictions I do. <strong>She died at fifty.</strong></p>
+              <p>I can see echoes of her life in mine. That doesn’t tell me why she died, and it sure as hell doesn’t tell me how long I’ve got.</p>
+              <p class="v3-callout v3-quote">“I didn’t build my nervous system for peace. I built it for war.”</p>
+            </div>
+          </section>
 
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">20 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/ACEs-High.pdf" download="ACEs-High-Recover-You.pdf" data-fathom-event="download-pdf-aces-high" aria-label="Download the full ACEs High page as a printable PDF, 12 pages, 405 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>12 pages</span><span>405 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
+          <section class="v3-wrap v3-section v3-grid v3-media" id="ted-talk">
+            <div>
+              <div class="v3-kicker">The talk that started this site</div>
+              <h2>If you only do one thing here, watch this.</h2>
+              <p>Dr. Nadine Burke Harris put language to what I’d lived. This was the first video I ever found on trauma and health. It became the epicentre of everything on this site.</p>
+              <p>It was already nearly a decade old when I found it. The research went back to the nineties. And I was only just finding out.</p>
+            </div>
+            <div class="ace-video">
+              <a class="v3-video" href="https://www.youtube.com/watch?v=95ovIJ3dsNk" rel="noopener noreferrer" target="_blank" aria-label="Watch Nadine Burke Harris on YouTube">
+                <img src="https://img.youtube.com/vi/95ovIJ3dsNk/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" referrerpolicy="no-referrer">
+                <span aria-hidden="true">▶</span>
+              </a>
+              <a href="https://www.youtube.com/watch?v=95ovIJ3dsNk" rel="noopener noreferrer" target="_blank">Nadine Burke Harris · How childhood trauma affects health across a lifetime ↗</a>
+            </div>
+          </section>
+
+          <section id="about" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">The studies</div>
+              <h2>What happens when you ask thousands of people?</h2>
+              <p class="v3-lead">First thing the numbers tell you: trauma isn’t rare. Across groups, the more kinds of childhood adversity people reported, the higher their rates of depression, harmful substance use and other problems. The question was never whether it’s there. It’s why treatment keeps starting with the symptoms instead of where they came from.</p>
+              <div class="ace-studies">
+                <div class="ace-study ry-reveal" data-reveal="left">
+                  <div class="v3-kicker">Southern California · 1995–97</div>
+                  <h3>CDC–Kaiser</h3>
+                  <p>17,337 participants across two waves.</p>
+                  <p class="ace-stat" style="--amount:63.9%">At least one category <strong>63.9%</strong></p>
+                  <p class="ace-stat" style="--amount:12.5%">Four or more <strong>12.5%</strong></p>
+                  <a href="https://www.cdc.gov/violenceprevention/aces/about.html" target="_blank" rel="noopener">CDC study tables ↗</a>
+                </div>
+                <div class="ace-study ry-reveal" data-reveal="right" id="alberta">
+                  <div class="v3-kicker">Provincial survey · 2013</div>
+                  <h3>Alberta</h3>
+                  <p>1,169 respondents in the ACE score table.</p>
+                  <p class="ace-stat" style="--amount:55.8%">At least one category <strong>55.8%</strong></p>
+                  <p class="ace-stat" style="--amount:12.1%">Four or more <strong>12.1%</strong></p>
+                  <a href="https://policywise.com/wp-content/uploads/resources/2016/07/345_ALBERTA_ADVERSE_CHILDHOOD_EXPERIENCES_SURVEY_FINAL_JULY_2014.pdf#page=19" target="_blank" rel="noopener">Alberta report · Table 3 (PDF) ↗</a>
+                </div>
+              </div>
+              <p class="ace-fine">These surveys asked different questions. Alberta included chronic physical illness in the household, for example. The percentages describe each sample. You can’t use them to rank the two places.</p>
+              <div id="anav-risk">
+                <h3>Now turn the question around.</h3>
+                <p class="v3-punch">Can you take one person’s count and tell them what’s going to happen to them?</p>
+                <p>Researchers tested that in two groups of people they’d followed since childhood, including the <a href="dunedin-study">Dunedin cohort</a>. They could see the pattern across groups. They did a poor job predicting which individuals would develop health problems. <a href="https://pubmed.ncbi.nlm.nih.gov/33492366/" target="_blank" rel="noopener">Read Baldwin and colleagues’ study ↗</a></p>
+              <p>So risk isn’t a verdict about you. It’s information you can act on. The problem is how few people ever get handed it.</p>
+                <details>
+                  <summary>Where did the ten questions come from?</summary>
+                  <p>The wider CDC–Kaiser project surveyed more than 17,000 people. The <a href="https://pubmed.ncbi.nlm.nih.gov/9635069/">1998 paper</a> reported on 9,508 respondents and seven categories. The later ten-category version includes neglect. Even within this research, it matters which form you’re looking at.</p>
+                </details>
+                <details>
+                  <summary>Does four mean I’ve crossed a line?</summary>
+                  <p>Four or more is a common way researchers group responses. <a href="https://pubmed.ncbi.nlm.nih.gov/34635382/">A study of that cut-off</a> found it missed many people who had health problems and flagged others who didn’t have the particular problem being studied. There’s no magic line between three and four where your need for care suddenly becomes real.</p>
+                </details>
+                <details>
+                  <summary>Did I just lose nearly twenty years of my life?</summary>
+                  <p>No one can subtract years from your life using this form. In <a href="https://pubmed.ncbi.nlm.nih.gov/19840693/">one follow-up study</a>, 1,539 participants died during the observation period. Among those who died, average age at death was 60.6 in the group reporting six or more categories and 79.1 in the group reporting none. The study counted eight categories.</p>
+                  <p>That comparison only counts the people who died. It leaves out everyone still alive at the end, so it can’t tell you how long you’ll live.</p>
+                </details>
+              </div>
+            </div>
+          </section>
+
+          <section id="anav-causes" class="v3-wrap v3-section v3-grid">
+            <div>
+              <div class="v3-kicker">A fictional example</div>
+              <h2>How long is one point?</h2>
+              <p>A child turns six. A parent who lives with them goes to prison.</p>
+              <p>The form asks whether anyone in the household was incarcerated. That box gets a yes. Change the story and watch what happens to the count for that question.</p>
+              <p>It doesn’t ask who packed lunches, whether anyone explained what was happening or how the child felt about that parent coming home.</p>
+            </div>
+            <div class="ace-example">
+              <div class="ace-point"><strong>1</strong> point for this category</div>
+              <div class="ace-track" aria-hidden="true"><span></span></div>
+              <div class="ace-years" aria-hidden="true"><span>Age 6</span><span>12</span><span>18</span></div>
+              <div class="ace-switch" role="group" aria-label="Change the fictional story" hidden>
+                <button type="button" aria-pressed="true">Six months</button>
+                <button type="button" aria-pressed="false">Twelve years</button>
+                <button type="button" aria-pressed="false">Add support</button>
+              </div>
+              <div class="ace-stories" aria-live="polite" aria-atomic="true">
+                <p><strong>Six months.</strong> The parent is home before the child’s seventh birthday.</p>
+                <p><strong>Twelve years.</strong> The parent is still inside when the child finishes high school. Same box. Same one point.</p>
+                <p><strong>Twelve years with support.</strong> An aunt shows up every Sunday, takes the child to visit when they want to go and listens when they don’t. Where does she show up on the form?</p>
+              </div>
+              <p class="ace-note">You can’t tell which child is hurting most from a tick on a page.</p>
+            </div>
+          </section>
+
+          <section id="ace-tool" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-grid v3-media">
+                <div>
+                  <div class="v3-kicker">Optional &nbsp; / &nbsp; For adults</div>
+                  <h2>Before you answer a single question</h2>
+                  <p>I’m including this because a doctor or therapist may hand you something like it. You can see what they’re asking before you’re sitting across the desk from them.</p>
+                  <p><strong>You’re a hell of a lot more than the sum of ten answers.</strong></p>
+                  <p>This plain-language adaptation counts categories of exposure before age eighteen. A count helps researchers compare groups. It’s lousy at predicting what happens to one person, and it can’t diagnose trauma or decide how much help you deserve.</p>
+                </div>
+                <figure class="v3-screen"><img src="images/webp/ace-test.webp" alt="A child sitting apart from two adults in a doorway" width="900" height="900" loading="lazy"></figure>
+              </div>
+              <p class="v3-aside"><strong>Some questions mention abuse, neglect, violence and suicide.</strong> You can read without answering, skip any item or leave the whole thing alone. If you aren’t sure, you don’t have to guess. <a class="v3-screen" href="#rewrites">Skip the questions ↓</a></p>
+              <details id="ace-questions" class="v3-screen">
+                <summary>Open the ten optional questions</summary>
+                <div id="ry-ace-form">
+                  <p>Think about the years before your 18th birthday. Each yes counts once. “Skip” and unanswered questions stay separate from “No”. Your doctor’s form may use different wording.</p>
+                  <p class="ace-fine">The page doesn’t store or send your answers. Closing this section clears them. Printing includes a blank worksheet only.</p>
+                  <button class="ace-close" type="button" hidden>Clear and close</button>
+                  <fieldset>
+                    <legend><span>01</span> Did a parent or adult in your household often insult, humiliate, or threaten you?</legend>
+                    <div class="ace-choices">
+                      <label><input type="radio" name="ace-1" value="yes" autocomplete="off"><span>Yes</span></label>
+                      <label><input type="radio" name="ace-1" value="no" autocomplete="off"><span>No</span></label>
+                      <label><input type="radio" name="ace-1" value="skip" autocomplete="off"><span>Skip</span></label>
+                    </div>
+                  </fieldset>
+                  <fieldset>
+                    <legend><span>02</span> Did an adult at home often push, grab or slap you, or ever hit you hard enough to leave marks or injuries?</legend>
+                    <div class="ace-choices">
+                      <label><input type="radio" name="ace-2" value="yes" autocomplete="off"><span>Yes</span></label>
+                      <label><input type="radio" name="ace-2" value="no" autocomplete="off"><span>No</span></label>
+                      <label><input type="radio" name="ace-2" value="skip" autocomplete="off"><span>Skip</span></label>
+                    </div>
+                  </fieldset>
+                  <fieldset>
+                    <legend><span>03</span> Did an adult or someone at least five years older ever involve you in sexual contact or try to do so?</legend>
+                    <div class="ace-choices">
+                      <label><input type="radio" name="ace-3" value="yes" autocomplete="off"><span>Yes</span></label>
+                      <label><input type="radio" name="ace-3" value="no" autocomplete="off"><span>No</span></label>
+                      <label><input type="radio" name="ace-3" value="skip" autocomplete="off"><span>Skip</span></label>
+                    </div>
+                  </fieldset>
+                  <fieldset>
+                    <legend><span>04</span> Did you often feel unloved, unsupported, or unimportant in your family?</legend>
+                    <div class="ace-choices">
+                      <label><input type="radio" name="ace-4" value="yes" autocomplete="off"><span>Yes</span></label>
+                      <label><input type="radio" name="ace-4" value="no" autocomplete="off"><span>No</span></label>
+                      <label><input type="radio" name="ace-4" value="skip" autocomplete="off"><span>Skip</span></label>
+                    </div>
+                  </fieldset>
+                  <fieldset>
+                    <legend><span>05</span> Did you often go without enough food, clean clothes, medical care, or basic protection?</legend>
+                    <div class="ace-choices">
+                      <label><input type="radio" name="ace-5" value="yes" autocomplete="off"><span>Yes</span></label>
+                      <label><input type="radio" name="ace-5" value="no" autocomplete="off"><span>No</span></label>
+                      <label><input type="radio" name="ace-5" value="skip" autocomplete="off"><span>Skip</span></label>
+                    </div>
+                  </fieldset>
+                  <fieldset>
+                    <legend><span>06</span> Were your parents ever separated or divorced?</legend>
+                    <div class="ace-choices">
+                      <label><input type="radio" name="ace-6" value="yes" autocomplete="off"><span>Yes</span></label>
+                      <label><input type="radio" name="ace-6" value="no" autocomplete="off"><span>No</span></label>
+                      <label><input type="radio" name="ace-6" value="skip" autocomplete="off"><span>Skip</span></label>
+                    </div>
+                  </fieldset>
+                  <fieldset>
+                    <legend><span>07</span> Did your mother, stepmother, or caregiver experience physical violence at home?</legend>
+                    <div class="ace-choices">
+                      <label><input type="radio" name="ace-7" value="yes" autocomplete="off"><span>Yes</span></label>
+                      <label><input type="radio" name="ace-7" value="no" autocomplete="off"><span>No</span></label>
+                      <label><input type="radio" name="ace-7" value="skip" autocomplete="off"><span>Skip</span></label>
+                    </div>
+                  </fieldset>
+                  <fieldset>
+                    <legend><span>08</span> Did you live with someone who misused alcohol or drugs?</legend>
+                    <div class="ace-choices">
+                      <label><input type="radio" name="ace-8" value="yes" autocomplete="off"><span>Yes</span></label>
+                      <label><input type="radio" name="ace-8" value="no" autocomplete="off"><span>No</span></label>
+                      <label><input type="radio" name="ace-8" value="skip" autocomplete="off"><span>Skip</span></label>
+                    </div>
+                  </fieldset>
+                  <fieldset>
+                    <legend><span>09</span> Did you live with someone who struggled with serious mental illness or attempted suicide?</legend>
+                    <div class="ace-choices">
+                      <label><input type="radio" name="ace-9" value="yes" autocomplete="off"><span>Yes</span></label>
+                      <label><input type="radio" name="ace-9" value="no" autocomplete="off"><span>No</span></label>
+                      <label><input type="radio" name="ace-9" value="skip" autocomplete="off"><span>Skip</span></label>
+                    </div>
+                  </fieldset>
+                  <fieldset>
+                    <legend><span>10</span> Did a household member ever go to jail or prison?</legend>
+                    <div class="ace-choices">
+                      <label><input type="radio" name="ace-10" value="yes" autocomplete="off"><span>Yes</span></label>
+                      <label><input type="radio" name="ace-10" value="no" autocomplete="off"><span>No</span></label>
+                      <label><input type="radio" name="ace-10" value="skip" autocomplete="off"><span>Skip</span></label>
+                    </div>
+                  </fieldset>
+                  <div class="ace-controls" hidden>
+                    <div class="ace-progress">
+                      <span id="ace-progress-text" role="status">0 answered · 0 skipped</span>
+                      <div aria-hidden="true"><span id="ry-ace-bar"></span></div>
+                    </div>
+                    <button id="ace-count" type="button" disabled>Show my count</button>
+                    <button id="ry-ace-clear" type="button">Clear answers</button>
+                  </div>
+                  <p id="ace-feedback" role="status"></p>
+                  <div id="ry-ace-result" class="v3-aside" tabindex="-1" hidden>
+                    <h3 id="ry-ace-score"></h3>
+                    <p id="ace-context"></p>
+                    <p>It’s a count, not your story. It doesn’t know how often something happened, how hard it hit you or who showed up for you.</p>
+                    <p><strong>You don’t need a minimum score to deserve support.</strong> What did these questions miss? What’s affecting your day now? What would you like help with?</p>
+                    <a href="#anav-destiny">Take those questions to an appointment ↓</a>
+                  </div>
+                  <button class="ace-close" type="button" hidden>Clear and close</button>
+                </div>
+              </details>
+              <p class="ace-help"><a href="resources-trauma-therapy">Find trauma-informed support</a> · <a href="regulation-tools">Take a break with a grounding exercise</a></p>
+            </div>
+          </section>
+
+          <div id="rewrites" class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">Brain &amp; body</div>
+                <h2>What did you learn to do to get through it?</h2>
+                <p>For me, reading about stress, sleep, anxiety and substance use was like reading my own medical and psychological history. Each line was a piece of my life nobody had ever connected to where it started.</p>
+                <p>Think of a demolition derby car. Frame reinforced for impact. Accelerator welded down. Now try driving the damn thing to work.</p>
+                <p><strong>That’s how it felt to me.</strong> You can’t look at my ACE count and tell me what my brain looks like.</p>
+              <p>What I can tell you is that a brain that develops under constant threat isn’t a broken version of a normal brain. It did exactly what it was built to do in the house it was given.</p>
+              </div>
+              <div id="anav-brain">
+                <h3>What the research backs up</h3>
+                <p>Prolonged stress without enough support can affect how children’s stress responses develop and make learning or concentrating harder. A dependable adult can help. <a href="toxic-stress">Read about toxic stress</a>.</p>
+                <details>
+                  <summary>Coping, stress and physical health</summary>
+                  <p>There are several possible routes from early adversity to later health. Those include stress and immune responses, coping through substance use and the conditions people continue to live in. Researchers have found associations with heart and lung disease as well as mental health concerns.</p>
+                  <p>A pattern across thousands of people can’t tell you what caused your illness. Sleep problems, pain or trouble concentrating deserve attention in their own right. <a href="https://www.cdc.gov/aces/about/index.html">CDC overview ↗</a></p>
+                </details>
+                <details id="experts">
+                  <summary>Whose work helped me make sense of this?</summary>
+                  <p>Nadine Burke Harris brought the research into the exam room. Gabor Maté’s work asks about the pain behind substance use. Bessel van der Kolk, Peter Levine and Stephen Porges offer different ways of thinking about the body’s response to threat.</p>
+                  <p>They don’t all agree, and I don’t need them to. Read them and see what fits. <a href="resources-prominent-voices">Explore their work</a>.</p>
+                </details>
+              </div>
+            </section>
+          </div>
+
+          <section class="v3-band" id="relapse">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">Trauma &amp; relapse</div>
+                <h2>“Why the hell can’t I just stop?”</h2>
+                <p>If using was the quickest way you knew to turn the volume down, what happens when you take it away and the noise is still there?</p>
+                <p>That’s a conversation I wish more of us got to have in treatment. Trauma isn’t the whole picture for everyone. For a lot of us, it’s the part nobody asked about.</p>
+                <p><a href="trauma-addiction-evidence">Explore the evidence for treating PTSD and addiction together</a> or <a href="types-of-therapy">compare therapy options</a>.</p>
+              </div>
+              <div id="science-video" class="ace-video">
+                <a class="v3-video" href="https://www.youtube.com/watch?v=IMsAmWA7so0" target="_blank" rel="noopener noreferrer" aria-label="Watch Bessel van der Kolk on YouTube">
+                  <img src="https://img.youtube.com/vi/IMsAmWA7so0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" referrerpolicy="no-referrer">
+                  <span aria-hidden="true">▶</span>
                 </a>
-                <div class="ry-prose">
-<h2 class="ry-eyebrow-h"><span class="ry-hl">//</span> What Are ACEs?</h2>
-<p><a href="https://www.cdc.gov/violenceprevention/aces/about.html" target="_blank"><u>The Adverse Childhood Experiences (ACE)</u></a> framework helps us understand how <a href="what-is-trauma">early adversity echoes across a lifetime</a>. Not as bad memories. Not as emotional baggage you should have dealt with by now. As formative experiences that literally <a href="brain-on-fire">reshape how brains and bodies develop</a> — at the biological level, before you had any say in the matter.</p>
-<blockquote class="ry-pullquote">
-<p>For years, many of us have grappled with the same questions: <em>"Why the hell can't I just stop?"</em> <em>"What the hell is wrong with me?"</em> <em>"Why am I like this?"</em> The ACE framework is the closest thing to an honest answer most of us were never given.</p>
-</blockquote>
-<h2 class="ry-eyebrow-h">The Groundbreaking Study</h2>
-<p>In the late 1990s, Dr. Vincent Felitti and Dr. Robert Anda conducted the original ACE Study with more than 17,000 adults — most of them middle-class, educated, and privately insured. Not the group society typically flags as "high risk." That detail matters more than it might seem. <strong>The study revealed a direct, measurable link between <a href="critical-window">early adversity</a> — abuse, neglect, household dysfunction — and long-term outcomes in physical health, mental health, and behaviour. Across every demographic. In people nobody was looking at.</strong></p>
-<p>The ACE Study was my entry point into the science of trauma. Before my first session of <strong>Accelerated Resolution Therapy (ART)</strong>, I did what I always do — I researched. I found the study quickly, and had two reactions simultaneously.</p>
-<p>The first was a wave of validation. Someone had finally put science and hard evidence to what I'd felt intuitively for years. The second was anger — and it hasn't fully left. <em>"Why is no one talking about this in treatment centres?"</em> When I asked clinicians about ACEs, their casual <em>"oh yeah, we know about that"</em> floored me. You know about it. And you're still not leading with it. If this information hit me with the force it did, I knew it could do the same for others. So why wasn't it central — not optional? Why was I thirty-something years into my own story before anyone pointed me toward the beginning of it?</p>
-<p>For those of us who grew up asking <em>"Why can't I just stop?"</em> or <em>"What is wrong with me?"</em> — the ACE framework offers something rare: context. Not as an excuse. As an explanation. Our struggles are not random defects or moral failings. They are adaptations to environments we never should have had to survive.</p>
-<blockquote class="ry-pullquote">
-<p><strong>Important:</strong> ACEs are a <strong>probabilistic risk marker</strong>, not a destiny score. A higher score reflects <strong>higher odds</strong> of certain outcomes at the population level — not certainty for you as an individual. Think of the score as a <em>canary in the coal mine</em> — an early warning signal, not a prediction of collapse.</p>
-<p>ACEs also measure <em>exposure</em>, not experience. They do <strong>not capture severity, frequency, timing, duration, or the meaning of events</strong> — all of which strongly shape real-world impact. Two people can share the same score and carry very different biological and psychological burdens.</p>
-<p>Outcomes depend on protective factors, later-life environment, relationships, supports, and access to effective care. Use this page to understand <strong>why risk rises</strong> — not to assume your future is fixed and you're completely screwed (you're not).</p>
-</blockquote>
-<a class="ry-btn" href="https://www.cdc.gov/violenceprevention/aces/about.html" target="_blank">Learn more : ACE Study</a>
-                </div>
+                <a href="https://www.youtube.com/watch?v=IMsAmWA7so0" target="_blank" rel="noopener noreferrer">Bessel van der Kolk · The Body Keeps the Score ↗</a>
+                <p>This talk connected more dots for me than years of conventional treatment did.</p>
               </div>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+          </section>
 
-        <!-- ======================= TED TALK VIDEO ======================= -->
-        <section id="ted-talk">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center g-5">
-              <div class="col-12 col-lg-6">
-                <a class="ry-video-card" href="https://www.youtube.com/watch?v=95ovIJ3dsNk" rel="noopener" target="_blank" aria-label="Watch Dr. Nadine Burke Harris's TED Talk on Adverse Childhood Experiences on YouTube">
-                  <img src="https://img.youtube.com/vi/95ovIJ3dsNk/hqdefault.jpg" alt="Dr. Nadine Burke Harris - TED Talk on Adverse Childhood Experiences" loading="lazy" width="480" height="360">
-                  <span class="ry-video-card__play" aria-hidden="true"></span>
-                  <span class="ry-video-card__bar">Watch on YouTube</span>
-                </a>
-                <p class="ry-video-caption"><em>The first video I ever found on trauma and health. It was eye-opening &mdash; and genuinely infuriating &mdash; to realise this talk was already nearly a decade old, and the ACE Study behind it was from 1997. Almost thirty years of evidence. I was only just finding out.</em></p>
-              </div>
-              <div class="col-12 col-lg-6">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> When Awareness Hits Late</span>
-<h2 class="ry-eyebrow-h">If you only do <strong>one thing</strong> on this site — <strong>make it watching this video.</strong></h2>
-<p>When I first watched this talk by <strong>Dr. Nadine Burke Harris</strong>, it felt like someone had finally put language to everything I had lived. She laid out exactly how early adversity reshapes biology, alters brain development, and sets the trajectory for lifelong health outcomes. This single video became the epicentre of everything on this site — not just my understanding of addiction, but the first time I started to understand <em>myself.</em></p>
-<p>And then came the frustration. The talk was already almost ten years old when I found it. The research behind it — the original ACE Study — was from the late 1990s. Nearly thirty years of evidence sitting in plain sight, and nobody in medicine, education, or treatment had ever once handed it to me. Not once. I had to stumble onto it alone, in my thirties, while trying to figure out why my life looked the way it did.</p>
-<p>That frustration didn't go away. It became the fuel behind everything I've built here — a refusal to let this information stay buried in academic journals and TED playlists while people who needed it most kept asking the same unanswered questions I did. If it took me this long to find it, how many others are still searching?</p>
-<p>This talk remains one of the most powerful entry points for understanding how trauma embeds itself in the body — and why awareness, as unglamorous as it sounds, is often the first real act of recovery.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== ALBERTA (split band) ==================== -->
-        <section class="ry-split" id="alberta">
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> Provincial Perspective</span>
-<h2 class="ry-eyebrow-h">The <span class="ry-hl">Alberta</span> ACE Study</h2>
-<h3>Local data, global implications</h3>
-<p>Surprised by the ACE Study? You may be equally surprised to learn Alberta ran its own version. In 2013–2014, the province conducted a population-based ACE survey with just over <strong>1,200 adult participants</strong> from across Alberta — and the findings didn't just mirror the U.S. data. They confirmed it. More than half of Albertans reported at least one ACE. Roughly one in eight reported four or more. The survey also confirmed the <span class="ry-hl">dose-response effect</span>: the higher the ACE score, the higher the rates of depression, substance use, chronic disease, and shortened lifespan. Here. In this province. In our communities.</p>
-<p>These results make one thing impossible to dismiss: ACEs are not an American problem, a big-city problem, or a problem confined to the populations we've decided to label as "at risk." They appear in <strong>every community</strong> — including ours, including the ones that look fine from the outside. Trauma is not rare. It is measurable, it is impactful, and the fact that it remains so poorly understood in our schools, our clinics, and our treatment programmes is not an accident. It's a choice we keep making by default.</p>
-<a class="ry-btn" href="https://policywise.com/wp-content/uploads/resources/2016/07/345_ALBERTA_ADVERSE_CHILDHOOD_EXPERIENCES_SURVEY_FINAL_JULY_2014.pdf" target="_blank">Learn More : Alberta ACE Study</a>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/alberta-ace.webp');"></div>
-        </section>
-
-        <!-- ======================= AT A GLANCE ======================= -->
-        <section id="about">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> At a Glance</span>
-<h2 class="ry-eyebrow-h">U.S. and Alberta <span class="ry-hl">ACEs</span> at a Glance</h2>
-<h3>One pattern, two datasets.</h3>
-<p>Both the U.S. and Alberta ACE studies found most people had at least one ACE, and roughly one in eight carried four or more. Two different populations, decades apart. Same pattern.</p>
-<p>As scores rise, risk rises — higher rates of depression, substance use, suicide attempts, and chronic disease. This isn't correlation dressed up as causation. It's a dose-response relationship: more exposure, more impact, measured consistently across thousands of people in multiple countries.</p>
-<p>The core message is uncomfortable but unmistakable: trauma is not rare, not confined, and not someone else's problem. It shows up in every dataset we bother to look at. The question has never been whether it's there. It's why we keep <span class="ry-hl">treating symptoms</span> instead of <span class="ry-hl">addressing causes</span>.</p>
-<ul>
-<li><strong>Common:</strong> Most people report at least one ACE</li>
-<li><strong>Tipping Point:</strong> Risk accelerates sharply at higher scores</li>
-<li><strong>Actionable:</strong> Understanding context changes how we approach care</li>
-</ul>
-                </div>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-spec-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));">
-
-                  <article class="ry-spec-card ry-reveal" data-reveal="left">
-                    <span class="ry-spec-card__name">United States</span>
-                    <span class="ry-spec-card__role">Original ACE Study (CDC&ndash;Kaiser) &mdash; the foundational signal</span>
-                    <div class="ry-statgrid">
-                      <div class="ry-statcard">
-                        <p class="ry-statcard__label">Population with &ge; 1 ACE</p>
-                        <p class="ry-statcard__value">~64%</p>
-                        <p class="ry-statcard__desc">Nearly two-thirds reported at least one.</p>
-                      </div>
-                      <div class="ry-statcard">
-                        <p class="ry-statcard__label">Population with &ge; 4 ACEs</p>
-                        <p class="ry-statcard__value">~12.5%</p>
-                        <p class="ry-statcard__desc">(1 in 8) Sharp risk increase.</p>
-                      </div>
-                    </div>
-                    <p class="ry-statcard__desc" style="margin-top:18px;">Higher ACEs linked to: Mental illness, addiction, heart &amp; lung disease, shortened lifespan.</p>
-                    <p style="margin:14px 0 0;"><a class="ry-btn" href="https://www.cdc.gov/violenceprevention/aces/about.html" rel="noopener" target="_blank">Learn More: Original CDC-Kaiser Study &rarr;</a></p>
-                  </article>
-
-                  <article class="ry-spec-card ry-reveal" data-reveal="right" style="--i:1">
-                    <span class="ry-spec-card__name">Alberta</span>
-                    <span class="ry-spec-card__role">2014 ACE Survey &mdash; local data, same pattern</span>
-                    <div class="ry-statgrid">
-                      <div class="ry-statcard">
-                        <p class="ry-statcard__label">Population with &ge; 1 ACE</p>
-                        <p class="ry-statcard__value">~55%</p>
-                        <p class="ry-statcard__desc">Over half of Albertans reported at least one.</p>
-                      </div>
-                      <div class="ry-statcard">
-                        <p class="ry-statcard__label">Population with &ge; 4 ACEs</p>
-                        <p class="ry-statcard__value">~11.8%</p>
-                        <p class="ry-statcard__desc">(1 in 8.5) Risk pattern confirmed.</p>
-                      </div>
-                    </div>
-                    <p class="ry-statcard__desc" style="margin-top:18px;">Higher ACEs linked to: Depression, substance use, chronic disease, shortened lifespan.</p>
-                    <p style="margin:14px 0 0;"><a class="ry-btn" href="https://www.cmajopen.ca/content/9/1/E158" rel="noopener" target="_blank">Learn More: Prevalence Among AB Adults &rarr;</a></p>
-                  </article>
-
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ===================== CAUSE AND EFFECT ===================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="anav-causes">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center g-5">
-              <div class="col-12 col-lg-5">
-                <figure class="ry-concept ry-concept--flip ry-concept--plate" style="--ry-notch:44px">
-                  <img src="images/webp/trauma-yelling.webp" alt="Illustration of an adult shouting over a child" width="500" height="500" loading="lazy" decoding="async">
-                </figure>
-              </div>
-              <div class="col-12 col-lg-7">
-                <div class="ry-prose">
-<span class="ry-section-eyebrow"><i>//</i> The Categories of Adversity</span>
-<h2 class="ry-eyebrow-h">The Cause and Effect of <span class="ry-hl">Childhood Trauma</span></h2>
-<p class="sm-w-100">The study identified ten forms of adversity across three categories: abuse, neglect, and household challenges. Each "yes" counted as one point — a score from 0 to 10. Simple on paper. Anything but simple to live.</p>
-<p class="sm-w-100">*One important limitation worth naming: this score counts the <em>number of types</em> of adversity, <em><u>not the severity, frequency, or duration of the events themselves.</u></em> Two people can share the same score and carry very different burdens. The number is a starting point, not the whole story.</p>
-<p class="sm-w-100">The higher the score, the greater the exposure to developmental trauma — and the greater the measurable impact on health, behaviour, and biology. Not as a moral judgement. As a documented pattern across tens of thousands of lives.</p>
-<h3>The 10 Adverse Childhood Experiences</h3>
-<ul class="no-margin list-style-none">
-<li> Physical abuse</li>
-<li> Emotional abuse</li>
-<li> Sexual abuse</li>
-<li> Physical neglect</li>
-<li> Emotional neglect</li>
-<li> Witnessing domestic violence</li>
-<li> Substance use in the household</li>
-<li> Mental illness in the household</li>
-<li> Parental separation or divorce</li>
-<li> Incarcerated family member</li>
-</ul>
-<p><strong>Two-thirds</strong> of participants reported at least one ACE. <span class="ry-hl">Risk rises as scores climb</span> — a clear, consistent dose–response pattern that held across every demographic the study examined. This was not a fringe finding. It was the main event.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div><!-- /.ry-ashfield -->
-
-
-        <!-- ======================== FEATURED QUOTE ======================== -->
-        <section class="ry-quote-section ry-sh-quote" aria-label="Featured quote">
-          <div class="ry-quote-pattern" aria-hidden="true"></div>
-          <div class="container sk__py-m text-center ry-z2">
-            <div class="row justify-content-center"><div class="col-lg-9 col-md-11">
-              <h4 class="text-white fw-normal mb-3">Adverse Childhood Experiences (ACEs) are the single greatest unaddressed public health threat facing our nation today.</h4>
-              <p class="ry-quote-cite mb-0">Dr. Robert Block, Former President &mdash; American Academy of Pediatrics</p>
-            </div></div>
-          </div>
-        </section>
-
-        <!-- ================ TIER CARDS + ODDS RATIO CHART ================ -->
-        <section class="ry-diptych-section" id="anav-risk">
-          <div class="ry-diptych-section__bg" style="background-image:url('images/webp/neural-bg.webp');"></div>
-          <div class="ry-diptych-section__scrim"></div>
-          <div class="container sk__py-l position-relative">
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-note ry-prose">
-                  <span class="ry-note__label">How to read these tiers</span>
-                  <p>These groupings are not diagnoses, predictions, or sentences. They reflect <strong>statistical risk gradients</strong> observed across large population studies &mdash; meaning they describe what tends to happen at the population level, not what will happen to you specifically. Individual outcomes vary widely depending on protective factors, timing, the meaning of events, and access to support. Your number is a starting point for understanding. It is not a ceiling.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-tiers">
-                  <article class="ry-tier ry-reveal" data-reveal="left" style="--i:0">
-                    <div class="ry-tier__head">
-                      <span class="ry-tier__mark" aria-hidden="true">&#9679;</span>
-                      <span class="ry-tier__eyebrow">ACE Score</span>
-                      <p class="ry-tier__range">0 – 3</p>
-                      <span class="ry-tier__risk">Lower Risk for
-                Toxic Stress</span>
-                    </div>
-                    <div class="ry-tier__body"><ul>
-                      <li><p><strong class="ry-hl">Clinical Frame:</strong> ACEs Aware classifies adults with ACE scores of 0–3 and no ACE-associated health conditions as lower risk.</p></li>
-                      <li><p><strong class="ry-hl">Still Relevant:</strong> Lower risk does not mean no impact; severity, timing, and protective factors still matter.</p></li>
-                      <li><p><strong class="ry-hl">Care Focus:</strong> Education about ACEs, toxic stress, resilience, and buffering supports.</p></li>
-                      <li><p><strong class="ry-hl">Not Destiny:</strong> This is a screening category, not a diagnosis or personal prediction.</p></li>
-                    </ul></div>
-                  </article>
-                  <article class="ry-tier ry-tier--mid ry-reveal" data-reveal="up" style="--i:1">
-                    <div class="ry-tier__head">
-                      <span class="ry-tier__mark" aria-hidden="true">&#9650;</span>
-                      <span class="ry-tier__eyebrow">ACE Score</span>
-                      <p class="ry-tier__range">1 – 3</p>
-                      <span class="ry-tier__risk">Intermediate Risk When Symptoms Are Present</span>
-                    </div>
-                    <div class="ry-tier__body"><ul>
-                      <li><p><strong class="ry-hl">Clinical Frame:</strong> ACEs Aware classifies adults with 1–3 ACEs and at least one ACE-associated health condition as intermediate risk.</p></li>
-                      <li><p><strong class="ry-hl">Examples:</strong> Depression, anxiety, sleep disturbance, headaches, chronic pain, substance use, or chronic disease may raise concern.</p></li>
-                      <li><p><strong class="ry-hl">Care Focus:</strong> Assess protective factors and link to support services or treatment when appropriate.</p></li>
-                      <li><p><strong class="ry-hl">Key Point:</strong> The score matters, but the score plus current health picture matters more.</p></li>
-                    </ul></div>
-                  </article>
-                  <article class="ry-tier ry-tier--high ry-reveal" data-reveal="right" style="--i:2">
-                    <div class="ry-tier__head">
-                      <span class="ry-tier__mark" aria-hidden="true">&#9632;</span>
-                      <span class="ry-tier__eyebrow">ACE Score</span>
-                      <p class="ry-tier__range">4+</p>
-                      <span class="ry-tier__risk">High Risk for Toxic Stress Physiology</span>
-                    </div>
-                    <div class="ry-tier__body"><ul>
-                      <li><p><strong class="ry-hl">Clinical Frame:</strong> ACEs Aware classifies an adult ACE score of 4+ as high risk for toxic stress physiology.</p></li>
-                      <li><p><strong class="ry-hl">Mental Health:</strong> Higher odds of depression, anxiety, PTSD, suicidal ideation, and suicide attempts.</p></li>
-                      <li><p><strong class="ry-hl">Substance Use:</strong> Higher odds of alcohol use, illicit drug use, cannabis use, and injected drug/crack cocaine/heroin use.</p></li>
-                      <li><p><strong class="ry-hl">Physical Health:</strong> Higher odds of cardiovascular disease, COPD, asthma, obesity, cancer, stroke, and other chronic conditions.</p></li>
-                    </ul></div>
-                  </article>
-                </div>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <div class="ry-callout" style="margin-top:56px;">
-                  <span class="ry-callout__eyebrow">// Adult ACE-associated health conditions</span>
-                  <h3 class="ry-callout__title">The odds, laid out</h3>
-
-                  <div class="ry-barchart">
-                    <div class="ry-barchart__legend">
-                      <span><span class="ry-barchart__dot" style="background:var(--bar-mental)"></span>Mental health</span>
-                      <span><span class="ry-barchart__dot" style="background:var(--bar-substance)"></span>Substance use</span>
-                      <span><span class="ry-barchart__dot" style="background:var(--bar-violence)"></span>Violence / safety</span>
-                      <span><span class="ry-barchart__dot" style="background:var(--bar-physical)"></span>Physical health</span>
-                    </div>
-                    <ol class="ry-barchart__rows">
-                      <div class="ry-barchart__grid" aria-hidden="true"><i style="--at:10"></i><i style="--at:20"></i><i style="--at:30"></i><i style="--at:40"></i></div>
-                    <li class="ry-barchart__row" style="--v:37.5; --i:0">
-                      <span class="ry-barchart__label">Suicide attempts</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="violence"></span></span>
-                      <span class="ry-barchart__value">37.5&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:11.0; --i:1">
-                      <span class="ry-barchart__label">Cannabis use</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="substance"></span></span>
-                      <span class="ry-barchart__value">11&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:10.5; --i:2">
-                      <span class="ry-barchart__label">Suicidal ideation</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="mental"></span></span>
-                      <span class="ry-barchart__value">10.5&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:10.2; --i:3">
-                      <span class="ry-barchart__label">Injected drug, crack, or heroin use</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="substance"></span></span>
-                      <span class="ry-barchart__value">10.2&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:8.1; --i:4">
-                      <span class="ry-barchart__label">Violence perpetration</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="violence"></span></span>
-                      <span class="ry-barchart__value">8.1&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:7.5; --i:5">
-                      <span class="ry-barchart__label">Violence victimization</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="violence"></span></span>
-                      <span class="ry-barchart__value">7.5&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:6.9; --i:6">
-                      <span class="ry-barchart__label">Alcohol use</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="substance"></span></span>
-                      <span class="ry-barchart__value">6.9&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:5.2; --i:7">
-                      <span class="ry-barchart__label">Illicit drug use</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="substance"></span></span>
-                      <span class="ry-barchart__value">5.2&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:4.7; --i:8">
-                      <span class="ry-barchart__label">Depression</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="mental"></span></span>
-                      <span class="ry-barchart__value">4.7&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:4.5; --i:9">
-                      <span class="ry-barchart__label">PTSD</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="mental"></span></span>
-                      <span class="ry-barchart__value">4.5&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:3.7; --i:10">
-                      <span class="ry-barchart__label">Anxiety</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="mental"></span></span>
-                      <span class="ry-barchart__value">3.7&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:3.1; --i:11">
-                      <span class="ry-barchart__label">COPD</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="physical"></span></span>
-                      <span class="ry-barchart__value">3.1&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:2.3; --i:12">
-                      <span class="ry-barchart__label">Cancer, any</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="physical"></span></span>
-                      <span class="ry-barchart__value">2.3&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:2.2; --i:13">
-                      <span class="ry-barchart__label">Asthma</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="physical"></span></span>
-                      <span class="ry-barchart__value">2.2&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:2.1; --i:14">
-                      <span class="ry-barchart__label">Cardiovascular disease</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="physical"></span></span>
-                      <span class="ry-barchart__value">2.1&times;</span>
-                    </li>
-                    <li class="ry-barchart__row" style="--v:2.1; --i:15">
-                      <span class="ry-barchart__label">Obesity</span>
-                      <span class="ry-barchart__track"><span class="ry-barchart__bar" data-group="physical"></span></span>
-                      <span class="ry-barchart__value">2.1&times;</span>
-                    </li>
-                    </ol>
-                    <div class="ry-barchart__axis" aria-hidden="true">
-                      <div class="ry-barchart__ticks"><b style="--at:0">0&times;</b><b style="--at:10">10&times;</b><b style="--at:20">20&times;</b><b style="--at:30">30&times;</b><b style="--at:40">40&times;</b></div>
-                    </div>
-                    <p class="ry-barchart__caption">Odds ratio compared with an ACE score of 0</p>
-                  </div>
-
-                  <div class="ry-chartnote">
-                    <p><strong>How to read this chart:</strong> These are odds ratios from the ACEs Aware adult ACE-associated health conditions table. They compare adults with <strong>&gt;4 ACEs</strong> to adults with <strong>0 ACEs</strong>, except where the ACEs Aware table specifies otherwise. Odds ratios describe population-level association, not individual destiny.</p>
-                  </div>
-
-                  <div class="ry-statgrid">
-                    <div class="ry-statcard">
-                      <p class="ry-statcard__label">The most harrowing finding</p>
-                      <p class="ry-statcard__value">18.5 years</p>
-                      <p class="ry-statcard__desc">Among participants who died during the CDC-Kaiser ACE mortality follow-up, average age at death was 60.6 years for those with an ACE score of 6 or more and 79.1 years for those with a score of 0. The analysis counted eight ACE categories. This association is not an individual prediction. Source: Brown et al., 2009.</p>
-                    </div>
-                    <div class="ry-statcard">
-                      <p class="ry-statcard__label">Highest listed association</p>
-                      <p class="ry-statcard__value">37.5&times;</p>
-                      <p class="ry-statcard__desc">Suicide attempts were listed at OR 37.5 in the ACEs Aware adult table. This is an association, not a personal prediction.</p>
-                    </div>
-                    <div class="ry-statcard">
-                      <p class="ry-statcard__label">Substance-use signal</p>
-                      <p class="ry-statcard__value">10.2&times;</p>
-                      <p class="ry-statcard__desc">Injected drug, crack cocaine, or heroin use was listed at OR 10.2; cannabis use was listed at OR 11.0.</p>
-                    </div>
-                  </div>
-
-                  <div class="ry-alertcard">
-                    <p class="ry-alertcard__label">ACE score 4 or higher</p>
-                    <p>ACEs Aware classifies adult ACE scores of <strong>4+</strong> as <strong>high risk for toxic stress physiology</strong>, even without a current ACE-associated health condition. The response is not panic &mdash; it is education, protective-factor assessment, and support.</p>
-                  </div>
-
-                  <div class="ry-footnotes">
-                    <p>Source: ACEs Aware, <em>ACE Screening Clinical Workflows, ACEs and Toxic Stress Risk Assessment Algorithm, and ACE-Associated Health Conditions: For Pediatrics and Adults</em>, April 2020.</p>
-                    <p>Adult odds ratios shown here are taken from the ACE-Associated Health Conditions: Adults table. The table notes that odds ratios compare outcomes in individuals with &gt;4 ACEs to those with 0 ACEs, except where specified.</p>
-                    <p>This section intentionally removes the older ACE 6+ life-expectancy and subgroup figures so the chart stays aligned with ACEs Aware as the primary source.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ======================== MY ACE SCORE ======================== -->
-        <section id="anav-myscore">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-<h2 class="ry-eyebrow-h"><span class="ry-hl">//</span> My ACE Score: A Personal Truth &amp; Generational Echo</h2>
-<p>When I first took the ACE test, my score was seven — possibly eight (unable to confirm, as the relevant party is now deceased). The number itself didn't surprise me. But seeing my childhood distilled into a single digit landed like a punch to the gut — not because it was shocking, but because it was so perfectly, clinically accurate. It also made something else impossible to ignore: <span class="ry-hl">trauma doesn't stop with one generation.</span> My mother's score would almost certainly have been higher than mine. She carried many of the same afflictions I do. She died at fifty.</p>
-<p>High ACE scores don't just predict risky behaviour — they reshape biology. They <a href="toxic-stress">rewire the stress response</a>, disrupt immune function, and alter the actual architecture of the developing brain. Not metaphorically. Measurably. This is why I often say:</p>
-<blockquote class="ry-pullquote"><p>
-            "I didn't build my nervous system for peace. I built it for war."
-          </p></blockquote>
-<div class="mx-auto mx-md-0"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE SELF-TEST ==================== -->
-        <section id="ace-tool">
-          <div class="container sk__py-l">
-            <div class="row align-items-start justify-content-center g-5">
-              <div class="col-12 col-lg-5">
-                <figure class="ry-concept">
-                  <img src="images/webp/ace-test.webp" alt="The ACE questionnaire" width="900" height="900" loading="lazy" decoding="async">
-                </figure>
-              </div>
-              <div class="col-12 col-lg-7">
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h">The ACE Questionnaire</h2>
-                </div>
-                <div class="ry-ace">
-                  <div class="ry-ace__warning" role="note">
-                    <span class="ry-ace__warning-label">Warning</span>
-                    <span class="ry-ace__warning-text">Some of these questions may trigger difficult emotions. Consider having support in place before answering.</span>
-                  </div>
-                  <div class="ry-prose" style="margin-bottom:22px;">
-                    <p><strong>Instructions:</strong> Answer <em>Yes</em> or <em>No</em> based on your experiences before age eighteen. Each &ldquo;Yes&rdquo; equals one point. There are no right answers here &mdash; only honest ones.</p>
-                  </div>
-                  <form id="ry-ace-form" novalidate>
-                    <ol class="ry-ace__list">
-                    <li>
-                      <span class="ry-ace__q">Did a parent or adult in your household often insult, humiliate, or threaten you?</span>
-                      <label class="ry-ace__toggle">
-                        <input type="checkbox" name="q1" aria-label="Question 1: yes">
-                        <span class="ry-ace__track"></span>
-                        <span class="ry-ace__state">No</span>
-                      </label>
-                    </li>
-                    <li>
-                      <span class="ry-ace__q">Were you often pushed, slapped, grabbed, or hit hard enough to leave marks or injuries?</span>
-                      <label class="ry-ace__toggle">
-                        <input type="checkbox" name="q2" aria-label="Question 2: yes">
-                        <span class="ry-ace__track"></span>
-                        <span class="ry-ace__state">No</span>
-                      </label>
-                    </li>
-                    <li>
-                      <span class="ry-ace__q">Did an older person ever touch you sexually or pressure you into sexual activity?</span>
-                      <label class="ry-ace__toggle">
-                        <input type="checkbox" name="q3" aria-label="Question 3: yes">
-                        <span class="ry-ace__track"></span>
-                        <span class="ry-ace__state">No</span>
-                      </label>
-                    </li>
-                    <li>
-                      <span class="ry-ace__q">Did you often feel unloved, unsupported, or unimportant in your family?</span>
-                      <label class="ry-ace__toggle">
-                        <input type="checkbox" name="q4" aria-label="Question 4: yes">
-                        <span class="ry-ace__track"></span>
-                        <span class="ry-ace__state">No</span>
-                      </label>
-                    </li>
-                    <li>
-                      <span class="ry-ace__q">Did you often go without enough food, clean clothes, medical care, or basic protection?</span>
-                      <label class="ry-ace__toggle">
-                        <input type="checkbox" name="q5" aria-label="Question 5: yes">
-                        <span class="ry-ace__track"></span>
-                        <span class="ry-ace__state">No</span>
-                      </label>
-                    </li>
-                    <li>
-                      <span class="ry-ace__q">Were your parents ever separated or divorced?</span>
-                      <label class="ry-ace__toggle">
-                        <input type="checkbox" name="q6" aria-label="Question 6: yes">
-                        <span class="ry-ace__track"></span>
-                        <span class="ry-ace__state">No</span>
-                      </label>
-                    </li>
-                    <li>
-                      <span class="ry-ace__q">Did your mother, stepmother, or caregiver experience physical violence at home?</span>
-                      <label class="ry-ace__toggle">
-                        <input type="checkbox" name="q7" aria-label="Question 7: yes">
-                        <span class="ry-ace__track"></span>
-                        <span class="ry-ace__state">No</span>
-                      </label>
-                    </li>
-                    <li>
-                      <span class="ry-ace__q">Did you live with someone who misused alcohol or drugs?</span>
-                      <label class="ry-ace__toggle">
-                        <input type="checkbox" name="q8" aria-label="Question 8: yes">
-                        <span class="ry-ace__track"></span>
-                        <span class="ry-ace__state">No</span>
-                      </label>
-                    </li>
-                    <li>
-                      <span class="ry-ace__q">Did you live with someone who struggled with serious mental illness or attempted suicide?</span>
-                      <label class="ry-ace__toggle">
-                        <input type="checkbox" name="q9" aria-label="Question 9: yes">
-                        <span class="ry-ace__track"></span>
-                        <span class="ry-ace__state">No</span>
-                      </label>
-                    </li>
-                    <li>
-                      <span class="ry-ace__q">Did a household member ever go to jail or prison?</span>
-                      <label class="ry-ace__toggle">
-                        <input type="checkbox" name="q10" aria-label="Question 10: yes">
-                        <span class="ry-ace__track"></span>
-                        <span class="ry-ace__state">No</span>
-                      </label>
-                    </li>
-                    </ol>
-                    <div class="ry-ace__actions">
-                      <div class="ry-ace__score">
-                        <div class="ry-ace__badge" aria-live="polite" aria-atomic="true">Score: <strong id="ry-ace-score">0</strong> / 10</div>
-                        <div class="ry-ace__meter" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" aria-label="ACE score">
-                          <span id="ry-ace-bar"></span>
-                        </div>
-                      </div>
-                      <button class="ry-ace__btn ry-ace__btn--primary" type="submit">See my results</button>
-                      <button class="ry-ace__btn ry-ace__btn--ghost" type="button" id="ry-ace-clear">Clear</button>
-                    </div>
-                  </form>
-                  <div class="ry-ace__result ry-prose" id="ry-ace-result" hidden></div>
-
-                  <div class="ry-callout ry-prose" style="margin-top:28px;">
-                    <span class="ry-callout__eyebrow">Important Note on ACE Scoring</span>
-                    <p>The ACE questionnaire is a screening tool, not a diagnosis. Each category counts as one point whether it happened once or many times, and the total score does not measure severity, frequency, or the full impact of your experiences. Research shows that higher scores are linked to greater health risks at the population level (especially 4+), but even a single ACE can leave lasting effects depending on the person and their circumstances. If your score resonates with your struggles, consider reaching out to a trauma-informed professional who can help you process it safely and begin healing. You deserve that support.</p>
-                    <p style="margin-bottom:0;"><a href="resources-trauma-therapy">Find trauma-informed help &rarr;</a></p>
-                  </div>
-                </div>
-                <p class="ry-video-caption" style="margin-top:16px;">Nothing you enter here is saved, sent, or tracked. Your answers exist only in this page and disappear when you close it.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ================== HOW ADVERSITY REWRITES ================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="rewrites">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-<span class="ry-section-eyebrow"><i>//</i> The Fallout of Trauma</span>
-<h2 class="ry-eyebrow-h">How Early Adversity Rewrites the Body and Mind</h2>
-<p><strong>A note on evidence:</strong> Research linking ACEs to later outcomes varies in strength. Some associations are robustly supported across large population studies. Others are grounded in plausible biological mechanisms and emerging evidence. This page reflects that full spectrum — not all links are equally established, and none are universal. The goal is an honest picture, not a clean one.</p>
-<p>The consequences of Adverse Childhood Experiences reach far beyond emotion — and far beyond what most people are ever told. The persistent activation of the body's stress response, known as <a href="toxic-stress">toxic stress</a>, doesn't stay psychological. It becomes biology: disrupting hormones, degrading immune function, and altering the physical architecture of the developing brain. The body keeps the score whether anyone is paying attention or not.</p>
-<p><strong>Read this list correctly:</strong> These are <strong>population-level risk associations</strong>, not guarantees for any one person. Most links run through a handful of repeat pathways: <strong>stress biology</strong>, <strong>coping behaviours</strong>, and <strong>inflammation</strong>. Understanding the pathway is what makes it possible to interrupt it.</p>
-<ul class="p-0 ry-health-list">
-<li class="ry-health-divider">Pathway 1: Coping + behaviour adaptations</li>
-<li><span class="ry-health-title">Substance use and addiction:</span> <span class="ry-health-body">Often arises as an attempt to self-medicate emotional pain and regulate an overactive nervous system.</span></li>
-<li><span class="ry-health-title">High-risk sexual behaviours:</span> <span class="ry-health-body">Often serve as attempts to feel <a href="connection">connection</a>, safety, or intense sensation to counter emotional numbness or distress.</span></li>
-<li><span class="ry-health-title">Obesity and eating disorders:</span> <span class="ry-health-body">Can develop as coping strategies (emotional eating) or through metabolic changes caused by chronic stress.</span></li>
-<li class="ry-health-divider">Pathway 2: Stress-system dysregulation (brain + hormones)</li>
-<li><span class="ry-health-title">Chronic anxiety and depression:</span> <span class="ry-health-body">Driven by persistent <strong>HPA axis</strong> activation and dysregulated brain chemistry, increasing vulnerability to mood disorders.</span></li>
-<li><span class="ry-health-title">PTSD and complex trauma:</span> <span class="ry-health-body">Trauma is one of the strongest known risk factors, keeping the body trapped in a past survival state.</span></li>
-<li><span class="ry-health-title">Suicidal thoughts and attempts:</span> <span class="ry-health-body">High ACE scores can multiply risk, reflecting the despair and hopelessness that can follow unhealed trauma.</span></li>
-<li><span class="ry-health-title">Memory and concentration issues:</span> <span class="ry-health-body">Chronic stress can impair the <strong>prefrontal cortex (PFC)</strong> and <strong>hippocampus</strong> — areas critical for planning, focus, and memory.</span></li>
-<li><span class="ry-health-title">Sleep disturbances &amp; insomnia:</span> <span class="ry-health-body">A hyper-activated nervous system can block the deep restorative sleep the body needs to repair and regulate.</span></li>
-<li class="ry-health-divider">Pathway 3: Inflammation + long-term wear-and-tear</li>
-<li><span class="ry-health-title">Heart disease &amp; hypertension:</span> <span class="ry-health-body">Toxic stress can damage blood vessels and keep blood pressure chronically elevated, increasing cardiovascular risk.</span></li>
-<li><span class="ry-health-title">Lung disease (even in non-smokers):</span> <span class="ry-health-body">Chronic inflammation may reduce immune function and lung capacity over time.</span></li>
-<li><span class="ry-health-title">Diabetes &amp; metabolic disorders:</span> <span class="ry-health-body">Prolonged cortisol elevation and inflammation can disrupt glucose metabolism and insulin sensitivity.</span></li>
-<li><span class="ry-health-title">Cancer:</span> <span class="ry-health-body">Systemic inflammation and dysregulated cell repair associated with chronic stress can contribute to increased cancer risk over time.</span></li>
-<li><span class="ry-health-title">Autoimmune disease:</span> <span class="ry-health-body">Chronic stress keeps the immune system on permanent high alert — increasing the chance it eventually misfires against the body itself.</span></li>
-<li><span class="ry-health-title">Chronic pain &amp; fibromyalgia:</span> <span class="ry-health-body">Pain can become centralised in the nervous system after prolonged hypervigilance — not just from tissue damage, but from a system that never learned it was safe to stand down.</span></li>
-</ul>
-<p>"Does any of this sound familiar? For me, it was like reading my own medical and psychological history — each line a piece of my life that had never once been connected to where it actually started."</p>
-<div class="mx-auto"></div>
-<div class="ry-implication">
-<div class="ry-implication-kicker"><p>
-<span class="ry-hl">//</span> One testable implication
-            </p></div>
-<p>If early adversity primarily affects health and addiction through stress-system dysregulation, then treatments that restore regulation should reduce relapse and symptom severity — even when abstinence-only or insight-based approaches fall short. Which means the question isn't just <em>what</em> someone is struggling with. It's <em>what their nervous system learned to do to survive</em> — and whether anyone has ever helped them unlearn it.</p>
-</div>
-<p><strong>Risk is not a verdict —</strong> it's information you can act on. The fact that most people never receive it is the problem <a href="start-here">this entire site exists</a> to push back against.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div><!-- /.ry-ashfield -->
-
-        <!-- ==================== REWIRED BRAIN & BODY ==================== -->
-        <section id="anav-brain">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center g-5">
-              <div class="col-12 col-lg-7">
-                <div class="ry-prose">
-<h2 class="ry-eyebrow-h"><span class="ry-hl">//</span> The Rewired Brain &amp; Body: Understanding the Impact</h2>
-<p>Research by Dr. Bessel van der Kolk shows how chronic stress during key developmental years — especially ages zero to five — wires the brain for survival rather than balance. Not as a metaphor. As a measurable neurological outcome. The brain that develops under chronic threat is not a broken version of a normal brain. It is a brain that did exactly what it was designed to do in the environment it was given.</p>
-<ul class="p-0">
-<li>The <strong>amygdala</strong> becomes hyperactive — scanning constantly for threat</li>
-<li>The <strong>prefrontal cortex</strong> under-develops — impairing planning, regulation, and impulse control</li>
-<li>The <strong>HPA axis</strong> stays on constant alert — flooding the body with cortisol long after the danger has passed</li>
-</ul>
-<p>Think of it this way. A brain that developed in safety is like a family sedan — balanced steering, reliable brakes, a tuned engine built for the long road. A brain wired for survival is more like a demolition derby car. The accelerator is welded down. The alarm system never shuts off. The frame is reinforced for impact. And the brakes — the impulse control, the ability to pause before reacting — were barely built in the first place. It's a machine perfectly engineered for surviving chaos. It is exhausting and destructive to drive through ordinary life. And nobody who built it ever asked if that's what you wanted.</p>
-                </div>
-              </div>
-              <div class="col-12 col-lg-5">
-                <figure class="ry-concept ry-concept--plate" style="--ry-notch:44px">
-                  <img src="images/webp/childhood-trauma-brain-2.webp" alt="Diagram showing how childhood trauma can shape brain development and stress response" width="1000" height="750" loading="lazy" decoding="async">
-                </figure>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ===================== WHAT THE EXPERTS SAY ===================== -->
-        <section id="experts">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center g-5">
-              <div class="col-12 col-lg-5">
-                <figure class="ry-concept ry-concept--flip" style="--ry-notch:44px">
-                  <img src="images/webp/damaged-organs.webp" alt="Illustration of organs affected by chronic stress" width="625" height="725" loading="lazy" decoding="async">
-                </figure>
-              </div>
-              <div class="col-12 col-lg-7">
-                <div class="ry-prose">
-<span class="ry-section-eyebrow"><i>//</i> ACEs and Addiction</span>
-<h2 class="ry-eyebrow-h">What the Experts Say</h2>
-<p>These are not fringe voices or alternative theories. They are some of the most cited researchers and clinicians in the fields of trauma, addiction, and developmental health. What they share — across different disciplines, different countries, different decades of work — is the same conclusion: addiction is not a moral failing. It is a predictable response to unbearable conditions.</p><p>Dr. Gabor Maté — Vancouver physician and addiction specialist
-</p><ul class="p-0">
-<li>Core question: <em>"Not why the addiction — why the pain?"</em> It reframes everything.</li>
-<li>Addiction is not a disease to be shamed or a weakness to be overcome. It is an attempt to self-medicate pain that nobody treated.</li>
-<li><em>"Addiction is a normal response to an abnormal situation. The trauma of early childhood is the abnormal situation. The addiction is the person's attempt to cope with the pain of that."</em></li>
-</ul><p>
-Dr. Bessel van der Kolk — psychiatrist, author of <em>The Body Keeps the Score</em>
-</p><ul class="p-0">
-<li>Trauma is not a memory. It is a physiological imprint — stored in the body, not just the mind.</li>
-<li>Addiction often arises as an attempt to turn down an overactive alarm system, or to escape the numbness of emotional shutdown.</li>
-<li><em>"Trauma is not the story of something that happened back then. It's the current imprint of that pain, horror, and fear living inside people."</em></li>
-</ul><p>
-Dr. Peter Levine (Somatic Experiencing) &amp; Dr. Stephen Porges (Polyvagal Theory)
-</p><ul class="p-0">
-<li>Levine: Trauma is undischarged survival energy trapped in the body. Substances can be an attempt to release or numb what the nervous system never got to complete.</li>
-<li>Porges: Trauma locks people into survival states — fight-or-flight or full shutdown. Addiction can be a desperate attempt to reach the calm and connection the nervous system was never allowed to find on its own.</li>
-</ul><p>
-Dr. Nadine Burke Harris — pediatrician, public health leader, author
-</p><ul class="p-0">
-<li>Discovered the <a href="https://www.cdc.gov/aces/about/index.html?" target="_blank"><u>ACE Study</u></a> while treating children in San Francisco — and recognised immediately that what looked like behavioural problems were biological responses to accumulated adversity.
-              </li>
-<li>Founded the <a href="https://www.acesaware.org/resources/resources-by-organization/center-for-youth-wellness/" target="_blank"><u>Center for Youth Wellness</u></a> to bring ACE screening and trauma-informed care into mainstream paediatrics — because she understood that catching this early was the point.
-              </li>
-<li>
-<a href="https://www.goodreads.com/book/show/33413909-the-deepest-well" target="_blank"><u>Author of <em>The Deepest Well</em></u></a> (2018) — one of the most accessible and important books written on ACE science for parents, educators, and anyone who works with children.
-              </li>
-<li>As California's first Surgeon General, launched <a href="https://www.acesaware.org" target="_blank"><u>ACEs Aware</u></a> — a statewide initiative training providers to screen for ACEs and respond with trauma-informed interventions. Proof that this science can move from research to policy when someone refuses to let it stay academic.
-              </li>
-<li><em>"The single most important thing we need today is the courage to look this problem in the face and say: this is real, and this is all of us."</em></li>
-</ul>
-<p>Burke Harris's work is the clearest evidence we have that ACEs science doesn't have to stay in journals. It can become protocols, policy, and public health movements that change real lives — if the people in power choose to act on what they already know. That last part is still very much in question.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ================= SCIENCE BEHIND THE STATISTICS ================= -->
-        <section id="science-video">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center g-5">
-              <div class="col-12 col-lg-6">
-                <a class="ry-video-card" href="https://www.youtube.com/watch?v=IMsAmWA7so0" rel="noopener" target="_blank" aria-label="Watch: Bessel van der Kolk, The Body Keeps the Score, on YouTube">
-                  <img src="https://img.youtube.com/vi/IMsAmWA7so0/hqdefault.jpg" alt="Bessel van der Kolk - The Body Keeps the Score" loading="lazy" width="480" height="360">
-                  <span class="ry-video-card__play" aria-hidden="true"></span>
-                  <span class="ry-video-card__bar">Watch on YouTube</span>
-                </a>
-                <p class="ry-video-caption"><em>Psychiatrist <strong>Bessel van der Kolk</strong> explains how trauma isn't just remembered &mdash; it's physically lived and relived through the body and brain.</em></p>
-              </div>
-              <div class="col-12 col-lg-6">
-                <div class="ry-prose">
-<span class="ry-section-eyebrow"><i>//</i> Beyond Talk Therapy</span>
-<h2 class="ry-eyebrow-h">The <strong>Science</strong> Behind the <strong>Statistics</strong></h2>
-<p><strong>Dr. Bessel van der Kolk</strong> puts language to something many survivors already know in their bones: you cannot think your way out of <a href="healing-trauma">a body that still feels unsafe</a>. Traditional talk therapy often can't reach the survival centres of the brain — the regions storing implicit memory, reflexes, and fear responses that don't care what your conscious mind understands. The thinking brain can reason. <a href="the-hijacked-engine">The survival brain keeps reacting as if the danger never ended.</a></p>
-<p>Healing, van der Kolk argues, requires more than insight. It requires experiences that rewire perception, <a href="regulation-tools">restore felt safety</a>, and reconnect the self to the present moment — through movement, rhythm, body-based therapies, and approaches that speak directly to the nervous system rather than the narrative. The goal isn't to forget what happened. It's to teach the body that it's finally over.</p>
-<p>This talk connected more dots for me than years of conventional treatment did. Watch it.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-
-        <!-- ======================== FEATURED QUOTE ======================== -->
-        <section class="ry-quote-section ry-sh-quote" aria-label="Featured quote">
-          <div class="ry-quote-pattern" aria-hidden="true"></div>
-          <div class="container sk__py-m text-center ry-z2">
-            <div class="row justify-content-center"><div class="col-lg-9 col-md-11">
-              <h4 class="text-white fw-normal mb-3">It's very important to have experiences that directly contradict the helplessness and despair of the trauma.</h4>
-              <p class="ry-quote-cite mb-0">Dr. Bessel van der Kolk</p>
-            </div></div>
-          </div>
-        </section>
-
-        <!-- ====================== TRAUMA AND RELAPSE ====================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="relapse">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-<div class="opacity-full-dark"></div>
-<h2 class="ry-eyebrow-h"><span class="ry-hl">//</span> Trauma and Relapse:</h2>
-<p>Why Healing Matters</p>
-<p class="ry-hl"><strong>When trauma remains untreated, relapse isn't a surprise. At the population level, it's predictable. We just keep calling it a personal failure anyway.</strong></p>
-<ul class="p-0">
-<li>In residential addiction treatment settings, studies consistently find roughly <strong>1 in 3 patients</strong> meet full diagnostic criteria for PTSD — and broader trauma exposure, short of a formal diagnosis, is higher still.</li>
-<li>Research shows people with PTSD are <strong>several times more likely</strong> to develop a substance use disorder than people without — in some studies, up to approximately 14 times — depending on population, severity, and complexity of trauma history.</li>
-<li>In clinical addiction treatment settings, studies often find very high rates of trauma exposure — in some samples <strong>up to ~95%</strong> when broadly defined, including witnessed and indirect trauma. The person who arrives without a trauma history is the exception, not the rule.</li>
-<li>For decades, the field treated these as separate problems to be handled in sequence. <strong>Project Harmony</strong> — a NIAAA-funded meta-analysis of 36 randomized trials and 4,000+ participants — found that integrated, trauma-focused treatment <strong>generally outperforms sequential approaches</strong>, particularly for PTSD outcomes.</li>
-</ul>
-<p>Why Trauma Healing Is Non-Negotiable in Recovery</p>
-<ul class="p-0">
-<li><strong>Trigger:</strong> Stress, memories, or reminders of trauma reactivate the original survival wiring — often without warning.</li>
-<li><strong>Physiological Flashback:</strong> The nervous system floods with the same panic, shame, or numbness felt during the original event. The body doesn't know it's over.</li>
-<li><strong>Compulsion:</strong> Without regulation tools, the brain defaults to its most reliable coping mechanism. The one that worked before. The one that's now the problem.</li>
-<li><strong>Outcome:</strong> Relapse is not a failure of willpower. It is what happens when the wound driving the behaviour is never treated — just managed, judged, and managed again.</li>
-</ul>
-<blockquote class="ry-pullquote">
-<p>Project Harmony pooled raw patient data from 36 randomized controlled trials and found that <a href="types-of-therapy">integrated, trauma-focused interventions</a> produced <strong>some of the largest effect sizes</strong> for PTSD symptoms — with substance use outcomes improving most when behavioral therapy was paired with targeted medication. The fear that trauma work would destabilize people in early recovery was not supported by the data. This is not a controversial finding. It is an under-implemented one.</p>
-</blockquote>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div><!-- /.ry-ashfield -->
-
-        <!-- ====================== SHIFTING DIALOGUE ====================== -->
-        <section id="anav-destiny">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-<h2 class="ry-eyebrow-h"><span class="ry-hl">//</span> The Shifting Dialogue:</h2>
-<p>From Blame to Context</p>
-<p class="ry-hl"><strong>The old model treated addiction as a brain disease or moral failure. The newer, evidence-based model recognizes it as a coping response to unendurable pain.</strong></p>
-<ul class="p-0">
-<li><strong>Old Model:</strong> Addiction was the problem. Treatment focused on stopping use at all costs.</li>
-<li><strong>New Model:</strong> Addiction was the attempted solution. Trauma is the problem that must be healed.</li>
-</ul>
-<p>This shift is now formally recognized by major health organizations like SAMHSA, which states: "Trauma is a risk factor for nearly all behavioral health and substance use disorders." <a href="trauma-addiction-evidence">See what the peer-reviewed data actually shows.</a></p>
-<blockquote class="ry-pullquote">
-<p>In short, effective addiction treatment doesn’t just stop substance use — it addresses <a href="trauma-addiction-evidence">the trauma and pain that made the substance necessary</a> in the first place.</p>
-</blockquote>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ================== NOT DESTINY / PROTECTIVE ================== -->
-        <section class="ry-split ry-split--reverse" id="protective">
-          <div class="ry-split__figure">
-            <figure class="ry-concept">
-              <img src="images/webp/mother-hugging-daughter.webp" alt="A mother holding her daughter" width="1000" height="1000" loading="lazy" decoding="async">
-            </figure>
-          </div>
-          <div class="ry-split__body ry-prose">
-<h2 class="ry-eyebrow-h"><span class="ry-hl">//</span> ACE Scores Aren't Destiny.</h2>
-<p>From Risk to Resilience</p>
-<blockquote class="ry-pullquote">
-<p>Your score is not your sentence. It is a risk marker — a map of what you were exposed to, not a verdict on who you are or what you're capable of. With awareness, the right tools, and people who actually understand what they're looking at, cycles can be broken. They have been. By people who started exactly where you are.</p>
-<p>You are not defective. You are not broken. You are someone who adapted to conditions that should never have been yours to survive — and that same capacity for adaptation is exactly what makes healing possible.</p>
-<p><strong>The nervous system that learned to protect you can learn something new. That's not hope. That's neuroscience.</strong></p>
-</blockquote>
-<h3>Protective Factors and Pathways to Resilience</h3>
-<p>Even with a high ACE score, recovery is possible — and the research on what makes it more likely is remarkably consistent. These aren't feel-good suggestions. They are the documented factors that change outcomes.</p>
-<ul class="p-0">
-<li><strong>Safe, stable, and nurturing relationships:</strong> Healing begins in connection. Safety and co-regulation help repair attachment wounds and rebuild the capacity to trust — others, and eventually yourself.</li>
-<li><strong>Access to trauma-informed therapy:</strong> Evidence-based approaches help process what talk therapy alone can't reach — restoring regulation to a nervous system that never had the chance to settle.</li>
-<li><strong>Supportive peer communities:</strong> Connection dissolves shame faster than almost anything else. Being genuinely known by people who don't flinch is part of the medicine.</li>
-<li><strong>Self-regulation practices:</strong> Mindfulness, breathwork, and grounding exercises teach the nervous system that the present moment is safe — something it may never have been told before.</li>
-<li><strong>Opportunities for mastery:</strong> Skill-building, creativity, and movement restore agency and self-worth. They show you that your life can be shaped — not just endured.</li>
-</ul>
-          </div>
-        </section>
-
-        <!-- ========================= WHERE TO NEXT ========================= -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center text-center">
-              <div class="col-12 col-lg-8">
-                <h2 class="ry-eyebrow-h" style="margin-bottom:12px;">Where to Next?</h2>
-                <p class="ry-lede" style="color:rgba(255,255,255,0.66) !important;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" href="dunedin-study">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">A Thousand Lives Studied</div>
-                    <p>The 50-year study that redefined how we understand human development.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="toxic-stress">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Toxic Stress</div>
-                    <p>How chronic adversity rewires the developing brain from the inside out.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="epigenetics">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Trauma's Biological Fingerprint</div>
-                    <p>Adversity rewires gene expression &mdash; and recovery can change it back.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="critical-window">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Critical Window</div>
-                    <p>Why early development shapes the nervous system in ways time alone can't undo.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- =========================== SOURCES =========================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-felitti-1998">Felitti, V. J., Anda, R. F., et al. (1998). <strong>Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults.</strong> <em>American Journal of Preventive Medicine, 14</em>(4), 245–258. The original foundational CDC–Kaiser ACE Study with over 17,000 adults. Established the dose-response relationship between ACE score and adult health outcomes, including the 7x alcohol use disorder risk, 10x injected drug use risk, and 12x suicide attempt risk at ACE score 4+, and the 1.5x depression odds at ACE score 1. <a href="https://pubmed.ncbi.nlm.nih.gov/9635069/" rel="noopener" target="_blank">View PubMed Record</a></li>
-                  <li id="ref-brown-2009">Brown, D. W., et al. (2009). <strong>Adverse childhood experiences and the risk of premature mortality.</strong> <em>American Journal of Preventive Medicine, 37</em>(5), 389–396. Longitudinal follow-up of 17,337 ACE Study participants. Among those who died during follow-up, average age at death was 60.6 years for participants with scores of 6+ across eight ACE categories and 79.1 years for those with a score of 0. This is an association, not an individual life expectancy estimate. <a href="https://pubmed.ncbi.nlm.nih.gov/19840693/" rel="noopener" target="_blank">View PubMed Record</a></li>
-                  <li id="ref-felitti-2002">Felitti, V. J. (2002). <strong>The relation between adverse childhood experiences and adult health: Turning gold into lead.</strong> <em>The Permanente Journal, 6</em>(1), 44–47. Accessible summary of ACE Study findings written by the study's co-founder. Documents the dose-response relationship between ACE score and injected drug use — including the 4,600% increase in IV drug use risk at ACE score 6 in males — and the graded increase in suicide attempt incidence at higher ACE scores. Adapted from an earlier publication in the Family Violence Prevention Fund's <em>Health Alert</em>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6220625/" rel="noopener" target="_blank">View Full Text via PMC</a></li>
-                  <li id="ref-felitti-2018">Felitti, V. J. (2018). <strong>The relation between adverse childhood experiences and adult health: Turning gold into lead.</strong> <em>The Permanente Journal</em> (PMC reprint of 2002 article). Source for the specific subgroup finding that a male child with an ACE score of 6 has a 4,600% increase in the likelihood of later using intravenous drugs — the most striking published figure in the ACE dataset on substance use risk. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6220625/" rel="noopener" target="_blank">View PMC Record</a></li>
-                  <li id="ref-dube-2003">Dube, S. R., Felitti, V. J., Dong, M., Chapman, D. P., Giles, W. H., &amp; Anda, R. F. (2003). <strong>Childhood abuse, neglect, and household dysfunction and the risk of illicit drug use: The Adverse Childhood Experiences Study.</strong> <em>Pediatrics, 111</em>(3), 564–572. Establishes the graded dose-response relationship between ACE score and illicit drug use initiation and addiction across age cohorts. Source for the 2–4x increase in drug initiation risk per ACE in the lower score range (1–3), represented as a gradient in the risk chart on this page. <a href="https://pubmed.ncbi.nlm.nih.gov/12612237/" rel="noopener" target="_blank">View PubMed Record</a></li>
-                  <li id="ref-aces-aware-2019">ACEs Aware. (2019). <strong>ACE clinical workflows, algorithms, and ACE-associated health conditions.</strong> California Office of the Surgeon General and California Department of Health Care Services. Clinical guidance document outlining ACE screening workflows, adult and pediatric toxic stress risk categories, and ACE-associated health condition odds ratios. Primary source for the ACEs Aware risk categories and adult odds ratios cited in the risk chart on this page. <a href="https://www.acesaware.org/wp-content/uploads/2019/12/ACE-Clinical-Workflows-Algorithms-and-ACE-Associated-Health-Conditions.pdf" rel="noopener" target="_blank">View PDF</a></li>
-                  <li id="ref-hughes-2017">Hughes, K., Bellis, M. A., Hardcastle, K. A., et al. (2017). <strong>The effect of multiple adverse childhood experiences on health: A systematic review and meta-analysis.</strong> <em>The Lancet Public Health, 2</em>(8), e356–e366. Large-scale meta-analysis confirming the dose-response relationship across outcomes. Source for the depression odds ratio of approximately 4.4x at ACE score 4+ (95% CI 3.5–5.5) and anxiety 3.7x, cited in the risk chart on this page. <a href="https://pubmed.ncbi.nlm.nih.gov/29253477/" rel="noopener" target="_blank">View PubMed Record</a></li>
-                  <li id="ref-bryan-2018">Bryan, R. H. (2018). <strong>Getting to why: Adverse childhood experiences' impact on adult health.</strong> <em>The Journal for Nurse Practitioners, 15</em>(2), 153–157. Cites the published finding that a patient with an ACE score of 6 or more is 24 times more likely to attempt suicide than a patient with an ACE score of 0 — source for the suicide attempt figure at ACE 6+ shown in the risk chart on this page. <a href="https://www.sciencedirect.com/science/article/abs/pii/S1555415518308432" rel="noopener" target="_blank">View ScienceDirect Record</a></li>
-                  <li id="ref-mills-2006">Mills, K. L., Teesson, M., Ross, J., &amp; Peters, L. (2006). <strong>Trauma, PTSD, and substance use disorders: Findings from the Australian National Survey of Mental Health and Well-Being.</strong> <em>American Journal of Psychiatry, 163</em>(4), 652–658. General population epidemiological survey of 10,641 Australians finding that over one-third (34.4%) of individuals meeting criteria for PTSD also met criteria for at least one substance use disorder — most commonly alcohol use disorder. Widely cited alongside U.S. National Epidemiologic Survey data to establish the scale of PTSD/SUD comorbidity across populations, and as context for the higher rates consistently observed in clinical addiction treatment settings. <a href="https://pubmed.ncbi.nlm.nih.gov/16585440/" rel="noopener" target="_blank">View PubMed Record</a></li>
-                  <li id="ref-chilcoat-2003">Chilcoat, H. D., &amp; Menard, C. (2003). <strong>Epidemiological investigations: Comorbidity of posttraumatic stress disorder and substance use disorder.</strong> In P. Ouimette &amp; P. J. Brown (Eds.), <em>Trauma and Substance Abuse: Causes, Consequences, and Treatment of Comorbid Disorders</em> (pp. 9–28). American Psychological Association. Also: Ford, J. D., Russo, E. M., &amp; Mallon, S. D. (2007). <strong>Integrating treatment of posttraumatic stress disorder and substance use disorder.</strong> <em>Journal of Counseling &amp; Development, 85</em>(4), 475–489. These two sources are directly cited in peer-reviewed literature for the finding that patients with PTSD are significantly more likely — in some studies up to approximately 14 times — to develop a co-occurring substance use disorder, depending on population, severity, and methodology. <a href="https://www.researchgate.net/publication/232503775_Epidemiological_investigations_Comorbidity_of_posttraumatic_stress_disorder_and_substance_use_disorder" rel="noopener" target="_blank">View on ResearchGate</a></li>
-                  <li id="ref-ford-2007-prevalence">Ford, J. D., Hawke, J., Alessi, S., Ledgerwood, D., &amp; Petry, N. (2007). <strong>Psychological trauma and PTSD symptoms as predictors of substance dependence treatment outcomes.</strong> <em>Behaviour Research and Therapy, 45</em>(10), 2417–2431. Also: Farley, M., Golding, J. M., Young, G., Mulligan, M., &amp; Minkoff, J. R. (2004). <strong>Trauma history and relapse probability among patients seeking substance abuse treatment.</strong> <em>Journal of Substance Abuse Treatment, 27</em>(2), 161–167. Multiple clinical studies examining treatment-seeking populations have found trauma exposure rates of up to 95% when broadly defined — including witnessed and indirect trauma — establishing trauma history as near-universal in substance use disorder treatment settings. <a href="https://pubmed.ncbi.nlm.nih.gov/17531193/" rel="noopener" target="_blank">View Ford et al. on PubMed</a></li>
-                  <li id="ref-najavits-1997">Najavits, L. M., Weiss, R. D., &amp; Shaw, S. R. (1997). <strong>The link between substance abuse and posttraumatic stress disorder in women.</strong> <em>The American Journal on Addictions, 6</em>(4), 273–283. Also: Kendler, K. S., et al. (2000). <strong>Childhood sexual abuse and adult psychiatric and substance use disorders in women.</strong> <em>Archives of General Psychiatry, 57</em>(10), 953–959. Multiple studies examining treatment-seeking populations consistently found that 50–66% of individuals in addiction treatment reported a history of childhood abuse — establishing trauma history as the norm rather than the exception in SUD populations. <a href="https://pubmed.ncbi.nlm.nih.gov/9398925/" rel="noopener" target="_blank">View Kendler et al. on PubMed</a></li>
-                  <li id="ref-hoge-2004">Hoge, C. W., et al. (2004). <strong>Combat duty in Iraq and Afghanistan, mental health problems, and barriers to care.</strong> <em>New England Journal of Medicine, 351</em>(1), 13–22. Also: McDevitt-Murphy, M. E., et al. (2010). <strong>PTSD and substance use disorders among Gulf War I veterans.</strong> <em>Addictive Behaviors, 35</em>(5), 516–519. Hoge et al. surveyed 6,201 soldiers post-deployment, documenting high co-occurrence of PTSD and substance use. McDevitt-Murphy et al. found that over 75% of veterans seeking SUD treatment screened positive for PTSD, with both conditions mutually reinforcing each other. <a href="https://pubmed.ncbi.nlm.nih.gov/15229303/" rel="noopener" target="_blank">View Hoge et al. on PubMed</a></li>
-                  <li id="ref-hien-2023">Hien, D. A., Morgan-López, A. A., Saavedra, L. M., Ruglass, L. M., Ye, A., López-Castro, T., Fitzpatrick, S., Killeen, T. K., Norman, S. B., Ebrahimi, C. T., &amp; Back, S. E. (2023). <strong>Project Harmony: A meta-analysis with individual patient data on behavioral and pharmacologic trials for comorbid posttraumatic stress and alcohol or other drug use disorders.</strong> <em>American Journal of Psychiatry, 180</em>(2), 155–166. Primary output of Project Harmony 1.0. Pooled raw data from 36 randomized clinical trials (4,000+ participants) using individual patient data meta-analysis, integrative data analysis, and propensity score weighting. Found that integrated, trauma-focused interventions generally outperform sequential approaches — particularly for PTSD outcomes — and that the widely held clinical assumption that trauma processing would destabilize people in early addiction recovery was not supported by the data. <a href="https://pubmed.ncbi.nlm.nih.gov/36475373/" rel="noopener" target="_blank">View PubMed Record</a></li>
-                  <li id="ref-cdc-aces">Centers for Disease Control and Prevention. (n.d.). <strong>About adverse childhood experiences (ACEs).</strong> The primary public health resource for ACE definitions, prevalence data, and key health outcomes — including the population-level attribution figures for IV drug use and suicide attempts cited on this page. <a href="https://www.cdc.gov/aces/about/index.html" rel="noopener" target="_blank">Access CDC ACE Overview</a></li>
-                  <li id="ref-samhsa-2014">SAMHSA. (2014). <strong>SAMHSA's concept of trauma and guidance for a trauma-informed approach.</strong> HHS Publication No. (SMA) 14-4884. Foundational federal policy document defining trauma and establishing the Six Key Principles of a Trauma-Informed Approach across healthcare, behavioral health, and social service systems. Explicitly states that trauma is a risk factor for nearly all behavioral health and substance use disorders. <a href="https://www.nctsn.org/sites/default/files/resources/resource-guide/samhsa_trauma.pdf" rel="noopener" target="_blank">Download SAMHSA Publication (PDF)</a></li>
-                  <li id="ref-alberta-2014">PolicyWise for Children &amp; Families. (2014). <strong>Alberta Adverse Childhood Experiences (ACE) Survey: Final Report.</strong> Population-based survey of Albertans confirming local prevalence rates consistent with the original CDC–Kaiser findings, including a clear dose-response relationship between ACE score and adult health outcomes in the Alberta population. <a href="https://policywise.com/wp-content/uploads/resources/2016/07/345_ALBERTA_ADVERSE_CHILDHOOD_EXPERIENCES_SURVEY_FINAL_JULY_2014.pdf" rel="noopener" target="_blank">View Alberta PDF</a></li>
-                  <li id="ref-cdc-prevention">Centers for Disease Control and Prevention. (n.d.). <strong>Preventing adverse childhood experiences (ACEs).</strong> Official CDC framework for evidence-based strategies to prevent ACEs and strengthen protective factors in families and communities. Underpins the protective factors section of this page. <a href="https://www.cdc.gov/aces/prevention/index.html" rel="noopener" target="_blank">View Prevention Hub</a></li>
-                  <li id="ref-mcewen-2007">McEwen, B. S. (2007). <strong>Physiology and neurobiology of stress and adaptation: Central role of the brain.</strong> <em>Physiological Reviews, 87</em>(3), 873–904. Comprehensive review of how chronic stress dysregulates the HPA axis and reshapes brain architecture — including the amygdala, prefrontal cortex, and hippocampus — through sustained glucocorticoid exposure and allostatic load. Underpins the rewired brain section of this page. <a href="https://pubmed.ncbi.nlm.nih.gov/17615391/" rel="noopener" target="_blank">View PubMed Record</a></li>
-                  <li id="ref-nbh-2015-ted">Burke Harris, N. (2015). <strong>How childhood trauma affects health across a lifetime.</strong> TED Talk. Introduced ACE science and toxic stress to a global audience, synthesising the population data and biological mechanisms of ACEs for a non-specialist audience. One of the most widely viewed explanations of the ACE Study's public health implications. <a href="https://www.youtube.com/watch?v=95ovIJ3dsNk" rel="noopener" target="_blank">Watch on YouTube</a></li>
-                  <li id="ref-nbh-2018">Burke Harris, N. (2018). <strong>The Deepest Well: Healing the Long-Term Effects of Childhood Adversity.</strong> Houghton Mifflin Harcourt. Book-length exploration of the biological mechanisms of ACEs, written from the perspective of a clinician who recognised the ACE Study's implications while treating children in an underserved San Francisco community. Accessible and authoritative — recommended for anyone wanting to go deeper on the science. <a href="https://www.goodreads.com/book/show/33413909-the-deepest-well" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-vdk-2014">Van der Kolk, B. A. (2014). <strong>The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma.</strong> Viking. Seminal text on how trauma is stored and relived in the brain and body, including the mechanisms by which chronic early adversity produces a hyperactive amygdala, underdeveloped prefrontal cortex, and a chronically dysregulated HPA axis — and why body-based therapies are often necessary where talk therapy alone falls short. <a href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-mate-2008">Maté, G. (2008). <strong>In the Realm of Hungry Ghosts: Close Encounters with Addiction.</strong> Knopf Canada. Ground-level account of addiction written from decades of clinical work with severely addicted populations in Vancouver's Downtown Eastside. Makes the case — grounded in neuroscience and lived experience — that addiction is a response to unprocessed pain rooted in early adversity, not a moral failing or disease in isolation. <a href="https://www.goodreads.com/book/show/617702.In_the_Realm_of_Hungry_Ghosts" rel="noopener" target="_blank">View on Goodreads</a></li>
+          <section id="anav-destiny" class="v3-wrap v3-section v3-grid v3-media">
+            <div id="protective">
+              <div class="v3-kicker">Your next appointment</div>
+              <h2>What would you put in box eleven?</h2>
+              <p>Maybe it’s something the form missed. Bullying. Racism. Losing somebody. Maybe it’s the person who made sure you had somewhere safe to go after school.</p>
+              <p>That aunt who kept showing up on Sundays deserves a hell of a lot more space than she gets on this form.</p>
+              <p>You can start with what’s happening today. You don’t have to tell the whole story to ask for help.</p>
+              <p class="v3-callout v3-punch">“I’m not ready to go into what happened. I’d like to talk about why I can’t sleep.”</p>
+              <p><a href="connection">Finding connection</a> · <a href="healing-trauma">Healing after trauma</a></p>
+              <div class="ace-notes">
+                <h3>Notes for my appointment</h3>
+                <p>Write only what you want to. You can use this page without completing the questionnaire.</p>
+                <ol>
+                  <li>What did the ten categories leave out?</li>
+                  <li>What’s affecting my daily life right now?</li>
+                  <li>Who or what has helped, even a little?</li>
+                  <li>What would I like help with next?</li>
                 </ol>
-                <p class="ry-sources-note">These references provide the empirical, clinical, and public health foundation for this page. They are for educational context and are not medical advice.</p>
               </div>
             </div>
-          </div>
-        </section>
+            <figure class="v3-screen"><img src="images/webp/mother-hugging-daughter.webp" width="1000" height="1000" alt="A mother holding her daughter" loading="lazy"></figure>
+          </section>
+
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; further reading</div>
+              <h2>Check the studies</h2>
+              <details>
+                <summary>Who was asked, and what counted?</summary>
+                <ul>
+                  <li id="ref-felitti-1998"><a href="https://pubmed.ncbi.nlm.nih.gov/9635069/">Felitti, Anda and colleagues (1998)</a> · The seven-category study of 9,508 respondents.</li>
+                  <li><a href="https://www.cdc.gov/violenceprevention/aces/about.html">CDC–Kaiser study tables</a> · The full sample, both waves and the questions added later.</li>
+                  <li id="ref-alberta-2014"><a href="https://policywise.com/wp-content/uploads/resources/2016/07/345_ALBERTA_ADVERSE_CHILDHOOD_EXPERIENCES_SURVEY_FINAL_JULY_2014.pdf#page=19">Alberta Adverse Childhood Experiences Survey (2013), Table 3</a> · Published in 2014. Of 1,169 respondents, 517 reported none and 142 reported four or more.</li>
+                  <li><a href="https://www.acesaware.org/learn-about-screening/screening-tools/">ACEs Aware screening tools</a> · Examples of clinical forms. The questions here are a plain-language adaptation for reflection.</li>
+                </ul>
+              </details>
+              <details>
+                <summary>What can a score predict?</summary>
+                <ul>
+                  <li><a href="https://pubmed.ncbi.nlm.nih.gov/33492366/">Baldwin and colleagues (2021)</a> · Group findings and individual prediction in two birth cohorts.</li>
+                  <li><a href="https://pubmed.ncbi.nlm.nih.gov/34635382/">Meehan and colleagues (2022)</a> · How poorly a cut-off of four identified individual outcomes.</li>
+                  <li id="ref-hughes-2017"><a href="https://pubmed.ncbi.nlm.nih.gov/29253477/">Hughes and colleagues (2017)</a> · Systematic review of multiple ACEs and health outcomes.</li>
+                  <li id="ref-brown-2009"><a href="https://pubmed.ncbi.nlm.nih.gov/19840693/">Brown and colleagues (2009)</a> · Mortality during follow-up in the CDC–Kaiser sample.</li>
+                </ul>
+              </details>
+              <details>
+                <summary>Stress, addiction and support</summary>
+                <ul>
+                  <li id="ref-cdc-aces"><a href="https://www.cdc.gov/aces/about/index.html">CDC · About ACEs</a> and <a id="ref-cdc-prevention" href="https://www.cdc.gov/aces/prevention/index.html">preventing childhood adversity</a>.</li>
+                  <li id="ref-dube-2003"><a href="https://pubmed.ncbi.nlm.nih.gov/12612237/">Dube and colleagues (2003)</a> · Childhood adversity and drug use.</li>
+                  <li id="ref-hien-2023"><a href="https://pubmed.ncbi.nlm.nih.gov/36475373/">Project Harmony</a> · Treatment research involving people with PTSD and substance use disorders.</li>
+                  <li>Books to explore include <a id="ref-nbh-2018" href="https://www.goodreads.com/book/show/33413909-the-deepest-well">The Deepest Well</a>, <a id="ref-vdk-2014" href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score">The Body Keeps the Score</a> and <a id="ref-mate-2008" href="https://www.goodreads.com/book/show/617702.In_the_Realm_of_Hungry_Ghosts">In the Realm of Hungry Ghosts</a>.</li>
+                </ul>
+              </details>
+              <div class="v3-actions">
+                <a href="assets/website-pdfs/ACEs-High.pdf" download="ACEs-High-Recover-You.pdf" target="_blank" rel="noopener" data-fathom-event="download-pdf-aces-high">Download the guide &amp; blank questions (PDF) ↓</a>
+                <button hidden type="button" data-v3-print>Print without my answers</button>
+              </div>
+            </div>
+          </section>
+
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Where to next?</div>
+            <h2>What if you followed people for decades?</h2>
+            <p>The Dunedin Study follows people from childhood into adulthood. It’s also one of the studies that tested how much a count can tell you about one life.</p>
+            <div class="v3-actions">
+              <a class="ry-reveal" data-reveal="up" href="dunedin-study">Next · The Dunedin Study →</a>
+              <a href="toxic-stress">Toxic Stress</a>
+              <a href="epigenetics">Epigenetics</a>
+              <a href="critical-window">The Critical Window</a>
+              <a href="brain-on-fire">Brain on Fire</a>
+              <a href="the-hijacked-engine">The Hijacked Engine</a>
+              <a href="what-is-trauma">What Is Trauma?</a>
+              <a href="start-here">Start Here</a>
+            </div>
+          </section>
+
+          <!-- Always blank. Keep the interactive controls and results out of print. -->
+          <section class="ace-paper">
+            <div class="v3-kicker">Optional adult reflection &nbsp; / &nbsp; Recover-You</div>
+            <h2>Ten questions you can leave blank</h2>
+            <p>These questions cover abuse, neglect, violence and suicide. Skip any or all of them. A clinician may use different wording. Think about the years before you turned eighteen.</p>
+            <p><strong>This count helps compare groups. It predicts individual outcomes poorly.</strong> It cannot diagnose trauma or tell you what care you deserve.</p>
+            <ol>
+              <li><span>Did a parent or adult in your household often insult, humiliate, or threaten you?</span><b>Yes　 No　 Skip</b></li>
+              <li><span>Did an adult at home often push, grab or slap you, or ever hit you hard enough to leave marks or injuries?</span><b>Yes　 No　 Skip</b></li>
+              <li><span>Did an adult or someone at least five years older ever involve you in sexual contact or try to do so?</span><b>Yes　 No　 Skip</b></li>
+              <li><span>Did you often feel unloved, unsupported, or unimportant in your family?</span><b>Yes　 No　 Skip</b></li>
+              <li><span>Did you often go without enough food, clean clothes, medical care, or basic protection?</span><b>Yes　 No　 Skip</b></li>
+              <li><span>Were your parents ever separated or divorced?</span><b>Yes　 No　 Skip</b></li>
+              <li><span>Did your mother, stepmother, or caregiver experience physical violence at home?</span><b>Yes　 No　 Skip</b></li>
+              <li><span>Did you live with someone who misused alcohol or drugs?</span><b>Yes　 No　 Skip</b></li>
+              <li><span>Did you live with someone who struggled with serious mental illness or attempted suicide?</span><b>Yes　 No　 Skip</b></li>
+              <li><span>Did a household member ever go to jail or prison?</span><b>Yes　 No　 Skip</b></li>
+            </ol>
+            <p>Each yes represents one category. If you skipped anything, leave the total blank. A skipped answer is unknown. You don’t have to add anything up.</p>
+            <p><strong>Even a complete count can’t tell your story.</strong> Zero doesn’t rule out pain. Ten doesn’t predict your future. What did this miss? What affects your life today? What help do you want?</p>
+            <p>Keep this sheet private. Share only what you choose. &nbsp; recover-you.ca/aces-high</p>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -1273,155 +784,7 @@ Dr. Nadine Burke Harris — pediatrician, public health leader, author
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
-  <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
+  <script src="assets/js/ry-v3.js"></script>
 
   <script>
     /* Privacy policy modal */

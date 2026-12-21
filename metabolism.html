@@ -13,23 +13,23 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>Metabolism &amp; Addiction: The Biological Toolbox | Recover-You</title>
+  <title>Know Your Machinery | Metabolism &amp; Addiction | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="How CYP2D6, ALDH2, COMT and other metabolic enzymes shape the way substances and psychiatric medications actually land, and why the same dose produces completely different experiences.">
+  <meta name="description" content="Why can the same dose bring relief to one person and side effects to another? Austan Sloan looks at alcohol, addiction and eight examples of how enzymes work.">
   <meta name="keywords" content="drug metabolism, pharmacogenomics, CYP2D6, CYP3A4, CYP2C19, ALDH2, COMT, MAO-A, addiction genetics, enzyme activity, medication response, alcohol flush">
 
   <meta property="og:title" content="Know Your Machinery">
-  <meta property="og:description" content="The science explains the struggle.">
+  <meta property="og:description" content="Why can the same dose bring relief to one person and side effects to another? Austan Sloan looks at alcohol, addiction and eight examples of how enzymes work.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/metabolism">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Know Your Machinery | Recover-You">
-  <meta name="twitter:description" content="Biology is not destiny &mdash; but it is information.">
+  <meta name="twitter:description" content="Why can the same dose bring relief to one person and side effects to another? Austan Sloan looks at alcohol, addiction and eight examples of how enzymes work.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/metabolism">
@@ -59,8 +59,131 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Metabolism page layer (the three converted tables, the critique panel) -->
-  <link href="assets/css/ry-metab.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .machinery .v3-hero {
+      --v3-crop: right 5% top 84px / min(48vw,600px) auto;
+      --v3-shade:#090a0c 49%,transparent 56%,transparent 92%,#09090a 98%;
+      --v3-edges:linear-gradient(0deg,#09090a 0%,transparent 22%,transparent 80%,#000 94%);
+      --v3-title-size:clamp(76px,8.7vw,137px);
+      --v3-mobile-title:16vw;
+      --v3-mobile-space:clamp(232px,62vw,340px);
+      --v3-mobile-crop:center top 48px / auto var(--v3-mobile-space);
+      padding-block:146px 75px;
+      min-height:clamp(640px,76vh,830px);
+    }
+    .machinery .v3-deck { max-width:min(47%,515px); text-wrap:pretty; }
+    .machinery .v3-intro { max-width:min(45%,420px); }
+    .machinery .v3-links { gap:10px 20px; margin-top:26px; }
+    .machinery .v3-links a { text-shadow:0 1px 5px #000; }
+    .machinery .v3-media { --v3-columns:.88fr 1.12fr; gap:6%; }
+    .machinery #why { --v3-columns:1.15fr .85fr; }
+    .machinery .v3-media img { border-radius:6px; }
+    .machinery #why a { font:inherit; color:inherit; }
+    .machinery .met-cards {
+      display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px;
+      padding:0; list-style:none; margin:0;
+    }
+    .machinery .met-cards > li {
+      margin:0; padding:clamp(22px,2.2vw,32px); border:1px solid #39393e;
+      background:radial-gradient(ellipse 76% 110% at 100% 0%,color-mix(in srgb,var(--ink) 11%,transparent),transparent 88%),#151619;
+      border-radius:16px; position:relative; isolation:isolate;
+    }
+    .machinery .met-cards > li::before {
+      content:""; position:absolute; inset:0; z-index:-1; border-radius:inherit;
+      background:radial-gradient(#ffffff2b .8px, transparent 1px) 0 0 / 7px 7px;
+      mask-image:radial-gradient(ellipse 35% 75% at 96% 3%,#000,transparent);
+    }
+    .machinery .met-head { display:flex; align-items:center; justify-content:space-between; gap:6px; }
+    .machinery .met-head svg { flex:none; color:var(--ink); width:clamp(68px,7.2vw,94px); height:auto; }
+    .machinery .met-code {
+      display:flex; align-items:center; gap:10px; margin-bottom:9px;
+      color:var(--ink); font:700 16px/1.2 Consolas,monospace; letter-spacing:.055em;
+    }
+    .machinery .met-code::before { content:""; width:20px; height:2px; background:currentColor; }
+    .machinery .met-head h3 { font:600 clamp(23px,2.15vw,31px)/1.15 Poppins,Arial,sans-serif; margin:0; }
+    .machinery .met-cards p { margin:17px 0 0; padding-top:17px; border-top:1px solid #ffffff21; line-height:1.52; }
+    .machinery .met-note { border-left:3px solid var(--accent); padding-left:20px; max-width:77ch; margin-top:36px; }
+    .machinery .v3-aside p:nth-last-child(2) { margin-bottom:4px; }
+    .machinery #sources .v3-actions { gap:12px 26px; }
+    .machinery #where-next h2 a { font:inherit; letter-spacing:inherit; text-decoration:none; display:inline-block; }
+    .machinery #where-next h2 span { color:var(--accent); }
+    @media (min-width:1600px) {
+      .machinery .v3-hero { --v3-crop:left calc(50% + 285px) top 100px / 625px auto; --v3-shade:#090a0c 49%,transparent 55%,transparent calc(50% + 545px),#09090a calc(50% + 596px); }
+    }
+    @media (max-width:1080px) {
+      .machinery .v3-hero { --v3-crop:right 0 center / 50vw auto; --v3-shade:#090a0c 50%,transparent 56%; }
+      .machinery .v3-hero .v3-kicker span { display:block; border:0; padding:0; margin:3px 0 0; }
+      .machinery .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:9px; max-width:min(380px,50%); }
+      .machinery .v3-links a { justify-content:center; border-radius:3px; }
+      .machinery .v3-links a:not(:first-child) { background:#202124; }
+      .machinery .met-cards { gap:14px; }
+    }
+    @media (max-width:900px) {
+      .machinery .met-head svg { width:59px; }
+      .machinery .met-head h3 { font-size:21px; }
+      .machinery .met-cards > li { padding:18px; }
+      .machinery .met-code { font-size:14px; }
+    }
+    @media (max-width:800px) {
+      .machinery .v3-media { gap:28px; }
+      .machinery .v3-media figure { max-width:390px; margin-inline:auto; order:1; }
+      .machinery .met-cards { grid-template-columns:1fr; }
+      .machinery .met-cards > li { padding:24px; }
+      .machinery .met-head h3 { font-size:clamp(21px,5.9vw,29px); }
+      .machinery .met-head svg { width:clamp(58px,17vw,87px); }
+      .machinery .v3-hero { --v3-title-size:10.1vw; }
+      .machinery .v3-links { max-width:56%; }
+      .machinery .v3-links a { font-size:14px; }
+      .machinery .v3-intro, .machinery .v3-deck { max-width:54%; }
+    }
+    @media (max-width:600px) {
+      .machinery .v3-hero {
+        --v3-overlay:linear-gradient(0deg,#09090a 0%,#09090a 51%,transparent 70%,transparent 86%,#000c);
+        min-height:0; padding-block:calc(var(--v3-mobile-space) + 42px) 26px;
+      }
+      .machinery .v3-kicker { letter-spacing:.095em; }
+      .machinery .v3-hero .v3-kicker span { display:inline; border-left:1px solid #ffffff66; padding-left:10px; margin-left:8px; }
+      .machinery .v3-intro, .machinery .v3-deck, .machinery .v3-links { max-width:100%; }
+      .machinery .met-cards > li { padding:19px; }
+      .machinery .met-cards p { margin-top:13px; padding-top:13px; }
+      .machinery .v3-lead { margin-bottom:24px; }
+    }
+    @media (max-width:375px) {
+      .machinery .met-head h3 { font-size:5.5vw; }
+      .machinery .met-head svg { width:48px; }
+      .machinery .v3-hero .v3-kicker { font-size:10px; }
+      .machinery .met-cards > li { padding:16px; }
+    }
+    @media print {
+      .machinery #enzymes, .machinery #chronic-use, .machinery #sources { break-before:page; }
+      .machinery #sources .v3-wrap > p { margin-bottom:8pt; }
+      .machinery #sources details a { font:700 10pt/1.25 Arial,sans-serif; text-underline-offset:2px; text-decoration-color:#666; }
+      .machinery #sources details a::after { font:8pt/1.15 Arial,sans-serif; }
+      .machinery #sources details p { font:10pt/1.25 Arial,sans-serif; margin:0 0 4pt; }
+      .machinery #sources summary { font:bold 12pt/1.2 Arial,sans-serif; }
+      .machinery #where-next, .machinery .met-head svg, .machinery .met-cards > li::before { display:none !important; }
+      .machinery .v3-section, .machinery #why, .machinery .v3-hero, .machinery .v3-band > .v3-section { padding:7pt 0 !important; min-height:0; }
+      .machinery .v3-intro, .machinery .v3-deck { max-width:none; }
+      .machinery h1 { font-size:26pt; }
+      .machinery h1 br { display:none; }
+      .machinery h1 em::before { content:" "; }
+      .machinery h2, .machinery .v3-deck, .machinery .v3-quote, .machinery .v3-punch { font:bold 15pt/1.2 Arial,sans-serif; margin:6pt 0; }
+      .machinery .v3-kicker, .machinery h3, .machinery summary { margin:0 0 4pt; padding:5pt 0 0; break-after:avoid; }
+      .machinery p, .machinery .v3-lead, .machinery .met-cards p { font:11pt/1.35 Arial,sans-serif; margin:0 0 5pt; padding:0; border:0; }
+      .machinery .met-cards { display:block; }
+      .machinery .met-cards > li { padding:6pt 0; break-inside:avoid; border:0; border-top:1px solid #ccc; border-radius:0; }
+      .machinery .met-head, .machinery .met-head h3, .machinery .met-code { display:inline; font:bold 12pt/1.25 Arial,sans-serif; }
+      .machinery .met-code::after { content:" / "; }
+      .machinery .v3-aside { padding:4pt 10pt; margin:8pt 0; }
+      .machinery :is(#chronic-use,#critique,#final-thought) p { font:10.5pt/1.23 Arial,sans-serif; margin:0 0 4pt; }
+      .machinery :is(#chronic-use,#critique,#final-thought) p:is(.v3-quote,.v3-punch) { font-weight:bold; font-size:12pt; }
+      .machinery :is(#chronic-use,#critique,#final-thought) :is(h2,h3) { font-size:14pt; margin:2pt 0 5pt; }
+      .machinery .v3-band#chronic-use > .v3-section, .machinery #critique, .machinery #final-thought { padding:3pt 0 !important; }
+      .machinery .met-cards > li { padding:4pt 0; }
+      .machinery details[open] { padding:4pt 0; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -185,7 +308,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,402 +375,254 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/metabolism-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Brain &amp; Body</span>
-              <h1 class="ry-page-hero__title">Know Your Machinery</h1>
-              <p class="ry-page-hero__sub">The Science Explains the Struggle</p>
-            </div></div>
+        <article class="v3 machinery" aria-labelledby="article-title">
+          <header class="v3-hero" id="page-hero" tabindex="-1" style="background-image:var(--v3-overlay),url('images/webp/metabolism-hero.webp')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">Brain &amp; body &nbsp; / &nbsp; Metabolism <span>5 min read</span></div>
+              <h1 id="article-title">Know Your <br><em>Machinery</em></h1>
+              <p class="v3-deck">Two or three beers made my father sick.</p>
+              <p class="v3-intro">I could drink to excess and do it again the next day, and the day after that, for years.</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#why">My story ↓</a><a href="#enzymes">Enzyme guide</a><a href="#critique">Treatment</a><a href="#sources">Research &amp; PDF</a>
+              </nav>
+            </div>
+          </header>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="why" class="v3-wrap v3-section v3-grid v3-media">
+              <div id="blueprint">
+                <div class="v3-kicker">Austan Sloan</div>
+                <h2>I called bullshit.</h2>
+                <p>That was my reaction the first time I heard about <a href="genetic-predisposition">genetic predisposition</a> in relation to addiction. It sounded like an excuse. And worse, it suggested that <em>something else</em> might be in control. I refused to believe I was born with crossed wires, or that my biology was quietly steering the ship.</p>
+                <p>That started to change when I looked at my own family. My father avoided alcohol for most of his life because of how it made him feel. Why the hell was my experience so different?</p>
+                <p>I saw him flush. I know how much I drank. Neither of those things tells me which gene variants we carried or how fast we cleared alcohol. But that contrast was impossible to explain away.</p>
+                <p>Years later, I see it <em>much</em> differently. Understanding the biology of addiction didn’t weaken my sense of agency. It sharpened it. It gave me context and a kind of compassion I hadn’t been able to access before.</p>
+                <p class="v3-punch">With every piece of science I absorbed, shame loosened its hold.</p>
+              </div>
+              <figure><img src="images/webp/brain-toolbox.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="A glowing brain and a set of tools in an open toolbox."></figure>
+            </section>
           </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
 
-        <!-- ==================== A NOTE BEFORE WE GO DEEPER ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-note">
-                  <span class="ry-note__label">A Note Before We Go Deeper</span>
-<p>Some of what follows may feel like overkill if your recovery lens has mostly been abstinence-based or faith-based. <em>The goal here isn't to excuse behaviour — it's to add the perspective that's been missing.</em> Understanding the biology behind addiction doesn't erase responsibility; it sharpens the conversation. Looking at the genetic and metabolic factors lets us move beyond shame and moralizing and start asking a harder question: why do certain behavioural patterns not only emerge, but <strong>ruthlessly persist</strong>?
-</p><p>The science here goes deeper than any treatment program is likely to cover — and that's intentional. This isn't a conversion to pharmacogenomics. It's context, offered because understanding the biology is one of the fastest ways to loosen shame's grip.</p>
-                </div>
+          <section id="toolbox" class="v3-band">
+            <div id="at-a-glance" class="v3-wrap v3-section v3-grid v3-media">
+              <figure><img src="images/webp/fast-slow-enzyme.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="Two illustrations of the same route through the liver, labelled fast and slow."></figure>
+              <div id="speed">
+                <div class="v3-kicker">Drug metabolism</div>
+                <h2>Fast at doing what?</h2>
+                <p>Enzymes are proteins that help chemical reactions happen. Many of the ones that process medication work in your liver. Some break down a drug that’s already active. Others turn it into the very thing you’re counting on for relief.</p>
+                <p>Take codeine. An enzyme called <strong>CYP2D6</strong> turns some of it into morphine. If you make very little morphine, you may get very little pain relief. If you make too much too quickly, even a usual dose can dangerously slow your breathing.</p>
+                <p>Now take an antidepressant like citalopram. It’s already active when you swallow it. If your body breaks it down slowly, <strong>more</strong> of the medication can stay in your system.</p>
+                <p>So when you hear “slow metabolizer,” the first question is <em>which drug?</em></p>
               </div>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+          </section>
 
-        <!-- ==================== YOUR GENETIC BLUEPRINT ==================== -->
-        <section id="blueprint">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">8 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/Know-Your-Machinery.pdf" download="Know-Your-Machinery-Recover-You.pdf" data-fathom-event="download-pdf-know-your-machinery" aria-label="Download the full Know Your Machinery page as a printable PDF, 6 pages, 351 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>6 pages</span><span>351 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Your <strong>Genetic Blueprint</strong> and Substance <strong>Metabolism</strong></h2>
-                <div class="ry-prose">
-<p>The first time I heard about <em>genetic predisposition</em> in relation to addiction, <em>I called bullshit</em>. I refused to believe I was born with crossed wires or that my biology might be quietly steering the ship. It sounded like an excuse — and worse, it suggested that <em>something else</em> might be in control.
-</p><p>That started to change when I looked at my own family. My father avoided alcohol for most of his life because two or three beers made him sick. My body processed alcohol differently — efficiently enough that I could drink to excess and do it again the next day, and the day after that, for years. That contrast was impossible to explain away.</p>
-<p>Years later, I see it <em>much</em> differently. Understanding the biology of addiction didn't weaken my sense of agency — it sharpened it. It gave me tools, context, and a kind of compassion I hadn't been able to access before. <strong>With every piece of science I absorbed, shame loosened its hold.</strong></p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE TOOLBOX ==================== -->
-        <section class="ry-split ry-split--reverse" id="toolbox">
-          <div class="ry-split__media" style="background-image:url('images/webp/brain-toolbox.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h">Think of Your <strong>Enzymes</strong> Like <strong>Tools in Your Personal Toolbox</strong></h2>
-<p>Every substance you've ever taken — <em>legal or illegal</em> — has to pass through your body's chemical toolbox before it leaves your system. Those tools are your metabolic enzymes, and your genetics determine how they're built.
-</p><p>Imagine opening that toolbox. For some people, every tool is fitted perfectly — sleek, efficient, purpose-built. For others, the wrench is oversized, the blade is stripped, and half the tools don't match the job. The result? <strong><u>A group of people can take the same dose of alcohol, opioids, or antidepressants and walk away with completely different outcomes — one buzzing, one sick, one feeling nothing at all.</u></strong></p>
-<p>This is where biology collides with behaviour. A fast enzyme can clear a drug so quickly you barely feel it — pushing you to use more to chase the effect. A slow enzyme traps substances in your system longer than intended, amplifying both the high and the crash that follows. <strong>Neither setup is "good" or "bad" — but your genetic wiring shapes the chemistry you're working with before you ever make a choice.</strong></p>
-<p><em>Biology doesn't dictate your substance of choice, but it tilts the table. The same dose can reward one person with euphoria and send another spiralling into a Willy-Wonka–themed nightmare — nudging one toward alcohol and the other toward stimulants.</em></p>
-          </div>
-        </section>
-
-        <!-- ==================== THE KEY PLAYERS ==================== -->
-        <section id="enzymes">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The Key Players: The <strong>Enzymes</strong> That <strong>Process Substances</strong></h2>
-                <div class="ry-prose">
-<p>The liver is the body's main processing plant, and these enzymes are its frontline workers. Their speed and efficiency are a primary reason two people can take the same dose of a substance and walk away with completely different experiences.
-</p><blockquote class="ry-pullquote">
-<p><em>Enzymes are the unseen hands that shape how every substance feels, lasts, and lingers.</em></p>
-</blockquote>
-                </div>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <ul class="ry-enzymes">
-                  <li class="ry-enzyme">
-                    <span class="ry-enzyme__name">CYP2D6</span>
-                    <span class="ry-enzyme__does">Breaks down many psychiatric meds, opioids, and stimulants</span>
-                    <p class="ry-enzyme__why">Influences how codeine converts to morphine, how long methamphetamine stays active, and how SSRIs like fluoxetine perform. Too slow → intense effects and compounding side effects; too fast → little to no benefit.</p>
-                  </li>
-                  <li class="ry-enzyme">
-                    <span class="ry-enzyme__name">CYP3A4</span>
-                    <span class="ry-enzyme__does">Metabolizes roughly half of all medications</span>
-                    <p class="ry-enzyme__why">Processes Xanax, cannabis, fentanyl, and many others. Variants here can make these drugs linger far longer than intended — or clear so fast they provide no relief.</p>
-                  </li>
-                  <li class="ry-enzyme">
-                    <span class="ry-enzyme__name">CYP2C19</span>
-                    <span class="ry-enzyme__does">Processes SSRIs, PPIs, and some benzos</span>
-                    <p class="ry-enzyme__why">Explains why a medication like citalopram can be heavily sedating for one person and completely ineffective for another — same drug, same dose, different biology.</p>
-                  </li>
-                  <li class="ry-enzyme">
-                    <span class="ry-enzyme__name">ADH / ALDH2</span>
-                    <span class="ry-enzyme__does">Break down alcohol and its toxic byproducts</span>
-                    <p class="ry-enzyme__why">Slow ALDH2 activity causes flushing, nausea, and a racing heart — a built-in biological deterrent to heavy drinking. Faster activity can make alcohol feel more rewarding and may increase addiction risk. <em><strong>(This is the same system behind the alcohol flush I saw in my father.)</strong></em></p>
-                  </li>
-                  <li class="ry-enzyme">
-                    <span class="ry-enzyme__name">COMT</span>
-                    <span class="ry-enzyme__does">Clears dopamine and stress-related neurotransmitters</span>
-                    <p class="ry-enzyme__why">Fast COMT clears dopamine rapidly — lowering baseline levels and driving risk-taking behaviour. Slow COMT allows dopamine to accumulate — increasing emotional reactivity and stress sensitivity.</p>
-                  </li>
-                  <li class="ry-enzyme">
-                    <span class="ry-enzyme__name">MAO-A</span>
-                    <span class="ry-enzyme__does">Breaks down serotonin, dopamine, and norepinephrine</span>
-                    <p class="ry-enzyme__why">Influences mood stability, impulse control, and how the system responds to stimulants.</p>
-                  </li>
-                  <li class="ry-enzyme">
-                    <span class="ry-enzyme__name">CES1A1</span>
-                    <span class="ry-enzyme__does">Breaks down methylphenidate (Ritalin) and similar drugs</span>
-                    <p class="ry-enzyme__why">Explains why the same ADHD medication can feel overwhelming for one person and barely noticeable for another.</p>
-                  </li>
-                  <li class="ry-enzyme">
-                    <span class="ry-enzyme__name">UGTs</span>
-                    <span class="ry-enzyme__does">Detoxify substances via glucuronidation (non-CYP pathway)</span>
-                    <p class="ry-enzyme__why">Particularly relevant for benzos like lorazepam, which bypass the CYP system — making them better tolerated in people with liver damage.</p>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8">
-                <figure class="ry-figure" style="margin:40px 0 0;">
-                  <div class="ry-sheet ry-sheet--diagram">
-                    <img src="images/webp/metabolism-process.webp" alt="Diagram of human metabolism: a liver at the centre of a ring of chemical structures, with enzyme markers between each step" width="800" height="800" loading="lazy" decoding="async">
+          <section id="enzymes" class="v3-wrap v3-section">
+            <div class="v3-kicker">Enzyme guide</div>
+            <h2>What happens to that dose?</h2>
+            <p class="v3-lead">Start with a name you recognize. The first six examples follow a drink or a medication. The last two look at chemicals your body makes on its own.</p>
+            <ul class="met-cards" role="list">
+              <li style="--ink:#ffc16e">
+                <div class="met-head">
+                  <div>
+                    <span class="met-code">ADH / ALDH2</span>
+                    <h3>Alcohol</h3>
                   </div>
-                </figure>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9" style="margin-top:40px;">
-                <div class="ry-note">
-                  <span class="ry-note__label">FYI &middot; A Quick Note</span>
-<p>Tests exist that can show you exactly where you land with some of these enzymes. <strong>Pharmacogenomic panels (cheek swab or saliva tests)</strong> map how your genes influence medication and alcohol metabolism. Blood tests can track how your body processes specific prescriptions in real time. For anyone who wants less guesswork and more clarity, these tools can make the science feel concrete — and directly useful in recovery.
-</p>
+                  <svg viewBox="0 0 100 100" width="94" height="94" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                    <circle cx="50" cy="50" r="47" stroke-dasharray="1 5.15" stroke-width="3" opacity=".5"/>
+                    <circle cx="50" cy="50" r="41" stroke-opacity=".24"/>
+                    <g transform="translate(14 14) scale(.9)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.35"><path d="M18 25h35l-4 37H22z M52 30h9q7 0 6 7l-2 9q-1 6-8 6h-7 M29 34l1 19m11-19-1 19"/><path d="M18 25c-7-2-4-13 4-12 4-10 17-8 20-2 10-4 17 5 11 14H39v10a4 4 0 0 1-8 0V25Z" fill="currentColor" fill-opacity=".27"/></g>
+                  </svg>
                 </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== AT A GLANCE ==================== -->
-        <section class="ry-split" id="at-a-glance">
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> At a Glance: <strong>How Enzyme Speed Shapes Your Experience</strong></h2>
-<p>Enzyme activity — fast, slow, or somewhere between — shapes more than most people realize. It determines how hard a substance hits, how long it stays, how fast it clears, and how much risk accumulates with repeated use. These aren't theoretical differences. They show up in cravings, tolerance, and the substances a person is drawn to in the first place.
-</p>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/fast-slow-enzyme.webp');"></div>
-        </section>
-
-        <section id="speed">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <ul class="ry-speed">
-                  <li class="ry-speed__row">
-                    <span class="ry-speed__name">CYP2D6</span>
-                    <div class="ry-speed__pair">
-                      <div class="ry-speed__side ry-speed__side--fast">
-                        <span class="ry-speed__label">Fast (High Activity)</span>
-                        <p class="ry-speed__body">Weaker effects from opioids or antidepressants — higher doses needed to feel anything</p>
-                      </div>
-                      <div class="ry-speed__side ry-speed__side--slow">
-                        <span class="ry-speed__label">Slow (Low Activity)</span>
-                        <p class="ry-speed__body">Stronger, longer-lasting effects — higher risk of side effects or overdose at standard doses</p>
-                      </div>
-                    </div>
-                  </li>
-                  <li class="ry-speed__row">
-                    <span class="ry-speed__name">ADH / ALDH2</span>
-                    <div class="ry-speed__pair">
-                      <div class="ry-speed__side ry-speed__side--fast">
-                        <span class="ry-speed__label">Fast (High Activity)</span>
-                        <p class="ry-speed__body">More reward, more tolerance — alcohol feels good longer, which may increase addiction risk</p>
-                      </div>
-                      <div class="ry-speed__side ry-speed__side--slow">
-                        <span class="ry-speed__label">Slow (Low Activity)</span>
-                        <p class="ry-speed__body">Flushing, nausea, rapid heartbeat — a built-in biological brake on heavy drinking</p>
-                      </div>
-                    </div>
-                  </li>
-                  <li class="ry-speed__row">
-                    <span class="ry-speed__name">COMT</span>
-                    <div class="ry-speed__pair">
-                      <div class="ry-speed__side ry-speed__side--fast">
-                        <span class="ry-speed__label">Fast (High Activity)</span>
-                        <p class="ry-speed__body">Dopamine clears fast → lower baseline, risk-taking, craving for stimulation</p>
-                      </div>
-                      <div class="ry-speed__side ry-speed__side--slow">
-                        <span class="ry-speed__label">Slow (Low Activity)</span>
-                        <p class="ry-speed__body">Dopamine lingers → higher baseline tone, emotional reactivity, stress sensitivity</p>
-                      </div>
-                    </div>
-                  </li>
-                </ul>
-                <p class="ry-lede" style="margin-top:26px;">Your genes don&rsquo;t dictate your choices &mdash; but they do shape the chemistry you&rsquo;re working with.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== FEATURED QUOTE ==================== -->
-        <section class="ry-quote-section" aria-label="Featured quote">
-          <div class="ry-quote-pattern" aria-hidden="true"></div>
-          <div class="container sk__py-m text-center ry-z2">
-            <div class="row justify-content-center"><div class="col-lg-9 col-md-11">
-              <h4 class="text-white fw-normal mb-3">Using pharmacogenetics for treatment-resistant depression we can be much more precise about exactly which drug will suit each person's unique blueprints for the bodily systems that usher the drug into the brain and enable it to fight depression. It's very personalized to each individual.</h4>
-              <p class="ry-quote-cite mb-0">Dr. James Kennedy, CAMH / ScienceDaily, March 29, 2022</p>
-            </div></div>
-          </div>
-        </section>
-
-        <!-- ==================== HOW CHRONIC USE REWIRES ==================== -->
-        <section id="chronic-use">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center">
-              <div class="col-12 col-lg-5 margin-30px-bottom">
-                <figure class="ry-figure" style="margin:0;">
-                  <img src="images/webp/inneffective-medication.webp" alt="A man searching a medicine cabinet with a flashlight, saying: why the hell aren't these working" width="800" height="800" loading="lazy" decoding="async">
-                </figure>
-              </div>
-              <div class="col-12 col-lg-6 offset-lg-1">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> Beyond the Blueprint</span>
-                  <h2 class="ry-eyebrow-h">How <strong>Chronic</strong> Use <strong>Rewires</strong> the System</h2>
-<p>Your genetic blueprint is the starting point — not the whole story. The substances you use, and the duration and intensity of that use, reshape these systems over time. Some of those changes reverse in recovery. This is one layer of the picture — important context, but not a complete explanation of addiction on its own.
-</p><ul class="p-0">
-<li><strong>Enzyme Induction:</strong> The liver adapts to break down a drug faster. Clearance accelerates, tolerance builds, and the dose that once worked stops being enough.</li>
-<li><strong>Enzyme Inhibition:</strong> Some substances block the enzymes that process other drugs — causing unpredictable buildup and, in some cases, dangerous interactions.</li>
-<li><strong>Organ Damage:</strong> Chronic use can injure the liver, kidneys, or pancreas — eroding overall metabolic capacity and complicating medication dosing long after use stops.</li>
-<li><strong>Neuroadaptation:</strong> The brain adjusts to constant chemical exposure. Receptors downregulate or upregulate, neurotransmitter production shifts, and the ability to feel reward — from substances or from ordinary life — changes accordingly.</li>
-</ul>
-<p>This is part of why two people with the same diagnosis can respond so differently to the same medication — and why history of use matters when treatment decisions get made.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9" style="margin-top:30px;">
-                <h3 class="ry-band-title" style="font-size:clamp(22px,3vw,30px);margin-bottom:6px;">Consequences for Future Treatment</h3>
-                <ul class="ry-conseq">
-                    <li class="ry-conseq__item">
-                      <span class="ry-conseq__term">Reduced medication effectiveness</span>
-                      <p class="ry-conseq__body">Altered receptors or metabolism can blunt the impact of antidepressants, pain medications, or mood stabilizers — making an otherwise appropriate prescription feel useless.</p>
-                    </li>
-                    <li class="ry-conseq__item">
-                      <span class="ry-conseq__term">Higher risk of side effects</span>
-                      <p class="ry-conseq__body">Slowed clearance allows drugs to accumulate past therapeutic levels — into uncomfortable or toxic territory.</p>
-                    </li>
-                    <li class="ry-conseq__item">
-                      <span class="ry-conseq__term">Greater risk of interactions</span>
-                      <p class="ry-conseq__body">A taxed or over-adapted liver is easily overwhelmed when multiple medications compete for the same enzyme pathways.</p>
-                    </li>
-                    <li class="ry-conseq__item">
-                      <span class="ry-conseq__term">More trial-and-error</span>
-                      <p class="ry-conseq__body">Unpredictable drug response means finding effective psychiatric or pain medications takes longer — and often costs more in failed attempts before something works.</p>
-                    </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE CRITIQUE ==================== -->
-        <section id="critique">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-critique">
-                  <span class="ry-critique__label">The Recover-You Critique</span>
-                  <h2 class="ry-critique__title">When Treatment Becomes Template</h2>
-                  <div class="ry-prose">
-<p>Medication-assisted treatment can be life-saving. But too often it's applied like a template — the same medications handed to very different people, across very different histories, and measured against a standard that assumes everyone should respond roughly the same way.
-</p><p>
-              The reality is that real metabolic differences exist from person to person — and years of substance use leave a mark on those processes in ways that aren't uniform. Alcohol, opiates, and stimulants don't just create different dependencies — they affect different systems in the body, and those systems are often the same ones medications need to work through. This is increasingly recognized in addiction medicine, even if the system isn't yet set up to routinely test for it. Someone who spent years on alcohol arrives at treatment with a different internal landscape than someone coming off opiates or stimulants. Those differences matter when it comes to what medications are likely to help, what's likely to cause problems, and what the body simply won't respond to. But a doctor who actually knows your history — what you used, for how long, and what it did to you — can at least make an educated guess. That's not precision medicine. But it's a better starting point than the boilerplate.
-            </p>
-                    <blockquote class="ry-pullquote" style="margin-bottom:0;">A poor medication response does not automatically mean resistance, noncompliance, or lack of effort. Sometimes it means the treatment is too standardized for a system that was never standard to begin with.</blockquote>
+                <p>ADH turns alcohol into acetaldehyde. ALDH2 helps clear it. When acetaldehyde builds up, even one drink can leave you flushed, nauseated and wondering why your heart’s racing.</p>
+              </li>
+              <li style="--ink:#ff8883">
+                <div class="met-head">
+                  <div>
+                    <span class="met-code">CYP2D6</span>
+                    <h3>Codeine</h3>
                   </div>
+                  <svg viewBox="0 0 100 100" width="94" height="94" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                    <circle cx="50" cy="50" r="47" stroke-dasharray="1 5.15" stroke-width="3" opacity=".5"/>
+                    <circle cx="50" cy="50" r="41" stroke-opacity=".24"/>
+                    <g transform="translate(14 14) scale(.9)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.35"><g transform="rotate(-28 33 40)"><ellipse cx="32" cy="32" rx="22" ry="15" fill="currentColor" fill-opacity=".16"/><path d="M10 32v10a22 15 0 0 0 44 0V32M32 17v30"/></g><path d="M57 41q-10 13-10 17a10 10 0 0 0 20 0q0-4-10-17Z" fill="currentColor" fill-opacity=".34"/><path d="M52 58q0 4 4 5"/></g>
+                  </svg>
                 </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== FINAL THOUGHT ==================== -->
-        <!-- ===== ash field: the last stretch before Where to Next ===== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="final-thought">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-note">
-                  <span class="ry-note__label">Final Thought &middot; Biology Is Not Destiny &mdash; But It Is Information</span>
-<p>Understanding your genetics doesn't mean surrendering responsibility — it means you stop guessing. Your choices still matter, but they land differently when you know the ground you're standing on. Addiction is shaped by biology, environment, history, and circumstance. Reducing it to "bad choices" doesn't just miss the point — <strong>it fuels the shame that makes recovery harder.</strong>
-</p><p>The goal here isn't to send you chasing lab tests or genetic panels. It's to make clear that there are real, measurable mechanisms at work in your body — and that knowing this matters. Not because it changes what happened, but because it changes how you understand it. You are not broken for struggling. You are wired in a particular way, facing particular risks — and once you understand the system you're actually working with, the path forward gets a little less like guesswork and a little more like a plan.</p>
+                <p>CYP2D6 converts some codeine into morphine. Two people can take the same tablet and produce very different amounts of morphine. That difference matters for both pain relief and safety.</p>
+              </li>
+              <li style="--ink:#92d4ed">
+                <div class="met-head">
+                  <div>
+                    <span class="met-code">CYP2C19</span>
+                    <h3>Citalopram</h3>
+                  </div>
+                  <svg viewBox="0 0 100 100" width="94" height="94" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                    <circle cx="50" cy="50" r="47" stroke-dasharray="1 5.15" stroke-width="3" opacity=".5"/>
+                    <circle cx="50" cy="50" r="41" stroke-opacity=".24"/>
+                    <g transform="translate(14 14) scale(.9)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.35"><g transform="rotate(19 40 40)"><rect x="18" y="10" width="44" height="60" rx="6"/><path stroke-dasharray="2 4" d="M40 13v54"/><g fill="currentColor" fill-opacity=".23"><circle cx="29" cy="22" r="6"/><circle cx="51" cy="22" r="6"/><circle cx="29" cy="40" r="6"/><circle cx="51" cy="40" r="6"/><circle cx="29" cy="58" r="6"/></g><circle cx="51" cy="58" r="6" stroke-dasharray="2 4"/></g></g>
+                  </svg>
                 </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="the-hijacked-engine">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">The Hijacked Engine</div>
-                    <p>The neuroscience of addiction — why it's not a choice, it's a hijack.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="dohad">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Your First 1,000 Days</div>
-                    <p>How the prenatal environment permanently shapes your lifelong health blueprint.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="brain-on-fire">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Brain on Fire</div>
-                    <p>How trauma and addiction hijack the brain — and why willpower can't fix it.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="disease-of-addiction">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Disease or Disorder?</div>
-                    <p>How understanding addiction evolved — and why the framework still matters.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
+                <p>This enzyme helps break down citalopram, an antidepressant. Lower activity can mean higher blood levels and more side effects. Higher activity can leave too little of the drug to help.</p>
+              </li>
+              <li style="--ink:#92d4ed">
+                <div class="met-head">
+                  <div>
+                    <span class="met-code">CYP3A4</span>
+                    <h3>Alprazolam</h3>
+                  </div>
+                  <svg viewBox="0 0 100 100" width="94" height="94" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                    <circle cx="50" cy="50" r="47" stroke-dasharray="1 5.15" stroke-width="3" opacity=".5"/>
+                    <circle cx="50" cy="50" r="41" stroke-opacity=".24"/>
+                    <g transform="translate(14 14) scale(.9)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.35"><path d="M14 22h25v7l4 5v28q0 4-4 4H14q-4 0-4-4V34l4-5ZM10 37h33M10 55h33M19 46h14m-7-6v12"/><rect x="12" y="12" width="29" height="10" rx="2" fill="currentColor" fill-opacity=".3"/><path d="M52 16h12m-6-6v12"/><g transform="rotate(32 59 48)"><rect x="51" y="30" width="16" height="36" rx="8"/><path fill="currentColor" fill-opacity=".4" d="M51 48h16v10a8 8 0 0 1-16 0Z"/></g></g>
+                  </svg>
                 </div>
-              </div>
-            </div>
-          </div>
-        </section>
+                <p>Alprazolam (Xanax) is a good reason to have a pharmacist check your other prescriptions. A second drug can slow this enzyme down, raising alprazolam levels and the risk of excessive sedation.</p>
+              </li>
+              <li style="--ink:#92d4ed">
+                <div class="met-head">
+                  <div>
+                    <span class="met-code">CES1</span>
+                    <h3>Methylphenidate</h3>
+                  </div>
+                  <svg viewBox="0 0 100 100" width="94" height="94" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                    <circle cx="50" cy="50" r="47" stroke-dasharray="1 5.15" stroke-width="3" opacity=".5"/>
+                    <circle cx="50" cy="50" r="41" stroke-opacity=".24"/>
+                    <g transform="translate(14 14) scale(.9)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.35"><circle cx="37" cy="41" r="26"/><path d="M37 20v3m-21 18h3m18 21v-3m18-18h3M37 28v13L26 47"/><path d="M37 15v26l19-18A26 26 0 0 0 37 15Z" fill="currentColor" fill-opacity=".25"/><circle cx="37" cy="41" r="3" fill="currentColor"/><path d="M32 9h10m-5 0v6m21 8 4-4m-3-3 6 6"/></g>
+                  </svg>
+                </div>
+                <p>CES1 does much of the work of breaking down methylphenidate (Ritalin). Some people with a less active form of this enzyme have higher blood levels of the ADHD medication after the same dose.</p>
+              </li>
+              <li style="--ink:#92d4ed">
+                <div class="met-head">
+                  <div>
+                    <span class="met-code">UGTs</span>
+                    <h3>Lorazepam</h3>
+                  </div>
+                  <svg viewBox="0 0 100 100" width="94" height="94" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                    <circle cx="50" cy="50" r="47" stroke-dasharray="1 5.15" stroke-width="3" opacity=".5"/>
+                    <circle cx="50" cy="50" r="41" stroke-opacity=".24"/>
+                    <g transform="translate(14 14) scale(.9)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.35"><g transform="rotate(-35 40 40)"><rect x="8" y="26" width="35" height="28" rx="14" fill="currentColor" fill-opacity=".17"/><path d="M25 26v28M43 40h8m0 0 7-12h14l7 12-7 12H58Z" transform="translate(-2 0)"/><path d="M62 35v10m-5-5h10"/></g></g>
+                  </svg>
+                </div>
+                <p>Lorazepam (Ativan) and alprazolam are both benzodiazepines. They take different routes through the liver. UGT enzymes attach a small molecule to lorazepam so your body can get rid of it in urine.</p>
+              </li>
+              <li style="--ink:#c6b0ff">
+                <div class="met-head">
+                  <div>
+                    <span class="met-code">COMT</span>
+                    <h3>Dopamine</h3>
+                  </div>
+                  <svg viewBox="0 0 100 100" width="94" height="94" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                    <circle cx="50" cy="50" r="47" stroke-dasharray="1 5.15" stroke-width="3" opacity=".5"/>
+                    <circle cx="50" cy="50" r="41" stroke-opacity=".24"/>
+                    <g transform="translate(14 14) scale(.9)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.35"><path d="M44 65v-9l9-1q4 0 4-5v-9h7l-7-13C55 7 24 5 17 25q-5 13 5 25v15"/><path d="M39 17q13 1 14 14l-11 4-6-7Z" fill="currentColor" fill-opacity=".38"/><path d="m26 25 5 13 13 6m-13-6 8-10"/><g fill="currentColor"><circle cx="26" cy="25" r="2"/><circle cx="31" cy="38" r="3"/><circle cx="44" cy="44" r="2"/></g></g>
+                  </svg>
+                </div>
+                <p>COMT helps break down dopamine in the prefrontal cortex, a region involved in planning and decision-making. A common COMT variant can affect enzyme activity. It can’t tell you who’ll take risks or develop an addiction.</p>
+              </li>
+              <li style="--ink:#c6b0ff">
+                <div class="met-head">
+                  <div>
+                    <span class="met-code">MAO-A</span>
+                    <h3>Serotonin &amp; more</h3>
+                  </div>
+                  <svg viewBox="0 0 100 100" width="94" height="94" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                    <circle cx="50" cy="50" r="47" stroke-dasharray="1 5.15" stroke-width="3" opacity=".5"/>
+                    <circle cx="50" cy="50" r="41" stroke-opacity=".24"/>
+                    <g transform="translate(14 14) scale(.9)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.35"><path d="M29 9v7c0 9-14 10-14 17q0 5 6 5h38q6 0 6-5c0-7-14-8-14-17V9M29 71v-5c0-9-14-8-14-13q0-3 6-3h38q6 0 6 3c0 5-14 4-14 13v5"/><circle cx="31" cy="29" r="4"/><circle cx="48" cy="26" r="5"/><g fill="currentColor"><circle cx="25" cy="44" r="1.5"/><circle cx="35" cy="44" r="1.5"/><circle cx="50" cy="44" r="1.5"/><circle cx="55" cy="32" r="1.5"/><circle cx="41" cy="33" r="1.5"/></g></g>
+                  </svg>
+                </div>
+                <p>MAO-A breaks down several chemical messengers, including serotonin, dopamine and norepinephrine. Knowing that they share an enzyme tells us something about their chemistry. It tells us very little about a person’s character.</p>
+              </li>
+            </ul>
+            <p class="met-note"><strong>Before changing a dose</strong> or stopping a medication, talk to your prescriber. A pharmacist can also check for interactions and explain what a test result means for the drug you take.</p>
+          </section>
 
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-cyp-review-2013">Zanger, U. M., &amp; Schwab, M. (2013). <strong>Cytochrome P450 enzymes in drug metabolism: regulation and clinical significance.</strong> <em>Pharmacology &amp; Therapeutics, 138</em>(1), 103–141. Comprehensive review of how CYP450 enzymes (including CYP2D6, CYP2C19, and CYP3A4) govern the breakdown of many psychiatric medications, opioids, and other drugs — directly underpinning this page’s explanation that enzyme speed shapes how long a substance lingers, how strong it feels, and how big a dose gap exists between people on the same prescription. <a href="https://pubmed.ncbi.nlm.nih.gov/23333322/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-zhao-2021">Zhao, M., &amp; Zhao, H. (2021). <strong>Cytochrome P450 enzymes and drug metabolism in humans: a comprehensive review.</strong> <em>International Journal of Molecular Sciences, 22</em>(23), 12808. Open-access overview of CYP-mediated metabolism, induction, and inhibition across drug classes — supporting the page’s discussion of how chronic use, drug–drug interactions, and enzyme induction/inhibition can make the same medication feel suddenly too strong, too weak, or dangerously unpredictable. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8657965/" rel="noopener" target="_blank">View full text</a></li>
-                  <li id="ref-cyp3a4-2024">Zhang, Y., et al. (2024). <strong>CYP3A4/5: crucial roles in clinical drug metabolism.</strong> <em>Frontiers in Pharmacology.</em> Highlights that CYP3A4/5 handle roughly 30–50% of all prescribed drugs, including benzodiazepines, opioids, and many other medications mentioned on this page — grounding the “half the toolbox” idea and explaining why small differences in CYP3A4 activity can radically change how long a drug like Xanax or fentanyl stays in the system. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11625447/" rel="noopener" target="_blank">View full text</a></li>
-                  <li id="ref-niwa-2004">Niwa, T., Inoue-Yamamoto, S., Shiraga, T., &amp; Takagi, A. (2004). <strong>CYP2D6*10 and CYP2C19 polymorphisms in a Japanese population: effects on the pharmacokinetics of drugs metabolized by CYP2D6 and CYP2C19.</strong> <em>European Journal of Clinical Pharmacology, 60</em>(9), 541–548. Examines how common CYP2D6 and CYP2C19 genetic variants in an East Asian population change the breakdown of several medications — reinforcing this page’s point that “slow” versus “fast” enzyme tools are not abstract concepts but measurable differences that help explain why standard doses can feel far too strong for some people and barely effective for others. <a href="https://pubmed.ncbi.nlm.nih.gov/15063083/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-eng-2007">Eng, M. Y., Luczak, S. E., &amp; Wall, T. L. (2007). <strong>ALDH2, ADH1B, and ADH1C genotypes in Asians: a literature review.</strong> <em>Alcohol Research &amp; Health, 30</em>(1), 22–27. Reviews how ALDH2 and ADH variants alter acetaldehyde breakdown and produce the classic alcohol flush reaction — linking directly to this page’s description of flushing, nausea, and rapid heartbeat as a built‑in biological brake on heavy drinking, and showing how the same number of drinks can feel protective for one person and deceptively smooth for another. <a href="https://pubmed.ncbi.nlm.nih.gov/17718397/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-zubieta-2003">Zubieta, J. K., et al. (2003). <strong>COMT val158met genotype affects μ-opioid neurotransmitter responses to a pain stressor.</strong> <em>Science, 299</em>(5610), 1240–1243. Shows how COMT variants change dopamine and endogenous opioid responses to stress and pain — giving neurobiological backing to this page’s description of fast vs slow COMT as shaping baseline dopamine tone, stress sensitivity, and the pull toward substances that briefly “even out” the system. <a href="https://doi.org/10.1126/science.1078546" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-cpic-codeine-2020">Clinical Pharmacogenetics Implementation Consortium (CPIC). (2020). <strong>Guideline for opioids and CYP2D6/OPRM1/COMT.</strong> Evidence-based recommendations on how CYP2D6 and related genes should guide codeine and other opioid dosing — grounding the page’s point that pharmacogenomic panels are not fringe science but already used to reduce trial-and-error and prevent both under-treatment and overdose in people with atypical metabolism. <a href="https://cpicpgx.org/guidelines/guideline-for-codeine-and-cyp2d6/" rel="noopener" target="_blank">View guideline</a> · <a href="https://cpicpgx.org/content/guideline/publication/opioids/2020/CPIC_opioids_PREPRINT.pdf" rel="noopener" target="_blank">Download PDF</a></li>
-                  <li id="ref-cpic-ssri-2023">CPIC. (2023). <strong>CPIC guideline update for SSRI and SNRI antidepressants and CYP2D6/CYP2C19.</strong> Links common antidepressants (like fluoxetine and citalopram) to CYP2D6/CYP2C19 phenotypes, reinforcing the table examples where one person is sedated and another feels nothing at the same dose — and illustrating how pharmacogenomic testing can make medication choice less of a blind guess in recovery. <a href="https://pubmed.ncbi.nlm.nih.gov/37032427/" rel="noopener" target="_blank">View on PubMed</a> · <a href="https://cpicpgx.org/guidelines/cpic-guideline-for-ssri-and-snri-antidepressants/" rel="noopener" target="_blank">Guideline summary</a></li>
-                  <li id="ref-niaaa-flush">National Institute on Alcohol Abuse and Alcoholism (NIAAA). (updated). <strong>Alcohol flush reaction: Does drinking alcohol make your face red?</strong> Explains how ALDH2/ADH variants create flushing, nausea, and palpitations after small amounts of alcohol — a built‑in biological brake on heavy drinking that mirrors the “Willy-Wonka-themed nightmare” language on this page and shows that feeling awful after a few drinks is a genetic safety feature, not a weakness. <a href="https://www.niaaa.nih.gov/publications/alcohol-flush-reaction-does-drinking-alcohol-make-your-face-red" rel="noopener" target="_blank">View article</a></li>
-                  <li id="ref-flush-gwas-2023">Cho, Y., et al. (2023). <strong>Genetic influences on alcohol flushing in East Asian drinkers.</strong> <em>BMC Genomics.</em> Genome-wide association work confirming ALDH2 and ADH1B as major drivers of the flush reaction — reinforcing the idea that the “same” alcohol exposure is, at the level of enzymes and acetaldehyde buildup, a completely different experience for different genetic blueprints. <a href="https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-023-09721-7" rel="noopener" target="_blank">View full text</a></li>
-                  <li id="ref-ces1-2017">Stage, C., et al. (2017). <strong>CYP-independent CES1 genotypes are major determinants of methylphenidate pharmacokinetics.</strong> <em>Clinical Pharmacology &amp; Therapeutics, 101</em>(3), 359–367. Demonstrates how CES1 variants alter Ritalin and similar stimulant levels — supporting the table row explaining why a standard ADHD dose can feel overwhelming for one person and barely register for another, even when their CYP enzymes look “normal.” <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5465325/" rel="noopener" target="_blank">View full text</a></li>
-                  <li id="ref-ces1-2004">Sun, Z., et al. (2004). <strong>CES1A1 is the major enzyme for the first-pass metabolism of methylphenidate.</strong> <em>Drug Metabolism &amp; Disposition.</em> Identifies CES1A1 as the primary enzyme clearing methylphenidate on first pass through the liver — reinforcing this page’s emphasis that “toolbox” variability goes beyond CYP450 and into other enzymes that silently shape stimulant response. <a href="https://pubmed.ncbi.nlm.nih.gov/15082749/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-ugt-lorazepam-2005">Chung, J. Y., et al. (2005). <strong>UGT2B15*2 polymorphism and the pharmacokinetics/pharmacodynamics of lorazepam.</strong> <em>Clinical Pharmacology &amp; Therapeutics.</em> Shows that UGT variants change how lorazepam is cleared, backing the page’s note that some benzodiazepines bypass CYP pathways and may be better tolerated in people with liver damage or complex CYP profiles. <a href="https://pubmed.ncbi.nlm.nih.gov/15961980/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-ugt-review-2021">Jarrar, Y. (2021). <strong>Functional impact of UGT genetic variants: clinical implications.</strong> <em>Pharmaceuticals.</em> Broad review of how UGT polymorphisms affect drug clearance and toxicity risk — extending the “toolbox” metaphor beyond CYP and grounding the claim that non‑CYP pathways still shape how long sedatives and other medications sit in the body. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8231948/" rel="noopener" target="_blank">View full text</a></li>
-                  <li id="ref-comt-risk-2012">Farrell, S. M., et al. (2012). <strong>COMT Val158Met genotype and the inverted-U dopamine curve in decision-making.</strong> <em>Proceedings of the National Academy of Sciences.</em> Explores how COMT variants shift people along the inverted-U curve for dopamine and cognitive performance — aligning with this page’s framing that “too fast” or “too slow” dopamine clearance can tilt someone toward thrill‑seeking, emotional volatility, or both. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3314969/" rel="noopener" target="_blank">View full text</a></li>
-                  <li id="ref-maoa-review-2020">Kolla, N. J., et al. (2020). <strong>The role of monoamine oxidase A (MAO-A) in the neurobiology of aggression: a review.</strong> <em>Frontiers in Psychiatry.</em> Reviews how MAO-A shapes serotonin, dopamine, and norepinephrine levels and links certain variants to impulsivity and aggression — providing mechanistic backing for the page’s brief note that MAO-A influences mood stability, impulse control, and response to stimulants. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7609507/" rel="noopener" target="_blank">View full text</a></li>
-                  <li id="ref-fda-cyp-tables">U.S. Food and Drug Administration (FDA). <strong>Drug development and drug interactions – table of substrates, inhibitors and inducers.</strong> Curated tables listing which drugs use, inhibit, or induce specific CYP enzymes and transporters — a practical counterpart to this page’s “toolbox” analogy that shows in black-and-white how stacking medications on the same enzyme pathway can create the interaction risks described in the treatment tables. <a href="https://www.fda.gov/drugs/drug-interactions-labeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers" rel="noopener" target="_blank">View FDA tables</a></li>
-                  <li id="ref-nida-soa">National Institute on Drug Abuse (NIDA). (2018). <strong>Drugs, Brains, and Behavior: The Science of Addiction.</strong> NIH booklet summarizing how substances hijack reward, stress, and learning circuits — providing the broader addiction-neuroscience backdrop for this page’s argument that metabolic enzymes are one key part of why the same dose hits so differently across people, and why biology helps explain stubborn patterns that look like “just choices.” <a href="https://irp.nida.nih.gov/wp-content/uploads/2019/12/NIDA_DrugsBrainsAddiction_2018.pdf" rel="noopener" target="_blank">Download PDF</a></li>
-                </ol>
-                <p class="ry-sources-note">These sources ground the page’s focus on CYP450, ADH/ALDH2, COMT, MAO-A, CES1, and UGT variability — showing how genetic blueprints and chronic use shape drug effects, alcohol metabolism, side effects, and treatment response. They are educational and not medical advice.</p>
+          <section class="v3-band" id="chronic-use">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <figure><img src="images/webp/inneffective-medication.webp" alt="A man searches a medicine cabinet by flashlight, asking, “Why the hell aren’t these working?”" width="800" height="800" loading="lazy" decoding="async"></figure>
+              <div>
+                <div class="v3-kicker">What changes over time</div>
+                <h2>Same person. Same dose. Different result.</h2>
+                <p>Two people can respond differently to the same medication. So can <em>one person</em> at two different points in their life.</p>
+                <p><strong>Another prescription can change things.</strong> A medication you start taking today can slow down an enzyme that’s been clearing another drug for years. Suddenly you’re getting side effects from the one you’ve always taken.</p>
+                <p><strong>Health changes matter.</strong> If your liver or kidneys aren’t working as well as they used to, some medications can stay in your system longer. Your prescriber may need to review the dose.</p>
+                <p><strong>Then there’s tolerance.</strong> With repeated use, the brain can become less responsive to a substance. You can feel less of an effect even if your liver clears it at the same rate. Being able to “hold your liquor” tells you very little about what it’s doing to you.</p>
               </div>
             </div>
+          </section>
+
+          <section id="critique" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">The Recover-You critique</div>
+            <h2>When treatment becomes template</h2>
+            <p>Medication-assisted treatment can be life-saving. But too often it’s applied like a template. The same medications get handed to very different people, across very different histories, and everyone’s expected to respond roughly the same way.</p>
+            <p>What did you use? For how long? What did it do to you? A doctor who actually knows that history has a better starting point than the boilerplate.</p>
+            <p class="v3-quote v3-callout">A poor medication response does not automatically mean resistance, noncompliance, or lack of effort.</p>
+            <p>Think about how much gets lost in the words <em>“It didn’t work.”</em> Did it do absolutely nothing? Did it help for a few hours? Did it ease the anxiety but leave you so damn tired you couldn’t get through a shift?</p>
+            <p>Those are three very different conversations. You should get to have the one that applies to you.</p>
+            <aside class="v3-aside">
+              <h3>What’s worth bringing to an appointment?</h3>
+              <p>The name and dose, when you took it, what you were hoping it would help with, what actually changed, and anything else you were taking at the time. Include alcohol, supplements and non-prescription drugs.</p>
+              <p><strong>One question to ask</strong></p>
+              <p>“Given what happened last time, what would we do differently this time, and how soon will we check in?”</p>
+            </aside>
+          </section>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="final-thought" class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">A final thought</div>
+              <h2>Back to my father.</h2>
+              <p>Some of this may feel like overkill if most of what you’ve heard about recovery has been abstinence-based or faith-based. I get it. The goal here isn’t to send you chasing lab tests or genetic panels.</p>
+              <p>I don’t need to know my father’s genetic makeup to understand that after two or three beers he had a pretty good reason to stop. I could keep going. That difference alone can’t explain the years that followed.</p>
+              <p>Addiction is shaped by biology, environment, history and circumstance. Reducing it to “bad choices” fuels the shame that makes recovery harder.</p>
+              <p class="v3-punch">Understanding the biology behind addiction doesn’t erase responsibility. It sharpens the conversation.</p>
+            </section>
           </div>
-        </section>
+
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; further reading</div>
+              <h2>What can a test tell you?</h2>
+              <p>A cheek swab can help guide some prescribing decisions. It can’t tell you which medication will work best for you. For certain medicines, a blood test can measure how much is in your system at a particular time.</p>
+              <details>
+                <summary>Alcohol, flushing and tolerance</summary>
+                <p>How fast you produce acetaldehyde and how fast you clear it are separate questions. Drinking through a flush caused by reduced ALDH2 activity increases the risk of certain cancers. The absence of a flush doesn’t tell you how safe it is to drink.</p>
+                <p>The US National Institute on Alcohol Abuse and Alcoholism explains the <a id="ref-niaaa-flush" href="https://www.niaaa.nih.gov/publications/alcohol-flush-reaction-does-drinking-alcohol-make-your-face-red">alcohol flush reaction</a> and <a href="https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery">how the brain adapts to repeated drinking</a>.</p>
+              </details>
+              <details>
+                <summary>Codeine, citalopram and genetic testing</summary>
+                <p>The Clinical Pharmacogenetics Implementation Consortium (CPIC) explains how clinicians can use a genetic result if it’s available. These guidelines cover specific combinations of genes and medicines. A recommendation for codeine doesn’t apply to every opioid.</p>
+                <p><a id="ref-cpic-codeine-2020" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8249478/">CPIC on codeine and CYP2D6</a> &nbsp;·&nbsp; <a id="ref-cpic-ssri-2023" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10564324/">CPIC on antidepressants and CYP2C19</a></p>
+                <p>MedlinePlus explains the difference between <a href="https://medlineplus.gov/lab-tests/pharmacogenetic-tests/">pharmacogenetic testing</a> and <a href="https://medlineplus.gov/lab-tests/therapeutic-drug-monitoring/">measuring medication levels in blood</a>.</p>
+              </details>
+              <details>
+                <summary>Drug interactions, benzodiazepines and ADHD medication</summary>
+                <p>When one drug slows an enzyme down, that’s called inhibition. When a drug increases the amount of an enzyme the body makes, that’s induction. What happens next depends on what that enzyme does to the other drug.</p>
+                <p><a href="https://www.merckmanuals.com/en-ca/professional/clinical-pharmacology/pharmacokinetics/drug-metabolism">Merck Manual on drug metabolism</a> &nbsp;·&nbsp; <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018276s059lbl.pdf">FDA prescribing information for Xanax (PDF, section 7)</a></p>
+                <p>Two studies in healthy volunteers looked at how the body processes these drugs. Neither study can predict how well a medication will work for you.</p>
+                <p><a id="ref-ces1-2017" href="https://pubmed.ncbi.nlm.nih.gov/28087982/">Stage and colleagues on methylphenidate and CES1</a> &nbsp;·&nbsp; <a id="ref-ugt-lorazepam-2005" href="https://pubmed.ncbi.nlm.nih.gov/15961980/">Chung and colleagues on lorazepam and UGT2B15</a></p>
+              </details>
+              <details>
+                <summary>Brain chemistry, behaviour and addiction</summary>
+                <p>MedlinePlus Genetics describes the roles of <a href="https://medlineplus.gov/genetics/gene/comt/">COMT</a> and <a href="https://medlineplus.gov/genetics/gene/maoa/">MAO-A</a>. For a broader look at how learning, stress and reward change with repeated substance use, see the US Surgeon General’s report on <a href="https://www.ncbi.nlm.nih.gov/books/NBK424849/">the neurobiology of addiction</a>.</p>
+              </details>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/Know-Your-Machinery.pdf" download="Know-Your-Machinery-Recover-You.pdf" data-fathom-event="download-pdf-know-your-machinery">Download the original guide (PDF, 6 pages) ↓</a>
+                <button type="button" data-v3-print hidden>Print or save this article</button>
+              </div>
+            </div>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Up next &nbsp; / &nbsp; Brain &amp; body</div>
+            <h2><a class="ry-reveal" data-reveal="up" href="the-hijacked-engine">The Hijacked Engine <span aria-hidden="true">→</span></a></h2>
+            <p>What happens in the brain when something you want starts to feel like something you need?</p>
+            <div class="v3-actions">
+              <a href="dohad">Your First 1,000 Days</a><a href="brain-on-fire">Brain on Fire</a><a href="disease-of-addiction">Disease or Disorder?</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a>
+            </div>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -752,155 +726,7 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
-  <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
+  <script src="assets/js/ry-v3.js"></script>
 
   <script>
     /* Privacy policy modal */

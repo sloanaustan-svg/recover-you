@@ -16,20 +16,20 @@
   <title>Why This Site Exists | The Debt I Paid</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="What it really cost to survive, and why Recover-You had to be built. A survivor's account of a fragmented system, and the trauma-first understanding of addiction nobody offered.">
+  <meta name="description" content="Austan Sloan on two decades of addiction, the questions nobody asked in treatment, and the conversations that led him to build Recover-You.">
   <meta name="keywords" content="why recover-you exists, trauma-first addiction, lived experience recovery, broken treatment system, trauma-informed care Alberta">
 
   <meta property="og:title" content="Why This Site Exists | The Debt I Paid">
-  <meta property="og:description" content="Most recovery models start with behaviour. This one starts with what shaped it.">
+  <meta property="og:description" content="Austan Sloan on two decades of addiction, the questions nobody asked in treatment, and the conversations that led him to build Recover-You.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/why-this-site-exists">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Why This Site Exists | Recover-You">
-  <meta name="twitter:description" content="I built what I wish someone had handed me years ago.">
+  <meta name="twitter:description" content="Austan Sloan on two decades of addiction, the questions nobody asked in treatment, and the conversations that led him to build Recover-You.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/why-this-site-exists">
@@ -60,6 +60,57 @@
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
   <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    /* Keep the painting and the moving lights on the same coordinate system. */
+    .why-v3 .v3-hero { position: relative; overflow: hidden; background: #09090a; }
+    .why-v3 .ry-page-hero__bg { background-position: center 23%; transform: none; }
+    .why-v3 .ry-page-hero__scrim {
+      position: absolute; inset: 0;
+      background: linear-gradient(0deg,#09090a,transparent 19%,transparent 77%,#000a),
+                  linear-gradient(90deg,transparent 32%,#09090a38 44%,#09090a99 54%,#09090ae0 78%,#09090afa);
+    }
+    .why-v3 .v3-hero .v3-wrap { position: relative; z-index: 2; }
+    .why-v3 .debt-intro { margin-left: auto; width: 46%; }
+    .why-v3 h1 em { display: block; }
+    .why-v3 .v3-deck { max-width: 31em; font: 400 clamp(19px,1.62vw,23px)/1.46 Lato,Arial,sans-serif; letter-spacing: 0; text-wrap: pretty; }
+    .why-v3 .debt-witness { margin-block: clamp(44px,6vw,84px); align-items: center; }
+    .why-v3 .debt-lines { font: 600 clamp(21px,2.35vw,31px)/1.3 Poppins,Arial,sans-serif; letter-spacing: -.035em; color: #fff; }
+    .why-v3 .debt-lines span { display: block; padding-block: .5em; border-block-end: 1px solid var(--line); }
+    .why-v3 .debt-lines span:last-child { border-color: var(--accent); }
+    .why-v3 .ry-bubble-wrap { justify-content: start; margin: 36px 0 24px; }
+    .why-v3 .ry-bubble { text-align: left; font: 600 clamp(20px,2vw,27px)/1.4 Poppins,Arial,sans-serif; letter-spacing: -.025em; text-wrap: balance; }
+    .why-v3 #after-vignette .ry-bubble-wrap { justify-content: end; margin-bottom: 48px; }
+    .why-v3 .debt-system { --v3-columns: 1.2fr 1fr; }
+    .why-v3 .debt-system figure { margin-inline: auto; }
+    .why-v3 .debt-system em { color: #ff777a; }
+    .why-v3 .debt-account { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 36px; }
+    .why-v3 .debt-account h3 { margin-bottom: 14px; }
+    .why-v3 .debt-account .debt-support { font-size: 16px; color: #cbcbce; }
+    .why-v3 .debt-skip { display: inline-block; margin-bottom: 18px; padding: 7px 0; }
+    .why-v3 details p { font-size: inherit; max-width: none; }
+    .why-v3 details[open] summary { margin-bottom: 12px; }
+    .why-v3 .debt-signature { font-weight: 700; margin: 28px 0; }
+    .why-v3 .v3-top { margin-top: 30px; }
+    @media screen and (max-width: 760px) {
+      .why-v3 .v3-hero { min-height: 0; padding: calc(58vw + 52px) 0 18px; }
+      .why-v3 .ry-page-hero__bg { inset: 52px 0 auto; height: 66.67vw; }
+      .why-v3 .ry-page-hero__scrim { inset: 52px 0 auto; height: 67vw; background: linear-gradient(0deg,#09090a 1%,transparent 33%,transparent 80%,#09090a); }
+      .why-v3 .ry-hero-particles-toggle { top: 86px; right: 6%; bottom: auto; }
+      .why-v3 .debt-intro { width: 100%; }
+      .why-v3 h1 { font-size: 15.1vw; }
+      .why-v3 h1 em { display: inline; }
+      .why-v3 .v3-hero .v3-kicker span { margin-left: 6px; padding-left: 9px; white-space: nowrap; }
+      .why-v3 .ry-bubble { padding: 22px; }
+    }
+    @media print {
+      .why-v3 .debt-intro { width: auto; }
+      .why-v3 h1 em { display: inline; }
+      .why-v3 .ry-page-hero__bg, .why-v3 .ry-page-hero__scrim, .why-v3 .ry-hero-particles-toggle,
+      .why-v3 .debt-account[data-print-closed] { display: none !important; }
+      .why-v3 .debt-account details { break-inside: auto; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -67,7 +118,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "The Debt I Paid: Why Recover-You Exists",
-    "description": "A survivor's account of navigating a fragmented treatment system, and the trauma-first understanding of addiction that was never offered.",
+    "description": "Austan Sloan on two decades of addiction, the questions nobody asked in treatment, and the conversations that led him to build Recover-You.",
     "url": "https://recover-you.ca/why-this-site-exists",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -184,7 +235,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -252,224 +302,150 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero" data-hero-particles="road">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/the-debt-i-paid.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Orientation</span>
-              <h1 class="ry-page-hero__title">The Debt I Paid</h1>
-              <p class="ry-page-hero__sub">What it really cost to survive &mdash; and why Recover-<span class="ry-red-letter">Y</span>ou had to be built.</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-          <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
-        </section>
-
-        <!-- ================ ASH FIELD + WHY RECOVER-YOU EXISTS ================ -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Why <strong>Recover-You</strong> Exists</h2>
-
-                  <div class="ry-note mb-4">
-                    <p>Our journey towards healing begins when we bear witness to our own story. When we finally say, 'This happened to me. This is how it changed me. This is what I did to survive.' Yet far too many programs demand that we confess our every transgression, our every defect, but stay silent about the suffering that created them.</p>
-                    <p style="margin-bottom:0;">True recovery asks of us far more than confession. It demands of us recognition, not just of ourselves, but from our tribe, of the suffering we have endured, of the survival skills it has required of us, and above all else, the miracle of the humanity that has survived in spite of it.</p>
-                    <span class="ry-attrib">Austan Sloan &nbsp;&middot;&nbsp; Recover-You</span>
-                  </div>
-
-                  <p>For over two decades I lived inside the cycle &mdash; addiction, relapse, repeat. Programs, rehabs, therapy groups, and more workbooks than I care to count. Some of it helped, for a while. Most of it didn't touch what was actually driving it. What was missing wasn't better advice, or more support, or stronger willpower, or a better sponsor. It was <strong>context</strong> &mdash; the kind that explains not just what you're doing, but why it made complete sense that you ended up here.</p>
-
-                  <blockquote class="ry-pullquote">
-                    <p><strong>Recover-You is built on a <em>trauma-first</em> understanding of addiction.</strong> This site does not start from the assumption that people are broken, weak, or unwilling to change. Nor does it lean on the reductionist &ldquo;hijacked dopamine reward pathway&rdquo; explanation that gets repeated everywhere without the deeper context that actually makes it useful. It starts from the recognition that most addictive patterns make far more sense when viewed through the lens of trauma, nervous system adaptation, and developmental needs that went unmet long before substances ever entered the picture.</p>
-                    <p>Most recovery models start with behaviour. This one starts with <em>what shaped it.</em></p>
-                  </blockquote>
-
-                  <p>Everything I now understand about adverse childhood experiences, attachment wounds, toxic stress, and how trauma rewires the brain and body &mdash; none of it came from treatment. I had to teach myself what no clinician ever thought to explain: how a child's nervous system adapts to chronic instability, how living under constant threat reshapes attention, identity, and the capacity for connection, and how those early adaptations set the conditions for everything that follows &mdash; years, sometimes decades, before a substance ever enters the equation.</p>
-
-                  <p>No one explained how the body accumulates damage through allostatic load, or why hypervigilance can look indistinguishable from diligence to anyone who doesn't know what they're looking at. No one named the mechanisms behind shame, dissociation, or the compulsive drive to self-soothe. No one mentioned that emotional neglect can leave the same neurological marks as overt abuse &mdash; without a single visible scar.</p>
-
-                  <p>The trauma that determines the trajectory of a life is almost always the trauma no one knows to look for. It hides in plain sight &mdash; missed by clinicians and survivors alike, tucked inside behaviours that get labeled as character defects rather than recognized as adaptations. It silently authors every relapse, every coping strategy, every instinct to shut down or detonate, and every desperate <em class="ry-hl">&ldquo;why the fuck am I like this!?&rdquo;</em> &mdash; until someone finally stops long enough to look at what has been there the whole time.</p>
-
-                  <p>Despite every sign pointing directly at the wound, no one ever paused long enough to ask the most fundamental human question available to them:</p>
-                </div>
-
-                <div class="ry-bubble-wrap">
-                  <div class="ry-bubble">&ldquo;Do you want to talk about what happened to you?&rdquo;</div>
-                </div>
-
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The Disconnect:<br><strong>Moral Frameworks</strong> for <strong>Physiological Reactions</strong></h2>
-
-                  <p>What I encountered in most recovery spaces wasn't understanding. It was slogans, surface-level encouragement, and explanations that never reached the roots. <strong>I kept being handed moral frameworks for what were largely physiological reactions.</strong></p>
-
-                  <p>I believed relapse meant failure. That craving was proof of weakness. That the only viable path forward was to perform wellness <em>just convincingly enough</em> that no one would look any closer.</p>
-
-                  <blockquote class="ry-pullquote">
-                    <p><strong>Addiction was never the problem to be solved. It was the signal flare of something much deeper &mdash; trauma that had never been recognized, let alone healed.</strong></p>
-                  </blockquote>
-
-                  <p>When I finally entered treatment that addressed mental health and addiction together, something shifted. My nervous system was doing exactly what it had been built to do &mdash; it was surviving. The problem was that surviving and living had stopped being the same thing a very long time ago. The pieces weren't poetic metaphors. They were measurable, biological truths. And what infuriated me most wasn't what had happened to me. It was that it was <em>explainable</em> &mdash; and no one had explained it.</p>
-                </div>
-
+        <article class="v3 why-v3" aria-labelledby="debt-title">
+          <header class="v3-hero" id="page-hero" data-hero-particles="road">
+            <div class="ry-page-hero__bg" style="background-image:url('images/webp/the-debt-i-paid.webp');"></div>
+            <div class="ry-page-hero__scrim"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="debt-intro">
+                <div class="v3-kicker">Why this site exists <span>Austan Sloan</span></div>
+                <h1 id="debt-title">The debt <em>I paid</em></h1>
+                <p class="v3-deck">I can’t rebuild the healthcare system. But I can retrace my own road through hell and build the map I once desperately needed.</p>
+                <nav class="v3-links" aria-label="Read this page">
+                  <a href="#why">Read my story <span aria-hidden="true">↓</span></a>
+                  <a href="#after-vignette">Why I built it <span aria-hidden="true">↓</span></a>
+                </nav>
               </div>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+            <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
+          </header>
 
-        <!-- ==================== SPLIT: THE BROKEN SYSTEM ==================== -->
-        <section class="ry-split ry-split--reverse" id="the-system">
-          <div class="ry-split__figure">
-            <figure class="ry-concept ry-concept--flip">
-              <img src="images/webp/impossible-system.webp" alt="A figure laughing, referencing the J. Jonah Jameson meme, used as commentary on navigating the treatment system" width="500" height="500" loading="lazy" decoding="async">
-            </figure>
-          </div>
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Feeling <strong>Broken</strong>:<br>Why Does the System Feel <strong>Impossible</strong> to Navigate?</h2>
-
-            <p>Looking back, it feels scattered and absurd in equal measure. Recovery demanded honesty while the system rewarded strategic lying &mdash; the only way to access the care I actually needed was to misrepresent myself to the people supposed to provide it. I was managing therapists, programs, waitlists, and assessments like a project coordinator, not a person trying to stay alive. Mental health in one corner. Addiction in another. <strong>Trauma therapy nowhere in sight.</strong> The burden of connecting the pieces fell entirely on me &mdash; the least equipped person in the room to do it.</p>
-
-            <p>Why did getting help feel like a second full-time job? Wait times were life-threatening. Services existed in silos that never spoke to each other. Almost nothing connected in any meaningful way. Most of what I eventually learned came not from professionals but from word of mouth and obsessive self-study conducted at two in the morning when the alternative was far worse.</p>
-
-            <p>Recovery isn't linear &mdash; most people understand that eventually. What's harder to absorb is that the system meant to support it is even more fragmented than the people trying to navigate it. <strong>And it should not be this hard.</strong></p>
-
-            <blockquote class="ry-pullquote">
-              <p><strong>The system is broken, fragmented, and resistant to change.<br>
-              <span class="ry-hl">I can't rebuild the healthcare system. But I can retrace my own road through hell and build the map I once desperately needed.</span></strong></p>
-            </blockquote>
-
-            <p style="font-size:12px; color:rgba(255,255,255,0.4); line-height:1.55;">Image references the J. Jonah Jameson laughing meme from Sam Raimi's <em>Spider-Man</em> (Sony, 2002) &mdash; used here for commentary. Not affiliated with, or endorsed by, J.K. Simmons or Sony Pictures.</p>
-          </div>
-        </section>
-
-        <!-- ======================== FEATURED QUOTE ======================== -->
-        <section class="ry-quote-section ry-sh-quote" aria-label="Featured quote">
-          <div class="ry-quote-pattern" aria-hidden="true"></div>
-          <div class="container sk__py-m text-center ry-z2">
-            <div class="row justify-content-center"><div class="col-lg-9 col-md-11">
-              <h4 class="text-white fw-normal mb-3">Traumatized people chronically feel unsafe inside their bodies: The past is alive in the form of gnawing interior discomfort. Their bodies are constantly bombarded by visceral warning signs &hellip; they learn to hide from themselves.</h4>
-              <p class="ry-quote-cite mb-0">Dr. Bessel A. van der Kolk</p>
-            </div></div>
-          </div>
-        </section>
-
-        <!-- ========================= MY PERSONAL WHY ========================= -->
-        <section id="personal-why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> My Personal <strong>Why.</strong></h2>
-                  <p class="ry-lede"><strong>This project didn't begin with inspiration. It began with frustration.</strong></p>
-
-                  <p>For years, I did what I was told. I went to treatment. I saw doctors. I took the medications. I relapsed. I tried again. On paper, I was &ldquo;engaged in care.&rdquo; In reality, I felt like I was disappearing one appointment at a time.</p>
-
-                  <p>Addiction was treated as the problem. Trauma was a footnote &mdash; if it was mentioned at all. Conversations with professionals felt clinical, detached, sometimes openly contemptuous. I wasn't seen as someone in pain. I was seen as someone that <em>was a pain.</em> I was seen as someone difficult. A liability. A burden. A problem to be managed until I became someone else's.</p>
-
-                  <p>What wore me down wasn't just the addiction. It was the silence around everything underneath it. No one explained how trauma, shame, nervous system dysregulation, and substance use were all pulling at the same threads. No one handed me a map. The message never changed: &ldquo;Make better choices.&rdquo; &ldquo;Try harder.&rdquo; As if I hadn't been trying so hard it was killing me.</p>
-
-                  <p>So I did what some of us end up doing. I tried to build my own healthcare plan. Late nights researching. Hoping I'd accidentally land in the right program at the right time. Praying luck would show up before it ran out.</p>
-                </div>
-
-                <!-- ====== content warning ====== -->
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> Pause before reading</span>
-                </div>
-                <div class="ry-cw" role="note" aria-labelledby="cw-label">
-                  <span class="ry-cw__label" id="cw-label">Content Warning</span>
-                  <p>The following section includes a personal account of suicide attempts and crisis response. It's here for a reason &mdash; not for shock, but to highlight something important that was missed. Read at your own pace, or skip ahead.</p>
-                  <p class="ry-cw__help">If you're struggling right now: <strong>Call or text 988</strong> (Canada &amp; US, 24/7) &nbsp;&middot;&nbsp; <strong>Text HOME to 741741</strong></p>
-                  <a class="ry-cw__skip" href="#after-vignette">Skip this section &darr;</a>
-                </div>
-
-                <!-- ====== the account ====== -->
-                <div class="ry-vignette">
-                  <p class="ry-vignette__title">When Control Becomes the Crisis</p>
-
-                  <p>I didn't attempt suicide because I wanted to die. I attempted because I could no longer tolerate the lack of control.</p>
-
-                  <p>After 20+ years of addiction, and nearly a year sober &mdash; the longest stretch I'd ever managed &mdash; I relapsed and the world cracked in half. Everything I'd spent a year building went with it. I had convincingly told myself for years that I could stop whenever I really wanted to. <em>I just hadn't wanted to badly enough yet.</em> That story collapsed the moment I hit the ground after believing I'd actually beaten it.</p>
-
-                  <p>The fall wasn't just a relapse. It was a verdict. A death sentence that would claim me eventually. No longer an if. A <em>when.</em></p>
-
-                  <p>And for the first time, I was genuinely scared. Not just of what I was doing to the people around me, though that was real too. I was scared because I finally understood I wouldn't be able to stop. The control I believed was mine had always been an illusion. After all these years, it was never me running the show.</p>
-
-                  <p>That realization became unbearable.</p>
-
-                  <p>And when the 'if' is no longer yours to control, the mind goes hunting for the 'how.' If it was going to take everything, I would choose the terms. That single act &mdash; however harrowing &mdash; was the last piece of control I believed I had left.</p>
-
-                  <p>The second time, I planned it carefully. I drove to a quiet construction site, set my wallet and registration on the front seat, and threw my keys into a pond. I had also brought alcohol for what was to come &mdash; my reliable anaesthetic. I didn't want any part of it misread as a DUI. I didn't want my daughter to lose the car.</p>
-
-                  <p>That's where I'll stop the details.</p>
-
-                  <p>What followed was a helicopter, a tactical vehicle, and a line of emergency responders approaching with weapons drawn.</p>
-
-                  <p>One officer reached me first. He looked at my build, noticed my tattoos, and within seconds asked if I was military.</p>
-
-                  <p>I'm not. But he wasn't wrong about what he was seeing.</p>
-
-                  <p>He recognized something in seconds that the formal system never once followed up on.</p>
-
-                  <p>A nervous system that had been living in threat for years.</p>
-
-                  <p>I didn't build my nervous system for peace. I built it for war.</p>
-
-                  <p>And no one &mdash; not after the first time, not after the second &mdash; ever asked what the war was.</p>
-
-                  <p>After it was over, I was handed a 6&quot; x 4&quot; suicide prevention plan and a pen. No clipboard. Sitting in my rubber room, I balanced the form on my knee, fresh bandages and all, while clarity and regret flooded in simultaneously. The part of me that knew how to say the right things filled out a convincing enough scribble, mindful of how it needed to look. Signed. Done.</p>
-
-                  <p>A prepaid cab took me home. Bandaged. Never to be discussed again.</p>
-
-                  <p class="ry-vignette__close">The system stabilized the risk.<br>No one asked what was underneath it.</p>
-
-                  <p class="ry-vignette__after">If reading that stirred something up, it's worth not sitting with it alone. <strong>Call or text 988</strong> anywhere in Canada or the US, any hour &middot; <strong>Text HOME to 741741</strong></p>
-                </div>
-
-                <div id="after-vignette"></div>
-
-                <div class="ry-prose">
-                  <blockquote class="ry-pullquote">
-                    <p>That's not a system.<br>That's survival on a coin toss.</p>
-                  </blockquote>
-
-                  <p>What changed everything wasn't a breakthrough therapy or finally finding the right medication combination. It was looking around and realizing I wasn't an outlier. In detox. In residential. In outpatient groups. Everywhere I went, I had the same conversations. People whispering the same frustrations. The same confusion wearing the same exhausted face. We weren't rare cases. We were the norm. And no one was stopping to notice.</p>
-
-                  <p>The shift came from repetition &mdash; the same moment, happening over and over. Sitting with someone when the pieces clicked mid-sentence. You could see it. The stillness. The pause. <em>&ldquo;...wait, that actually makes sense.&rdquo;</em> Something in them settling for the first time, maybe ever.</p>
-
-                  <p>And every single time, I asked the same question. <em>Why is no one teaching this?</em></p>
-
-                  <p>This isn't rare insight. It isn't advanced clinical theory. It's basic, foundational context &mdash; the kind that makes your own history stop feeling like a character flaw and start feeling like a response to something real. And people are encountering it by accident, if at all.</p>
-
-                  <p>At some point it stopped feeling like curiosity and started feeling like responsibility. I had lived inside the system long enough to see exactly where it breaks. I already had the pieces. So I stopped waiting for the system to fix itself and started building.</p>
-
-                  <p>Not as a clinician. Not as an expert. As someone who has been in those offices and sat on that side of the desk, in the same chair as you, helplessly watching those around me fall through the same gaps, year after year &mdash; some never to return &mdash; while everyone in a position to do something looked the other way.</p>
-
-                  <p>Recover-You exists because I got tired of watching the same people fail the same programs while nobody stopped to ask whether the programs were the problem. If I had waited for that system to get its act together, I'm not convinced I would have survived long enough to see it.</p>
-
-                  <p class="ry-close">So I built what I wish someone had handed me years ago, clarity, context, a map through terrain I had to navigate blind the first time.</p>
-                  <p>Not because I'm special.<br>Because I'm not &mdash; and there are too many people just like me still out there without one.</p>
-                </div>
-
-                <div class="ry-cta-wrap">
-                  <a class="ry-cta" href="start-here">Start Here</a>
-                  <p class="ry-cta-note">If any of this lands &mdash; this is where to begin.</p>
-                </div>
-
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section class="v3-wrap v3-section" id="why">
+              <div class="v3-narrow">
+                <h2>For years, I did what I was told.</h2>
+                <p class="v3-lead">I went to treatment. I saw doctors. I took the medications. I relapsed. I tried again.</p>
+                <p>On paper, I was “engaged in care.”</p>
+                <p>In reality, I felt like I was disappearing one appointment at a time.</p>
+                <p>For over two decades I lived inside that cycle. Programs, rehabs, therapy groups, and more workbooks than I care to count. Some of it helped, for a while. Most of it didn’t touch what was actually driving it.</p>
+                <p>I believed relapse meant failure. That craving was proof of weakness. That the only viable path forward was to perform wellness just convincingly enough that no one would look any closer.</p>
+                <p>And the message never changed. “Make better choices.” “Try harder.”</p>
+                <p><strong>As if I hadn’t been trying so hard it was killing me.</strong></p>
               </div>
-            </div>
-          </div>
-        </section>
 
-        <!-- =========================== TICKER =========================== -->
+              <div class="v3-grid debt-witness">
+                <div>
+                  <p>I could confess my every transgression, my every defect, in a room full of people and still say absolutely nothing about the suffering that created them.</p>
+                  <p>What I needed was to be able to sit in that same room, with those same people, and say this.</p>
+                </div>
+                <p class="debt-lines">
+                  <span>This happened to me.</span>
+                  <span>This is how it changed me.</span>
+                  <span>This is what I did to survive.</span>
+                </p>
+              </div>
+
+              <div class="v3-narrow">
+                <p>To me, that’s what it means to bear witness to our own story. And I think we need something from our tribe, too. Recognition of what we endured, of the survival skills it required of us, and above all else, the miracle of the humanity that survived in spite of it.</p>
+                <p>And in all those years, no one ever paused long enough to ask me the most fundamental human question available to them.</p>
+                <div class="ry-bubble-wrap"><div class="ry-bubble">“Do you want to talk about what happened to you?”</div></div>
+              </div>
+            </section>
+          </div>
+
+          <section class="v3-band" id="the-system">
+            <div class="v3-wrap v3-section v3-grid v3-media debt-system">
+              <div>
+                <h2>Why did getting help feel like a second full-time job?</h2>
+                <p>Recovery demanded honesty while the system rewarded strategic lying. The only way I could access the care I actually needed was to misrepresent myself to the people supposed to provide it.</p>
+                <p>I was managing therapists, programs, waitlists and assessments like a project coordinator. Mental health in one corner. Addiction in another. Trauma therapy nowhere in sight.</p>
+                <p>The burden of connecting the pieces fell entirely on me. The least equipped person in the room to do it.</p>
+                <p>Conversations with professionals felt clinical, detached, sometimes openly contemptuous.</p>
+                <p class="v3-punch">I wasn’t seen as someone <em>in</em> pain.<br>I was seen as someone that <em>was</em> a pain.</p>
+              </div>
+              <figure>
+                <img src="images/webp/impossible-system.webp" width="500" height="500" loading="lazy" alt="J. Jonah Jameson laughing. The caption reads “Doctors when asked for a referral or help with medical forms.”">
+                <figcaption>The J. Jonah Jameson laughing meme from Sam Raimi’s <i>Spider-Man</i> (Sony, 2002), used here for commentary. No affiliation with or endorsement by J.K. Simmons or Sony Pictures.</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="v3-wrap v3-section v3-narrow" id="personal-why">
+            <h2>“Why the fuck am I like this!?”</h2>
+            <p>When I finally entered treatment that addressed mental health and addiction together, something shifted. Up until then I’d been handed moral frameworks for what were largely physiological reactions.</p>
+            <p>My nervous system was doing exactly what it had been built to do. It was surviving. The problem was that surviving and living had stopped being the same thing a very long time ago.</p>
+            <p>What I know now about attachment, toxic stress and adverse childhood experiences, I had to teach myself. Most of it came from word of mouth and obsessive self-study at two in the morning.</p>
+            <p>No one explained to me how a kid learns to live on high alert. Or how easily that kind of hypervigilance can pass for diligence. Or what any of that had to do with my compulsive drive to self-soothe, years later.</p>
+            <p class="v3-quote v3-callout">What infuriated me most was that it was explainable. And no one had explained it.</p>
+            <p>In the meantime, I was trying to build my own healthcare plan. Hoping I’d accidentally land in the right program at the right time. Praying luck would show up before it ran out.</p>
+
+            <div class="debt-account">
+              <div role="note" aria-labelledby="cw-label">
+                <h3 id="cw-label">Before you read on</h3>
+                <p>In the next section I talk about my two suicide attempts and the care I received afterwards. You can leave it closed and go straight to the conversations that led me to build Recover-You.</p>
+                <p class="debt-support">If you need someone to talk to, you can call <a href="tel:988">988</a> or text <a href="sms:988">988</a> any time in Canada.</p>
+                <a class="debt-skip v3-screen" href="#after-vignette">Skip this section <span aria-hidden="true">↓</span></a>
+              </div>
+              <details>
+                <summary>When control became the crisis</summary>
+                <p>I didn’t attempt suicide because I wanted to die. I attempted because I could no longer tolerate the lack of control.</p>
+                <p>After more than twenty years of addiction, and nearly a year sober — the longest stretch I’d ever managed — I relapsed and the world cracked in half.</p>
+                <p>I’d convinced myself for years that I could stop whenever I really wanted to. I just hadn’t wanted to badly enough yet. That story collapsed the moment I hit the ground after believing I’d actually beaten it.</p>
+                <p>And for the first time, I was genuinely scared. I was scared of what I was doing to the people around me. I was also scared that I’d never be able to stop. In that moment I couldn’t see a way through it.</p>
+                <p>The second time, I was worried about my daughter. I didn’t want her to lose the car.</p>
+                <p>That’s where I’ll stop the details.</p>
+                <p>What followed was a helicopter, a tactical vehicle, and a line of emergency responders approaching with weapons drawn. One officer reached me first. He looked at my build, noticed my tattoos, and within seconds asked if I was military.</p>
+                <p>I’m not.</p>
+                <p>But he wasn’t wrong about what he was seeing. A nervous system that had been living in threat for years.</p>
+                <p><strong>I didn’t build my nervous system for peace. I built it for war.</strong></p>
+                <p>And no one — not after the first time, not after the second — ever asked what the war was.</p>
+                <p>After it was over, I was handed a 6″ × 4″ suicide prevention plan and a pen.</p>
+                <p>No clipboard.</p>
+                <p>Sitting in my rubber room, I balanced the form on my knee, fresh bandages and all, while clarity and regret flooded in simultaneously. The part of me that knew how to say the right things filled out a convincing enough scribble, mindful of how it needed to look.</p>
+                <p>Signed. Done.</p>
+                <p>A prepaid cab took me home. Bandaged. Never to be discussed again.</p>
+                <p><strong>The system stabilized the risk. No one asked what was underneath it.</strong></p>
+                <p>That’s survival on a coin toss.</p>
+                <p class="debt-support">If reading that stirred something up, you don’t have to sit with it alone. In Canada you can call <a href="tel:988">988</a> or text <a href="sms:988">988</a> any time.</p>
+              </details>
+            </div>
+          </section>
+
+          <section class="v3-band" id="after-vignette">
+            <div class="v3-wrap v3-section v3-narrow">
+              <h2>The pause in the middle of a sentence</h2>
+              <p>In detox. In residential. In outpatient groups. Everywhere I went, I had the same conversations. People whispering the same frustrations. The same confusion wearing the same exhausted face.</p>
+              <p>And then there was this one moment that kept happening over and over.</p>
+              <p>I’d be sitting with someone and the pieces would click mid-sentence. You could see it. The stillness. The pause.</p>
+              <div class="ry-bubble-wrap"><div class="ry-bubble">“…wait, that actually makes sense.”</div></div>
+              <p>Something in them settling for the first time, maybe ever.</p>
+              <p>And every single time, I asked the same question.</p>
+              <p class="v3-punch">Why is no one teaching this?</p>
+              <p>It’s the kind of context that makes your own history stop feeling like a character flaw and start feeling like a response to something real. And people were encountering it by accident, if at all.</p>
+              <p>At some point it stopped feeling like curiosity and started feeling like responsibility.</p>
+            </div>
+          </section>
+
+          <section class="v3-wrap v3-section v3-narrow">
+            <h2>So I started building.</h2>
+            <p>I’m not a clinician. I’m someone who’s been in those offices and sat on that side of the desk, helplessly watching people fall through the same gaps, year after year. Some never to return.</p>
+            <p class="v3-quote v3-callout">Recover-You exists because I got tired of watching the same people fail the same programs while nobody stopped to ask whether the programs were the problem.</p>
+            <p>If I’d waited for that system to get its act together, I’m not convinced I would have survived long enough to see it.</p>
+            <p>When I talk about addiction here, I start with what was going on long before I ever used. That’s what I mean by trauma-first. I can tell you what finally made sense of my history. What fits yours is for you to decide.</p>
+            <p>If it’s two in the morning and you’re sitting there asking yourself “Why the fuck am I like this?” I built this for you.</p>
+            <p>I wanted you to have what I wish someone had handed me years ago. Clarity. Context. A map through terrain I had to navigate blind the first time.</p>
+            <p><strong>Not because I’m special.<br>Because I’m not — and there are too many people just like me still out there without one.</strong></p>
+            <p class="debt-signature">Austan Sloan</p>
+            <nav class="v3-links" aria-label="Where to go next">
+              <a href="start-here">Start Here <span aria-hidden="true">→</span></a>
+              <a href="about-me">About Me <span aria-hidden="true">→</span></a>
+            </nav>
+            <a class="v3-top" href="#page-hero">Back to top ↑</a>
+          </section>
+        </article>
+
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
             <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
@@ -574,55 +550,16 @@
 
   <!-- Recover-You custom scripts -->
   <script>
-    /* Site-wide reading progress bar */
+    // Remember the reader’s choice before the shared print handler expands all panels.
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
+      const account = document.querySelector('.why-v3 .debt-account');
+      window.addEventListener('beforeprint', function () {
+        if (!account.querySelector('details').open) account.setAttribute('data-print-closed', '');
+      });
+      window.addEventListener('afterprint', function () { account.removeAttribute('data-print-closed'); });
+    }());
   </script>
+  <script src="assets/js/ry-v3.js"></script>
 
   <script>
     /* Magnetic CTA hover */

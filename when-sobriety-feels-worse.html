@@ -11,24 +11,24 @@
   </script>
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
 
-  <title>When Sobriety Feels Worse: Understanding the Trauma Gap | Recover-You</title>
+  <title>When Sobriety Feels Worse | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="Why sobriety can feel worse before it feels better, how trauma can be mistaken for PAWS, and what trauma-informed recovery actually requires.">
+  <meta name="description" content="Austan Sloan on panic during his Calgary commute a year into sobriety, how withdrawal and trauma can overlap, and what to bring to an appointment.">
   <meta name="keywords" content="when sobriety feels worse, PAWS and trauma, post acute withdrawal, trauma recovery, nervous system dysregulation, addiction recovery, Recover-You">
 
-  <meta property="og:title" content="When Sobriety Feels Worse: Understanding the Trauma Gap">
-  <meta property="og:description" content="Sobriety removed the anesthesia. It did not treat the wound. Learn how trauma can surface after the substance is gone.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:title" content="When Sobriety Feels Worse">
+  <meta property="og:description" content="Austan Sloan on panic during his Calgary commute a year into sobriety, how withdrawal and trauma can overlap, and what to bring to an appointment.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/when-sobriety-feels-worse.webp">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/when-sobriety-feels-worse">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="When Sobriety Feels Worse | Recover-You">
-  <meta name="twitter:description" content="Why removing the substance can expose a wound that abstinence alone cannot heal.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:description" content="Austan Sloan on panic during his Calgary commute a year into sobriety, how withdrawal and trauma can overlap, and what to bring to an appointment.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/when-sobriety-feels-worse.webp">
 
   <link rel="canonical" href="https://recover-you.ca/when-sobriety-feels-worse">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -51,15 +51,115 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <link href="assets/css/ry-article.css" rel="stylesheet">
   <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
-  <link href="assets/css/ry-sobriety.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .sober .v3-hero {
+      position: relative; overflow: hidden; background: #09090a;
+      --v3-title-size: clamp(52px, 7.05vw, 120px);
+      --v3-mobile-title: 12.6vw;
+      --v3-mobile-space: 60vw;
+    }
+    .sober .ry-page-hero__bg { left: 39%; background-position: 38% 39%; transform: none; }
+    .sober .v3-hero::before {
+      content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background: linear-gradient(90deg,#09090a 39%,#09090ac9 46%,transparent 65%),
+        linear-gradient(0deg,#09090a,transparent 27%,transparent 78%,#030406be);
+    }
+    .sober .v3-hero .v3-wrap { position: relative; z-index: 2; }
+    .sober .v3-deck { max-width: 52%; }
+    .sober .ry-hero-particles-toggle { min-height: 40px; font-size: 13px; }
+    .sober section[id] { scroll-margin-top: 32px; }
+    .sober .v3-media { --v3-columns: 1.07fr .93fr; gap: 5%; }
+    .sober #crash .v3-media { --v3-columns: 1fr 1fr; }
+    .sober .v3-media img { border-radius: 3px; }
+    .sober .v3-lead { margin-bottom: 20px; }
+    .sober .v3-quote { max-width: 860px; margin-bottom: 1em; }
+    .sober p a { font-size: inherit; }
+    .sober #where-next h2 a { font: inherit; text-decoration: none; }
+    .sober #where-next h2 span { color: var(--accent); }
+    .sober details > a + p { margin-top: 18px; }
+    .sober .commute { margin: 42px 0; border: 1px solid #41454b; background: #10171e; border-radius: 6px; overflow: hidden; }
+    .sober .route-label { display: flex; justify-content: space-between; gap: 8px; padding: 20px 5% 10px; font: 700 12px/1.4 Lato, Arial, sans-serif; letter-spacing: .13em; color: #ffd6b0; text-transform: uppercase; }
+    .sober .skyline { display: block; width: 100%; }
+    .sober .route-stops { display: grid; grid-template-columns: repeat(4,1fr); background: #0a1016; position: relative; padding: 6px 0 17px; }
+    .sober .route-stops::before, .sober .route-stops::after { content: ""; position: absolute; left: 12.5%; top: 20px; height: 3px; width: 75%; background: #59646f; }
+    .sober .route-stops::after { background: #ffae78; width: var(--distance,0%); }
+    .sober .route-stops button { z-index: 1; position: relative; background: none; color: #c6cdd2; border: none; font: 700 17px/1.3 Lato,Arial,sans-serif; padding: 7px 2px 8px; }
+    .sober .route-stops button::before { content: ""; display: block; margin: 0 auto 13px; height: 17px; width: 17px; border-radius: 50%; background: #10171e; border: 3px solid #9eabb4; }
+    .sober .route-stops button[aria-pressed="true"] { color: #ffbd8c; }
+    .sober .route-stops button[aria-pressed="true"]::before { background: #ffbe8b; border-color: #ffbe8b; box-shadow: 0 0 0 5px #ffae783d,0 0 20px #ffae7888; }
+    .sober .route-stops button:hover { color: #fff; }
+    .sober .route-stops button:focus-visible { outline-offset: -3px; }
+    .sober .journey { padding: 30px 5%; }
+    .sober .journey > div { display: grid; grid-template-columns: 26% 1fr; gap: 5%; align-items: start; margin: 16px 0; }
+    .sober .journey h3 { color: #ffbd8c; margin: 0; }
+    .sober .journey p { font-size: 20px; color: #f5f4f2; line-height: 1.5; }
+    .sober .note { background: #f6efe2; padding: clamp(24px,4vw,46px); margin: 32px 0; border-top: 5px solid #dd4341; }
+    .sober .note h3, .sober .note p { color: #252329; }
+    .sober .note h3 { margin-bottom: 20px; }
+    .sober .note p { font: 21px/1.65 Georgia,serif; }
+    .sober .note .note-caption { color: #58534f; font: 16px/1.45 Lato,Arial,sans-serif; }
+    .sober .note a { background: #a61d25; color: #fff; display: inline-block; padding: 12px 18px; text-decoration: none; border-radius: 3px; margin: 8px 0; }
+    .sober .note a:hover { background: #76161b; }
+    .sober .note a:focus-visible { outline-color: #151515; }
+    @media screen {
+      .sober .commute.active .journey { display: grid; }
+      .sober .commute.active .journey > div { grid-area: 1/1; margin: 0; }
+      .sober .commute.active .journey > div[hidden] { display: grid !important; visibility: hidden; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .sober .route-stops::after { transition: width .42s ease; }
+    }
+    @media screen and (max-width: 900px) {
+      .sober .v3-hero { padding-bottom: 92px; }
+      .sober .v3-links { gap: 10px 20px; }
+      .sober .v3-media { gap: 28px; }
+      .sober .journey > div { grid-template-columns: 1fr; gap: 12px; align-content: start; }
+    }
+    @media screen and (max-width: 600px) {
+      .sober .v3-hero { padding-bottom: 30px; }
+      .sober .ry-page-hero__bg { inset: 20px 0 auto; aspect-ratio: 1.5; width: 100%; }
+      .sober .v3-hero::before { background: linear-gradient(180deg,#030303c4 0, transparent 27vw,transparent 40vw,#09090a 69vw); }
+      .sober .v3-deck { max-width: none; font-size: clamp(18px,4.7vw,22px); }
+      .sober .ry-hero-particles-toggle { top: 62px; right: 10px; bottom: auto; font-size: 11px; min-height: 36px; padding: 5px 9px; }
+      .sober .route-label { font-size: 10px; letter-spacing: .08em; padding-top: 16px; }
+      .sober .route-stops button { font-size: clamp(12px,3.4vw,16px); }
+      .sober .route-stops { padding-bottom: 8px; }
+      .sober .journey { padding: 22px 6%; }
+      .sober .journey p { font-size: 17px; }
+      .sober .journey h3 { font-size: 19px; }
+      .sober .commute { margin: 26px -2%; }
+      .sober .note p { font-size: 19px; }
+    }
+    @media print {
+      .sober .ry-page-hero__bg, .sober .ry-hero-particles-toggle, .sober .v3-hero::before,
+      .sober .route-screen, .sober #where-next, .sober .v3-actions { display: none !important; }
+      .sober .v3-section, .sober #why, .sober .v3-hero { padding: 7pt 0 !important; }
+      .sober .v3-hero, .sober .ry-ashfield, .sober .ry-ashfield > section { position: static; overflow: visible; }
+      .sober .v3-deck, .sober .v3-quote { max-width: none; }
+      .sober .v3-lead, .sober .journey p, .sober .note p, .sober .note .note-caption, .sober .v3-punch, .sober .v3-quote { font: 11pt/1.4 Arial,sans-serif; }
+      .sober .commute, .sober .note, .sober .v3-aside { margin: 8pt 0; padding: 8pt; break-inside: avoid; }
+      .sober .journey { padding: 0; }
+      .sober .journey > div, .sober .journey > div[hidden] { display: block !important; margin: 6pt 0; }
+      .sober .journey h3, .sober .note h3 { font-size: 12pt; margin: 0 0 3pt; }
+      .sober .v3-kicker, .sober h2 { break-after: avoid; margin-bottom: 5pt; }
+      .sober p, .sober details p { margin-bottom: 6pt; }
+      .sober .v3-quote { font-weight: bold; margin: 8pt 0; }
+      .sober summary { padding: 5pt 0; }
+      .sober details[open] { padding-bottom: 6pt; }
+      .sober a { text-decoration-color: #666; text-underline-offset: 2px; }
+      .sober #crash .v3-media { padding-top: 0; } .sober #sources { break-before: auto; } .sober #blind-faith, .sober #crash, .sober #signals, .sober #real-help { break-inside: avoid; } .sober #sources .v3-kicker { break-after: avoid; }
+    }
+  </style>
   <script src="assets/vendor/jquery/jquery.min.js"></script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "When Sobriety Feels Worse: Understanding the Trauma Gap",
-    "description": "An exploration of why trauma symptoms can intensify after substance use stops, how they overlap with PAWS, and what trauma-informed recovery requires.",
+    "headline": "When Sobriety Feels Worse",
+    "description": "Austan Sloan on panic during his Calgary commute a year into sobriety, how withdrawal and trauma can overlap, and what to bring to an appointment.",
+    "image": "https://recover-you.ca/images/webp/when-sobriety-feels-worse.webp",
     "url": "https://recover-you.ca/when-sobriety-feels-worse",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You", "url": "https://recover-you.ca" },
@@ -73,7 +173,7 @@
   </script>
 </head>
 
-<body class="sk__article-page dark-shade-1-bg ry-article-page ry-sobriety-page">
+<body class="sk__article-page dark-shade-1-bg ry-article-page">
   <main id="primary" class="site-main">
     <div aria-hidden="true" id="reading-progress"><div id="reading-progress-fill"></div></div>
 
@@ -160,7 +260,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -220,549 +319,238 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <nav class="ry-anchornav" aria-label="Page sections">
-          <a class="ry-anchornav__logo" href="index" aria-label="Recover-You home">
-            <img src="images/webp/recover-you-logo-white.webp" alt="Recover-You" width="600" height="200">
-          </a>
-          <div class="ry-anchornav__scroll">
-            <ul>
-              <li><a data-section="why" href="#why">The Void</a></li>
-              <li><a data-section="blind-faith" href="#blind-faith">Blind Faith</a></li>
-              <li><a data-section="crash" href="#crash">Year-One Crash</a></li>
-              <li><a data-section="paws-trauma" href="#paws-trauma">PAWS vs Trauma</a></li>
-              <li><a data-section="signals" href="#signals">What It Tells You</a></li>
-              <li><a data-section="real-help" href="#real-help">Real Help</a></li>
-              <li><a data-section="sources" href="#sources">Sources</a></li>
-            </ul>
-            <div class="ry-anchornav__fade" aria-hidden="true"></div>
-          </div>
-        </nav>
-
-        <section class="ry-page-hero" id="page-hero" data-hero-particles="windowlight">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/when-sobriety-feels-worse.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Brain &amp; Body</span>
-              <h1 class="ry-page-hero__title">When Sobriety Feels Worse</h1>
-              <p class="ry-page-hero__sub">Sobriety removed the anesthesia. It didn&rsquo;t treat the wound</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-          <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
-        </section>
-
-        <section class="ry-sobriety-section ry-ashfield ry-sobriety-ash" id="why">
-    <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-
-                    <div class="alt-font text-medium-gray d-inline-flex align-items-center gap-2 margin-20px-bottom" style="font-size:13px; letter-spacing:0.06em; text-transform:uppercase; opacity:0.75;">
-            <i class="far fa-clock text-deep-pink" style="font-size:14px; opacity:1;"></i>
-            <span>10 min read</span>
-          </div><!-- ═══ PDF DOWNLOAD CARD ═══ -->
-          <a class="ry-pdf-card" href="assets/website-pdfs/When-Sobriety-Feels-Worse.pdf" download="When-Sobriety-Feels-Worse-Recover-You.pdf" aria-label="Download the full When Sobriety Feels Worse page as a printable PDF, 8 pages, 350 KB" data-fathom-event="download-pdf-when-sobriety-feels-worse">
-            <div class="ry-pdf-icon" aria-hidden="true"><i class="fas fa-file-pdf"></i></div>
-            <div class="ry-pdf-body">
-              <span class="ry-pdf-eyebrow">Prefer paper?</span>
-              <div class="ry-pdf-title">Take this entire page with you</div>
-              <p class="ry-pdf-sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</p>
-              <ul class="ry-pdf-meta">
-                <li>PDF</li>
-                <li>8 pages</li>
-                <li>350 KB</li>
-                <li>Free</li>
-              </ul>
+        <article class="v3 sober" aria-labelledby="article-title">
+          <header class="v3-hero" id="page-hero" data-hero-particles="windowlight" tabindex="-1">
+            <div class="ry-page-hero__bg" style="background-image:url('images/webp/when-sobriety-feels-worse.webp')" aria-hidden="true"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Brain &amp; body <span>5 min read</span></div>
+              <h1 id="article-title">When sobriety<br>feels <em>worse</em></h1>
+              <p class="v3-deck">One year sober.<br>Fifteen minutes to get to my desk.</p>
+              <p class="v3-intro">By the time I sat down, it felt like I’d already fought something.</p>
+              <nav class="v3-links" aria-label="On this page">
+                <a href="#why">Walk with me ↓</a>
+                <a href="#paws-trauma">PAWS &amp; trauma</a>
+                <a href="#real-help">Getting help</a>
+                <a href="#sources">Research ↓</a>
+              </nav>
             </div>
-            <div class="ry-pdf-action">Download <i class="fas fa-arrow-down" aria-hidden="true"></i></div>
-          </a><!-- ═══ /PDF DOWNLOAD CARD ═══ -->
-          
-          <div class="text-uppercase alt-font letter-spacing-2 text-extra-dark-gray" style="font-size:12px; opacity:.85;">
-            lived experience
-          </div>
-<h2 class="alt-font text-extra-dark-gray margin-10px-bottom">The Void No One Talks About</h2>
-          <div style="height:3px; width:72px; background:#1f1f1f; border-radius:2px; margin:12px 0 26px 0;"></div>
-          <div class="row g-0">
-            <div class="col-md-8 pe-lg-4">
-              <p class="text-medium line-height-28 sm-line-height-26">I hit one year sober and genuinely believed I'd feel something close to proud. Maybe even free. Instead, sobriety handed me a level of crippling anxiety I had absolutely no frame of reference for. Every morning I dragged myself through Calgary's downtown core just to get to work — a routine errand for most people, a full-blown ordeal for a nervous system running on fumes and unprocessed terror.</p>
-              <p class="text-medium line-height-28 sm-line-height-26">Looking back, I don't know why I assumed that level of panic was normal. The only explanation I have is that I'd been living inside it for so long I had nothing to compare it to. It wasn't until I started healing at the physiological level — building actual contrast between dysregulation and something resembling calm — that I could finally see how dysfunctional my baseline had always been.</p>
-            </div>
-            <div class="col-md-4">
-              <div class="bg-very-light-gray wow animate__fadeInUp" style="border-left:4px solid #1f1f1f; padding:18px; border-radius:10px;">
-                <div class="alt-font text-extra-dark-gray" style="font-size:13px; letter-spacing:.8px; text-transform:uppercase; opacity:.9; margin-bottom:10px;">
-                  what people told me
+            <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
+          </header>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="why" class="v3-wrap v3-section">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; Downtown Calgary</div>
+              <h2>I made it to work.</h2>
+              <p class="v3-lead">I hit one year sober and genuinely believed I’d feel something close to proud. Maybe even free. Instead, sobriety handed me a level of crippling anxiety I had absolutely no frame of reference for.</p>
+              <p>Every morning I dragged myself through Calgary’s downtown core. The walk from the train platform to my desk took fifteen minutes.</p>
+
+              <div class="commute" id="commute">
+                <div class="route-screen" hidden>
+                  <div class="route-label"><span>Choose a stop</span><span id="stop-count"></span></div>
+                  <svg class="skyline" viewBox="0 0 760 160" role="img" aria-label="An illustration of the train, elevated walkway and downtown offices along the route.">
+                    <defs>
+                      <linearGradient id="dawn" x2="0" y2="1">
+                        <stop stop-color="#111922"/><stop offset="1" stop-color="#96543f"/>
+                      </linearGradient>
+                      <pattern id="windows" width="16" height="14" patternUnits="userSpaceOnUse">
+                        <rect width="16" height="14" fill="#152029"/><path d="M3 3h8v5H3z" fill="#35414a"/>
+                      </pattern>
+                      <pattern id="glass" width="22" height="18" patternUnits="userSpaceOnUse">
+                        <rect width="22" height="18" fill="#ffbe8b"/><path d="M0 0V18M0 0H22" stroke="#432e29" stroke-width="4"/>
+                      </pattern>
+                    </defs>
+                    <path fill="url(#dawn)" d="M0 0H760V160H0z"/>
+                    <circle cx="549" cy="74" r="37" fill="#ffc797"/>
+                    <path fill="#2a303a" d="M0 82h35V52h27v44h69V75h59v40h80V56h30V31h36V99h31V79h43v23h60V75h18V57h31v66h84V77h39v19h27V52h85V160H0Z"/>
+                    <path fill="#131a22" d="M108 150V63L95 57V45h12l4-14 2-25 3 25 4 14h12v12l-13 6v87z"/>
+                    <path fill="#ffbe8b" d="M96 49h35v5H96z"/>
+                    <path fill="url(#windows)" d="M166 148V64h73v84zm210 0V32h84v116zm210 0V47h43V19h55v129zm123 0V56h51v92z"/>
+                    <path fill="url(#glass)" d="M239 92h137v28H239zM405 61h39v8h-39zm194 32h65v16h-65z"/>
+                    <path stroke="#10181e" stroke-width="6" fill="none" d="M230 92h151m-151 28h151m-113 0v32m82-32v32"/>
+                    <path fill="none" stroke="#121c25" stroke-width="2" d="M0 95h157m-49 0 15 14-20 7"/>
+                    <path fill="#dfdada" d="M0 114h126l13 10v18H0z"/>
+                    <path stroke="#c72c35" stroke-width="5" d="M0 137h139"/>
+                    <path fill="#1e2a32" d="M0 119h22v11H0zm27 0h22v11H27zm27 0h22v11H54zm27 0h22v11H81zm28 0h15l11 10h-26z"/>
+                    <path fill="#0a1016" d="M0 142h760v18H0z"/>
+                  </svg>
+                  <div class="route-stops" role="group" aria-label="Choose a part of the commute">
+                    <button type="button" aria-controls="platform">Platform</button>
+                    <button type="button" aria-controls="plus15">Plus 15</button>
+                    <button type="button" aria-controls="desk">My desk</button>
+                    <button type="button" aria-controls="return">Going home</button>
+                  </div>
                 </div>
-                <div style="display:grid; gap:8px;">
-                  <div style="border-left:4px solid #ff3d6a; background:rgba(255,61,106,.06); border-radius:8px; padding:10px 12px;">
-                    <em>"One day at a time."</em>
+                <div class="journey" aria-live="polite" aria-atomic="true">
+                  <div id="platform">
+                    <h3>The train platform</h3>
+                    <p>The moment I stepped into a crowd or boarded the train, my brain fired as if an attack were already underway.</p>
                   </div>
-                  <div style="border-left:4px solid #ff3d6a; background:rgba(255,61,106,.06); border-radius:8px; padding:10px 12px;">
-                    <em>"Just keep working your program."</em>
+                  <div id="plus15">
+                    <h3>The Plus 15</h3>
+                    <p>Calgary has this whole city within a city. Enclosed walkways connect the buildings downtown. Put me in there with the crowds and it was pure, unfiltered adrenaline with nowhere to go.</p>
                   </div>
-                  <div style="border-left:4px solid #ff3d6a; background:rgba(255,61,106,.06); border-radius:8px; padding:10px 12px;">
-                    <em>"This too shall pass."</em>
+                  <div id="desk">
+                    <h3>At my desk</h3>
+                    <p>Within an hour, the adrenaline crash arrived and wiped me out, before the workday had even properly started. Then I still had eight hours ahead of me.</p>
+                  </div>
+                  <div id="return">
+                    <h3>The trip home</h3>
+                    <p>And then the return trip through the same gauntlet. Every single day.</p>
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
-          <div class="margin-35px-tb" style="display:flex; align-items:center; gap:16px;">
-            <div style="height:1px; background:rgba(0,0,0,.12); flex:1;"></div>
-            <div class="alt-font" style="font-size:14px; letter-spacing:1px; text-transform:uppercase; opacity:.7;">
-              why this mattered
-            </div>
-            <div style="height:1px; background:rgba(0,0,0,.12); flex:1;"></div>
-          </div>
-          <blockquote class="wow animate__fadeInUp" style="border-left:4px solid #1f1f1f; padding:16px 18px; margin:0 0 22px 0; background:rgba(0,0,0,.035); border-radius:10px;">
-            <p class="mb-0 text-medium" style="line-height:28px;">The anxiety wasn't background noise. It was pure, unfiltered adrenaline with nowhere to go. The moment I stepped into a crowd, boarded the train, or entered the enclosed walkways of the Plus-15 system — a network of elevated indoor corridors that effectively becomes a city within a city during business hours — my brain fired as if an attack were already underway.</p>
-          </blockquote>
-          <p class="text-medium line-height-28 sm-line-height-26">The walk from the train platform to my desk took fifteen minutes. By the time I sat down, it felt like I'd already fought something. Within an hour, the adrenaline crash arrived and wiped me out — before the workday had even properly started. Then I still had eight hours ahead of me. And then the return trip through the same gauntlet. Every single day.</p>
-          <div class="margin-35px-tb" style="display:flex; align-items:center; gap:16px;">
-            <div style="height:1px; background:rgba(0,0,0,.12); flex:1;"></div>
-            <div class="alt-font" style="font-size:14px; letter-spacing:1px; text-transform:uppercase; opacity:.7;">
-              the lines i was given
-            </div>
-            <div style="height:1px; background:rgba(0,0,0,.12); flex:1;"></div>
-          </div>
-          <div class="col-lg-12">
-            <h3 class="alt-font text-extra-dark-gray"><strong><span class="text-deep-pink">//</span> The Lines I Was Given:</strong> When "Growth" Feels Like Collapse</h3>
-            <p class="text-medium line-height-28 sm-line-height-26">
-            The recovery rooms ran on a small, shared inventory of phrases. I heard them so often they stopped sounding like support and started to feel like ritual. There was a strange comfort to them, though — they worked like status. A kind of verbal currency that served to signal one’s authority within the room. They started to feel like coded double entendres, and somewhere along the way, the meaning dropped out entirely. All that remained was a strange, performative obligation: something you said because you were expected to, whether it helped or not:
-            </p>
-            <div class="margin-30px-tb">
-              <ul class="p-0 list-style-3 alt-font">
-                <li><strong><em>"Trust the process."</em></strong></li>
-                <li><strong><em>"Let go and let God."</em></strong></li>
-                <li><strong><em>“Do the next right thing.”</em></strong></li>
-                <li><strong><em>“You don’t have to solve everything today.”</em></strong></li>
-                <li><strong><em>“Progress matters more than perfection.”</em></strong></li>
-                
-              </ul>
-            </div>
-            <p class="text-medium">So I did exactly what I was told. It was working for them — <em>so why not me?</em> I followed the formulas. I showed up when it was expected. I participated when every part of me wanted to disappear into the nearest exit. I stayed connected wherever I could.</p>
-            <p class="text-medium">I convinced myself that if I held on long enough, if I could just keep the outside intact before anyone noticed what was happening inside, eventually something would click. That the performance would become real. That I could fake my way into actually being okay.</p>
-            <p class="text-medium">That is not what happened. Instead, I felt myself coming apart in ways that left no visible evidence:</p>
-            <div class="margin-30px-tb">
-              <ul class="p-0 list-style-3">
-                <li><strong>Quiet torment</strong> that had no business existing alongside the applause I was receiving.</li>
-                <li><strong>A dread I couldn't name</strong> that showed up every morning before I even opened my eyes.</li>
-                <li><strong>"Progress" that felt like pressure</strong> — relentless, accumulating, with no release valve.</li>
-              </ul>
-            </div>
-            <p class="text-medium">People told me this was what <em>growth</em> feels like. The thought that crossed my mind was: <strong class="text-deep-pink">If this is growth, then I don't want any part of it — because the consequences of self-destruction had to be better than whatever <em>this</em> was. Right?</strong></p>
-            <p class="text-medium">Because it wasn't growth. It was the unraveling of a man who had lost the only coping mechanism he'd ever known — suddenly exposed, with no buffer, to the exact things he'd spent twenty years drinking to outrun.</p>
-            <p class="text-medium">I wasn't stuck in withdrawal.<br>
-            I wasn't failing recovery.<br>
-            I wasn't lacking discipline or gratitude or willingness.</p>
-            <p class="text-medium">I was up against <strong>something older, deeper, and nameless</strong> — something that had been running the show long before the first drink ever entered the picture.</p>
-            <p class="text-medium">And because I couldn't explain what was actually happening — because the disconnect between what I was doing and what I was feeling made no sense that I could articulate — I did what I had always done: I turned it inward, decided I was broken, and let the weight of that conclusion pull me further under than the chaos ever had.</p>
-            <blockquote class="border-color-deep-pink">
-              <p class="text-medium">From the outside, it looked like recovery. On the inside, it felt like a private collapse no one had language for.</p>
-            </blockquote>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section><!-- start section -->
-  <section class="ry-sobriety-split" id="blind-faith">
-    <div class="container-fluid p-0">
-      <div class="row row-cols-1 row-cols-lg-2 m-0">
-        <div class="col ry-sobriety-split__media" style="background-image: url('images/webp/blind-faith.webp');">
-          <div style="position:absolute; inset:0; background:radial-gradient(circle at center, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.75) 100%);"></div>
-        </div>
-        <div class="col ry-sobriety-split__body">
-          <h2 class="alt-font text-light-gray margin-10px-bottom"><span class="text-deep-pink">//</span> The Hidden Danger of <strong class="text-white">Blind Faith</strong></h2>
-          <p class="text-medium line-height-28 sm-line-height-26 opacity-8">Many recovery programs were built for people whose lives fell apart because of addiction. They were <em>not</em> built for people whose addiction was a survival strategy — a desperate attempt to build something functional on top of a foundation that was already compromised before the first drink.</p>
-          <p>That distinction is critical. It's the main reason this resource exists. If your nervous system was wired for survival since childhood — hypervigilant, shame-soaked, braced for impact — removing the substance doesn't restore balance.</p>
-          <p>It <strong><em>rips out the floorboards.</em></strong></p>
-          <p>It yanks away the only anesthetic you had for a wound that has been festering, untreated, for most of your life.</p>
-          <div style=" border-left: 5px solid #ff2f6e; background-color: rgba(255,255,255,0.05); padding: 16px 20px; border-radius: 6px; margin: 24px 0; animation: pulseGlow 3s ease-in-out infinite;">
-            <p class="mb-0" style="color:#d5d5d5;">And when no one names that, you arrive at the only conclusion available: the problem is <em>you.</em></p>
-          </div>
-          <ul class="list-style-01 text-light-gray alt-font" style="margin: 0 0 18px 0;">
-            <li><em>"You're not working hard enough."</em></li>
-            <li><em>"You're not surrendering enough."</em></li>
-            <li><em>"You're not grateful enough."</em></li>
-            
-          </ul>
-          <p>So you double down on the platitudes because they're the only tools anyone handed you — while the actual problem, a <strong>dysregulated nervous system</strong> that was never part of the conversation, digs in deeper with every passing week. No one around you can name it. So you stay trapped inside something that looks like a personal failing from every available angle.</p>
-          <p>There was shame in admitting I was struggling at all. People had started calling me "Captain Recovery" — a title I never asked for and never wanted, but once you've been seen as the person who has it together, the cost of being seen as anything else feels unsurvivable. So you keep performing. And the performance gets lonelier every time.</p>
-          <blockquote style=" border-left: 3px solid rgba(255,255,255,0.15); padding-left: 18px; margin-top: 24px;">
-            <p class="mb-0 text-white">You suffer in a way that <span class="text-pink">looks like recovery</span> from the outside but feels like <em>private hell</em> on the inside.</p>
-          </blockquote>
-        </div>
-      </div>
-    </div>
-  </section><!-- end section -->
-  <!-- start blog content section -->
-  <section class="ry-sobriety-section" id="crash">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <h2 class="alt-font text-extra-dark-gray margin-10px-bottom"><strong><span class="text-deep-pink">//</span> The Year-One Crash:</strong> When "Better" Stops Getting Better</h2>
-          <div class="bg-light-gray padding-25px-all border-radius-6 margin-20px-bottom" style="border-left:5px solid #ff2f6e;">
-            <p class="text-medium line-height-30 sm-line-height-26 mb-0"><em>Early recovery is chaotic — but at least the chaos makes sense.</em> What no one prepares you for is the <strong>delayed implosion</strong>: that point, often around the one-year mark, where outward progress collides head-on with terrifying inward decline.</p>
-          </div>
-          <p class="margin-20px-bottom text-extra-dark-gray"><strong>For me, it felt like my brain was coming apart at the seams:</strong></p>
-          <ul class="list-style-01 margin-25px-bottom">
-            <li><strong>Emotional Volatility:</strong> My mood didn't swing — it snapped. There was no dial, no gradual shift. Just a switch: fully on or completely off, with no warning and no middle ground.</li>
-            <li><strong>Adrenal Dumps:</strong> Random spikes throughout the day — triggered by a brief interaction, a passing thought, nothing at all. <em>Sitting at a desk for an hour with a heart rate of 140 is not a recovery symptom. It's an alarm that nobody is answering.</em></li>
-            <li><strong>Social Burnout:</strong> The situations that were supposed to heal me — meetings, fellowship — left me feeling raw and further away than before. Like watching everyone else belong through glass I couldn't break. I'd arrive right as things started and disappear the moment they ended, because the small talk afterward felt like more than I could physically survive.</li>
-            <li><strong>Anhedonia:</strong> Joy didn't dim — it vanished. Not the familiar numbness of early sobriety. Something worse: a flat, colorless existence in a life that used to have color. Every day the same grey.</li>
-          </ul>
-          <p class="margin-15px-bottom"><em>Everyone had the same answer: "That's just PAWS — it can last up to two years."</em></p>
-          <p class="margin-10px-bottom">That explanation felt like being handed a pamphlet when what I needed was a diagnosis. My body had long finished detoxing. This wasn't a recalibration.</p>
-          <p class="margin-10px-bottom"><strong>This wasn't withdrawal.</strong> It was my nervous system screaming for help in a language no one seemed to speak.</p>
-          <p class="margin-25px-bottom">The more I tried to fix it with slogans, the deeper it pulled me under.</p>
-          <div class="bg-white padding-25px-all border-radius-6 box-shadow-large margin-25px-bottom" style="border-left:5px solid #ff2f6e;">
-            <p class="mb-0 text-large text-extra-dark-gray"><strong class="alt-font">What I needed wasn't more discipline — it was trauma work.</strong></p>
-          </div>
-          <figure class="ry-sobriety-wide-image"><img alt="A person carrying the pressure to stay grateful while struggling internally" src="images/webp/stay-grateful.webp" width="1170" height="780" loading="lazy" decoding="async"></figure>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="ry-sobriety-section" id="paws-trauma">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <h2 class="alt-font text-extra-dark-gray margin-10px-bottom"><strong>PAWS vs. Trauma:</strong> Learning to Tell the Difference</h2>
-          <p class="text-medium">I spent months convinced I was dealing with one while the other flew completely under the radar. Here's the difference nobody showed me:</p>
-          <div class="bg-white padding-20px-all border-radius-6 box-shadow-large margin-25px-bottom" style="border-left:5px solid #ff2f6e;">
-            <p class="mb-0 text-medium line-height-28 sm-line-height-26"><em>PAWS fades. Trauma cycles.</em> Knowing which one you're actually dealing with changes everything about how you approach it.</p>
-          </div>
-          <div class="table-responsive bg-light-gray border-radius-6 padding-10px-all box-shadow-large">
-            <table class="table table-borderless mb-0">
-              <thead>
-                <tr>
-                  <th class="alt-font text-extra-dark-gray" scope="col">Feature</th>
-                  <th class="alt-font text-extra-dark-gray" scope="col">PAWS (Post-Acute Withdrawal Syndrome)</th>
-                  <th class="alt-font text-extra-dark-gray" scope="col">Trauma Response (C-PTSD)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td class="font-weight-500">What it is</td>
-                  <td>The brain and body recalibrating after substance removal — a healing process.</td>
-                  <td>The nervous system's survival wiring misfiring long after the danger has passed — an injury response.</td>
-                </tr>
-                <tr>
-                  <td class="font-weight-500">Duration</td>
-                  <td>Peaks and fades within months; in severe cases can last up to two years.</td>
-                  <td>Persists indefinitely without trauma-informed healing. It does not fade with time alone.</td>
-                </tr>
-                <tr>
-                  <td class="font-weight-500">Key Symptoms</td>
-                  <td>Sleep disruption, fatigue, irritability, brain fog, low motivation, cravings.</td>
-                  <td>Emotional flashbacks, numbness, panic, intense self-blame, hypervigilance, relational fear.</td>
-                </tr>
-                <tr>
-                  <td class="font-weight-500">Best Treatment</td>
-                  <td>Time, rest, nutrition, movement, and routine to support natural repair.</td>
-                  <td>Trauma-informed therapy (ART, EMDR, Somatic Experiencing), nervous system regulation, relational safety.</td>
-                </tr>
-                <tr>
-                  <td class="font-weight-500">Trajectory</td>
-                  <td>Gradual, mostly linear improvement — good days slowly outnumber bad ones.</td>
-                  <td>Cyclical patterns that resurface under stress or emotional triggers, often without any clear forward progress.</td>
-                </tr>
-              </tbody>
-            </table>
+              <p class="v3-quote v3-callout">Looking back, I don’t know why I assumed that level of panic was normal. The only explanation I have is that I’d been living inside it for so long I had nothing to compare it to.</p>
+              <a href="what-is-trauma">More on the absence of contrast →</a>
+            </section>
           </div>
 
-
-          <p class="text-medium margin-25px-top">This is the lived version of what the science in <a class="text-deep-pink" href="brain-on-fire">Brain on Fire</a> and <a class="text-deep-pink" href="epigenetics">Epigenetics</a> describes happening biologically in the nervous system.</p>
-          <p class="margin-20px-top text-medium">If you've been sober a year and feel like you're back at square one — or further back than that — that is not PAWS anymore.</p>
-          <p class="text-medium"><strong>That's your nervous system asking, with everything it has, for a different kind of help.</strong></p>
-          <div class="bg-white padding-25px-all border-radius-6 box-shadow-large margin-30px-top" style="border-left:5px solid #1f1f1f;">
-            <p class="text-small text-medium-gray margin-10px-bottom alt-font" style="letter-spacing:.08em; text-transform:uppercase;">
-              A critical note on PAWS
-            </p>
-
-            <p class="text-medium line-height-28 sm-line-height-26 margin-10px-bottom">
-              There is growing debate around how <strong>Post-Acute Withdrawal Syndrome (PAWS)</strong> is diagnosed and applied in recovery settings. In many cases, symptoms attributed to prolonged withdrawal may actually reflect <strong>underlying trauma, anxiety disorders, or <a href="toxic-stress" class="text-deep-pink">nervous system dysregulation</a></strong> that existed long before substance use began.
-            </p>
-
-            <p class="text-medium line-height-28 sm-line-height-26 margin-10px-bottom">
-              In other words — not everything that shows up after sobriety is caused by the substance leaving your body.
-            </p>
-
-            <p class="text-medium line-height-28 sm-line-height-26 margin-0">
-              For a deeper look at this perspective, see:
-              <a href="https://www.psychologytoday.com/ca/blog/psychological-science-meets-the-streets/202602/when-is-post-acute-withdrawal-syndrome-really" target="_blank" rel="noopener">
-                <u>When Is Post-Acute Withdrawal Syndrome Really?</u>
-              </a>
-            </p>
-            <blockquote class="margin-20px-top margin-0-bottom" style="border-left: 4px solid #ff2f6e; background: rgba(255,47,110,0.05); padding: 14px 18px; border-radius: 6px; margin-top: 20px;">
-              <p class="text-medium line-height-28 sm-line-height-26 mb-0">
-                "The consequences of mistaking PTSD for PAWS can be catastrophic. Instead of empathy, those with alcohol and drug use disorders are viewed as responsible for their symptoms, and at times, overtly blamed. Instead of being treated for PTSD, they're told to 'hang in there' until their symptoms subside. Sometimes their symptoms do subside, but sometimes they don't, leading to relapse, self-medication, and risk of overdose and death."
-              </p>
-              <footer class="margin-10px-top text-small text-medium-gray alt-font" style="letter-spacing:.06em; text-transform:uppercase;">
-                Ted Beauchaine, Ph.D., <em>Psychology Today</em> &nbsp;·&nbsp; <a href="https://www.psychologytoday.com/ca/blog/psychological-science-meets-the-streets/202602/when-is-post-acute-withdrawal-syndrome-really" target="_blank" rel="noopener" class="text-deep-pink">When Is Post-Acute Withdrawal Syndrome Really PTSD?</a>
-              </footer>
-            </blockquote>
-          </div>
-          <div class="bg-very-light-gray border-radius-6 padding-35px-all margin-30px-top" style="border-left: 5px solid #ff2f6e; box-shadow: 0 6px 20px rgba(0,0,0,0.1);">
-              <div class="d-flex align-items-center margin-15px-bottom">
-                  <i aria-hidden="true" class="ti-split-v icon-small text-deep-pink margin-10px-right"></i>
-                  <h3 class="mb-0 alt-font text-extra-dark-gray">The "Dual-Track" Reality</h3>
+          <section id="blind-faith" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">The recovery rooms</div>
+                <h2>They called me “Captain Recovery.”</h2>
+                <p>A title I never asked for and never wanted.</p>
+                <p>“Trust the process.” “Let go and let God.” “Do the next right thing.”</p>
+                <p>The recovery rooms ran on a small, shared inventory of phrases. I heard them so often they stopped sounding like support and started to feel like ritual. A kind of verbal currency that served to signal one’s authority within the room.</p>
+                <p>So I did exactly what I was told. It was working for them, so why not me? I showed up. I participated when every part of me wanted to disappear into the nearest exit.</p>
+                <p class="v3-punch">Once you’ve been seen as the person who has it together, the cost of being seen as anything else feels unsurvivable.</p>
+                <p>So you keep performing. And the performance gets lonelier every time.</p>
               </div>
-              
-              <p class="text-medium line-height-28 sm-line-height-26">
-                  It is rarely a choice between PAWS or Trauma. Especially in the first year, most of us are on a <strong>dual-track recovery</strong>: one track is the brain physically healing from chemical impact, and the other is the nervous system finally "feeling" the weight of the past.
-              </p>
-
-              <p class="text-medium line-height-28 sm-line-height-26">
-                  <strong>The danger isn't in acknowledging PAWS—it’s in attributing <em>everything</em> to it.</strong>
-              </p>
-
-              <p class="text-medium line-height-28 sm-line-height-26">
-                  When clinicians and recovery rooms use PAWS as a universal umbrella, they inadvertently thin the ice for the addict. If you are told your night terrors or mid-day panic are just "brain recalibration," you’ll try to out-wait an injury that actually requires active repair. 
-              </p>
-
-              <p class="text-medium line-height-28 sm-line-height-26 margin-0">
-                  The outcome of this misdiagnosis can be horrific: an exhausted survivor who eventually relapses because they were told to "trust a process" that wasn't actually addressing their specific wound. You can have both. But you must <strong><em>name</em></strong> both too.
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section aria-label="featured quote" class="ry-quote-break ry-dark">
-    <div class="ry-quote-wrap container text-center">
-      <span class="ry-quote-marks">“</span>
-      <p class="ry-quote alt-font">Hormones associated with stress and allostatic load protect the body in the short run and promote adaptation, but in the long run allostatic load causes changes in the body that lead to disease.</p>
-      <div class="ry-quote-rule"></div>
-      <p class="ry-quote-attrib text-small text-uppercase">— Bruce S. McEwen <span class="ry-cite">(McEwen, 1999, Ann NY Acad Sci)</span></p>
-    </div>
-  </section><!-- end blog content section -->
-  <!-- start section -->
-  <section class="ry-sobriety-split" id="signals">
-    <div class="container-fluid p-0">
-      <div class="row row-cols-1 row-cols-lg-2 m-0">
-        <div class="col ry-sobriety-split__media" style="background-image: url('images/webp/what-it-tells-you.webp');">
-          <div style="position:absolute; inset:0; background:radial-gradient(circle at center, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.75) 100%);"></div>
-        </div>
-        <div class="col ry-sobriety-split__body">
-          <h2 class="alt-font text-light-gray margin-10px-bottom"><span class="text-deep-pink">//</span> What <strong class="text-white">"Feeling Worse"</strong> Is Actually Telling You</h2>
-          <p class="text-medium line-height-28 sm-line-height-26 opacity-8">If any of this sounds familiar, you may be living in what I'd call the <em>gray zone</em> of recovery — not relapsing, but not actually living either. Technically sober. Privately drowning.</p>
-          <p class="text-light-gray mb-3">Red flags that your nervous system is still <strong>stuck in survival mode</strong>:</p>
-          <ul class="list-style-01 text-light-gray" style="margin: 0 0 18px 0;">
-            <li>You're succeeding on paper — job, housing, responsibilities held together — but feel like a stranger wearing your own life.</li>
-            <li>Minor stress doesn't register as minor. It registers as emergency — rage, shutdown, or a disappearing act you didn't consciously choose.</li>
-            <li>Intimacy activates something older than the relationship — a shame response or a primal certainty that closeness ends in abandonment.</li>
-            <li>There's a low-grade hum of dread running constantly in your body that has no source you can point to and no off switch you can find.</li>
-            <li>Chronic physical exhaustion or sleep that never feels truly restorative — even when you're doing all the "right" recovery things.</li>
-            <li>Your inner critic runs a continuous loop convincing you that everything you're suffering is exactly what you deserve.</li>
-          </ul>
-          <div style=" border-left: 5px solid #ff2f6e; background-color: rgba(255,255,255,0.05); padding: 16px 20px; border-radius: 6px; margin: 28px 0; animation: pulseGlow 3s ease-in-out infinite;">
-            <p class="mb-0" style="color:#d5d5d5;">That mindset kept me sick for years. I had mistaken prolonged suffering for admirable endurance — as if surviving the pain without complaint was the same thing as healing from it. It wasn't.</p>
-          </div>
-          <p>It was my <strong>nervous system still on fire</strong> — long after I had stopped pouring gasoline on it. The substance was gone. The alarm was still screaming. And no one had told me those were two separate problems.</p>
-          <blockquote style=" border-left: 3px solid rgba(255,255,255,0.15); padding-left: 18px; margin-top: 24px;">
-            <p class="mb-0 text-white">Recovery isn't just the absence of relapse. It's the slow, deliberate return of safety to a body that stopped believing safety was possible.</p>
-          </blockquote>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="ry-sobriety-section ry-ashfield ry-sobriety-ash" id="real-help">
-    <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <div class="d-flex align-items-center margin-10px-bottom">
-            <span class="text-deep-pink">//</span> <i aria-hidden="true" class="ti-bolt icon-large text-deep-pink margin-10px-right"></i>
-            <h2 class="alt-font text-extra-dark-gray mb-0">Why Platitudes Don't Work on Neurological Pain</h2>
-          </div>
-          <div class="separator-line-horrizontal-full bg-extra-light-gray margin-15px-bottom" style="height:2px; opacity:.6;"></div>
-          <p class="margin-20px-bottom text-medium">Phrases like "One day at a time" or "Keep coming back" can calm a thinking mind. But trauma isn't stored in the thinking mind. It lives in the body — in survival circuits that don't respond to words, don't care about your intentions, and cannot be reasoned with from the outside.</p>
-          <div class="bg-very-light-gray border-radius-6 padding-25px-all margin-30px-top margin-30px-bottom" style="box-shadow:0 4px 15px rgba(0,0,0,0.08);">
-            <p class="mb-0"><strong>You cannot slogan your way out of nervous system dysregulation. The body doesn't speak that language.</strong></p>
-          </div>
-          <p class="margin-25px-bottom">When the nervous system is locked in fight, flight, or freeze, the prefrontal cortex goes dim. The logical brain — the part that can hear a slogan and nod along — gets bypassed entirely. Positive thinking bounces off a body that has already decided it's in danger and isn't taking new submissions.</p>
-          <blockquote class="border-color-deep-pink margin-30px-top">
-            <p class="mb-0">You cannot reason with a fire alarm jammed in the "on" position. You have to find the wiring.</p>
-          </blockquote>
-          <p class="margin-25px-bottom">More faith won't do it. More discipline won't do it. More time in the rooms won't do it — not if what's underneath has never been addressed.</p>
-          <p class="margin-30px-bottom"><strong>What actually does it is felt safety.</strong> Consistent, repeated, embodied experiences that teach the nervous system — through evidence, not argument — that the emergency is over. That it is finally allowed to stand down.</p>
-          <div class="separator-line-horrizontal-full bg-extra-light-gray margin-40px-t margin-40px-b" style="height:2px; opacity:.5;"></div>
-          <div class="bg-very-light-gray border-radius-6 padding-35px-all margin-20px-bottom" style="box-shadow:0 6px 20px rgba(0,0,0,0.1);">
-            <div class="d-flex align-items-center margin-15px-bottom">
-              <i aria-hidden="true" class="ti-target icon-small text-deep-pink margin-10px-right"></i>
-              <h3 class="mb-0 alt-font text-extra-dark-gray">Turning the Corner: What Real Help Looks Like</h3>
+              <figure class="ry-reveal" data-reveal="up">
+                <img src="images/webp/blind-faith.webp" alt="A man stands among empty folding chairs in a dim meeting room." width="1536" height="1024" loading="lazy" decoding="async">
+              </figure>
             </div>
-            <p class="margin-20px-bottom">If what you're experiencing doesn't feel like PAWS anymore, the path forward looks different. Here's where to start:</p>
-            <ul class="list-style-01 text-extra-dark-gray margin-25px-bottom">
-              <li><strong>Seek a <a href="resources-trauma-therapy" class="text-deep-pink">Trauma-Informed Assessment</a>.</strong> Don't accept a generic diagnosis or hollow reassurance. Find someone who asks not "What's wrong with you?" but "What happened to you — and how is your nervous system still trying to protect you from it?"</li>
-              <li><strong>Learn Bottom-Up Regulation Tools.</strong> You cannot think your way out of a body that believes it's in danger. Teach it safety directly — through grounding, breathwork, somatic therapy, ART, EMDR, or neurofeedback. These are the languages the body actually understands.</li>
-              <li><strong>Cultivate Safe Connection.</strong> Real recovery happens in relationships that allow co-regulation — people who can sit with your chaos without flinching, without fixing, and without making you perform okayness in exchange for their presence.</li>
-              <li><strong>Measure Progress Differently.</strong> Stop counting sober days as the only metric that matters. Start tracking how quickly you recover from stress, how long you can stay grounded before the noise returns, how often genuine peace shows up uninvited and stays longer than it used to.</li>
-            </ul>
-            <p class="mb-5px"><strong>Recovery that stops at abstinence is maintenance.</strong> It keeps you from the worst — and that matters, genuinely — but it leaves the wound untouched.</p>
-            <p class="mb-0"><strong class="text-deep-pink">Recovery that integrates trauma work is something else entirely.</strong> It's the difference between managing a condition and actually changing the conditions. Between surviving your own nervous system and finally learning to live inside it. That's not a guarantee — it's a direction. But it's the only direction that leads somewhere worth going.</p>
+          </section>
+
+          <section id="crash" class="v3-wrap v3-section">
+            <div class="v3-kicker">My first anniversary</div>
+            <h2>What the applause covered up</h2>
+            <div class="v3-grid v3-media">
+              <figure class="ry-reveal" data-reveal="up">
+                <img src="images/webp/stay-grateful.webp" alt="A man sits alone in a blue room while people gather in the warm light next door." width="1170" height="780" loading="lazy" decoding="async">
+              </figure>
+              <div>
+                <p>My mood didn’t swing. It snapped. There was no dial, no gradual shift. Just a switch.</p>
+                <p>I’d arrive at meetings right as things started and disappear the moment they ended, because the small talk afterward felt like more than I could physically survive. Like watching everyone else belong through glass I couldn’t break.</p>
+                <p>Joy vanished. Every day the same grey.</p>
+                <p>People told me this was what growth feels like. The thought that crossed my mind was, <em>if this is growth, then I don’t want any part of it.</em></p>
+              </div>
+            </div>
+            <p class="v3-quote v3-callout">I had mistaken prolonged suffering for admirable endurance, as if surviving the pain without complaint was the same thing as healing from it.</p>
+            <p>It wasn’t growth. I wasn’t failing recovery. I wasn’t short on discipline or gratitude or willingness. I was up against something older, something that had been running the show long before the first drink.</p>
+          </section>
+
+          <section id="paws-trauma" class="v3-band">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">Withdrawal &amp; trauma</div>
+              <h2>“That’s just PAWS.”</h2>
+              <p>“It can last up to two years.”</p>
+              <p>That explanation felt like being handed a pamphlet when what I needed was a diagnosis. I’d spent twenty years drinking to outrun things that were there long before the first drink. I needed help with those things, too. My nervous system was still on fire, long after I’d stopped pouring gasoline on it.</p>
+              <p class="v3-punch">The danger isn’t in acknowledging PAWS. It’s in attributing everything to it.</p>
+              <p>PAWS is short for <strong>post-acute withdrawal syndrome</strong>. People use that term for symptoms that linger after the initial withdrawal period. Researchers studying alcohol have described trouble sleeping, irritability, anxiety, cravings and difficulty enjoying things. They’re still working out how best to define it.</p>
+              <p>Some of those experiences also show up with PTSD, anxiety or depression. More than one thing can be going on. Neither a rough anniversary nor a stretch of good days tells you which explanation fits.</p>
+              <p><strong>One year was when I felt like I was coming apart.</strong> You can ask for help well before that anniversary, or years after it.</p>
+              <aside class="v3-aside" id="withdrawal">
+                <h3>Recently stopped or cut down on alcohol?</h3>
+                <p>Alcohol withdrawal can be dangerous. If you drink heavily, get medical advice before stopping. If you’ve already cut down and feel unwell, seek medical advice now. In Alberta, you can call <a href="tel:811">Health Link at 811</a> any time.</p>
+                <p><strong>Call 911</strong> for a seizure, hallucinations, chest pain, trouble breathing or another emergency.</p>
+                <a href="https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=ut3141">Alberta’s alcohol withdrawal guidance ↗</a>
+              </aside>
+            </div>
+          </section>
+
+          <section id="signals" class="v3-wrap v3-section v3-grid v3-media">
+            <div>
+              <div class="v3-kicker">The part nobody sees</div>
+              <h2>What does it cost you to get there?</h2>
+              <p>“I’m back at work” and “I’m exhausted before I even open my inbox” can both be true.</p>
+              <p>Maybe you get the kids to school and then sit in the car, too tired to go inside. Maybe you make every meeting and bolt the second it ends. Maybe you sleep eight hours and can’t remember the last time you felt rested.</p>
+              <p>Pick one ordinary part of your day. What happens before it? What do you notice in your body? How long does it take to feel like yourself again?</p>
+              <p class="v3-punch">If all I’d told someone was that I made it to work, they’d have missed the whole damn story.</p>
+            </div>
+            <figure class="ry-reveal" data-reveal="up">
+              <img src="images/webp/what-it-tells-you.webp" alt="A solitary figure in an orange jacket on a foggy street." width="1536" height="1024" loading="lazy" decoding="async">
+            </figure>
+          </section>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="real-help" class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">At your next appointment</div>
+              <h2>Take the fifteen minutes with you.</h2>
+              <p>Here’s one way to put it into words. You can hand someone the page if saying it out loud feels like too much.</p>
+              <div class="note">
+                <h3>What I want you to know</h3>
+                <p>“I’ve been sober for _____. I’m managing to _____, but it costs me _____. This happens _____ and it takes me _____ to recover. Could we look at what else might be going on and decide when to check back?”</p>
+                <p class="note-caption">Use whatever fits. Leave the rest blank.</p>
+                <div class="v3-screen"><a href="assets/website-pdfs/When-Sobriety-Feels-Worse.pdf" download="When-Sobriety-Feels-Worse-Recover-You.pdf" data-fathom-event="download-pdf-when-sobriety-feels-worse">Download the guide &amp; worksheet ↓</a>
+                <p class="note-caption">5-page PDF · Print page 4 for the worksheet.</p></div>
+              </div>
+              <p>Tell your clinician what changed when you cut down or stopped, what was there before, and what’s getting harder. Ask about physical causes, sleep, medication, withdrawal and mental health. You can ask about trauma without having to tell your whole history in one sitting.</p>
+              <p>If meetings or another part of recovery help, hang on to them. The rooms and the people in them kept me alive. I also needed trauma work.</p>
+              <p class="v3-quote v3-callout">The substance was gone. The alarm was still screaming. And no one had told me those were two separate problems.</p>
+              <p>Keep counting the sober days if that matters to you. There’s room to count something else, too. How much of your morning do you get back after you’ve made it to your desk?</p>
+            <p class="v3-punch">Recovery isn’t just the absence of relapse. It’s the slow return of safety to a body that stopped believing safety was possible.</p>
+              <div class="v3-actions"><a href="resources-trauma-therapy">Find trauma therapy in Alberta →</a><a href="resources-detox">Withdrawal support →</a><a href="regulation-tools">Regulation tools →</a></div>
+            </section>
           </div>
-        </div>
-      </div>
-    </div>
-  </section><!-- end blog content section -->
-  <!-- start section -->
-    
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; sources</div>
+              <h2>What can a sober date tell us?</h2>
+              <details>
+                <summary>Does PAWS have an expiry date?</summary>
+                <p id="ref-bahji-2022">A review of 27 studies found evidence for lingering symptoms after alcohol withdrawal, sometimes for months or longer. The authors called for clearer criteria. Nobody has found a date after which your symptoms have to be something else.</p>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/35838422/">Bahji and colleagues, systematic review of post-acute alcohol withdrawal ↗</a>
+                <p id="ref-satel-1991">The substance matters, too. In a small inpatient study of people stopping cocaine, symptoms generally eased over the first month. Cocaine isn’t alcohol and a month isn’t a year, so I wouldn’t lean on that one either way.</p>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/1957935/">Satel and colleagues on cocaine abstinence ↗</a>
+              </details>
+              <details>
+                <summary>What changes in the first month?</summary>
+                <p id="ref-coffey-2007">Coffey and colleagues followed 162 outpatients with a history of trauma who were stopping alcohol, cocaine or both. On average, PTSD symptoms eased over 28 days, with most change in the first two weeks. It was a short study, and it didn’t hand anyone a rule for telling PAWS and PTSD apart.</p>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/17008029/">Read the 28-day study ↗</a>
+                <p id="ref-jacobsen-2001"><a href="https://pubmed.ncbi.nlm.nih.gov/11481147/">Jacobsen and colleagues on PTSD and substance use ↗</a></p>
+                <p id="ref-saladin-1995"><a href="https://pubmed.ncbi.nlm.nih.gov/8712061/">Saladin and colleagues on overlapping symptoms ↗</a></p>
+              </details>
+              <details>
+                <summary>Can I get help with both at once?</summary>
+                <p>Yes. If you have PTSD and a substance use disorder, your care team can offer treatment for both. Ask about the options, what support you’ll have between appointments and how you’ll know if the plan is helping.</p>
+                <p><a href="https://www.ptsd.va.gov/professional/treat/cooccurring/tx_sud_va.asp">National Center for PTSD on treating both conditions ↗</a></p>
+                <p><a href="https://www.psychologytoday.com/us/blog/psychological-science-meets-the-streets/202602/when-is-post-acute-withdrawal-syndrome-really">Ted Beauchaine’s perspective on mistaking PTSD for PAWS ↗</a></p>
+                <p><a href="https://myhealth.alberta.ca/811">Alberta Health Link, 24-hour health advice ↗</a></p>
+              </details>
+              <details>
+                <summary>What does stress research add to my story?</summary>
+                <p>Stress and trauma research offers some solid explanations for why a train platform can feel like a threat. It can’t go back and measure what was happening in my body on that train, and it can’t diagnose you from a story like mine.</p>
+                <p id="ref-seligowski-2019"><a href="https://pubmed.ncbi.nlm.nih.gov/32033924/">Seligowski and colleagues on stress systems in PTSD ↗</a></p>
+                <p id="ref-bremner-2006"><a href="https://pubmed.ncbi.nlm.nih.gov/17290802/">Bremner on traumatic stress and the brain ↗</a></p>
+                <p id="ref-anda-2006"><a href="https://pubmed.ncbi.nlm.nih.gov/16311898/">Anda and colleagues on childhood adversity ↗</a></p>
+              </details>
+              <details>
+                <summary>Further reading from the original essay</summary>
+                <p id="ref-nida-2020"><a href="https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/preface">National Institute on Drug Abuse, Drugs, Brains, and Behavior ↗</a></p>
+                <p id="ref-volkow-2016"><a href="https://doi.org/10.1056/NEJMra1511480">Volkow, Koob and McLellan on the neurobiology of addiction ↗</a></p>
+                <p id="ref-white-2005">William L. White, <cite>Recovery Management</cite> (2005), on supporting recovery over time.</p>
+                <p id="ref-van-der-kolk-2014">Bessel van der Kolk, <cite>The Body Keeps the Score</cite> (2014).</p>
+              </details>
+              <div class="v3-actions v3-screen"><a href="#real-help">Go to the worksheet ↑</a><button type="button" data-v3-print hidden>Print or save this article</button></div>
+            </div>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Up next</div>
+            <h2><a href="neuroplasticity">Neuroplasticity <span aria-hidden="true">→</span></a></h2>
+            <div class="v3-actions">
+              <a href="brain-on-fire">Brain on Fire</a>
+              <a href="the-hijacked-engine">The Hijacked Engine</a>
+              <a href="epigenetics">Epigenetics</a>
+              <a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a>
+            </div>
+          </section>
+        </article>
 
-  <section class="learn-more-section" id="where-next">
-    <div class="container position-relative z-index-2">
-      <div class="row justify-content-center">
-        <div class="col-lg-8 text-center margin-10px-bottom sm-margin-30px-bottom">
-          <h2 class="alt-font text-extra-dark-gray learn-more-title">Where to Next?</h2>
-          <p class="learn-more-subtitle">
-            Follow the next step in order, or branch out into related topics.
-          </p>
-        </div>
-      </div>
-
-      <div class="learn-more-divider mx-auto"></div>
-
-      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 learn-more-cards">
-
-        <!-- Up Next -->
-        <div class="col margin-25px-top xs-margin-15px-bottom xs-no-margin-top wow animate__fadeIn" data-wow-delay="0.1s">
-          <a class="learn-card is-next category-trauma" href="neuroplasticity">
-            <span class="learn-card-label">Up Next</span>
-            <i class="icon-book-open learn-card-icon" aria-hidden="true"></i>
-            <div class="learn-card-title alt-font">Rewire the Brain</div>
-            <p>Your brain can change — here's the science behind how recovery does it.</p>
-          </a>
-        </div>
-
-        <div class="col margin-25px-top xs-margin-15px-bottom wow animate__fadeIn" data-wow-delay="0.2s">
-          <a class="learn-card" href="brain-on-fire">
-            <span class="learn-card-label learn-card-label--explore">Explore</span>
-            <i class="icon-book-open learn-card-icon" aria-hidden="true"></i>
-            <div class="learn-card-title alt-font">Brain on Fire</div>
-            <p>How trauma and addiction hijack the brain — and why willpower can't fix it.</p>
-          </a>
-        </div>
-        <div class="col margin-25px-top xs-margin-15px-bottom wow animate__fadeIn" data-wow-delay="0.3s">
-          <a class="learn-card" href="regulation-tools">
-            <span class="learn-card-label learn-card-label--explore">Explore</span>
-            <i class="icon-book-open learn-card-icon" aria-hidden="true"></i>
-            <div class="learn-card-title alt-font">Calm Your Nervous System</div>
-            <p>Practical tools for telling your body the danger has passed.</p>
-          </a>
-        </div>
-        <div class="col margin-25px-top xs-margin-15px-bottom wow animate__fadeIn" data-wow-delay="0.4s">
-          <a class="learn-card" href="the-hijacked-engine">
-            <span class="learn-card-label learn-card-label--explore">Explore</span>
-            <i class="icon-book-open learn-card-icon" aria-hidden="true"></i>
-            <div class="learn-card-title alt-font">The Hijacked Engine</div>
-            <p>The neuroscience of addiction — why it's not a choice, it's a hijack.</p>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="ry-sobriety-sources" id="sources">
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-lg-8 text-center">
-            <h2 class="alt-font text-extra-dark-gray font-weight-600">Sources + Further Reading</h2>
-            <div class="separator-line-horrizontal-full bg-deep-pink margin-20px-tb w-60 mx-auto h-2px"></div>
-          </div>
-        </div>
-        <div class="row justify-content-center">
-          <div class="col-lg-8">
-            <ol class="list-style-9 text-small text-medium-gray">
-
-              
-              <li id="ref-coffey-2007">
-                Coffey, S. F., Schumacher, J. A., Brady, K. T., &amp; Cotton, B. D. (2007). <strong>Changes in PTSD symptomatology during acute and protracted alcohol and cocaine abstinence.</strong>
-                <em>Drug and Alcohol Dependence, 87</em>(2–3), 241–248. Prospective study of 162 trauma-exposed outpatients showing that PTSD symptom profiles are clinically indistinguishable from PAWS presentations in early abstinence — both producing anxiety, dysphoria, sleep disruption, and cognitive impairment. While symptoms declined across 28 days, they remained substantial at the final assessment, leading the authors to conclude that "changes in PTSD diagnostic practices may be warranted" for patients assessed during early abstinence. The core clinical risk: what looks like a withdrawal response may be unidentified trauma, and vice versa.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/17008029/" rel="noopener" target="_blank">View on PubMed</a>
-              </li>
-
-              
-              <li id="ref-jacobsen-2001">
-                Jacobsen, L. K., Southwick, S. M., &amp; Kosten, T. R. (2001). <strong>Substance use disorders in patients with posttraumatic stress disorder: a review of the literature.</strong>
-                <em>American Journal of Psychiatry, 158</em>(8), 1184–1190. Comprehensive AJP review establishing that substances are initially used to suppress PTSD symptoms — but that with dependence, physiological arousal from withdrawal begins to mimic and amplify those same symptoms, creating a mutually reinforcing cycle. Documents how hyperarousal, sleep disturbance, detachment, irritability, and difficulty concentrating appear in both PTSD and substance withdrawal, making misattribution a predictable clinical error when trauma history is not assessed.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/11481147/" rel="noopener" target="_blank">View on PubMed</a>
-              </li>
-
-              
-              <li id="ref-saladin-1995">
-                Saladin, M. E., Brady, K. T., Dansky, B. S., &amp; Kilpatrick, D. G. (1995). <strong>Understanding comorbidity between PTSD and substance use disorders: two preliminary investigations.</strong>
-                <em>Addictive Behaviors, 20</em>(5), 643–655. Among the first studies to focus specifically on the overlapping symptom constellation of PTSD and substance use/withdrawal, comparing symptom patterns in women with comorbid SUD+PTSD versus PTSD alone. Documented that hyperarousal and avoidance symptoms were more prominent in the comorbid group — laying the groundwork for understanding why withdrawal-era clinical presentations are so frequently misread, and why trauma screening must precede or accompany PAWS assessment rather than following it.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/8712061/" rel="noopener" target="_blank">View on PubMed</a>
-              </li>
-
-              
-              <li id="ref-satel-1991">
-                Satel, S. L., Price, L. H., Palumbo, J. M., McDougle, C. J., Krystal, J. H., Gawin, F. H., Charney, D. S., Heninger, G. R., &amp; Kleber, H. D. (1991). <strong>Clinical phenomenology and neurobiology of cocaine abstinence: a prospective inpatient study.</strong>
-                <em>American Journal of Psychiatry, 148</em>(12), 1712–1716. Also: Gorski, T. T. (1989). <strong>Passages Through Recovery.</strong> Hazelden. Satel et al. documented that mood, sleep, and cognitive function remain measurably impaired for weeks to months following cocaine cessation — well beyond acute detox. Gorski's clinical model describes the predictable phases of Post-Acute Withdrawal Syndrome (PAWS), validating the pattern of intensified anxiety, depression, and dysregulation that many survivors experience in early sobriety as a neurobiological phenomenon, not a sign of failure.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/1957935/" rel="noopener" target="_blank">View Satel et al. on PubMed</a>
-              </li>
-
-              <li id="ref-white-2005">
-                White, W. L. (2005). <strong>Recovery Management: What if we really believed that addiction was a chronic disorder?</strong>
-                GLATTC Bulletin. Reframes addiction as a chronic, relapsing condition requiring long-term recovery management — directly supporting the page's argument that expecting full resolution after brief acute care sets survivors up to misread normal PAWS symptoms as personal failure.
-                <a class="text-deep-pink" href="https://lx.iriss.org.uk/sites/default/files/resources/RecoveryManagementGLATTCBulletin.pdf" rel="noopener" target="_blank">View GLATTC Bulletin PDF</a>
-              </li>
-
-              <li id="ref-bahji-2022">
-                Bahji, A., Crockford, D., &amp; el-Guebaly, N. (2022). <strong>Management of post-acute alcohol withdrawal: a mixed-studies scoping review.</strong>
-                Reviews evidence on the duration and clinical profile of lingering withdrawal symptoms across alcohol use disorder — documenting their role in elevated relapse risk during early recovery and the inadequacy of brief detox-only treatment models.
-                <a class="text-deep-pink" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9798381/" rel="noopener" target="_blank">View on PMC</a>
-              </li>
-
-              <li id="ref-nida-2020">
-                National Institute on Drug Abuse (NIDA). (2020). <strong>Drugs, Brains, and Behavior: The Science of Addiction.</strong>
-                Comprehensive NIH overview of neuroadaptation, reward circuitry disruption, and why abstinence alone does not restore normal neurological regulation — providing the institutional scientific grounding for the page's explanation of why sobriety can initially intensify distress.
-                <a class="text-deep-pink" href="https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/preface" rel="noopener" target="_blank">Access NIDA Publication</a>
-              </li>
-
-              
-              <li id="ref-volkow-2016">
-                Volkow, N. D., Koob, G. F., &amp; McLellan, A. T. (2016). <strong>Neurobiologic advances from the brain disease model of addiction.</strong>
-                <em>New England Journal of Medicine, 374</em>(4), 363–371. Documents that the neurobiological adaptations produced by sustained substance use — reduced prefrontal control, reward system dysregulation, heightened stress reactivity — do not resolve at the point of abstinence. These changes persist well into early recovery, providing the neurological basis for why stopping a substance does not immediately produce relief.
-                <a class="text-deep-pink" href="https://doi.org/10.1056/NEJMra1511480" rel="noopener" target="_blank">View via DOI</a>
-              </li>
-
-              
-              <li id="ref-bremner-2006">
-                Bremner, J. D. (2006). <strong>Traumatic stress: effects on the brain.</strong>
-                <em>Dialogues in Clinical Neuroscience, 8</em>(4), 445–461. Reviews structural and functional changes to the hippocampus, amygdala, and prefrontal cortex associated with chronic stress and trauma. These alterations are not reversed by stopping substance use — they persist into the post-acute period, helping to explain why cognitive fog, emotional volatility, and hyperreactivity often intensify before they improve.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/17290802/" rel="noopener" target="_blank">View on PubMed</a>
-              </li>
-
-             
-              <li id="ref-van-der-kolk-2014">
-                Van der Kolk, B. A. (2014). <strong>The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma.</strong>
-                Viking Press. Explains how trauma is stored somatically — in the body's nervous system — rather than as resolved narrative memory. When substances that were buffering this somatic distress are removed, the underlying pain becomes acutely accessible again. This reframes PAWS-adjacent experiences not as relapse warning signs but as the expected emergence of material that was always there.
-                <a class="text-deep-pink" href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score" rel="noopener" target="_blank">View on Goodreads</a>
-              </li>
-
-              <li id="ref-seligowski-2019">
-                Seligowski, A. V., et al. (2019). <strong>Nervous and endocrine system dysfunction in posttraumatic stress disorder: neurocircuitry, endophenotypes, and sex differences.</strong>
-                <em>Psychological Medicine, 49</em>(2), 190–204. Comprehensive review of HPA-axis and autonomic nervous system dysregulation in PTSD — documenting the measurable physiological substrate that underlies the anxiety, sleep disruption, and emotional volatility characteristic of early sobriety in trauma survivors.
-                <a class="text-deep-pink" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7150641/" rel="noopener" target="_blank">View on PMC</a>
-              </li>
-
-              <li id="ref-anda-2006">
-                Anda, R. F., Felitti, V. J., et al. (2006). <strong>The enduring effects of abuse and related adverse experiences in childhood.</strong>
-                <em>European Archives of Psychiatry and Clinical Neuroscience, 256</em>(3), 174–186. Establishes the ACE Study's evidence that early adversity creates a lasting biological predisposition to both addiction and stress dysregulation — contextualizing why, for trauma survivors, the post-acute sobriety period involves more than neurochemical recalibration.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/16311898/" rel="noopener" target="_blank">View on PubMed</a>
-              </li>
-
-
-            </ol>
-            <p class="text-extra-small text-uppercase text-medium-gray margin-20px-top">These sources provide scientific context for the physiological and psychological overlap between post-acute withdrawal and trauma, and support trauma-informed, body-based recovery approaches. They are educational and not medical advice.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  
-  <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
+        <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
             <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
             <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
@@ -834,40 +622,25 @@
   <script src="assets/js/ry-hero-particles.js"></script>
   <script src="assets/js/ry-reveal.js"></script>
 
+  <script src="assets/js/ry-v3.js"></script>
   <script>
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-      const hero = document.getElementById('page-hero');
-      function getScrollTop() { return window.pageYOffset || document.documentElement.scrollTop || 0; }
-      function getDocHeight() {
-        return Math.max(document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight);
+      const commute = document.getElementById('commute');
+      const stops = commute.querySelector('.route-stops');
+      const buttons = Array.from(stops.querySelectorAll('button'));
+      const scenes = buttons.map(button => document.getElementById(button.getAttribute('aria-controls')));
+      function select(index) {
+        buttons.forEach(function (button, i) {
+          button.setAttribute('aria-pressed', String(i === index));
+          scenes[i].hidden = i !== index;
+        });
+        stops.style.setProperty('--distance', (index * 25) + '%');
+        document.getElementById('stop-count').textContent = (index + 1) + ' / ' + buttons.length;
       }
-      function update() {
-        const scrollTop = getScrollTop();
-        const startPoint = hero ? hero.offsetTop + hero.offsetHeight : 0;
-        const totalReadableDistance = getDocHeight() - window.innerHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          const percent = Math.max(0, Math.min((distanceRead / totalReadableDistance) * 100, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
+      buttons.forEach((button, i) => button.addEventListener('click', () => select(i)));
+      commute.classList.add('active');
+      select(0);
+      commute.querySelector('.route-screen').hidden = false;
     })();
   </script>
 

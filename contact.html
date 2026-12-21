@@ -16,21 +16,21 @@
   <title>Contact Austan Sloan | Reach Out to Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="Connect with Austan Sloan, the creator of Recover-You. Reach out for inquiries regarding the TFR Model, collaborations, or to discuss trauma-informed recovery.">
+  <meta name="description" content="Write to Austan Sloan about recovery, suggest a resource or share what helped and what fell through the cracks in treatment.">
   <meta name="keywords" content="contact Austan Sloan, Recover-You contact, trauma recovery Alberta, addiction speaker Calgary, TFR model inquiries, peer support Alberta, mental health collaboration">
 
-  <meta property="og:title" content="Contact Austan Sloan: Direct Connection for Recovery">
-  <meta property="og:description" content="Reach out to discuss the intersection of trauma and addiction. Let's move beyond damage control and start the work of reconstruction.">
-  <meta property="og:image" content="images/contact-page.webp">
+  <meta property="og:title" content="Contact Austan Sloan | Recover-You">
+  <meta property="og:description" content="Write to Austan Sloan about recovery, suggest a resource or share what helped and what fell through the cracks in treatment.">
+  <meta property="og:image" content="https://recover-you.ca/images/contact-page.webp">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://recover-you.ca/contact">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contact Recover-You | Austan Sloan">
-  <meta name="twitter:description" content="A direct line to discuss trauma-informed recovery and the TFR framework.">
-  <meta name="twitter:image" content="images/contact-page.webp">
+  <meta name="twitter:description" content="Write to Austan Sloan about recovery, suggest a resource or share what helped and what fell through the cracks in treatment.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/contact-page.webp">
 
   <link rel="canonical" href="https://recover-you.ca/contact">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,8 +59,123 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Contact page layer -->
-  <link href="assets/css/ry-contact.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .write [hidden] { display:none!important }
+    .write { --gold:#f6c48d; --accent:#ff676b; --line:#414044 }
+    .write [id],.write input,.write textarea,.write button { scroll-margin-top:90px }
+    .write section[tabindex="-1"]:focus { outline:none }
+    .write .v3-hero { position:relative; isolation:isolate; overflow:hidden; min-height:clamp(535px,64vh,670px); padding:132px 0 78px; background:#0c0b0b }
+    .write .ry-page-hero__bg,.write .veil { position:absolute; inset:0; z-index:-1 }
+    .write .ry-page-hero__bg { left:32%; background-size:cover; background-position:50% 32% }
+    .write .veil { background:linear-gradient(0deg,#09090a,transparent 24%,transparent 76%,#080809bb),linear-gradient(90deg,#09090a 32%,#09090ae8 38%,#09090a50 55%,transparent 68%,#0003) }
+    .write .cover .v3-kicker { color:var(--gold); margin-bottom:18px }
+    .write h1 { font-size:clamp(70px,8.5vw,122px); margin-bottom:10px }
+    .write .v3-deck { font-size:clamp(19px,1.77vw,25px); line-height:1.4 }
+    .write .v3-deck em { color:var(--gold) }
+    .write .opening { max-width:430px; width:44%; font-size:clamp(18px,1.5vw,21px); line-height:1.48; color:#f1eeee }
+    .write .v3-links { margin-top:26px }
+    .write .v3-section,.write #why .v3-section { padding-block:clamp(56px,5.4vw,86px) }
+    .write .v3-grid { --v3-columns:.88fr 1.12fr; gap:6% }
+    .write h2 { font-size:clamp(32px,3.1vw,46px); line-height:1.13; text-wrap:pretty }
+    .write #contact-form-section .v3-grid { --v3-columns:.82fr 1.18fr; align-items:center; padding-top:clamp(44px,4vw,68px) }
+    .write .invitation h2 { font-size:clamp(31px,2.85vw,43px); line-height:1.16 }
+    .write .invitation h2 span { color:var(--gold) }
+    .write .urgent { margin-top:28px; padding:0 0 0 20px; border-left:3px solid var(--accent) }
+    .write .urgent h3 { font-size:19px; margin-bottom:6px }
+    .write .urgent p { font-size:16px; margin-bottom:6px; max-width:40ch; line-height:1.5 }
+    .write .urgent a { color:#ff9695 }
+    .write .urgent a:hover { color:#fff }
+    .write .letter { background:linear-gradient(132deg,#211f21,#151518 68%); border:1px solid #3c3b40; border-radius:10px; padding:clamp(22px,2.55vw,39px); box-shadow:0 16px 42px #0004; min-width:0 }
+    .write #contact-form { padding:0; margin:0; width:100%; height:auto }
+    .write .fields { display:grid; grid-template-columns:1fr 1fr; gap:20px; padding:0; margin:0; border:none; min-width:0 }
+    .write .fields > div { min-width:0 }
+    .write .wide { grid-column:1/-1 }
+    .write label { display:flex; flex-wrap:wrap; align-items:baseline; gap:5px 9px; font:700 17px/1.4 Lato,Arial,sans-serif; color:white; margin:0 0 8px; text-transform:none; letter-spacing:0 }
+    .write label span { font:400 14px/1.4 Lato,Arial,sans-serif; color:#bebabe }
+    .write input,.write select,.write textarea { appearance:none; display:block; width:100%; height:48px; padding:10px 13px; margin:0; font:400 16px/1.5 Lato,Arial,sans-serif; color:white; background:#0c0c0e; border:1px solid #757379; border-radius:5px; box-shadow:none; color-scheme:dark; text-align:left; text-transform:none; letter-spacing:normal }
+    .write input::placeholder,.write textarea::placeholder { opacity:1; color:#b8b6bb }
+    .write .pick { position:relative }
+    .write select { padding-right:32px; text-overflow:ellipsis; cursor:pointer }
+    .write .pick::after { content:""; position:absolute; right:17px; top:18px; width:9px; height:9px; border-right:2px solid var(--gold); border-bottom:2px solid var(--gold); transform:rotate(45deg); pointer-events:none }
+    .write textarea { height:auto; min-height:140px; resize:vertical }
+    .write input:focus,.write select:focus,.write textarea:focus { outline:2px solid var(--gold); outline-offset:2px; border-color:transparent; background:#101012; color:white }
+    .write #prompt { font-size:15px; line-height:1.45; margin-top:10px; color:#cac8cc }
+    .write .send-row { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:8px 22px }
+    .write button { display:inline-flex; align-items:center; justify-content:center; gap:12px; padding:0; border:0; background:none; min-height:44px; cursor:pointer; font:700 16px/1.3 Lato,Arial,sans-serif; color:white; text-transform:none; letter-spacing:0 }
+    .write #contact-us-button { width:auto; background:#c71921; border-radius:5px; min-height:50px; padding:12px 24px }
+    .write #contact-us-button:hover { background:#e01b24 }
+    .write #contact-us-button:disabled { cursor:wait; opacity:.72 }
+    .write .privacy-link,.write .another { font-size:15px; color:#ddd9da; text-decoration:underline; text-decoration-color:#aaa; text-underline-offset:4px }
+    .write .privacy-link:hover,.write .another:hover { color:var(--gold) }
+    .write #form-status { scroll-margin-block:100px; font-size:17px; color:white }
+    .write #form-status:not(:empty) { margin-top:20px; padding:14px 16px; border-left:3px solid #ff7777; background:#ff777710 }
+    .write #form-status[data-state="success"] { margin:0 0 14px; border-color:#95dbc6; background:#95dbc610 }
+    .write #form-status[data-state="preview"] { border-color:var(--gold); background:#f8c38710 }
+    .write #why { padding:0; background:radial-gradient(ellipse at 84% 80%,#44302355,transparent 58%),#151416 }
+    .write .story { position:relative; --v3-columns:1.22fr .78fr; align-items:center; gap:8% }
+    .write .story h2 { margin-bottom:24px }
+    .write .story .v3-punch { font-size:clamp(20px,1.6vw,24px); margin:1.1em 0 .7em }
+    .write .story figure { width:100%; justify-self:center; max-width:390px }
+    .write .story img { border-radius:5px; border:1px solid #ffffff20 }
+    .write .story figcaption { display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin-top:15px!important }
+    .write .story figcaption strong { color:var(--gold); font-size:16px; letter-spacing:0 }
+    .write #resources { --v3-columns:1.18fr .82fr; align-items:center }
+    .write .boundary { padding:4px 0 4px clamp(23px,2.5vw,38px); border-left:1px solid #544842 }
+    .write .boundary h3 { font-size:21px; margin-bottom:18px; color:var(--gold) }
+    .write .boundary p { font-size:17px }
+    .write .v3-actions { gap:12px 26px }
+    @media(max-width:1000px) {
+     .write #contact-form-section .v3-grid { gap:4%; --v3-columns:.77fr 1.23fr }
+     .write .fields { gap:16px }
+     .write .story { gap:5% }
+     .write .v3-links { gap:18px }
+     .write .v3-hero { min-height:0; padding:122px 0 64px }
+     .write .v3-deck { max-width:44% }
+    }
+    @media(max-width:800px) {
+     .write .v3-grid,.write #contact-form-section .v3-grid,.write .story { grid-template-columns:1fr; gap:28px }
+     .write .v3-hero { padding:110px 0 56px }
+     .write .v3-links a { font-size:15px }
+     .write .opening { width:50% }
+     .write .urgent { margin-top:20px }
+     .write .urgent p { max-width:100% }
+     .write .story figure { max-width:310px }
+     .write .boundary { border-left:0; border-top:1px solid #544842; padding:28px 0 0 }
+     .write .invitation p { margin-bottom:10px }
+    }
+    @media(max-width:680px) {
+     .write .v3-hero { padding:clamp(242px,57vw,346px) 0 32px; display:block }
+     .write .ry-page-hero__bg { top:42px; left:0; height:clamp(255px,64vw,384px); background-position:51% center }
+     .write .veil { background:linear-gradient(0deg,#09090a calc(100% - clamp(296px,71vw,425px)),transparent calc(100% - clamp(173px,42vw,247px))),linear-gradient(180deg,#09090a 0%,#09090adc 43px,transparent 95px) }
+     .write .cover .v3-kicker { margin-bottom:13px }
+     .write .cover .v3-kicker span { margin-left:7px; padding-left:10px }
+     .write h1 { font-size:clamp(64px,16vw,91px); margin-bottom:5px }
+     .write .v3-deck,.write .opening { max-width:430px; width:100% }
+     .write .v3-deck { font-size:clamp(17px,4.4vw,22px) }
+     .write .v3-links { grid-template-columns:.85fr 1.15fr; gap:9px; margin-top:20px }
+     .write .v3-links a { font-size:clamp(13px,3.7vw,16px); gap:5px }
+     .write .v3-links a:first-child { padding-inline:10px }
+     .write .v3-section,.write #why .v3-section { padding-block:46px }
+     .write #contact-form-section .v3-grid { padding-top:24px }
+     .write .letter { padding:20px }
+    }
+    @media(max-width:550px) {
+     .write .fields { grid-template-columns:1fr }
+     .write .letter { padding:20px 4vw }
+     .write .invitation h2 { font-size:clamp(27px,7vw,34px) }
+     .write label { margin-bottom:6px }
+     .write textarea { min-height:150px }
+     .write .send-row { gap:4px; justify-content:center }
+     .write #contact-us-button { width:100% }
+     .write .privacy-link { min-height:38px }
+     .write .v3-kicker { letter-spacing:.11em }
+    }
+    @media print {
+     .write .letter,.write .ry-ash-canvas,.write .veil,.write .ry-page-hero__bg { display:none }
+     .write #contact-form-section .v3-grid { display:block }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -79,6 +194,15 @@
     "isPartOf": { "@type": "WebSite", "name": "Recover-You", "url": "https://recover-you.ca" }
   }
   </script>
+  <noscript>
+    <style>
+      .sk__master-curtain, #main-nav, .sk__mobile-menu-bar, .sk__back-to-top-wrap { display:none!important }
+      html, body, #primary, #smooth-wrapper, #smooth-content { opacity:1!important; visibility:visible!important; position:static!important; height:auto!important; overflow:visible!important }
+      body { overflow-x:hidden!important }
+      .write .v3-hero { min-height:0 }
+      #open-privacy-policy, #cookie-banner { display:none!important }
+    </style>
+  </noscript>
 </head>
 
 <body class="sk__article-page dark-shade-1-bg ry-article-page ry-contact-page">
@@ -189,7 +313,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -257,138 +380,131 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-  <section class="ry-page-hero" id="page-hero">
-    <div class="ry-page-hero__bg" style="background-image:url('images/contact-page.webp');"></div>
-    <div class="ry-page-hero__scrim"></div>
-    <div class="container ry-page-hero__inner">
-      <div class="row"><div class="col-12 col-lg-9">
-        <span class="ry-hero-eyebrow">A Direct Line</span>
-        <h1 class="ry-page-hero__title">Contact Me</h1>
-        <p class="ry-page-hero__sub">The <em>"lost cause"</em> behind Recover-You</p>
-      </div></div>
-    </div>
-    <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-  </section>
-
-  <section class="ry-contact-intro ry-ashfield" id="why">
-    <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-    <div class="container position-relative">
-      <div class="row justify-content-center">
-        <div class="col-12 col-lg-10">
-          <div class="ry-contact-intro__opening">
-            <div class="ry-contact-intro__lead">
-              <span class="ry-contact-kicker" aria-hidden="true">01</span>
-              <h2>This site will keep evolving — and your input can help shape it.</h2>
-              <p>I built this site because I spent over twenty years looking for it, and it didn't exist. If you've found yourself here, chances are you already know how hard it is to find information that's honest, clear, and doesn't leave you feeling more lost than when you started. That's the bar this site is trying to clear, and hearing from <em><strong>you</strong></em> is part of how it gets there.</p>
-            </div>
-          </div>
-
-          <div class="ry-contact-story-stage">
-            <div class="ry-contact-story">
-              <div class="ry-contact-story__line" aria-hidden="true"></div>
-              <div class="ry-contact-story__content">
-                <p>So who do I want to hear from? Honestly, whoever you are in this. Clinicians and therapists who see the gap between what the research says and what treatment actually delivers. Frontline workers holding the system together. People in recovery who found something that worked, or paid the steep price for something that didn't. Loved ones watching from the outside, unsure what to do. And especially those who have no idea where to start. If that's you, you don't need a polished question. <em class="ry-contact-inline-quote">"I don't know where to begin"</em> is a perfectly good message.</p>
-                <p>If you've come across resources that belong here, I want to know about them. Treatment pathways, funding options, trauma therapy programs, treatment centres, Alberta-specific supports, websites, apps, books, or self-guided tools that people have found genuinely useful. Good resources don't have to be local to be worth including.</p>
-                <p>I'm also interested in lived experience inside the system: what helped, what didn't, where things broke down, and where they worked. That kind of detail matters far more than theory. It's what keeps this grounded in reality rather than in how we wish things worked.</p>
-                <p>As new research emerges and my own understanding deepens, the site will be updated to reflect it. The goal isn't optimism for its own sake. It's to reflect what the science actually shows, because that's where real hope comes from.</p>
+        <article class="v3 write" aria-labelledby="page-heading">
+          <header class="v3-hero" id="page-hero">
+            <div class="ry-page-hero__bg" style="background-image:url('images/contact-page.webp')"></div>
+            <div class="veil"></div>
+            <div class="cover v3-wrap">
+              <div class="v3-kicker">Austan Sloan <span>Alberta, Canada</span></div>
+              <h1 id="page-heading">Contact <em>me</em></h1>
+              <p class="v3-deck">The <em>“lost cause”</em> behind Recover-You.</p>
+              <p class="opening">I built this site because I spent over twenty years looking for it, and it didn’t exist.</p>
+              <div class="v3-links">
+                <a href="#contact-form-section">Write to me ↓</a>
+                <a href="#why">What I’d like to hear <span>↓</span></a>
               </div>
             </div>
+          </header>
 
-            <figure class="ry-contact-portrait">
-              <img src="images/webp/austan-portrait.webp" alt="Austan Sloan, creator of Recover-You" width="1043" height="1508" loading="lazy" decoding="async">
-            </figure>
-          </div>
-
-          <div class="ry-contact-notices">
-            <div class="ry-contact-notice ry-contact-notice--crisis">
-              <span class="ry-contact-notice__mark" aria-hidden="true">!</span>
-              <p><em>I can't guarantee a quick response and may not be able to reply to every message, but I will read what comes in. If any of this resonates or you have something worth sharing, use the form below. One thing worth noting: this isn't a channel for crisis support. If you're in immediate distress, <a href="resources-alberta-health#crisis"><em><u>please click here</u></em></a> or reach out to a local service or someone you trust.</em></p>
+          <section id="contact-form-section" aria-labelledby="invitation">
+            <div class="v3-wrap v3-grid v3-section">
+              <div class="invitation">
+                <div class="v3-kicker">Get in touch</div>
+                <h2 id="invitation"><span>“I don’t know where to begin”</span> is a perfectly good message.</h2>
+                <p>You don’t need a polished question. I can’t guarantee a quick response, and I may not be able to reply to every message. But I’ll read what comes in.</p>
+                <div class="urgent">
+                  <h3>Need help right now?</h3>
+                  <p>I don’t monitor this inbox in real time. If you’re in distress, please reach out to a local service or someone you trust.</p>
+                  <a href="resources-alberta-health#crisis">Find crisis support now →</a>
+                </div>
+              </div>
+              <div class="letter">
+                <form data-netlify="true" netlify-honeypot="bot-field" id="contact-form" method="post" name="Recover-You-Contact-Form" aria-label="Send a message to Austan">
+                  <input name="form-name" type="hidden" value="Recover-You-Contact-Form">
+                  <p hidden aria-hidden="true">
+                    <label>Leave this field empty <input name="bot-field" type="text" autocomplete="off" tabindex="-1"></label>
+                  </p>
+                  <fieldset class="fields">
+                    <legend class="visually-hidden">Your contact details and message</legend>
+                    <div>
+                      <label for="name">Name <span>Optional</span></label>
+                      <input id="name" name="name" type="text" autocomplete="name">
+                    </div>
+                    <div>
+                      <label for="email">Email <span>Required</span></label>
+                      <input id="email" name="email" type="email" autocomplete="email" required>
+                    </div>
+                    <div>
+                      <label for="topic">Topic <span>Optional</span></label>
+                      <div class="pick">
+                        <select id="topic" name="topic">
+                          <option value="">Choose a topic</option>
+                          <option value="resource">Resource or referral</option>
+                          <option value="treatment-pathway">Treatment pathway or funding info</option>
+                          <option value="treatment-centre">Treatment centre feedback</option>
+                          <option value="lived-experience">Lived experience in the system</option>
+                          <option value="research">Research, article, or correction</option>
+                          <option value="other">Other</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div>
+                      <label for="location">Location <span>Optional</span></label>
+                      <input id="location" name="location" type="text" placeholder="City or region">
+                    </div>
+                    <div class="wide">
+                      <label for="comment">Message <span>Required</span></label>
+                      <textarea id="comment" name="comment" required rows="5" placeholder="Share what you’d like me to know…" aria-describedby="prompt"></textarea>
+                      <p id="prompt" aria-live="polite">Only share what you’re comfortable putting in a message.</p>
+                    </div>
+                    <div class="send-row wide">
+                      <button id="contact-us-button" type="submit"><span>Send message</span>
+                        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M21.6 2.4 14 22l-4-8-8-4zM10 14 21.6 2.4"/></svg>
+                      </button>
+                      <button class="privacy-link" type="button" aria-haspopup="dialog" aria-controls="privacy-modal" hidden>Privacy policy</button>
+                    </div>
+                  </fieldset>
+                </form>
+                <div id="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+                <button type="button" class="another" hidden>Write another message</button>
+              </div>
             </div>
+          </section>
 
-            <div class="ry-contact-notice ry-contact-notice--boundary">
-              <span class="ry-contact-notice__rule" aria-hidden="true"></span>
+          <section class="ry-ashfield" id="why" aria-labelledby="why-heading">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <div class="v3-wrap v3-section v3-grid story">
               <div>
-                <p><strong>A note on affiliate and link requests:</strong> I do not accept affiliate links, sponsored placements, paid listings, or link exchanges intended to promote a business or improve its SEO. Nothing on this site is monetized, and no resource is included because someone paid for visibility.</p>
-                <p>I am always open to hearing from recovery organizations, treatment providers, therapists, peer-support workers, and others who believe their work may genuinely help the people who visit this site. Resources are considered based on usefulness, accessibility, and fit, not commercial benefit.</p>
-                <p><strong>If your message is primarily a sales pitch, backlink request, or SEO proposal, this is not the right inbox.</strong></p>
+                <div class="v3-kicker">Who do I want to hear from?</div>
+                <h2 id="why-heading">Honestly, whoever you are in this.</h2>
+                <p>Clinicians and therapists who see the gap between what the research says and what treatment actually delivers. Frontline workers holding the system together. People in recovery who found something that worked, or paid the steep price for something that didn’t.</p>
+                <p>Loved ones watching from the outside, unsure what to do. And especially those who have no idea where to start.</p>
+                <p>If you’ve found yourself here, chances are you already know how hard it is to find information that’s honest, clear and doesn’t leave you feeling more lost than when you started. That’s the bar this site is trying to clear, and hearing from <strong><em>you</em></strong> is part of how it gets there.</p>
+                <p class="v3-punch">What helped? What didn’t? Where did things break down, and where did they actually work?</p>
+                <p>That kind of detail matters far more than theory. It keeps this grounded in reality instead of how we wish things worked.</p>
+                <a href="#contact-form-section" data-topic="lived-experience">Tell me about your experience ↑</a>
+              </div>
+              <figure>
+                <img src="images/webp/austan-portrait.webp" alt="Austan Sloan, creator of Recover-You" width="1043" height="1508" loading="lazy" decoding="async">
+                <figcaption><strong>Austan Sloan</strong><a href="about-me" data-url="recover-you.ca/about-me">My story →</a></figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section id="resources" class="v3-wrap v3-grid v3-section">
+            <div>
+              <div class="v3-kicker">Resources &amp; research</div>
+              <h2>What am I missing?</h2>
+              <p>Treatment pathways, funding options, trauma therapy programs, treatment centres, Alberta-specific supports. Websites, apps, books or self-guided tools you’ve found genuinely useful. Good resources don’t have to be local to be worth including.</p>
+              <p>If you’ve come across new research or I’ve got something wrong, I want to hear about that, too. The goal isn’t optimism for its own sake. It’s to reflect what the science actually shows, because that’s where real hope comes from.</p>
+              <div class="v3-actions">
+                <a href="#contact-form-section" data-topic="resource">Suggest a resource ↑</a>
+                <a href="#contact-form-section" data-topic="research">Share research or a correction ↑</a>
               </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+            <div class="boundary">
+              <h3>A note on affiliate and link requests</h3>
+              <p>I’m always open to hearing from recovery organizations, treatment providers, therapists and peer-support workers. Tell me who you help, how someone gets in and what it costs. Usefulness, accessibility and fit are what matter here.</p>
+              <p>Nothing on this site is monetized. I don’t accept affiliate links, sponsored placements, paid listings or link exchanges.</p>
+              <p><strong>If your message is primarily a sales pitch, backlink request or SEO proposal, this isn’t the right inbox.</strong></p>
+            </div>
+          </section>
+        </article>
 
-  <section class="ry-contact-form-section" id="contact-form-section">
-    <div class="ry-contact-form-section__texture" aria-hidden="true"></div>
-    <div class="container position-relative">
-      <div class="row align-items-start g-5">
-        <div class="col-12 col-lg-5">
-          <div class="ry-contact-form-copy">
-            <span class="ry-contact-kicker" aria-hidden="true">02</span>
-            <div class="ry-contact-eyebrow">Get in touch</div>
-            <h2>Share a resource, experience, or suggestion</h2>
-            <p>I may not be able to reply to every message, but I will read what comes in and respond when I can.</p>
-            <div class="ry-contact-form-copy__signal" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-          </div>
-        </div>
-
-        <div class="col-12 col-lg-7">
-          <div class="ry-contact-form-card">
-            <iframe name="hidden-iframe" title="Contact form submission" hidden></iframe>
-            <form data-netlify="true" netlify-honeypot="bot-field" id="contact-form" method="post" name="Recover-You-Contact-Form" action="/contact.html" target="hidden-iframe">
-              <input name="form-name" type="hidden" value="Recover-You-Contact-Form">
-              <!-- Netlify rejects submissions with a filled honeypot; keep it out of autofill and keyboard navigation. -->
-              <p class="d-none" hidden aria-hidden="true">
-                <label>Don’t fill this out if you’re human: <input name="bot-field" type="text" autocomplete="off" tabindex="-1"></label>
-              </p>
-              <div class="row g-3">
-                <div class="col-md-6">
-                  <label class="visually-hidden" for="name">Name</label>
-                  <input id="name" name="name" placeholder="Name" type="text" autocomplete="name">
-                </div>
-                <div class="col-md-6">
-                  <label class="visually-hidden" for="email">E-mail *</label>
-                  <input id="email" name="email" placeholder="E-mail *" required type="email" autocomplete="email">
-                </div>
-                <div class="col-md-6">
-                  <label class="visually-hidden" for="topic">What are you reaching out about?</label>
-                  <div class="ry-contact-select-wrap">
-                    <select id="topic" name="topic">
-                      <option value="">What are you reaching out about?</option>
-                      <option value="resource">Resource or referral</option>
-                      <option value="treatment-pathway">Treatment pathway or funding info</option>
-                      <option value="treatment-centre">Treatment centre feedback</option>
-                      <option value="lived-experience">Lived experience in the system</option>
-                      <option value="research">Research, article, or correction</option>
-                      <option value="other">Other</option>
-                    </select>
-                  </div>
-                </div>
-                <div class="col-md-6">
-                  <label class="visually-hidden" for="location">Location (optional)</label>
-                  <input id="location" name="location" placeholder="Location (optional)" type="text">
-                </div>
-                <div class="col-12">
-                  <label class="visually-hidden" for="comment">Share what you'd like me to know...</label>
-                  <textarea id="comment" name="comment" placeholder="Share what you'd like me to know..." required rows="6"></textarea>
-                </div>
-                <div class="col-12">
-                  <button id="contact-us-button" type="submit"><span>Send message</span><span class="icon-arrow-right" aria-hidden="true"></span></button>
-                </div>
-              </div>
-            </form>
-            <div class="form-results d-none" id="form-status" role="status" aria-live="polite"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
-            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
-            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
           </div></div>
         </section>
 
@@ -418,7 +534,7 @@
                 <a href="sitemap">Site Map</a>
               </div>
               <div class="col-lg-4 mb-3 mb-lg-0 text-center">
-                <span class="ry-footer-copy">&copy; 2025 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
+                <span class="ry-footer-copy">&copy; 2025–2026 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
               </div>
               <div class="col-lg-4 text-lg-end">
                 <span class="ry-footer-copy">Calgary, Alberta</span>
@@ -444,9 +560,10 @@
         <button type="button" class="privacy-modal__close" aria-label="Close privacy policy" data-close-policy="">&times;</button>
       </div>
       <div class="privacy-modal__body">
-        <p><strong>Last updated:</strong> March 2026</p>
-        <p>If you reach out through the contact form, I'll collect your name, email, and message &mdash; nothing more. That information is used only to get back to you. It's not shared, sold, or used for anything else.</p>
-        <p>This site uses two analytics tools to help me understand how people find and use it. Google Analytics is only active if you choose to allow analytics cookies. Netlify Web Analytics runs quietly in the background using general server data &mdash; no cookies, no individual tracking.</p>
+        <p><strong>Last updated:</strong> December 2026</p>
+        <p>The contact form asks for your email and message. Your name, topic and location are optional. If you include them, they come through with your message. That information is used only to get back to you. It's not shared, sold, or used for anything else.</p>
+        <p>I use Fathom Analytics to see how people find and use this site. Fathom runs without analytics cookies. My hosting provider, Netlify, may also compile traffic statistics from server logs through Netlify Web Analytics.</p>
+        <p>Google Analytics loads with analytics cookies turned off by default. If you decline, Google can still receive measurements without those cookies. If you accept, Google can also use analytics cookies.</p>
         <p>A few third-party services help keep the site running &mdash; things like hosting and the contact form. Some of these are based outside Canada, so your information may be processed there. I've chosen providers I trust, but I want you to know.</p>
         <p>Please don't share anything urgent or crisis-related through the contact form &mdash; it's not monitored in real time. If you're in immediate distress, please reach out to a crisis line or emergency services.</p>
         <p>Questions about this policy, or want to see or correct something I have about you? You can reach me through the contact page &mdash; I'm happy to help.</p>
@@ -458,7 +575,7 @@
   <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent banner" aria-live="polite">
     <div class="cookie-banner-inner">
       <p class="cookie-banner-text">
-        <strong>Optional analytics:</strong> I use optional analytics to understand how people use the site, where pages lose people, and what needs improvement. You can decline and still use the site normally. If you decline, I may ask again later in case your preferences change.
+        <strong>Analytics cookies</strong> · Can Google Analytics use cookies to help me understand how people use this site? You can decline and still use the site normally. Cookieless analytics can still run either way. I may ask again later.
       </p>
       <div class="cookie-banner-actions">
         <button id="cookie-decline" class="cookie-btn cookie-btn-decline" type="button">Decline</button>
@@ -484,210 +601,109 @@
 
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
-
-  <!-- Subtle visual atmosphere used behind the opening section -->
   <script src="assets/js/ry-ash.js"></script>
-
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.getElementById('page-hero');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
-
-  <script>
-    /* Contact form submission feedback */
-    document.addEventListener('DOMContentLoaded', function () {
+      const article = document.querySelector('.write');
       const form = document.getElementById('contact-form');
-      const statusBox = document.getElementById('form-status');
-      const submitBtn = document.getElementById('contact-us-button');
-      const iframe = document.querySelector('iframe[name="hidden-iframe"]');
-
-      if (!form || !statusBox || !submitBtn || !iframe) return;
-
-      let submitted = false;
-      let firstLoad = true;
-
-      function showSuccess() {
-        if (submitted === 'done') return;
-        submitted = 'done';
-
-        form.style.display = 'none';
-        statusBox.classList.remove('d-none');
-        statusBox.classList.add('show-message');
-        statusBox.innerHTML = '<div class="form-message success">Message received. Thanks for reaching out. I will read what comes in and respond when I can.</div>';
-        statusBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const fields = form.querySelector('fieldset');
+      const status = document.getElementById('form-status');
+      const submit = document.querySelector('#contact-us-button span');
+      const another = article.querySelector('.another');
+      const topic = form.elements.namedItem('topic');
+      const message = form.elements.namedItem('comment');
+      const prompt = document.getElementById('prompt');
+      const general = prompt.textContent;
+      const hints = {
+        resource: 'A name or link and what you found useful are a good start.',
+        'treatment-pathway': 'If you know who qualifies, how to apply or what’s covered, that helps.',
+        'treatment-centre': 'What helped, what fell short or what do you wish you’d known going in?',
+        'lived-experience': 'Share as much or as little as you like. Please leave out other people’s identifying details.',
+        research: 'If you have the page title, article or link handy, please include it.'
+      };
+      function updatePrompt() { prompt.textContent = hints[topic.value] || general; }
+      topic.addEventListener('change', updatePrompt);
+      window.addEventListener('pageshow', updatePrompt);
+      function compose() {
+        another.hidden = true;
+        status.removeAttribute('data-state');
+        status.textContent = '';
+        form.hidden = false;
+        updatePrompt();
       }
+      another.addEventListener('click', function () {
+        compose();
+        form.elements.namedItem('name').focus();
+      });
+      article.addEventListener('click', function (event) {
+        const link = event.target.closest('a[href^="#"]');
+        if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        const target = document.getElementById(link.hash.slice(1));
+        if (!target || !article.contains(target)) return;
+        if (target.id === 'contact-form-section' && !fields.disabled) {
+          if (form.hidden) compose();
+          if (link.dataset.topic && !message.value.trim()) {
+            topic.value = link.dataset.topic;
+            updatePrompt();
+          }
+        }
+        // Use the browser's fragment navigation and respect the fixed menu offset.
+        target.tabIndex = -1;
+        event.stopPropagation();
+      }, true);
 
-      iframe.addEventListener('load', function () {
-        if (firstLoad) {
-          firstLoad = false;
+      function feedback(state, text) {
+        status.dataset.state = state;
+        status.textContent = text;
+        status.focus({preventScroll:true});
+        status.scrollIntoView({block:'nearest'});
+      }
+      message.addEventListener('input', () => message.setCustomValidity(''));
+      form.addEventListener('submit', async function (event) {
+        event.preventDefault();
+        if (fields.disabled) return;
+        if (!message.value.trim()) {
+          message.setCustomValidity('Please write a message before sending.');
+          message.reportValidity();
           return;
         }
-        if (!submitted) return;
-        showSuccess();
-      });
-
-      form.addEventListener('submit', function () {
-        if (!form.checkValidity()) {
-          form.reportValidity();
+        if (location.protocol === 'file:') {
+          feedback('preview', 'This is a local preview. No message was sent. Use the form on the live site to send it.');
           return;
         }
-
-        submitted = true;
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Sending...';
-
-        setTimeout(function () {
-          if (submitted === true) showSuccess();
-        }, 3500);
+        const body = new URLSearchParams(new FormData(form));
+        body.set('form-name', form.getAttribute('name'));
+        const request = new AbortController();
+        const timer = setTimeout(() => request.abort(), 25000);
+        status.textContent = '';
+        status.removeAttribute('data-state');
+        fields.disabled = true;
+        form.setAttribute('aria-busy','true');
+        submit.textContent = 'Sending…';
+        try {
+          const response = await fetch('/', {
+            method:'POST',
+            headers:{'Content-Type':'application/x-www-form-urlencoded'},
+            body:body.toString(),
+            signal:request.signal
+          });
+          if (!response.ok) throw new Error('Form submission failed');
+          form.reset();
+          form.hidden = true;
+          another.hidden = false;
+          feedback('success', 'Message sent. Thanks for reaching out. I’ll read what you’ve shared and respond when I can.');
+        } catch {
+          feedback('error', 'I couldn’t confirm your message went through. Your draft is still here. Check your connection and try again.');
+        } finally {
+          clearTimeout(timer);
+          submit.textContent = 'Send message';
+          fields.disabled = false;
+          form.removeAttribute('aria-busy');
+        }
       });
-    });
+    })();
   </script>
-
   <script>
     /* Privacy policy modal */
     (function () {
@@ -701,7 +717,7 @@
 
       function openPolicy(e) {
         e.preventDefault();
-        lastFocusedElement = document.activeElement;
+        lastFocusedElement = e.currentTarget;
         modal.classList.add('is-open');
         modal.setAttribute('aria-hidden', 'false');
         document.body.classList.add('policy-modal-open');
@@ -716,6 +732,9 @@
         if (lastFocusedElement) lastFocusedElement.focus(); else openBtn.focus();
       }
       openBtn.addEventListener('click', openPolicy);
+      const formPrivacy = document.querySelector('.privacy-link');
+      formPrivacy.addEventListener('click', openPolicy);
+      formPrivacy.hidden = false;
       closeBtns.forEach(function (btn) { btn.addEventListener('click', closePolicy); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('is-open')) closePolicy(); });
     })();

@@ -13,24 +13,24 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>The Resilience Lie: Adaptation Is Not Healing | Recover-You</title>
+  <title>The Resilience Lie | Childhood Trauma and Repair | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="Why children who appear resilient may actually be adapting to survive, what that adaptation costs, and why genuine resilience requires safety, relationship, and repair.">
+  <meta name="description" content="Austan Sloan on the distance between “I’m fine” as a child and “she’s resilient” as a father, and what adults still owe a child who appears to be coping.">
   <meta name="keywords" content="children are resilient myth, childhood trauma, adaptation versus resilience, toxic stress, temperament, trauma repair, adverse childhood experiences">
 
-  <meta property="og:title" content="The Resilience Lie: Adaptation Is Not the Same as Okay">
-  <meta property="og:description" content="Children do not simply bounce back. They adapt, often at a cost that remains invisible until years later.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:title" content="The Resilience Lie | Childhood Trauma and Repair | Recover-You">
+  <meta property="og:description" content="Austan Sloan on the distance between “I’m fine” as a child and “she’s resilient” as a father, and what adults still owe a child who appears to be coping.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/bg-13.webp">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/the-resilience-lie">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="The Resilience Lie | Recover-You">
-  <meta name="twitter:description" content="Why apparent strength can be survival in disguise, and why genuine resilience requires repair.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:title" content="The Resilience Lie | Childhood Trauma and Repair | Recover-You">
+  <meta name="twitter:description" content="Austan Sloan on the distance between “I’m fine” as a child and “she’s resilient” as a father, and what adults still owe a child who appears to be coping.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/bg-13.webp">
 
   <link rel="canonical" href="https://recover-you.ca/the-resilience-lie">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,8 +59,161 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Resilience Lie page layer -->
-  <link href="assets/css/ry-resilience.css" rel="stylesheet">
+  <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    @media screen {
+      .resilience { --gold:#efbd87; --v3-columns: .92fr 1.08fr }
+      .resilience [tabindex="-1"]:focus { outline:none }
+      .resilience [hidden] { display:none!important }
+      .resilience .v3-hero { --v3-title-size:min(8.6vw,122px); --v3-mobile-title:16vw; position:relative; overflow:hidden; background:#080a0b; min-height:clamp(590px,50vw,810px) }
+      .resilience .v3-hero .ry-page-hero__bg { position:absolute; inset:52% -4% auto auto; width:min(65vw,1200px); height:auto; aspect-ratio:3/2; background:center/cover no-repeat; transform:translateY(-50%); mask-image:linear-gradient(90deg,transparent 3%,#000 23%),linear-gradient(transparent,#000 13% 79%,transparent); mask-composite:intersect }
+      .resilience .v3-hero .v3-wrap { position:relative; z-index:2 }
+      .resilience .v3-deck { max-width:44%; text-wrap:balance }
+      .resilience .v3-links { width:fit-content; gap:12px 22px }
+      .resilience .v3-lead { margin-bottom:1em }
+      .resilience .v3-punch,.resilience .v3-quote { text-wrap:pretty }
+      .resilience p a { font-size:inherit }
+      .resilience #armor { position:relative; isolation:isolate; background:radial-gradient(ellipse 41% 90% at 0 36%,#a7502926,transparent),radial-gradient(ellipse 35% 70% at 100% 72%,#d7a54116,transparent),#121315 }
+      .resilience .room-light { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none }
+      .resilience #armor .ry-hero-particles-toggle { bottom:16px; right:clamp(72px,7vw,96px); top:auto }
+      .resilience #armor .v3-wrap { padding-bottom:max(78px,7vw) }
+      .resilience #where-next h2 a { font:inherit; text-decoration:none; letter-spacing:inherit; display:inline-block }
+      .resilience #where-next h2 span { color:var(--accent) }
+    }
+    @media screen and (max-width:1100px) {
+      .resilience .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:9px }
+      .resilience .v3-links a { justify-content:center }
+      .resilience .v3-links a:not(:first-child) { background:#212124; border-radius:3px }
+      .resilience .v3-hero .v3-kicker span { display:block; margin:3px 0 0; border:none; padding:0 }
+    }
+    @media screen and (max-width:800px) {
+      .resilience .v3-hero .ry-page-hero__bg { width:74vw; right:-8%; top:48% }
+    }
+    @media screen and (max-width:600px) {
+      .resilience .v3-hero { min-height:0; padding:calc(62vw + 54px) 0 78px }
+      .resilience .v3-hero .ry-page-hero__bg { width:108vw; right:-4%; top:48px; transform:none; mask-image:linear-gradient(transparent,#000 16% 73%,transparent) }
+      .resilience .v3-links { width:100% }
+      .resilience .v3-deck { max-width:100% }
+      .resilience .v3-hero .v3-kicker { font-size:10px; letter-spacing:.1em }
+      .resilience .v3-hero .v3-kicker span { display:block; margin-top:3px }
+    }
+    @media print {
+      @page { margin:.6in .7in }
+      .resilience #where-next,.resilience .v3-actions,.resilience .v3-hero .v3-kicker span,.resilience br { display:none!important }
+      .resilience .v3-section,.resilience .v3-hero,.resilience #why,.resilience details[open] { min-height:0; padding:0!important }
+      .resilience .v3-narrow { max-width:none }
+      .resilience h1 { font:bold 26pt/1.1 Arial,sans-serif; text-transform:none }
+      .resilience h2 { font:bold 18pt/1.2 Arial,sans-serif; margin:14pt 0 7pt }
+      .resilience h3,.resilience .v3-punch,.resilience .v3-quote { font:bold 13pt/1.25 Arial,sans-serif; margin:9pt 0 }
+      .resilience p,.resilience details p,.resilience p a,.resilience .v3-lead,.resilience li { font:11pt/1.29 Arial,sans-serif; margin:0 0 6pt }
+      .resilience .v3-kicker { margin:12pt 0 4pt; break-after:avoid }
+      
+      .resilience a { text-decoration-color:#666; text-underline-offset:2px }
+    }
+    @media screen {
+      .resilience { --warm:#f3c58d; --cool:#adcdd5; --fine:#ffffff2d; --v3-columns:1fr 1fr }
+      .resilience .v3-hero { --v3-title-size:min(7.85vw,115px); --v3-mobile-title:15vw; background:#0c0b0a }
+      .resilience .v3-hero .ry-page-hero__bg { width:min(63vw,1120px); top:54%; right:-9%; mask-image:linear-gradient(90deg,transparent 1%,#000 24%),linear-gradient(transparent,#000 14% 75%,transparent) }
+      .resilience .v3-hero h1,.resilience .v3-deck { text-shadow:0 3px 16px #000a }
+      .resilience .v3-hero h1 em { font-size:1.29em }
+      .resilience .v3-deck { max-width:49% }
+      .resilience #why h2 { font-size:clamp(32px,3.1vw,47px) }
+      .resilience #why .v3-quote { margin-bottom:14px }
+      .resilience #why .v3-punch:last-child { color:var(--warm) }
+      .resilience .ry-figure { width:100%; max-width:520px; margin-inline:auto }
+      .resilience .ry-figure img { border-radius:6px }
+      .resilience .ry-zoom-btn { position:static; margin-top:12px }
+      .resilience #adaptation { --v3-columns:1.15fr .85fr; background:radial-gradient(ellipse at 25% 47%,#233b4180,transparent 66%),#0f1416 }
+      .resilience #adaptation .ry-figure { grid-area:1/1; max-width:405px }
+      .resilience #adaptation .v3-grid { grid-template-columns:.85fr 1.15fr }
+      .resilience .adapt { padding-left:20px; margin:1.4em 0 }
+      .resilience .adapt li { padding-left:6px; margin-bottom:.55em }
+      .resilience .adapt li::marker { color:var(--warm) }
+      .resilience #adaptation .v3-punch { color:var(--warm) }
+      .resilience .interview { margin:clamp(40px,5vw,72px) 0 0; border-top:1px solid var(--fine) }
+      .resilience .interview p { border-bottom:1px solid var(--fine); padding:16px 0; font:italic 400 clamp(19px,1.66vw,23px)/1.5 Lato,Arial,sans-serif; margin:0; color:#d9d4cc }
+      .resilience #fine .answer { color:var(--warm); margin:30px 0 }
+      .resilience #repair { background:#121517 }
+      .resilience .finding { display:grid; margin:34px 0; grid-template-columns:32% 1fr; border-block:1px solid #9bbec660 }
+      .resilience .finding>* { padding:24px 0; margin:0 }
+      .resilience .finding h3 { font-size:20px; color:var(--cool); padding-right:18px }
+      .resilience .finding h3:nth-child(3) { color:var(--warm) }
+      .resilience .finding>*:nth-child(n+3) { border-top:1px solid var(--fine) }
+      .resilience #temperament h2,.resilience #temperament>p,.resilience #temperament>.v3-kicker { max-width:720px; margin-inline:auto }
+      .resilience .swing,.resilience .echo { display:grid; grid-template-columns:1fr 1fr; margin:38px 0 50px }
+      .resilience .swing>div { background:#131416; border-top:2px solid #748c93; padding:clamp(24px,3.2vw,46px) }
+      .resilience .swing>div+div { border-left:1px solid var(--line) }
+      .resilience .swing h3 { font-size:clamp(21px,2vw,27px); margin:0 0 18px }
+      .resilience .swing p { color:var(--cool); font-size:19px }
+      .resilience #poisoned-well { background:radial-gradient(ellipse at 83% 50%,#8a501a48,transparent 60%),#141210 }
+      .resilience #armor { background:radial-gradient(ellipse 58% 40% at 7% 22%,#233d4466,transparent),radial-gradient(ellipse 55% 35% at 93% 25%,#6d411f66,transparent),#090a0b }
+      .resilience #armor h2,.resilience #armor .v3-kicker { text-align:center }
+      .resilience #armor .v3-section { padding-bottom:max(7vw,90px) }
+      .resilience .echo { border-block:1px solid var(--fine); padding:40px 0; margin:48px 0 52px }
+      .resilience .echo>div { padding-inline:10%; --tone:var(--cool) }
+      .resilience .echo>div+div { border-left:1px solid var(--fine); --tone:var(--warm) }
+      .resilience .echo h3 { font:700 13px/1.4 Lato,Arial,sans-serif; letter-spacing:.15em; text-transform:uppercase; color:var(--tone); margin:0 0 12px }
+      .resilience .echo h3+p { font:600 clamp(28px,3.25vw,46px)/1.2 Poppins,Arial,sans-serif; letter-spacing:-.045em; color:white; margin:0 0 14px }
+      .resilience .echo p:last-child { max-width:330px; font-size:20px; line-height:1.45 }
+      .resilience #armor .v3-narrow>.v3-quote:first-child { color:var(--warm); margin-top:0 }
+      .resilience #sources li { font-size:16px; margin-bottom:14px }
+      .resilience #sources ul { margin:0; padding-left:21px }
+      .resilience #sources li::marker { color:var(--accent) }
+      .resilience #sources li a { font-size:inherit }
+    }
+    @media screen and (max-width:1100px) {
+      .resilience .v3-hero .ry-page-hero__bg { width:65vw; right:-10%; top:50% }
+      .resilience .v3-hero .v3-kicker { max-width:48% }
+    }
+    @media screen and (max-width:800px) {
+      .resilience #adaptation .v3-grid { grid-template-columns:1fr }
+      .resilience #adaptation .ry-figure { grid-area:auto; max-width:340px }
+      .resilience .v3-section,.resilience #why { padding-block:72px }
+      .resilience .echo>div { padding-inline:6% }
+      .resilience .echo p:last-child { font-size:18px }
+      .resilience .swing p { font-size:17px }
+      .resilience .v3-hero .v3-kicker { font-size:10px }
+    }
+    @media screen and (max-width:600px) {
+      .resilience .v3-hero .ry-page-hero__bg { width:103vw; right:-1.5%; top:48px; mask-image:linear-gradient(transparent,#000 13% 70%,transparent) }
+      .resilience .v3-hero { padding-top:calc(59vw + 55px) }
+      .resilience .v3-hero .v3-kicker,.resilience .v3-deck { max-width:100% }
+      .resilience #why h2 { font-size:30px }
+      .resilience .finding,.resilience .swing,.resilience .echo { display:block }
+      .resilience .finding h3 { padding:20px 0 6px }
+      .resilience .finding p,.resilience .finding p:last-child { border:none; padding:0 0 20px }
+      .resilience .swing,.resilience .echo { margin:30px 0 36px; padding:0 }
+      .resilience .swing>div+div { border-left:none; border-top:1px solid var(--fine) }
+      .resilience .swing h3 { margin-bottom:8px }
+      .resilience .echo>div { padding:26px 0 }
+      .resilience .echo>div+div { border-left:none; border-top:1px solid var(--fine) }
+      .resilience .echo h3+p { font-size:31px; margin-bottom:10px }
+      .resilience #armor h2,.resilience #armor .v3-kicker { text-align:left }
+    }
+    @media print {
+      .resilience :focus-visible { outline:none }
+      .resilience .v3-media { padding:0!important }
+      .resilience .ry-figure,.resilience .ry-zoom-btn { display:none!important }
+      .resilience p,.resilience li,.resilience p a,.resilience .v3-lead { font:10.5pt/1.27 Arial,sans-serif; margin:0 0 5pt; orphans:2; widows:2 }
+      .resilience h2 { font-size:17pt; margin:9pt 0 7pt }
+      .resilience .v3-punch,.resilience .v3-quote,.resilience h3 { font:bold 12pt/1.28 Arial,sans-serif; margin:8pt 0 5pt; break-inside:avoid }
+      .resilience .v3-callout { padding-left:10pt; border-color:#555 }
+      .resilience .v3-kicker { margin-top:10pt }
+      .resilience .swing,.resilience .echo { display:grid; grid-template-columns:1fr 1fr; gap:20pt; border-block:1px solid #aaa; margin:9pt 0; padding:4pt 0; break-inside:avoid }
+      .resilience .echo h3+p { font-weight:bold }
+      .resilience .interview { margin:9pt 0; padding-left:10pt; border-left:1px solid #777 }
+      .resilience .interview p { font-style:italic }
+      .resilience #fine,.resilience #repair,.resilience #temperament,.resilience #armor,.resilience #sources { break-before:page }
+      .resilience .adapt,.resilience #sources ul { padding-left:15pt; margin:6pt 0 }
+      .resilience #sources summary { font:bold 12pt/1.3 Arial,sans-serif; padding:8pt 0 3pt }
+      .resilience #sources li { break-inside:avoid; font:10pt/1.3 Arial,sans-serif; margin:0 0 5pt }
+      .resilience #sources a { display:block; text-decoration:none; font:inherit }
+      .resilience #sources a[href]::after { font-size:8pt; line-height:1.3; display:block }
+      .resilience :is(#repair,#temperament) a[href]::after { content:none }
+      .resilience .finding { margin:10pt 0 }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -68,7 +221,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "The Resilience Lie",
-    "description": "Why adaptation is often mistaken for resilience, what childhood survival costs, and why genuine resilience requires relational repair.",
+    "description": "Austan Sloan on the distance between “I’m fine” as a child and “she’s resilient” as a father, and what adults still owe a child who appears to be coping.",
     "url": "https://recover-you.ca/the-resilience-lie",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -185,7 +338,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,305 +405,229 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-  <section class="ry-page-hero" id="page-hero">
-    <div class="ry-page-hero__bg" style="background-image:url('images/webp/bg-13.webp');"></div>
-    <div class="ry-page-hero__scrim"></div>
-    <div class="container ry-page-hero__inner">
-      <div class="row"><div class="col-12 col-lg-9">
-        <span class="ry-hero-eyebrow">Childhood Trauma &amp; Repair</span>
-        <h1 class="ry-page-hero__title">The Resilience Lie</h1>
-        <p class="ry-page-hero__sub">Why "Children Are Resilient" Often Hides Real Pain (And What's Really Happening)</p>
-      </div></div>
-    </div>
-    <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-  </section>
-  <section class="ry-rl-intro ry-ashfield" id="why">
-    <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <div class="alt-font text-medium-gray d-inline-flex align-items-center gap-2 margin-20px-bottom" style="font-size:13px; letter-spacing:0.06em; text-transform:uppercase; opacity:0.75;">
-            <i class="far fa-clock text-deep-pink" style="font-size:14px; opacity:1;"></i>
-            <span>13 min read</span>
-          </div>
-          <h5 class="font-weight-600 text-extra-dark-gray alt-font">A Personal <strong>Admission</strong></h5>
-          <p class="text-medium line-height-28 sm-line-height-26"><span class="text-deep-pink">I know the lie of resilience because I have spoken it myself.</span> There have been moments in conversations about my own daughter where I reached for that phrase — <em>"she's resilient"</em> — as if saying it out loud could dissolve the weight of worry, or distribute the guilt more evenly, or simply close the conversation before it went somewhere I wasn't ready to go. It came out as a defense. A pressure valve. A way to convince myself and whoever was listening that she would be okay despite the circumstances I had helped create.</p>
-          <p>At the time I believed it. Or more honestly — I needed to believe it. It was easier than sitting with the possibility that what looked like strength was actually silence. That what I was reading as okay was a child who had learned that certain feelings weren't safe to show. Easier than facing the fact that my responsibility didn't end at <em>hoping</em> she would bounce back.</p>
-          <p>Looking back, I see it for exactly what it was — not a declaration of her resilience, but a management strategy for my own discomfort. I used her apparent okayness as permission to stop looking closer. That is the specific damage the phrase does. Not maliciously. That almost makes it worse.</p>
-          <blockquote class="border-color-deep-pink">
-            <p>The phrase "children are resilient" is a comfort we offer ourselves — not the child.</p>
-          </blockquote>
-          <p class="text-medium line-height-28 sm-line-height-26">Most people say “children are resilient” with good intentions. They want to believe the pain won’t last. They want to offer hope. The problem isn’t the kindness behind the words — it’s what the words quietly permit: the conversion of an uncomfortable truth (a child is suffering) into the more manageable belief that they will simply process it and move on.</p>
-          <h5 class="font-weight-600 text-extra-dark-gray alt-font margin-40px-top">The <strong>Misconception</strong></h5>
-          <p>We watch a child laugh on the playground, perform well at school, or continue behaving as though nothing happened — and we accept that surface as proof. The smile becomes evidence. The silence becomes reassurance. The absence of visible distress gets interpreted as the absence of distress entirely. We mistake coping for healing because coping looks the same from the outside.</p>
-          <p>But here is what the neuroscience actually says: children are not inherently resilient. They are inherently <em>adaptive.</em> The distinction is not semantic. It is the difference between a child who weathers a storm and comes out with their development intact — and a child who survives a storm by reorganizing their nervous system around it. One emerges stronger. The other emerges functional — for now — at the cost of something that won't show up on the surface until years later, when the adaptation that kept them going starts to produce consequences that look, to everyone around them, like choices.</p>
-          <blockquote class="border-color-deep-pink">
-            <p>But this is not resilience.<br>
-            This is <em>adaptation.</em><br>
-            <span class="text-deep-pink">And adaptation is not the same as okay.</span></p>
-          </blockquote>
-          <p>And the difference between the two determines everything that follows.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="ry-rl-contrast" id="adaptation">
-    <div class="container">
-      <div class="row align-items-center">
-        <div class="ry-rl-contrast__title col-lg-4 text-center text-lg-start md-margin-40px-bottom sm-margin-30px-bottom">
-          <h3 class="text-deep-pink alt-font font-weight-600 text-middle-line margin-five-bottom md-margin-5px-bottom w-50 letter-spacing-minus-3 md-w-100">Adaptation</h3>
-          <h5 class="text-uppercase alt-font text-extra-dark-gray font-weight-700 w-75 d-inline-block md-d-block mb-0 lg-w-90 md-w-50 xs-w-100">vs Resilience</h5>
-        </div>
-        <div class="ry-rl-contrast__visual col-lg-4 col-md-6 sm-margin-30px-bottom"><img alt="A child in shadow facing a hand reaching toward them" class="padding-ten-right md-no-padding-right w-100" src="images/webp/child-resilient.webp"></div>
-        <div class="ry-rl-contrast__copy col-lg-4 col-md-6 text-center text-md-start md-padding-six-half-left sm-padding-15px-left">
-          <p><strong class="text-deep-pink">True resilience is the ability to move through adversity without losing yourself in the process — built through safety, consistent care, and the presence of someone who stays.</strong></p>
-          <p>It isn't just about getting through. It's about being met in the pain — held, heard, and helped to make sense of what happened. <em class="text-deep-pink">Resilience is built, not born.</em> It requires another person. It requires repair.</p>
-          <p>Adaptation is something else entirely. It's what a child does when no one is coming. The unconscious reshaping of identity and behaviour to reduce the threat of further harm — not because they chose it, but because the alternative was worse.</p>
-          <p>A child who adapts might:</p>
-          <ul class="p-0 list-style-3">
-            <li>Mask pain to avoid triggering someone else's anger or withdrawal.</li>
-            <li>Shrink their needs to avoid becoming a burden.</li>
-            <li>Rewrite what they believe about themselves to make the chaos around them feel survivable.</li>
-          </ul>
-          <p>These are not coping skills. <strong>They are alarm bells wrapped in silence.</strong> On the surface they look like resilience — the child smiles, follows the rules, keeps moving. But the cost is deferred, not avoided. The bill doesn't disappear. It accumulates interest.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="ry-rl-cost" id="fine" style="background-image: url('images/webp/bg-14.webp')">
-    <div class="opacity-full-dark bg-extra-dark-gray"></div>
-    <div class="container position-relative">
-      <div class="row justify-content-center">
-        <div class="col-lg-10 col-md-11 text-left">
-          <h5 class="text-white alt-font margin-40px-bottom sm-margin-30px-bottom">The Cost of Saying "I'm Fine"</h5>
-          <div class="separator-line-horrizontal-medium-light margin-30px-top md-no-margin-top bg-deep-pink margin-40px-bottom"></div>
-          <p class="text-medium line-height-28 text-white opacity-9">I remember what came after the meltdowns — after I'd exploded in some way that could no longer be politely ignored. That was usually when the adults decided it was time to get me help.</p>
-          <p class="text-white-2 font-weight-500 margin-30px-top">The help rarely felt like help. It came as stiff interviews where counselors arrived with their conclusions already formed, just looking for confirmation:</p>
-          <div class="ry-rl-script bg-transparent border-left border-color-deep-pink padding-25px-left margin-30px-tb">
-            <p class="text-white alt-font opacity-9"><em>"Did that make you upset? I bet you're angry."</em></p>
-            <p class="text-white alt-font opacity-9"><em>"My parents weren't together either. That must make you sad."</em></p>
-            <p class="text-white alt-font opacity-9"><em>"Do you think you act out because you want attention?"</em></p>
-            <p class="text-white alt-font opacity-9"><em>"You're sad because you think it's your fault, right?"</em></p>
-            <p class="text-white alt-font opacity-9"><em>"Do you wish your mom was around more?"</em></p>
-            <p class="text-white alt-font margin-10px-top"><strong>Give me a fuckin' break.</strong></p>
-          </div>
-          <p class="text-white-2 opacity-9">Of course I nodded along. Their guesses were close enough to be usable, and what else was I supposed to do? Other times I shut it down entirely: <em>"I'm fine. There's no problem. I'm good."</em> Not because things were fine — but because I didn't have the words for what was actually happening, and I didn't dare risk cracking something open that I had no idea how to close again. Pretending nothing was wrong felt considerably safer than inviting more chaos into a life that was already barely contained. At that age, that logic was flawless.</p>
-          <blockquote class="border-color-deep-pink margin-50px-tb">
-            <p class="text-white-2 font-weight-500">"That was not resilience. It was survival — shaping myself to fit the frame someone else had built, even if it left me bent out of shape."</p>
-          </blockquote>
-          <p class="text-white-2 opacity-9"><span class="text-deep-pink font-weight-600">Here's the problem:</span> <em>A child cannot describe their inner world without the vocabulary to name it.</em> It's like being asked to describe a triangle when the only words you know are colors. You reach for half-truths — not to deceive, but because the precise tools don't exist yet. And when the adults in the room hand you their interpretation instead, you take it — because it's the only offer on the table.</p>
-          <p class="text-white-2 opacity-9 margin-30px-top">So I learned to mirror back what adults wanted to hear. To perform the version of myself that generated the least friction. To treat their interpretations as accurate even when something in me knew they weren't. That wasn't coping. That was the false self being built in real time — one session, one nod, one <em>"I'm fine"</em> at a time.</p>
-          <p class="text-white-2 opacity-9 margin-20px-top">Those distortions don't soften with age. They calcify. They travel forward — silently shaping choices, relationships, and self-perception until something finally forces the reckoning. For many people, that reckoning never comes. They coast on adaptation their entire lives — functional enough, convincing enough, never realizing how much of themselves has been left behind in the accommodation. In my case, addiction removed that option. It forced the excavation I had been deferring for decades. That's the bittersweet truth of hitting bottom: <em>it demands the deeper work most people never have to do.</em></p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="ry-rl-repair ry-ashfield" id="repair">
-    <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <h5 class="font-weight-600 text-extra-dark-gray alt-font">Why Resilience Requires <strong>Repair</strong></h5>
-          <p class="text-medium line-height-28 sm-line-height-26">What my counselors failed to provide wasn't unusual — it was typical. And the research explains why it matters so much. Resilience isn't a default setting. It doesn't arrive preinstalled and activate under pressure. It has to be built — through safety, attunement, and the sustained presence of someone who helps a child make sense of what they experienced rather than simply endure it.</p>
-          <p>Research from war zones, natural disasters, and abuse survivors points consistently in one direction: those who developed genuine resilience almost always had at least one person who provided protection, coherence, and care. A single relationship that held. Without that, what gets called resilience is more accurately described as survival without scaffolding — functional on the outside, fracturing quietly underneath.</p>
-          <p><a class="text-deep-pink" href="aces-high">The ACE study</a> makes the mechanism unavoidable. The more unbuffered adversity a child endures — adversity without repair, without acknowledgment, without anyone helping them carry it — the greater the long-term risk for mental illness, physical disease, and shortened life expectancy. Trauma without repair doesn't stay in memory. It moves into the body and stays there, shaping health and identity long after the original circumstances are gone.</p>
-          <blockquote class="border-color-deep-pink">
-            <p><strong class="text-deep-pink">A child cannot meaningfully recover from severe adversity alone.</strong> They need someone to help them process, contextualize, and regulate — not just once, but consistently. <em>This isn't optional. It's the scaffolding resilience is built on.</em></p>
-          </blockquote>
-          <p>When that scaffolding is absent, the phrase "children are resilient" doesn't just miss the point. It actively obscures it. Children don't grow stronger in a vacuum. They adapt. They silence. They endure. And the endurance carries a cost that surfaces years later — as anxiety, shame, addiction, fractured relationships, and survival strategies so deeply embedded they no longer feel like strategies at all. They feel like personality.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="ry-rl-temperament" id="temperament">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <h5 class="alt-font text-extra-dark-gray font-weight-600">The Blueprint We're Born With: <strong>Temperament</strong></h5>
-          <p class="text-medium">Before anyone argues that some children <em>are</em> naturally resilient, let's name what's actually being observed: <strong>temperament</strong>. Not resilience.</p>
-          <p>Temperament is the biological baseline — the factory setting for how a nervous system reacts, regulates, and responds to the world. It isn't strength or weakness. It's wiring. And it's what gets mistaken for innate resilience when people watch one child recover quickly and assume that's the default.</p>
-          <p><em>Think of two children who fall off the same swing:</em></p>
-          <blockquote class="border-color-deep-pink">
-            <p><strong>Child A:</strong> cries briefly, dusts off, climbs back on. We call them resilient — but their nervous system may simply be less reactive.</p>
-            <p><strong>Child B:</strong> becomes overwhelmed, inconsolable, refuses to try again. We call them sensitive — but they may simply be wired to feel things more acutely.</p>
-          </blockquote>
-          <p>The resilience cliché praises the first child and misreads the second. But neither is stronger or weaker — their nervous systems are simply different. And <strong>both are still adapting.</strong> One just does it more quietly, which makes the adaptation easier to miss and easier to ignore. An easy-tempered child in a chaotic home might appear fine because their nervous system doesn't demand as much visible attention. That doesn't mean they're unharmed — it means they offer the adults around them a wider margin for error. That margin can make neglect invisible.</p>
-          <p>This is where <strong>parental responsibility</strong> becomes non-negotiable. Real resilience isn't located in the child's temperament alone — it's built in the <em>"goodness of fit"</em> between how they're wired and how the caregiver responds to that wiring. Biology might give some children a head start. It is not a substitute for care.</p>
-          <blockquote class="border-color-deep-pink">
-            <p>The question was never "Why aren't you more resilient?" The real question is: "Did the adults in your life create an environment that fit your specific wiring — or did they expect you to fit theirs?"</p>
-          </blockquote>
-          <p>For most of us who ended up in addiction, the answer is a clear no. We weren't failing a resilience test. We were surviving a profound mismatch between how we were built and the world we were handed — adapting, not thriving, and being credited with strength we were never actually developing.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="ry-rl-well p-0" id="poisoned-well">
-    <div class="container-fluid p-0">
-      <div class="row row-cols-1 row-cols-lg-2 m-0">
-        <div class="ry-rl-well__copy col last-paragraph-no-margin padding-eight-lr padding-seven-tb xl-padding-five-tb xl-padding-six-lr md-padding-twelve-lr md-padding-ten-tb sm-padding-15px-lr">
-          <h5 class="alt-font text-light-gray margin-10px-bottom"><span class="text-deep-pink">//</span> The <span class="text-white"><strong>Poisoned</strong></span> Well</h5>
-          <div class="separator-line-horrizontal-medium-light bg-deep-pink margin-30px-bottom"></div>
-          <p class="text-light-gray opacity-8 text-medium line-height-28">I don't reach for metaphor often — but this one earns its keep, because it names exactly <strong class="text-white">why surface-level healing keeps failing.</strong></p>
-          <p class="text-light-gray text-medium line-height-28">Imagine your life as a well. You can spend years rebuilding the stone walls — new habits, better routines, meaningful goals — until everything looks solid from the outside. You can pour in what looks like clean water: <em>self-help books, positive affirmations, fresh perspectives</em> — enough volume to make the surface look clear.</p>
-          <blockquote class="border-left border-color-deep-pink ps-4 my-4">
-            <p class="text-light-gray opacity-9 text-medium line-height-28 mb-0"><span class="text-deep-pink">But if the source itself is contaminated, <em>every drop drawn from it is still poisoned.</em></span> No amount of surface repair changes what's coming up from below. The toxicity doesn't announce itself. It just keeps seeping through.</p>
-          </blockquote>
-          <p class="text-light-gray text-medium line-height-28">This is what happens when adaptation gets mistaken for resilience. The walls look sound. The routines hold — for a while. But the source remains contaminated, and eventually the symptoms return in whatever form the body decides to send them.</p>
-          <p class="text-white-2 text-medium line-height-28 font-weight-500 margin-30px-top">Here's what's also true: <em>the well can be cleansed.</em></p>
-          <p class="text-light-gray text-medium line-height-28 margin-20px-bottom">Not by adding more on top. By going down — past the rebuilt walls, past the surface-level fixes, down to where the contamination actually lives. Confronting it. Naming it. Beginning the slow, unglamorous process of removing it and replacing it with something that was never there before: genuine safety.</p>
-          <p class="text-light-gray text-medium line-height-28 opacity-9">The cycle doesn't have to continue. But it requires going deeper than anything before it — and that depth is exactly where real healing begins.</p>
-        </div>
-        <div class="ry-rl-well__visual col position-relative md-h-550px sm-h-350px cover-background" role="img" aria-label="A child kneeling beside a contaminated well" style="background-image: url('images/webp/poisoned-well.webp');"></div>
-      </div>
-    </div>
-  </section>
-  <section class="ry-rl-armor" id="armor">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-5 col-md-8">
-          <div class="alt-font text-deep-pink margin-15px-bottom">
-            What Healing Actually Looks Like
-          </div>
-          <h4 class="text-extra-dark-gray font-weight-600 letter-spacing-minus-1 alt-font">Put the <span class="text-deep-pink">Armor</span> Down</h4>
-          <div class="separator-line-horrizontal-medium-light bg-deep-pink margin-10px-top"></div>
-        </div>
-        <div class="col-xl-6 offset-xl-1 col-lg-7 padding-40px-top">
-          <div class="row">
-            <div class="col-12 margin-three-bottom">
-              <p class="text-large text-extra-dark-gray margin-25px-bottom">It's time to retire the phrase <em>"children are resilient."</em></p>
-              <p class="text-medium line-height-30 opacity-9">Not because children can't be resilient — but because the phrase has been consistently weaponized to protect adult comfort at the expense of child safety. It gets spoken after divorce, loss, violence, neglect — a verbal sedative that soothes the person saying it while the child quietly reorganizes themselves around the damage. It implies recovery is automatic, that time alone heals what love and safety never provided. It is, in the most functional sense, a lie we tell ourselves so we don't have to ask harder questions.</p>
-              <blockquote class="border-left border-color-deep-pink ps-4 my-4 alt-font">
-                <p class="text-medium text-extra-dark-gray mb-0">Without love, repair, and genuine connection, those adaptations don't fade. They become the load-bearing walls of adulthood — the very structures that once ensured survival now quietly limiting what's possible inside it.</p>
-              </blockquote>
-              <p class="text-medium line-height-30 text-extra-dark-gray">Shifting the language from <em>resilient</em> to <em>adaptive</em> does something concrete: it moves the moral weight off the child and places it where it has always belonged — on the world that shaped them. It forces the harder questions out into the open: <em>Why did this child have to be resilient in the first place? Who failed to provide safety? Who failed to repair what broke? And what does that child — now an adult — actually need?</em></p>
-              <p class="text-medium line-height-30 text-extra-dark-gray">Healing isn't about demonstrating strength — it's about <strong>finally being allowed to put the armor down.</strong> Replacing performance with presence. Replacing the version of yourself built for survival with the one that was always underneath it — waiting, intact, for conditions that were finally safe enough to come forward. When we stop confusing survival with resilience, we stop asking people to be impressive and start asking what they actually need. That question — asked honestly and answered with care — is where genuine resilience gets built.</p>
+        <article class="v3 resilience" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero" data-hero-particles="morning" tabindex="-1">
+            <div class="ry-page-hero__bg v3-screen" style="background-image:url('images/webp/bg-13.webp')"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; Childhood trauma &amp; repair <span>9 min read</span></div>
+              <h1 id="article-title">The Resilience <br><em>Lie</em></h1>
+              <p class="v3-deck">“Children are resilient.” <br>Who are we trying to reassure?</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#why">Start here ↓</a><a href="#fine">“I’m fine”</a><a href="#repair">The research</a><a href="#armor">As a father</a>
+              </nav>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-    
+            <button class="ry-hero-particles-toggle v3-screen" type="button" hidden>Pause animation</button>
+          </header>
 
-  <section id="where-next">
-    <div class="container sk__py-l">
-      <div class="row justify-content-center text-center">
-        <div class="col-12 col-lg-9">
-          <h2 class="ry-band-title">Where to Next?</h2>
-          <p class="ry-lede">Follow the next step in order, or branch out into related topics.</p>
-        </div>
-      </div>
-      <div class="row justify-content-center">
-        <div class="col-12 col-lg-11">
-          <div class="ry-next-grid">
+          <section id="why" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">A personal admission</div>
+            <h2>I know the lie of resilience because I have spoken it myself.</h2>
+            <p>There have been moments in conversations about my own daughter where I reached for that phrase — <em>“she’s resilient”</em> — as if saying it out loud could dissolve the weight of worry, or distribute the guilt more evenly, or simply close the conversation before it went somewhere I wasn’t ready to go.</p>
+            <p>It came out as a defense. A pressure valve. A way to convince myself and whoever was listening that she would be okay despite the circumstances I had helped create.</p>
+            <p class="v3-punch">At the time I believed it. Or more honestly — I needed to believe it.</p>
+            <p>It was easier than sitting with the possibility that what looked like strength was actually silence. That what I was reading as okay was a child who had learned that certain feelings weren’t safe to show. Easier than facing the fact that my responsibility didn’t end at <em>hoping</em> she would bounce back.</p>
+            <p>Looking back, I see it for exactly what it was — not a declaration of her resilience, but a management strategy for my own discomfort.</p>
+            <p><strong>I used her apparent okayness as permission to stop looking closer.</strong> That is the specific damage the phrase does. Not maliciously. That almost makes it worse.</p>
+            <p class="v3-quote v3-callout">She could have been every bit as resilient as I said she was. What, exactly, did that let me off the hook for?</p>
+            <p class="v3-punch">Nothing.</p>
+          </section>
 
-            <a class="ry-next-card ry-next-card--up" href="resources">
-            <span class="ry-next-card__label">Up Next</span>
-            <div class="ry-next-card__title">Resources Hub</div>
-            <p>A curated gateway to therapy, treatment, books, and support by need.</p>
-            <span class="ry-next-card__arrow">Read &rarr;</span>
-          </a>
+          <section id="adaptation" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">Adaptation and resilience</div>
+                <h2>The smile becomes evidence.</h2>
+                <p>We watch a child laugh on the playground, perform well at school, or continue behaving as though nothing happened. The smile becomes evidence. The silence becomes reassurance. The absence of visible distress gets interpreted as the absence of distress entirely.</p>
+                <p>The kid might actually be having a great time on the playground. I’m not disputing the laugh. <strong>I’m disputing how much we think it tells us.</strong></p>
+                <p>Children adapt. Sometimes that’s part of how they become resilient. Sometimes what they learn to do is incredibly effective at keeping the peace in a house where they have very little of it themselves.</p>
+                <ul class="adapt">
+                  <li>Mask pain to avoid triggering someone else’s anger or withdrawal.</li>
+                  <li>Shrink their needs to avoid becoming a burden.</li>
+                  <li>Rewrite what they believe about themselves to make the chaos around them feel survivable.</li>
+                </ul>
+                <p>Those can be alarm bells wrapped in silence. From the outside, that kid can look remarkably easy to raise.</p>
+                <p class="v3-punch">Easy for whom?</p>
+              </div>
+              <figure class="ry-figure" data-ry-zoom="images/webp/child-resilient.webp" data-ry-zoom-alt="A child stands in shadow as a hand reaches toward them through the light." data-ry-zoom-label="Enlarge illustration">
+                  <img src="images/webp/child-resilient.webp" alt="A child stands in shadow as a hand reaches toward them through the light." width="700" height="966" loading="lazy" decoding="async">
+                </figure>
+            </div>
+          </section>
 
-            <a class="ry-next-card" href="shame-grief-false-self">
-            <span class="ry-next-card__label">Explore</span>
-            <div class="ry-next-card__title">The Mask You Wear</div>
-            <p>How shame builds a false self, and why it was never the truth about you.</p>
-            <span class="ry-next-card__arrow">Read &rarr;</span>
-          </a>
-            <a class="ry-next-card" href="identity-values-and-beliefs">
-            <span class="ry-next-card__label">Explore</span>
-            <div class="ry-next-card__title">Who Are You, Really?</div>
-            <p>Rebuilding identity, values, and beliefs trauma dismantled from inside out.</p>
-            <span class="ry-next-card__arrow">Read &rarr;</span>
-          </a>
-            <a class="ry-next-card" href="healing-trauma">
-            <span class="ry-next-card__label">Explore</span>
-            <div class="ry-next-card__title">Post-Traumatic Growth</div>
-            <p>What healing from trauma actually looks like — it's not a straight line.</p>
-            <span class="ry-next-card__arrow">Read &rarr;</span>
-          </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section id="sources">
-      <div class="container sk__py-l">
-        <div class="row justify-content-center">
-          <div class="col-12 col-lg-10 col-xl-9">
-            <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-          </div>
-        </div>
-        <div class="row justify-content-center">
-          <div class="col-12 col-lg-10 col-xl-9">
-            <ol class="ry-sources">
+          <section id="fine" class="v3-wrap v3-section">
+            <div class="v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">In the counselor’s office</div>
+                <h2>The cost of saying “I’m fine.”</h2>
+                <p>I remember what came after the meltdowns — after I’d exploded in some way that could no longer be politely ignored. That was usually when the adults decided it was time to get me help.</p>
+                <p>The help rarely felt like help. It came as stiff interviews where counselors arrived with their conclusions already formed, just looking for confirmation.</p>
+              </div>
+              <figure class="ry-figure" data-ry-zoom="images/webp/bg-14.webp" data-ry-zoom-alt="A child sits across from a counselor with a clipboard." data-ry-zoom-label="Enlarge illustration">
+                  <img src="images/webp/bg-14.webp" alt="A child sits across from a counselor with a clipboard." width="1170" height="780" loading="lazy" decoding="async">
+                </figure>
+            </div>
+            <div class="v3-narrow">
+              <div class="interview">
+                <p>“Did that make you upset? I bet you’re angry.”</p>
+                <p>“My parents weren’t together either. That must make you sad.”</p>
+                <p>“Do you think you act out because you want attention?”</p>
+                <p>“You’re sad because you think it’s your fault, right?”</p>
+                <p>“Do you wish your mom was around more?”</p>
+              </div>
+              <p class="v3-quote answer">Give me a fuckin’ break.</p>
+              <p>Of course I nodded along. Their guesses were close enough to be usable, and what else was I supposed to do? Other times I shut it down entirely.</p>
+              <p class="v3-punch">“I’m fine. There’s no problem. I’m good.”</p>
+              <p>Not because things were fine — but because I didn’t have the words for what was actually happening, and I didn’t dare risk cracking something open that I had no idea how to close again. Pretending nothing was wrong felt considerably safer than inviting more chaos into a life that was already barely contained.</p>
+              <p><strong>At that age, that logic was flawless.</strong></p>
+              <p>That was not resilience. It was survival — shaping myself to fit the frame someone else had built, even if it left me bent out of shape.</p>
+              <p>Here’s the problem. A child cannot describe their inner world without the vocabulary to name it. It’s like being asked to describe a triangle when the only words you know are colors.</p>
+              <p>You reach for half-truths — not to deceive, but because the precise tools don’t exist yet. And when the adults in the room hand you their interpretation instead, you take it — because it’s the only offer on the table.</p>
+              <p>So I learned to mirror back what adults wanted to hear. To perform the version of myself that generated the least friction. To treat their interpretations as accurate even when something in me knew they weren’t.</p>
+              <p class="v3-punch">That wasn’t coping. That was the false self being built in real time — one session, one nod, one <em>“I’m fine”</em> at a time.</p>
+              <p>Years later, the adaptation that kept you going can start to produce consequences that look, to everyone around you, like choices.</p>
+              <p>By the time those adaptations were shaping my relationships and the way I saw myself, they didn’t feel like strategies anymore. They felt like personality.</p>
+              <p>In my case, addiction forced the excavation I had been deferring for decades.</p>
+            </div>
+          </section>
 
-              <!-- NEW from spreadsheet: Cicchetti (2010) — resilience vs. adaptation distinction -->
-              <li id="ref-cicchetti-2010">
-                Cicchetti, D. (2010). <strong>Resilience under conditions of extreme stress: a multilevel perspective.</strong>
-                <em>World Psychiatry, 9</em>(3), 145–154. Comprehensive review distinguishing genuine resilience — positive adaptation with developmental competence intact — from surface functioning at the cost of underlying developmental compromise. Documents that true resilience requires specific promotive and protective factors and is not the default outcome of adversity. Directly substantiates this page's central argument: apparent functioning does not equal actual resilience.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/20975856/" rel="noopener" target="_blank">View on PubMed</a>
-              </li>
+          <section id="repair" class="v3-band">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">What the research actually says</div>
+              <h2>Resilient in what part of their life?</h2>
+              <p>In a <a href="https://pubmed.ncbi.nlm.nih.gov/1914628/">study of 144 ninth graders</a>, psychologist Suniya Luthar looked at how kids were doing at school. Grades. What their teachers thought. How their peers rated them.</p>
+              <p>Then there was the question of how those same kids were feeling.</p>
+              <div class="finding">
+                <h3>Doing well at school</h3>
+                <p>Some of the kids under considerable stress were doing well enough on those measures to be classified as resilient.</p>
+                <h3>Living with distress</h3>
+                <p>As a group, they had higher levels of anxiety and depression than kids doing similarly well under less stress.</p>
+              </div>
+              <p>The grades were real. So was the distress. <strong>If you’d stopped at the report card, you’d have missed half the story.</strong></p>
+              <p>Researchers use <a href="https://pubmed.ncbi.nlm.nih.gov/10953923/">resilience</a> to describe positive adaptation in the face of significant adversity. A child can be genuinely resilient in one part of their life and need considerable help in another.</p>
+              <p><a href="aces-high">The original ACE study</a> found that as the number of categories of childhood adversity went up, so did the risk of problems including depression and alcohol misuse in adulthood. An ACE score doesn’t measure how much repair took place afterward. It can’t tell me what’s going to happen to my daughter.</p>
+              <p>Here’s the part I have some say in as a father. One of the most consistent findings in <a href="https://developingchild.harvard.edu/resources/working-paper/supportive-relationships-and-active-skill-building-strengthen-the-foundations-of-resilience/">the research on resilience</a> is the difference a stable, supportive adult can make. Someone who stays. Someone who helps the child make sense of what happened and does what they can to keep it from happening again.</p>
+              <p class="v3-quote v3-callout">How the hell do we take a finding about the importance of showing up for a kid and turn it into a reason to back off?</p>
+              <div class="v3-actions v3-screen"><a href="#sources">Research and further reading ↓</a></div>
+            </div>
+          </section>
 
-              <!-- NEW from spreadsheet: Masten (2001) — resilience is built through relationship -->
-              <li id="ref-masten-2001">
-                Masten, A. S. (2001). <strong>Ordinary magic: resilience processes in development.</strong>
-                <em>American Psychologist, 56</em>(3), 227–238. Landmark review of resilience research identifying the single most consistent factor across all studies: at least one stable, caring relationship with a competent adult. Masten argues resilience is not a rare trait but an ordinary outcome when ordinary human needs for connection are met — directly supporting the page's claim that resilience is built, not born, and requires another person.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/11315249/" rel="noopener" target="_blank">View on PubMed</a>
-              </li>
+          <section id="temperament" class="v3-section v3-wrap">
+            <div class="v3-kicker">Temperament</div>
+            <h2>“But some kids just bounce back.”</h2>
+            <p class="v3-lead">Some do. And some kids are considerably more convincing than others when they tell you they have.</p>
+            <p>Think of two children who fall off the same swing.</p>
+            <div class="swing">
+              <div>
+                <h3>One cries briefly, dusts off and climbs back on.</h3>
+                <p>We call that child resilient.</p>
+              </div>
+              <div>
+                <h3>The other is inconsolable and refuses to try again.</h3>
+                <p>We call that child sensitive.</p>
+              </div>
+            </div>
+            <div class="v3-narrow">
+              <p>We’ve learned a little about how two kids reacted to a fall. We’ve learned considerably less than we think about either kid’s capacity to recover from adversity.</p>
+              <p><a href="https://www.healthychildren.org/English/ages-stages/gradeschool/Pages/How-to-Understand-Your-Childs-Temperament.aspx">Temperament</a> can influence how intensely a child reacts, how readily they settle, and how they handle change. It isn’t strength or weakness. And you can’t sort out from one fall how much of that reaction was temperament and how much the fall hurt.</p>
+              <p>An easy-tempered child in a chaotic home might appear fine because they don’t demand as much visible attention. That can give the adults around them a wider margin for error. <strong>That margin can make neglect invisible.</strong></p>
+              <p>There’s a term for how well the way we parent fits the temperament of the child we’re actually raising. <em>Goodness of fit.</em></p>
+              <p class="v3-punch">Did the adults in your life create an environment that fit your specific wiring — or did they expect you to fit theirs?</p>
+            </div>
+          </section>
 
-              <!-- Cross-pollination: confirmed DOI from sources file -->
-              <li id="ref-felitti-1998">
-                Felitti, V. J., Anda, R. F., et al. (1998). <strong>Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults.</strong>
-                <em>American Journal of Preventive Medicine, 14</em>(4), 245–258. The original ACE Study — establishing the dose–response relationship between early adversity and adult health outcomes that makes the "children are resilient" framing not merely inaccurate but clinically consequential.
-                <a class="text-deep-pink" href="https://doi.org/10.1016/S0749-3797(98)00017-8" rel="noopener" target="_blank">View via DOI</a>
-              </li>
+          <section id="poisoned-well" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">Where the work starts</div>
+                <h2>The poisoned well.</h2>
+                <p>You can spend years rebuilding the stone walls. New habits, better routines, meaningful goals. You can pour in enough clean water to make the surface look clear.</p>
+                <p>But if the source itself is contaminated, what’s going to be in the next bucket?</p>
+                <p class="v3-punch">At what point do we stop measuring how much poison a child can tolerate and do something about the water?</p>
+                <p>If I’m still doing the thing my child is having to adapt to, the first order of business is to stop doing it.</p>
+              </div>
+              <figure class="ry-figure" data-ry-zoom="images/webp/poisoned-well.webp" data-ry-zoom-alt="A child kneels beside a well as dark fumes rise from the water." data-ry-zoom-label="Enlarge illustration">
+                  <img src="images/webp/poisoned-well.webp" alt="A child kneels beside a well as dark fumes rise from the water." width="1536" height="1024" loading="lazy" decoding="async">
+                </figure>
+            </div>
+          </section>
 
-              <!-- Cross-pollination: confirmed BioMedCentral link from sources file -->
-              <li id="ref-ford-courtois-2014">
-                Ford, J. D., &amp; Courtois, C. A. (2014). <strong>Complex PTSD, affect dysregulation, and borderline personality disorder.</strong>
-                <em>Borderline Personality Disorder and Emotion Dysregulation, 1</em>(1), 9. Examines the overlap between complex PTSD and borderline personality disorder, with a focus on affect dysregulation, interpersonal instability, and trauma-related adaptations. Highlights how trauma-related symptoms can be misinterpreted as primary personality pathology, supporting the need for trauma-informed assessment in complex clinical presentations.
-                <a class="text-deep-pink" href="https://bpded.biomedcentral.com/articles/10.1186/2051-6673-1-9" rel="noopener" target="_blank">View Article</a>
-              </li>
-
-              <li id="ref-harvard-toxic-stress">
-                Center on the Developing Child at Harvard University. (n.d.). <strong>Toxic Stress.</strong>
-                Foundational resource distinguishing positive, tolerable, and toxic stress — establishing that the presence of a buffering adult relationship is what determines whether adversity builds capacity or damages developing systems, directly grounding the page's argument that resilience is relational by definition.
-                <a class="text-deep-pink" href="https://developingchild.harvard.edu/science/key-concepts/toxic-stress/" rel="noopener" target="_blank">Access Harvard Resource</a>
-              </li>
-
-              <li id="ref-nctsn-2018">
-                National Child Traumatic Stress Network (NCTSN). (2018). <strong>Understanding Child Trauma.</strong>
-                Public health framework for identifying, understanding, and responding to childhood trauma — including the evidence that children who appear to function well in the short term frequently carry significant developmental burden that surfaces later.
-                <a class="text-deep-pink" href="https://www.nctsn.org/resources/understanding-child-trauma-and-nctsn" rel="noopener" target="_blank">Access NCTSN Resource</a>
-              </li>
-
-              <!-- Cross-pollination: confirmed SAMHSA link from sources file -->
-              <li id="ref-samhsa-2014">
-                SAMHSA. (2014). <strong>SAMHSA's Concept of Trauma and Guidance for a Trauma-Informed Approach.</strong>
-                HHS Publication No. (SMA) 14-4884. Foundational federal policy document establishing that trauma is a risk factor for nearly all behavioral health conditions — and that systems failing to screen for and respond to trauma inadvertently perpetuate the harm they intend to address.
-                <a class="text-deep-pink" href="https://www.nctsn.org/sites/default/files/resources/resource-guide/samhsa_trauma.pdf" rel="noopener" target="_blank">Download PDF</a>
-              </li>
-
-              <li id="ref-nscdc-2015">
-                National Scientific Council on the Developing Child. (2015). <strong>Supportive relationships and active skill-building strengthen the foundations of resilience.</strong>
-                Working Paper No. 13. Harvard Center on the Developing Child. Documents the three-part framework for building genuine resilience in children: supportive relationships, skill-building opportunities, and addressing sources of stress directly — reinforcing that resilience is an active developmental achievement, not a passive endowment.
-                <a class="text-deep-pink" href="https://developingchild.harvard.edu/resources/supportive-relationships-and-active-skill-building-strengthen-the-foundations-of-resilience/" rel="noopener" target="_blank">View Working Paper</a>
-              </li>
-
-              <li id="ref-cicchetti-rogosch-2012">
-                Cicchetti, D., &amp; Rogosch, F. A. (2012). <strong>Adaptive processes in development: the interplay of risk and resilience in child maltreatment.</strong>
-                <em>Development and Psychopathology, 24</em>(2), 363–375. Examines how risk and resilience interact dynamically over development — showing that resilience in maltreated children is neither automatic nor stable, but contingent on protective factors that can shift over time, adding longitudinal nuance to the page's argument.
-                <a class="text-deep-pink" href="https://pubmed.ncbi.nlm.nih.gov/19536787/" rel="noopener" target="_blank">View on PubMed</a>
-              </li>
-
-            </ol>
-            <p class="text-extra-small text-uppercase text-medium-gray margin-20px-top">These references reflect the evolution of trauma science — from the ACE Study and temperament research to modern frameworks of attachment, toxic stress, and earned resilience — showing why healing depends on repair, not endurance.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+          <section id="armor">
+            <canvas class="room-light v3-screen" aria-hidden="true"></canvas>
+            <button class="ry-hero-particles-toggle v3-screen" type="button" hidden>Pause animation</button>
+            <div class="v3-section v3-wrap">
+              <div class="v3-kicker">What I had to face as a father</div>
+              <h2>I’ve been on both sides of this.</h2>
+              <div class="echo">
+                <div>
+                  <h3>As a kid</h3>
+                  <p>“I’m fine.”</p>
+                  <p>A way out of a conversation I didn’t feel safe having.</p>
+                </div>
+                <div>
+                  <h3>As a father</h3>
+                  <p>“She’s resilient.”</p>
+                  <p>A way out of a conversation I wasn’t ready to have.</p>
+                </div>
+              </div>
+              <div class="v3-narrow">
+                <p class="v3-quote">The second time, I was the adult.</p>
+                <p>I know what it’s like to sit across from somebody who’s already decided how I feel. I’d be doing exactly the same thing to my daughter if I decided she was falling apart simply because I felt guilty.</p>
+                <p><strong>Either way, I’ve answered for her.</strong></p>
+                <p>My job is to own my part in what happened. To apologize without asking her to make me feel better about it. To listen without handing her my interpretation. To change what needs changing, and to keep showing up even if the first answer I get is “I’m fine.”</p>
+                <p>She doesn’t owe me a breakdown before I take her seriously. And she sure as hell doesn’t owe me reassurance that I didn’t hurt her.</p>
+                <p><strong>The lie is the leap from “she can get through this” to “there’s nothing left for me to do.”</strong></p>
+                <p>That’s why I want to retire the phrase “children are resilient.” Too often it’s a verbal sedative that soothes the person saying it and leaves the kid with the work.</p>
+                <p class="v3-punch">Why did this child have to be resilient in the first place? Who failed to provide safety? Who failed to repair what broke?</p>
+                <p>And what does that child — now an adult — actually need?</p>
+                <p>For some of us, it’s finally being allowed to put the armor down. To sit across from somebody, say “I’m not fine,” and have the luxury of not knowing how to finish the sentence yet.</p>
+                <p class="v3-quote v3-callout">When we stop confusing survival with resilience, we stop asking people to be impressive and start asking what they actually need.</p>
+                <div class="v3-actions v3-screen"><a href="shame-grief-false-self">The Mask You Wear</a><button type="button" data-v3-print hidden>Print article</button></div>
+              </div>
+            </div>
+          </section>
+          <section id="sources">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Further reading</div>
+              <h2>Sources and research</h2>
+              <details>
+                <summary>When doing well and hurting coexist</summary>
+                <ul>
+                  <li><a href="https://pubmed.ncbi.nlm.nih.gov/1914628/">Luthar (1991). Vulnerability and resilience.</a> The study of 144 ninth graders discussed above.</li>
+                  <li><a href="https://pubmed.ncbi.nlm.nih.gov/10953923/">Luthar, Cicchetti &amp; Becker (2000). The construct of resilience.</a> Why it matters how we define and measure resilience.</li>
+                  <li id="ref-masten-2001"><a href="https://pubmed.ncbi.nlm.nih.gov/11315249/">Masten (2001). Ordinary magic.</a> How everyday supports contribute to resilience.</li>
+                  <li id="ref-cicchetti-2010"><a href="https://pubmed.ncbi.nlm.nih.gov/20975856/">Cicchetti (2010). Resilience under conditions of extreme stress.</a></li>
+                  <li id="ref-cicchetti-rogosch-2012"><a href="https://pubmed.ncbi.nlm.nih.gov/19536787/">Cicchetti &amp; Rogosch (2009). Adaptive coping under conditions of extreme stress.</a> A review of resilience in children who experienced maltreatment.</li>
+                </ul>
+              </details>
+              <details>
+                <summary>Temperament, supportive adults and stress</summary>
+                <ul>
+                  <li><a href="https://www.healthychildren.org/English/ages-stages/gradeschool/Pages/How-to-Understand-Your-Childs-Temperament.aspx">American Academy of Pediatrics. Understanding your child’s temperament.</a></li>
+                  <li id="ref-nscdc-2015"><a href="https://developingchild.harvard.edu/resources/working-paper/supportive-relationships-and-active-skill-building-strengthen-the-foundations-of-resilience/">National Scientific Council on the Developing Child (2015). Working Paper 13.</a> How supportive relationships and skill development help children weather adversity.</li>
+                  <li id="ref-harvard-toxic-stress"><a href="https://developingchild.harvard.edu/key-concept/toxic-stress/">Center on the Developing Child at Harvard University. Toxic stress.</a></li>
+                  <li id="ref-nctsn-2018"><a href="https://www.nctsn.org/resources/understanding-child-trauma-and-nctsn">National Child Traumatic Stress Network. Understanding child trauma and the NCTSN.</a></li>
+                </ul>
+              </details>
+              <details>
+                <summary>Childhood adversity and adult health</summary>
+                <ul>
+                  <li id="ref-felitti-1998"><a href="https://pubmed.ncbi.nlm.nih.gov/9635069/">Felitti and colleagues (1998). The Adverse Childhood Experiences study.</a> Links between childhood adversity and later health risks.</li>
+                  <li id="ref-ford-courtois-2014"><a href="https://doi.org/10.1186/2051-6673-1-9">Ford &amp; Courtois (2014). Complex PTSD, affect dysregulation, and borderline personality disorder.</a></li>
+                  <li id="ref-samhsa-2014"><a href="https://www.nctsn.org/sites/default/files/resources/resource-guide/samhsa_trauma.pdf">SAMHSA (2014). Guidance for a trauma-informed approach (PDF).</a></li>
+                </ul>
+              </details>
+            </div>
+          </section>
+          <section id="where-next" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Up next &nbsp; / &nbsp; Finding support</div>
+              <h2><a class="ry-reveal" data-reveal="up" href="resources">Resources Hub <span aria-hidden="true">→</span></a></h2>
+              <p>Find therapy, treatment options, books and tools by need.</p>
+              <div class="v3-actions"><a href="shame-grief-false-self">The Mask You Wear</a><a href="identity-values-and-beliefs">Who Are You, Really?</a><a href="healing-trauma">Post-Traumatic Growth</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+            </div>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -653,159 +729,103 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Subtle visual atmosphere used behind the opening section -->
-  <script src="assets/js/ry-ash.js"></script>
-
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-reveal.js"></script>
+  <script src="assets/js/ry-zoom.js"></script>
+  <script src="assets/js/ry-hero-particles.js"></script>
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
+    // A few points of light at the edges of the personal reflection, synced to the hero control.
+    (() => {
+      const section = document.getElementById('armor');
+      const canvas = section.querySelector('.room-light');
+      const ctx = canvas.getContext('2d');
+      if (!ctx || !window.IntersectionObserver || !window.ResizeObserver) return;
+      const toggle = section.querySelector('.ry-hero-particles-toggle');
+      const gallery = document.querySelector('#page-hero .ry-hero-particles-toggle');
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      let w, h, margin, motes = [], visible = false, paused = false;
+      let frame = 0, last = 0, time = 0;
 
-      const hero = document.getElementById('page-hero');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
+      const lights = ['255,211,139','255,242,210'].map(rgb => {
+        const sprite = document.createElement('canvas');
+        sprite.width = sprite.height = 48;
+        const pen = sprite.getContext('2d');
+        const glow = pen.createRadialGradient(24,24,0,24,24,24);
+        for (const [stop,alpha] of [[0,1],[.15,.94],[.28,.42],[.5,.12],[1,0]]) {
+          glow.addColorStop(stop, 'rgba(' + rgb + ',' + alpha + ')');
         }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+        pen.fillStyle = glow;
+        pen.fillRect(0,0,48,48);
+        return sprite;
       });
-    })();
-  </script>
 
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
+      function draw() {
+        ctx.clearRect(0,0,w,h);
+        for (const p of motes) {
+          const y = ((p.y * h - time * p.speed) % h + h) % h;
+          const x = p.x * w + 13 * Math.sin(time * .45 + p.phase);
+          const edge = Math.min(x,w-x);
+          const fade = Math.max(0,Math.min(1,edge/12,y/60,(h-y)/60));
+          const side = Math.max(0,Math.min(1,(margin + 30 - edge) / Math.min(90,margin+18)));
+          const flicker = .78 + .22 * Math.sin(time * .8 + p.phase);
+          ctx.globalAlpha = fade * flicker * (.13 + .8 * side) * p.alpha;
+          ctx.drawImage(p.light,x-p.r,y-p.r,2*p.r,2*p.r);
         }
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
+
+      function tick(now) {
+        if (!last || now-last >= 32) {
+          if (last) time += Math.min(.08,(now-last)/1000);
+          last = now;
+          draw();
+        }
+        frame = requestAnimationFrame(tick);
+      }
+
+      function sync() {
+        toggle.hidden = reduced.matches;
+        toggle.textContent = paused ? 'Resume animation' : 'Pause animation';
+        if (frame) cancelAnimationFrame(frame);
+        frame = last = 0;
+        if (reduced.matches) ctx.clearRect(0,0,w,h);
+        else if (visible && !paused && !document.hidden && motes.length) frame = requestAnimationFrame(tick);
+      }
+
+      function resize() {
+        w = section.clientWidth;
+        h = section.clientHeight;
+        if (!w || !h || reduced.matches) return sync();
+        margin = (w - section.querySelector('.v3-wrap').clientWidth) / 2;
+        const dpr = Math.min(devicePixelRatio || 1,1.6,Math.sqrt(3400000/(w*h)));
+        canvas.width = Math.round(w*dpr);
+        canvas.height = Math.round(h*dpr);
+        ctx.setTransform(dpr,0,0,dpr,0,0);
+        const count = Math.min(185,Math.max(48,Math.round(w*h/8300)));
+        motes.length = Math.min(count,motes.length);
+        while (motes.length < count) {
+          const near = Math.random(), soft = Math.random() < .14;
+          const edge = Math.random() * (margin + 12) / w;
+          motes.push({
+            x: Math.random() < .55 ? Math.random() : Math.random() < .5 ? edge : 1-edge,
+            y: Math.random(), phase: Math.random()*Math.PI*2, speed: 5 + near*12,
+            r: (2.4 + near*near*4.8) * (soft ? 1.9 : 1),
+            alpha: (.52 + near*.4) * (soft ? .28 : 1),
+            light: lights[Math.random() < .7 ? 0 : 1]
+          });
+        }
+        draw();
+        sync();
+      }
+
+      gallery.addEventListener('click', () => { paused = !paused; sync(); });
+      toggle.addEventListener('click', () => gallery.click());
+      document.addEventListener('visibilitychange',sync);
+      reduced.addEventListener('change',resize);
+      new ResizeObserver(resize).observe(section);
+      new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(section);
+      resize();
     })();
   </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
-
   <script>
     /* Privacy policy modal */
     (function () {

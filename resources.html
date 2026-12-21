@@ -13,24 +13,24 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>Recovery Resources: A Survivor-Curated Map for Alberta | Recover-You</title>
+  <title>Resources Hub | Addiction and Trauma Support in Alberta | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="A clear, survivor curated guide to detox, treatment centres, trauma therapy, Alberta health services, recovery tools, and trusted voices in the field.">
+  <meta name="description" content="Search Alberta detox and residential treatment listings by region. Find trauma therapists, public mental health services, recovery books and practical tools.">
   <meta name="keywords" content="Alberta recovery resources, addiction treatment Calgary, trauma therapy Edmonton, detox Alberta, Recovery Alberta, survivor led guide, recovery tools">
 
-  <meta property="og:title" content="Recovery Resources: Your Map Through the Chaos">
-  <meta property="og:description" content="Find practical pathways into detox, treatment, trauma therapy, public health support, recovery tools, and trusted research.">
-  <meta property="og:image" content="images/webp/resources-hero.webp">
+  <meta property="og:title" content="Resources Hub | Addiction and Trauma Support in Alberta | Recover-You">
+  <meta property="og:description" content="Search Alberta detox and residential treatment listings by region. Find trauma therapists, public mental health services, recovery books and practical tools.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/resources-hero.webp">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://recover-you.ca/resources">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Recovery Resources &amp; Tools | Recover-You">
-  <meta name="twitter:description" content="A survivor made guide to navigating treatment, therapy, and the Alberta health system.">
-  <meta name="twitter:image" content="images/webp/resources-hero.webp">
+  <meta name="twitter:title" content="Resources Hub | Addiction and Trauma Support in Alberta | Recover-You">
+  <meta name="twitter:description" content="Search Alberta detox and residential treatment listings by region. Find trauma therapists, public mental health services, recovery books and practical tools.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/resources-hero.webp">
 
   <link rel="canonical" href="https://recover-you.ca/resources">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,8 +59,154 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Resources page layer -->
-  <link href="assets/css/ry-resources.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    @media screen {
+      .hub { --gold:#f4ca88; --fine:#ffffff26; --pale:#d0d1d5; --accent:#ff686a }
+      .hub [hidden] { display:none!important }
+      .hub [tabindex="-1"]:focus { outline:none }
+      .hub .v3-hero { position:relative; min-height:0; padding:clamp(105px,8.8vw,132px) 0 38px; background:#0a0b0e; isolation:isolate; overflow:hidden }
+      .hub .v3-hero .ry-page-hero__bg { position:absolute; inset:0 0 0 auto; width:min(65%,1200px); height:100%; background-size:cover; background-position:center 41%; transform:none; mask-image:linear-gradient(90deg,transparent,#000 56%); opacity:.84; z-index:-1 }
+      .hub .v3-hero .v3-kicker { margin-bottom:8px; color:var(--gold) }
+      .hub h1 { font-size:clamp(66px,6.4vw,97px); margin-bottom:8px; text-shadow:0 2px 15px #0009 }
+      .hub .v3-deck { font-size:clamp(18px,1.6vw,23px); margin:0; text-shadow:0 1px 6px #000 }
+      .hub .urgent { background:#211415; border-block:1px solid #6e3434 }
+      .hub .urgent .v3-wrap,.hub .urgent .v3-wrap>div { display:flex; align-items:center; gap:14px }
+      .hub .urgent .v3-wrap { justify-content:space-between; padding-block:10px }
+      .hub .urgent strong { font-size:16px; font-weight:700; line-height:1.35 }
+      .hub .urgent a,.hub .unsure a,.hub #share a,.hub .jumps a { display:inline-flex; align-items:center; min-height:44px; gap:8px; text-decoration:none }
+      .hub .urgent .v3-wrap>div a { background:#482226; border:1px solid #844247; border-radius:5px; padding:6px 14px; font-weight:900; white-space:nowrap }
+      .hub .urgent .v3-wrap>div:first-child a { background:#b91821; border-color:#d93137 }
+      .hub .urgent .v3-wrap>div a:hover { background:#cc2830; color:white }
+      .hub .urgent .v3-wrap>a { color:#ffb4b3 }
+      .hub .urgent .v3-wrap>a:hover { text-decoration:underline }
+      .hub #resource-directory { padding:38px 0 clamp(50px,6vw,86px) }
+      .hub .tools { display:flex; align-items:center; justify-content:space-between; gap:18px; margin-bottom:22px }
+      .hub .tools h2,.hub .jumps h2,.hub #share h2 { margin:0; font-size:clamp(26px,2.35vw,36px); line-height:1.22 }
+      .hub .searchbox { display:flex; align-items:center; width:min(46%,450px); gap:12px; background:#17181c; color:#c2c4ca; border-radius:6px; border:1px solid #63656c; padding:0 8px 0 16px }
+      .hub .searchbox:focus-within { outline:2px solid var(--gold); outline-offset:3px }
+      .hub .searchbox input { min-width:0; width:100%; padding:0; flex:1; margin:0; border:0; background:none; outline:none; box-shadow:none; height:48px; color:white; font:400 17px/1.3 Lato,Arial,sans-serif; text-transform:none; letter-spacing:0 }
+      .hub .searchbox input::placeholder { color:#bebfc5; opacity:1 }
+      .hub .searchbox input::-webkit-search-cancel-button { display:none }
+      .hub #clear-query { color:var(--gold); font:700 16px/1.4 Lato,Arial,sans-serif; background:none; border:none; padding:0 9px; min-height:42px }
+      .hub .guides { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px }
+      .hub .guide { display:grid; grid-template-columns:1fr auto; align-items:center; gap:9px 16px; border:1px solid #383a41; background:linear-gradient(135deg,#1a1c20,#141519); border-radius:9px; padding:21px 23px 23px; text-decoration:none; font:inherit; grid-template-rows:auto auto 1fr }
+      .hub .guide svg { color:var(--gold); grid-area:1/1 }
+      .hub .guide>span { color:var(--accent); font:400 26px/1 Lato,Arial,sans-serif; grid-area:1/2 }
+      .hub .guide h3 { font:600 clamp(20px,1.6vw,23px)/1.27 Poppins,Arial,sans-serif; margin:3px 0 0; grid-column:1/-1; text-wrap:pretty }
+      .hub .guide p { margin:0; font:400 17px/1.38 Lato,Arial,sans-serif; color:var(--pale); grid-column:1/-1; align-self:start }
+      .hub .guide:hover,.hub .guide:focus-visible { background:#24242a; border-color:#efb774 }
+      .hub .guide:hover span,.hub .guide:focus-visible span { color:white }
+      .hub .unsure { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; margin-top:16px; gap:0 24px }
+      .hub .unsure a { font-size:17px; color:var(--pale) }
+      .hub .unsure strong,.hub .unsure a:last-child { font-weight:700; color:var(--gold) }
+      .hub .unsure a:hover,.hub .jumps a:hover { color:white; text-decoration:underline }
+      .hub .jumps { margin-top:48px }
+      .hub .jumps h2 { margin-bottom:20px }
+      .hub summary { min-height:58px; padding:15px 3px }
+      .hub details div { display:flex; gap:10px; flex-wrap:wrap; padding:0 3px }
+      .hub .jumps a { padding:8px 16px; border-radius:5px; background:#1c1e22; border:1px solid #34363d; color:#eee }
+      .hub .jumps a::after { content:"↗"; color:var(--gold) }
+      .hub #result-status { color:var(--gold); font-size:17px; margin-bottom:14px }
+      .hub #result-status:empty { margin:0 }
+      .hub #matches a { display:grid; grid-template-columns:1fr auto auto; align-items:center; gap:8px 24px; padding:18px 12px; border-top:1px solid var(--fine); text-decoration:none }
+      .hub #matches a:last-child { border-bottom:1px solid var(--fine) }
+      .hub #matches a:hover,.hub #matches a:focus-visible { background:#191a1e }
+      .hub #matches a::after { content:"→"; color:var(--accent); font-size:23px }
+      .hub #matches span { color:#bdbdc2; font-weight:400 }
+      .hub #matches strong { font-size:18px; line-height:1.4 }
+      .hub #why { padding-top:0; --v3-columns:.9fr 1.1fr }
+      .hub #why h2 { font-size:clamp(29px,3.2vw,45px) }
+      .hub #why .v3-punch { color:var(--gold); margin:0 }
+      .hub #share { display:flex; gap:38px; justify-content:space-between; align-items:center }
+      .hub #share p { margin-top:15px; max-width:650px }
+      .hub #share a { padding:13px 21px; background:#bd161f; border-radius:5px; flex:none }
+      .hub #share a:hover { background:#9f1116; color:white }
+      .hub #where-next h2 a { font:inherit; text-decoration:none; letter-spacing:inherit }
+      .hub #where-next h2 span { color:var(--accent) }
+    }
+    @media screen and (max-width:1100px) {
+      .hub .urgent .v3-wrap,.hub .urgent .v3-wrap>div { gap:10px }
+      .hub .urgent .v3-wrap>div a { padding:6px 12px }
+      .hub .guide { padding:20px }
+    }
+    @media screen and (max-width:980px) {
+      .hub .guides { grid-template-columns:1fr 1fr }
+      .hub .urgent .v3-wrap>div { display:grid; grid-template-columns:auto auto }
+      .hub .urgent strong { grid-column:1/-1 }
+      .hub .urgent .v3-wrap>div:first-child a { grid-column:1/-1; justify-content:center }
+      .hub .urgent .v3-wrap { padding-block:15px }
+      .hub .v3-hero .ry-page-hero__bg { width:60%; mask-image:linear-gradient(90deg,transparent,#000 80%) }
+      .hub .tools h2 { font-size:26px }
+    }
+    @media screen and (max-width:760px) {
+      .hub .v3-hero { padding:84px 0 24px }
+      .hub .v3-hero .ry-page-hero__bg { width:67%; opacity:.58 }
+      .hub h1 { font-size:clamp(45px,9vw,62px) }
+      .hub .tools,.hub #share { display:block }
+      .hub .tools h2 { margin:0 0 15px }
+      .hub .searchbox { width:100% }
+      .hub .unsure { display:block }
+      .hub #share a { margin-top:12px }
+      .hub #resource-directory { padding-top:30px }
+      .hub #matches a { grid-template-columns:1fr auto; gap:3px 12px; padding:13px 4px }
+      .hub #matches a::after { grid-column:2; grid-row:1/3 }
+      .hub #matches span { grid-column:1; font-size:15px }
+    }
+    @media screen and (max-width:620px) {
+      .hub .v3-hero { padding:78px 0 20px }
+      .hub .v3-hero .ry-page-hero__bg { width:77%; mask-image:linear-gradient(90deg,transparent,#000 97%); opacity:.61 }
+      .hub .v3-hero .v3-kicker { margin-bottom:6px }
+      .hub .v3-deck { font:700 16px/1.4 Lato,Arial,sans-serif; letter-spacing:0 }
+      .hub .urgent .v3-wrap { display:grid; grid-template-columns:1fr auto; gap:7px 10px; padding:12px 0 3px }
+      .hub .urgent .v3-wrap>div { gap:6px; align-self:end }
+      .hub .urgent strong,.hub .urgent a { font-size:15px }
+      .hub .urgent .v3-wrap>div a { padding:5px 11px; justify-content:center }
+      .hub .urgent .v3-wrap>a { grid-column:1/-1; justify-content:center; min-height:40px }
+      .hub .guides { grid-template-columns:1fr; gap:10px }
+      .hub .guide { grid-template-columns:26px 1fr auto; grid-template-rows:auto 1fr; gap:4px 13px; padding:16px 15px }
+      .hub .guide svg { width:25px; height:25px; margin-top:1px }
+      .hub .guide>span { grid-column:3; grid-row:1/3; font-size:22px }
+      .hub .guide h3 { grid-area:1/2; font-size:19px; margin:0 }
+      .hub .guide p { grid-area:2/2; font-size:16px }
+      .hub .tools { margin-bottom:16px }
+      .hub .searchbox { padding-left:12px; gap:8px }
+      .hub .searchbox input { font-size:16px }
+      .hub .unsure a:first-child { display:block; padding:10px 0 }
+      .hub .unsure strong { display:block; margin-top:3px }
+      .hub .jumps { margin-top:28px }
+      .hub summary { font-size:17px }
+      .hub #share a { flex-wrap:wrap; justify-content:space-between }
+    }
+    @media screen and (max-width:375px) {
+      .hub .urgent .v3-wrap>div a { padding-inline:8px }
+      .hub .urgent strong { font-size:14px }
+      .hub .guide { gap:5px 9px; padding-inline:11px }
+      .hub .guide h3 { font-size:18px }
+      .hub .v3-deck { font-size:15px }
+    }
+    @media print {
+      @page { margin:.65in }
+      .hub :focus-visible { outline:none }
+      .hub .v3-hero,.hub .v3-section { padding:0; min-height:0 }
+      .hub .v3-hero .ry-page-hero__bg,.hub .guide svg,.hub [aria-hidden],.hub .searchbox,.hub #why,.hub #where-next { display:none!important }
+      .hub #browse[hidden] { display:block!important }
+      .hub h1 { font:bold 28pt/1.1 Arial,sans-serif }
+      .hub .v3-deck,.hub h2 { font:bold 16pt/1.2 Arial,sans-serif; margin:8pt 0 }
+      .hub .urgent { margin:12pt 0; border-block:1px solid #999; padding:8pt 0 }
+      .hub .urgent a { margin-left:6pt }
+      .hub .urgent .v3-wrap>a { margin:0 }
+      .hub p,.hub a,.hub .urgent strong { font:11pt/1.35 Arial,sans-serif; margin:0 }
+      .hub .guide { display:block; text-decoration:none; margin-bottom:10pt; break-inside:avoid }
+      .hub .guide h3,.hub summary { font:bold 12pt/1.2 Arial,sans-serif; margin:0; padding:0 }
+      .hub .guide::after,.hub #share a::after,.hub .urgent .v3-wrap>a::after { content:"  " attr(data-url); display:block; font:10pt/1.2 Arial,sans-serif }
+      .hub .unsure a { display:block }
+      .hub .jumps { break-before:page }
+      .hub details,.hub details[open] { padding:9pt 0 }
+      .hub .jumps a { display:inline-block; margin:4pt 10pt 0 0 }
+      .hub #share { display:none!important }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -68,7 +214,7 @@
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "Recovery Resources and Trauma Support Hub",
-    "description": "A survivor curated directory of addiction treatment, trauma therapy, Alberta health services, recovery tools, and trusted voices.",
+    "description": "Search Alberta detox and residential treatment listings by region. Find trauma therapists, public mental health services, recovery books and practical tools.",
     "url": "https://recover-you.ca/resources",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -93,7 +239,7 @@
       <div class="mcurtain ry-mcurtain-single">
         <div class="ry-curtain-inner">
           <img class="ry-curtain-logo" src="images/webp/recover-you-logo-white.webp" alt="Recover-You" width="600" height="200">
-          <span class="ry-curtain-title">RESOURCES</span>
+          <span class="ry-curtain-title">RESOURCES HUB</span>
         </div>
       </div>
     </section>
@@ -185,7 +331,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,163 +398,168 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-  <section class="ry-page-hero" id="page-hero">
-    <div class="ry-page-hero__bg" style="background-image:url('images/webp/resources-hero.webp');"></div>
-    <div class="ry-page-hero__scrim"></div>
-    <div class="container ry-page-hero__inner">
-      <div class="row"><div class="col-12 col-lg-9">
-        <span class="ry-hero-eyebrow">Practical Paths Forward</span>
-        <h1 class="ry-page-hero__title">Recovery Resources</h1>
-        <p class="ry-page-hero__sub">A curated guide to support, treatment, and trauma care</p>
-      </div></div>
-    </div>
-    <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-  </section>
+        <article class="v3 hub" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero" tabindex="-1">
+            <div class="ry-page-hero__bg v3-screen" style="background-image:url('images/webp/resources-hero.webp')"></div>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Recovery in Alberta</div>
+              <h1 id="article-title">Resources <em>Hub</em></h1>
+              <p class="v3-deck">Start with the need in front of you.</p>
+            </div>
+          </header>
 
-  <section class="ry-resource-intro ry-ashfield" id="why">
-    <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-    <div class="container position-relative">
-      <div class="row align-items-start gy-4 gx-lg-5">
-        <div class="col-12 col-lg-5">
-          <span class="ry-resource-eyebrow">From Insight to Action</span>
-          <h2>Information only helps when it points somewhere.</h2>
-        </div>
-        <div class="col-12 col-lg-7">
-          <div class="ry-resource-intro__copy">
-            <p>I spent years drowning in information while my life fell apart. I read books, started programs, burned through therapists, and kept using. From the outside I looked functional. I kept working, paid bills, and maintained relationships. Inside, I was barely holding it together. Every system seemed to lead to another doorway, acronym, or waitlist. The options felt endless and somehow useless at the same time.</p>
-            <p>This hub is meant to make the next decision simpler. It brings together practical pathways for detox, treatment, trauma therapy, public health services, recovery tools, and the researchers and clinicians whose work can help the whole picture make sense.</p>
-            <p>Start with what is most urgent. Use what fits. Leave what does not. Come back when you are ready. The goal is not perfection. It is direction.</p>
-          </div>
-        </div>
-      </div>
+          <aside class="urgent" aria-label="Emergency and crisis support">
+            <div class="v3-wrap">
+              <div><strong>Immediate danger</strong><a href="tel:911">Call 911</a></div>
+              <div><strong>Suicide crisis in Canada</strong><a href="tel:988">Call 988</a><a href="sms:988">Text 988</a></div>
+              <a href="resources-alberta-health#call-map-title" data-url="recover-you.ca/resources-alberta-health#call-map-title" data-find="support help phone numbers crisis suicide suicidal urgent emergency hotline call 911 988 addiction mental health helpline canada unsure where start">More support lines <span aria-hidden="true">→</span></a>
+            </div>
+          </aside>
 
-      <div class="ry-resource-crisis">
-        <div class="ry-resource-crisis__signal" aria-hidden="true"><span></span><span></span><span></span></div>
-        <div class="ry-resource-crisis__copy">
-          <span class="ry-resource-crisis__label">Need help right now?</span>
-          <p>If you are in immediate danger, call <strong>911</strong>. For crisis support anywhere in Canada, call or text <strong>988</strong>.</p>
-        </div>
-        <a href="resources-alberta-health#crisis">Open crisis resources <span aria-hidden="true">&rarr;</span></a>
-      </div>
-    </div>
-  </section>
+          <section id="resource-directory" class="v3-wrap" aria-labelledby="directory-title">
+            <div class="tools">
+              <h2 id="directory-title">What do you need?</h2>
+              <div class="searchbox" role="search" hidden>
+                <label for="hub-query" class="visually-hidden">Search guides and shortcuts by topic, city or region</label>
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+                <input type="search" id="hub-query" placeholder="Search by topic, city or region" autocomplete="off" spellcheck="false" maxlength="100" aria-controls="results" enterkeyhint="search">
+                <button type="button" id="clear-query" hidden>Clear</button>
+              </div>
+            </div>
+            <div id="results" class="v3-screen">
+              <p id="result-status" role="status" aria-atomic="true"></p>
+              <div id="matches"></div>
+            </div>
+            <div id="browse">
+              <nav class="guides" aria-label="Six resource guides">
+                <a class="guide" href="resources-detox" data-url="recover-you.ca/resources-detox" data-find="alcohol drugs addiction stabilization stabilisation detoxification safe stop using medical help">
+                  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h7V2h4v3h7v15H3z M9 12h6m-3-3v6"/></svg>
+                  <h3>Detox &amp; withdrawal</h3>
+                  <span aria-hidden="true">→</span>
+                  <p>Find detox services and contact details by region.</p>
+                </a>
+                <a class="guide" href="resources-treatment-centres" data-url="recover-you.ca/resources-treatment-centres" data-find="rehab rehabilitation addiction inpatient private funded cost alcohol drugs application admissions recovery">
+                  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h1m4 0h1m-6 4h1m4 0h1m-4 7v-4h2v4"/></svg>
+                  <h3>Treatment centres</h3>
+                  <span aria-hidden="true">→</span>
+                  <p>Compare residential programs and see where to apply.</p>
+                </a>
+                <a class="guide" href="resources-trauma-therapy" data-url="recover-you.ca/resources-trauma-therapy" data-find="trauma therapy counselling counselor counsellor psychologist mental health therapist insurance fees psychotherapy">
+                  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l-1 4 5-3h6a7 7 0 0 0 0-14H10a7 7 0 0 0-6 13z M8 11h.1m3.9 0h.1m3.9 0h.1"/></svg>
+                  <h3>Find a therapist</h3>
+                  <span aria-hidden="true">→</span>
+                  <p>Search directories, check credentials and plan for cost.</p>
+                </a>
+                <a class="guide" href="resources-alberta-health" data-url="recover-you.ca/resources-alberta-health" data-find="ahs government funded access recovery alberta public health help phone intake care services addiction mental health referral numbers free crisis call">
+                  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z M16 8l-2.5 5.5L8 16l2.5-5.5z"/></svg>
+                  <h3>Alberta health services</h3>
+                  <span aria-hidden="true">→</span>
+                  <p>Get public mental health and addiction support.</p>
+                </a>
+                <a class="guide" href="resources-books-tools" data-url="recover-you.ca/resources-books-tools" data-find="self help self guided recommendations skills learning library resources exercises recovery">
+                  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></svg>
+                  <h3>Books &amp; tools</h3>
+                  <span aria-hidden="true">→</span>
+                  <p>Browse reading lists, workbooks and journals.</p>
+                </a>
+                <a class="guide" href="resources-prominent-voices" data-url="recover-you.ca/resources-prominent-voices" data-find="trauma addiction experts authors science recovery profiles research">
+                  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0z M2 21a8 7 0 0 1 16 0 M17 5a4 4 0 0 1 0 7 M19 15q3 2 3 6"/></svg>
+                  <h3>Prominent voices</h3>
+                  <span aria-hidden="true">→</span>
+                  <p>Meet the researchers and clinicians behind the ideas.</p>
+                </a>
+              </nav>
+              <div class="unsure">
+                <a href="resources-alberta-health#regional-intake" data-url="recover-you.ca/resources-alberta-health#regional-intake" data-find="regional intake access assessment public care mental health addiction help contact phone number call 811 211 calgary edmonton youth north central south ahs Alberta">Not sure where to start? <strong>Find your local intake number →</strong></a>
+                <a href="for-loved-ones" data-url="recover-you.ca/for-loved-ones" data-find="family partner friend spouse parent someone else help support loved one">Helping a loved one →</a>
+              </div>
+              <section class="jumps" aria-labelledby="shortcuts-title">
+                <h2 id="shortcuts-title">Skip to a section</h2>
+                <details>
+                  <summary>Detox by region</summary>
+                  <div>
+                    <a href="resources-detox#calgary" data-url="recover-you.ca/resources-detox#calgary" data-find="detox withdrawal stabilization detoxification addiction alberta alcohol drugs renfrew alpha house drop in youth">Calgary</a>
+                    <a href="resources-detox#edmonton" data-url="recover-you.ca/resources-detox#edmonton" data-find="detox withdrawal stabilization detoxification addiction alberta alcohol drugs arc george spady aurora youth">Edmonton</a>
+                    <a href="resources-detox#central" data-url="recover-you.ca/resources-detox#central" data-find="detox withdrawal stabilization detoxification addiction alberta alcohol drugs red deer safe harbour">Central Alberta</a>
+                    <a href="resources-detox#southern" data-url="recover-you.ca/resources-detox#southern" data-find="detox withdrawal stabilization detoxification addiction alberta alcohol drugs south fort macleod lethbridge akoka">Southern Alberta</a>
+                    <a href="resources-detox#east-south" data-url="recover-you.ca/resources-detox#east-south" data-find="detox withdrawal stabilization detoxification addiction alberta alcohol drugs eastern southeastern medicine hat thorpe blackfoot lloydminster">East &amp; southeast Alberta</a>
+                    <a href="resources-detox#north" data-url="recover-you.ca/resources-detox#north" data-find="detox withdrawal stabilization detoxification addiction alberta alcohol drugs north fort mcmurray grande prairie high prairie swan hills pastew youth">Northern Alberta</a>
+                  </div>
+                </details>
+                <details>
+                  <summary>Treatment by location</summary>
+                  <div>
+                    <a href="resources-treatment-centres#treatment-map" data-url="recover-you.ca/resources-treatment-centres#treatment-map" data-find="treatment rehab rehabilitation centres alcohol drugs addiction residential programs inpatient alberta map locations">Map of treatment centres</a>
+                    <a href="resources-treatment-centres#zone-calgary" data-url="recover-you.ca/resources-treatment-centres#zone-calgary" data-find="treatment rehab rehabilitation centres alcohol drugs addiction residential programs inpatient alberta calgary">Calgary region</a>
+                    <a href="resources-treatment-centres#zone-edmonton" data-url="recover-you.ca/resources-treatment-centres#zone-edmonton" data-find="treatment rehab rehabilitation centres alcohol drugs addiction residential programs inpatient alberta edmonton">Edmonton region</a>
+                    <a href="resources-treatment-centres#zone-central" data-url="recover-you.ca/resources-treatment-centres#zone-central" data-find="treatment rehab rehabilitation centres alcohol drugs addiction residential programs inpatient alberta ponoka drumheller gunn red deer nordegg">Central Alberta</a>
+                    <a href="resources-treatment-centres#zone-east-south" data-url="recover-you.ca/resources-treatment-centres#zone-east-south" data-find="treatment rehab rehabilitation centres alcohol drugs addiction residential programs inpatient alberta eastern southeastern medicine hat blackfoot lloydminster thorpe">East &amp; southeast Alberta</a>
+                    <a href="resources-treatment-centres#zone-north" data-url="recover-you.ca/resources-treatment-centres#zone-north" data-find="treatment rehab rehabilitation centres alcohol drugs addiction residential programs inpatient alberta north bonnyville fort mcmurray grande prairie">Northern Alberta</a>
+                    <a href="resources-treatment-centres#zone-south" data-url="recover-you.ca/resources-treatment-centres#zone-south" data-find="treatment rehab rehabilitation centres alcohol drugs addiction residential programs inpatient alberta south lethbridge">Southern Alberta</a>
+                    <a href="resources-treatment-centres#city-claresholm" data-url="recover-you.ca/resources-treatment-centres#city-claresholm" data-find="treatment rehab rehabilitation centres alcohol drugs addiction residential programs inpatient alberta south southern concurrent disorders">Claresholm</a>
+                  </div>
+                </details>
+                <details>
+                  <summary>Finding a trauma therapist</summary>
+                  <div>
+                    <a href="resources-trauma-therapy#trauma-hub" data-url="recover-you.ca/resources-trauma-therapy#trauma-hub" data-find="therapy psychologist counselling counselor counsellor trauma therapist alberta find search directory psychology today clinician EMDR ART somatic">Therapist directories</a>
+                    <a href="resources-trauma-therapy#verify-credentials" data-url="recover-you.ca/resources-trauma-therapy#verify-credentials" data-find="therapy psychologist counselling counselor counsellor trauma therapist alberta verify registration licensing qualifications training">Check credentials</a>
+                    <a href="resources-trauma-therapy#accordion-finance" data-url="recover-you.ca/resources-trauma-therapy#accordion-finance" data-find="therapy psychologist counselling counselor counsellor trauma therapist alberta insurance benefits fee cost price prices budget payment affordable">Costs &amp; coverage</a>
+                    <a href="resources-trauma-therapy#accordion-session" data-url="recover-you.ca/resources-trauma-therapy#accordion-session" data-find="therapy psychologist counselling counselor counsellor trauma therapist alberta fit appointment interview questions ask">First session questions</a>
+                  </div>
+                </details>
+                <details>
+                  <summary>Books, tools &amp; people</summary>
+                  <div>
+                    <a href="resources-books-tools#cbt" data-url="recover-you.ca/resources-books-tools#cbt" data-find="cognitive behavioural therapy reading list">CBT books</a>
+                    <a href="resources-books-tools#dbt" data-url="recover-you.ca/resources-books-tools#dbt" data-find="dialectical behaviour therapy reading list">DBT books</a>
+                    <a href="resources-books-tools#attachment" data-url="recover-you.ca/resources-books-tools#attachment" data-find="relationships reading list">Attachment books</a>
+                    <a href="resources-books-tools#trauma" data-url="recover-you.ca/resources-books-tools#trauma" data-find="ptsd complex cptsd abuse neglect dissociation reading list">Trauma books</a>
+                    <a href="resources-books-tools#toxic-stress" data-url="recover-you.ca/resources-books-tools#toxic-stress" data-find="chronic reading list">Toxic stress books</a>
+                    <a href="resources-books-tools#workbooks" data-url="recover-you.ca/resources-books-tools#workbooks" data-find="books tools skills exercises worksheets workbook journal">Workbooks &amp; journals</a>
+                    <a href="resources-prominent-voices#voices" data-url="recover-you.ca/resources-prominent-voices#voices" data-find="researchers authors prominent voices clinicians experts herman walker harris burke mate gabor van der kolk vanderkolk levine porges conti perry siegel schwartz linehan lembke barrett">All 14 profiles</a>
+                  </div>
+                </details>
+              </section>
+            </div>
+          </section>
 
-  <section class="ry-resource-directory" id="resource-directory">
-    <div class="container">
-      <div class="row justify-content-center text-center">
-        <div class="col-12 col-lg-8">
-          <span class="ry-resource-eyebrow">Six Ways Forward</span>
-          <h2>Start with the need in front of you.</h2>
-          <p class="ry-resource-directory__lede">Each section explains what the option is for, how to approach it, and where to begin. You do not need to take the whole path at once.</p>
-        </div>
-      </div>
+          <section id="why" class="v3-band">
+            <div class="v3-section v3-wrap v3-grid">
+              <div>
+                <div class="v3-kicker">A note from Austan Sloan</div>
+                <h2>Information only helps when it points somewhere.</h2>
+              </div>
+              <div>
+                <p>I spent years drowning in information while my life fell apart. I read books, started programs, burned through therapists, and kept using. From the outside I looked functional. I kept working, paid bills, and maintained relationships. Inside, I was barely holding it together.</p>
+                <p>Every system seemed to lead to another doorway, acronym, or waitlist. <strong>The options felt endless and somehow useless at the same time.</strong></p>
+                <p>This hub is meant to make the next decision simpler. Start with what is most urgent. Use what fits. Leave what does not. Come back when you are ready.</p>
+                <p class="v3-punch">The goal is not perfection. It is direction.</p>
+              </div>
+            </div>
+          </section>
+          <section id="share" class="v3-wrap v3-section">
+            <div>
+              <h2>Know a resource that genuinely helps?</h2>
+              <p>If you know of a program, provider or tool worth including, send it my way. If a link’s broken or something’s changed, I’d like to know that too.</p>
+            </div>
+            <a href="contact" data-url="recover-you.ca/contact" data-find="share a resource suggest submit program provider correction feedback broken link contact austan">Share a resource or correction <span aria-hidden="true">→</span></a>
+          </section>
+          <section id="where-next" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Up next &nbsp; / &nbsp; Therapy</div>
+              <h2><a href="types-of-therapy" data-url="recover-you.ca/types-of-therapy" data-find="trauma therapy therapist treatment options EMDR ART IFS somatic PE CPT DBT CBT schema psychotherapy comparison">Which Therapy Fits? <span aria-hidden="true">→</span></a></h2>
+              <p>Compare approaches to trauma treatment and the therapies that can support you along the way.</p>
+              <div class="v3-actions">
+                <a href="role-of-therapy" data-url="recover-you.ca/role-of-therapy" data-find="therapist sessions fit relationship">Make Therapy Work</a>
+                <a href="better-model-of-care" data-url="recover-you.ca/better-model-of-care" data-find="treatment trauma function">A Better Model of Care</a>
+                <a href="#resource-directory">Back to the guides ↑</a>
+                <button type="button" data-v3-print hidden>Print directory</button>
+              </div>
+            </div>
+          </section>
+        </article>
 
-      <div class="ry-resource-grid">
-        <a class="ry-resource-card" href="resources-detox">
-          <span class="ry-resource-card__number">01</span>
-          <span class="ry-resource-card__stage">Immediate Stability</span>
-          <h3>Detox &amp; Stabilization</h3>
-          <p>Medical or supervised help to stop using safely and reach a baseline where you can think clearly.</p>
-          <span class="ry-resource-card__action">Explore this path <span aria-hidden="true">&rarr;</span></span>
-        </a>
-
-        <a class="ry-resource-card" href="resources-treatment-centres">
-          <span class="ry-resource-card__number">02</span>
-          <span class="ry-resource-card__stage">Structured Care</span>
-          <h3>Treatment Centres</h3>
-          <p>Residential, PHP, and IOP options that provide structure while you rebuild stability.</p>
-          <span class="ry-resource-card__action">Explore this path <span aria-hidden="true">&rarr;</span></span>
-        </a>
-
-        <a class="ry-resource-card" href="resources-trauma-therapy">
-          <span class="ry-resource-card__number">03</span>
-          <span class="ry-resource-card__stage">Underlying Work</span>
-          <h3>Trauma Therapy &amp; Mental Health Care</h3>
-          <p>How to find and assess a trauma therapist, understand fit and pacing, and begin your search.</p>
-          <span class="ry-resource-card__action">Explore this path <span aria-hidden="true">&rarr;</span></span>
-        </a>
-
-        <a class="ry-resource-card" href="resources-alberta-health">
-          <span class="ry-resource-card__number">04</span>
-          <span class="ry-resource-card__stage">Public Access</span>
-          <h3>Navigating Alberta Health Services</h3>
-          <p>A practical guide to public services, RAAM clinics, PCNs, psychiatry, crisis lines, and what to expect.</p>
-          <span class="ry-resource-card__action">Explore this path <span aria-hidden="true">&rarr;</span></span>
-        </a>
-
-        <a class="ry-resource-card" href="resources-books-tools">
-          <span class="ry-resource-card__number">05</span>
-          <span class="ry-resource-card__stage">Tools for the Work</span>
-          <h3>Books, Journals &amp; Recovery Tools</h3>
-          <p>Workbooks, journals, nervous system tools, and practical resources for awareness and accountability.</p>
-          <span class="ry-resource-card__action">Explore this path <span aria-hidden="true">&rarr;</span></span>
-        </a>
-
-        <a class="ry-resource-card" href="resources-prominent-voices">
-          <span class="ry-resource-card__number">06</span>
-          <span class="ry-resource-card__stage">Understand the Science</span>
-          <h3>Prominent Voices in Trauma &amp; Addiction</h3>
-          <p>Researchers and clinicians whose work helps explain trauma, addiction, the brain, and recovery.</p>
-          <span class="ry-resource-card__action">Explore this path <span aria-hidden="true">&rarr;</span></span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="ry-resource-contribute">
-    <div class="container">
-      <div class="ry-resource-contribute__panel">
-        <div>
-          <span class="ry-resource-eyebrow">Help Keep This Useful</span>
-          <h2>Know a resource that genuinely helps?</h2>
-          <p>If you are a clinician, provider, or someone with lived experience and know of a resource worth including, send it my way. The goal is not to collect everything. It is to build something credible, useful, and worth returning to.</p>
-        </div>
-        <a class="ry-resource-contribute__button" href="contact">Share a Resource <span aria-hidden="true">&rarr;</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section id="where-next">
-    <div class="container sk__py-l">
-      <div class="row justify-content-center text-center">
-        <div class="col-12 col-lg-9">
-          <h2 class="ry-band-title">Where to Next?</h2>
-          <p class="ry-lede">Go deeper into treatment, therapy, and the model of care behind this site.</p>
-        </div>
-      </div>
-      <div class="row justify-content-center">
-        <div class="col-12 col-lg-11">
-          <div class="ry-next-grid">
-            <a class="ry-next-card ry-next-card--up" href="types-of-therapy">
-              <span class="ry-next-card__label">Up Next</span>
-              <div class="ry-next-card__title">Which Therapy Fits?</div>
-              <p>EMDR, ART, IFS, and somatic work. What each does and when it may help.</p>
-              <span class="ry-next-card__arrow">Read &rarr;</span>
-            </a>
-            <a class="ry-next-card" href="role-of-therapy">
-              <span class="ry-next-card__label">Explore</span>
-              <div class="ry-next-card__title">Make Therapy Work</div>
-              <p>How to find the right fit and get more from the therapeutic process.</p>
-              <span class="ry-next-card__arrow">Read &rarr;</span>
-            </a>
-            <a class="ry-next-card" href="better-model-of-care">
-              <span class="ry-next-card__label">Explore</span>
-              <div class="ry-next-card__title">A Better Model of Care</div>
-              <p>Why treatment works better when trauma, function, and recovery are treated together.</p>
-              <span class="ry-next-card__arrow">Read &rarr;</span>
-            </a>
-            <a class="ry-next-card" href="contact">
-              <span class="ry-next-card__label">Contribute</span>
-              <div class="ry-next-card__title">Share a Resource</div>
-              <p>Send a useful program, provider, tool, or correction for consideration.</p>
-              <span class="ry-next-card__arrow">Get in touch &rarr;</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
             <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
@@ -509,160 +659,87 @@
 
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
-
-  <!-- Subtle visual atmosphere used behind the opening section -->
-  <script src="assets/js/ry-ash.js"></script>
-
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.getElementById('page-hero');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
+    (() => {
+      const hub = document.querySelector('article.hub');
+      // The site's file preview shim mistakes SMS links for page filenames.
+      if (location.protocol === 'file:') {
+        window.addEventListener('click', e => {
+          if (e.target.closest('article.hub a[href^="sms:"]')) e.stopPropagation();
+        }, true);
       }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+      const field = hub.querySelector('#hub-query');
+      const clear = hub.querySelector('#clear-query');
+      const browse = hub.querySelector('#browse');
+      const output = hub.querySelector('#matches');
+      const status = hub.querySelector('#result-status');
+      const normalize = text => text.toLowerCase().normalize('NFD')
+        .replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()
+        .replace(/\bcenters?\b/g,'centre').replace(/\bcounseling\b/g,'counselling')
+        .replace(/\b(therapist|psychologist|counsellor|counselor)s\b/g,'$1');
+      const entries = Array.from(hub.querySelectorAll('a[data-find]'), link => {
+        const parent = link.closest('details');
+        const group = parent ? parent.querySelector('summary').textContent :
+          link.matches('.guide') ? 'Resource guide' : 'Related link';
+        const label = (link.querySelector('h3') || link).textContent.replace(/→/g,'').trim();
+        const text = normalize(link.textContent + ' ' + link.dataset.find);
+        return { link, group, label, text, words:text.split(' ') };
       });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
+      function render() {
+        const query = normalize(field.value);
+        clear.hidden = !field.value;
+        output.replaceChildren();
+        if (!query) {
+          status.textContent = '';
+          browse.hidden = false;
+          return;
+        }
+        const tokens = query.split(' ').filter(t => !/^(a|the|in|near|for|i|need|to|my|me|and|with|find|help|ab|alberta)$/.test(t));
+        const terms = tokens.length ? tokens : query.split(' ');
+        const list = entries.filter(entry => terms.every(t => entry.words.some(w => w.startsWith(t))));
+        // Put named places and topics ahead of links matched only by keywords.
+        const score = entry => terms.filter(term => normalize(entry.label).includes(term)).length;
+        list.sort((a,b) => score(b) - score(a));
+        const n = list.length;
+        browse.hidden = n > 0;
+        status.textContent = n ? n + (n === 1 ? ' match' : ' matches') :
+          'No matches. Try a shorter search or browse all six guides below.';
+        for (const item of list) {
+          const a = document.createElement('a');
+          a.href = item.link.getAttribute('href');
+          const title = document.createElement('strong');
+          title.textContent = item.label;
+          const category = document.createElement('span');
+          category.textContent = item.group;
+          a.append(title,category);
+          output.append(a);
         }
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
+      function reset() {
+        field.value = '';
+        render();
+        field.focus();
+      }
+      clear.addEventListener('click', reset);
+      hub.querySelector('a[href="#resource-directory"]').addEventListener('click', () => {
+        field.value = '';
+        render();
+      });
+      field.addEventListener('input',render);
+      field.addEventListener('keydown', e => {
+        if (e.isComposing) return;
+        if (e.key === 'Escape' && field.value) { e.preventDefault(); reset(); }
+        if (e.key === 'Enter' && output.firstElementChild) {
+          e.preventDefault();
+          output.firstElementChild.focus();
+        }
+      });
+      window.addEventListener('pageshow',render);
+      hub.querySelector('.searchbox').hidden = false;
+      render();
     })();
   </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
-
   <script>
     /* Privacy policy modal */
     (function () {

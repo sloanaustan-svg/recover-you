@@ -29,7 +29,7 @@
     if (!href) return;
 
     // leave anchors, absolute URLs and other schemes alone
-    if (/^(#|\/\/|https?:|mailto:|tel:|javascript:|data:)/i.test(href)) return;
+    if (/^(#|\/\/|https?:|mailto:|tel:|sms:|javascript:|data:)/i.test(href)) return;
     // leave anything that already has a file extension (.html, .pdf, .webp…)
     if (/\.[a-z0-9]{2,5}([?#]|$)/i.test(href)) return;
     // leave explicit downloads alone

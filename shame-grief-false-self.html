@@ -13,23 +13,23 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>Shame &amp; the False Self: Reclaiming Authenticity | Recover-You</title>
+  <title>Shame &amp; the False Self | The Mask You Wear | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="Shame isn't just a feeling; it&rsquo;s an operating system. Learn how the 'False Self' forms to protect you and how to find the person underneath it.">
+  <meta name="description" content="Austan Sloan on living two lives in addiction, the shame behind the mask and the analytical mind he learned to trust again in recovery.">
   <meta name="keywords" content="false self, true self, Winnicott, toxic shame, shame and addiction, righteous indignation, integration, authenticity, complex trauma">
 
   <meta property="og:title" content="Shame &amp; the False Self">
-  <meta property="og:description" content="The false self: survival's gift, identity's prison. How shame becomes an operating system, and why you are not the mask you wore to survive.">
+  <meta property="og:description" content="Austan Sloan on living two lives in addiction, the shame behind the mask and the analytical mind he learned to trust again in recovery.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/shame-grief-false-self">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Shame &amp; the False Self | Recover-You">
-  <meta name="twitter:description" content="Survival's gift, identity's prison. You are not the mask you wore to survive.">
+  <meta name="twitter:description" content="Austan Sloan on living two lives in addiction, the shame behind the mask and the analytical mind he learned to trust again in recovery.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/shame-grief-false-self">
@@ -59,8 +59,92 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Shame / false-self page layer (checklist + reconnect cards) -->
+  <!-- Shame / false-self page layer (reflection checklist) -->
   <link href="assets/css/ry-shame.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .shame .v3-hero {
+      --v3-crop: right 40% / 58% auto;
+      --v3-shade: #09090a 42%, #09090a07 69%;
+      --v3-edges: linear-gradient(0deg,#09090a,transparent 23%,transparent 78%,#080b0d);
+      --v3-fade: right 40% / 100% min(100%,59vw);
+      --v3-title-size: clamp(68px,8.6vw,138px);
+      --v3-mobile-title: 15vw;
+      --v3-mobile-space: clamp(204px,57vw,300px);
+      --v3-mobile-crop: center top / 100% auto;
+    }
+    .shame .v3-deck { max-width: 49%; text-wrap: balance; }
+    .shame .v3-intro { font-style: italic; font-size: 20px; }
+    .shame .sh-cue { margin-left: 4px; animation: ryScrollCueBounce 2.2s ease-in-out 3; }
+    .sh-opening, .sh-cycle { --v3-columns: 1.12fr .88fr; }
+    .sh-opening h2 { font-size: clamp(31px, 3.05vw, 46px); }
+    .sh-portrait { width: 100%; max-width: 455px; justify-self: center; }
+    .sh-frame { position: relative; overflow: hidden; border-radius: 6px; }
+    .sh-frame::after, .sh-frame::before {
+      content: ""; position: absolute; top: 0; bottom: 0; width: 50%; background: #040407; opacity: 0;
+      transition: opacity .55s ease; z-index: 1;
+    }
+    .sh-frame::before { left: 0; }
+    .sh-frame::after { right: 0; }
+    .sh-frame img { transition: filter .55s ease; }
+    .sh-switch { display: none; }
+    /* Keep both accounts and the full illustration available without scripting. */
+    @supports selector(figure:has(input:checked)) {
+      .sh-switch { display: flex; padding: 4px; background: #1a1a1d; border: 1px solid #36363b; border-radius: 6px; }
+      .sh-switch label { flex: 1; position: relative; margin: 0; }
+      .sh-switch input { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; cursor: pointer; margin: 0; }
+      .sh-switch span { display: block; text-align: center; font: 700 15px/44px Lato,Arial,sans-serif; color: #eee; border-radius: 4px; }
+      .sh-switch input:hover + span { background: #38383e; }
+      .sh-switch input:checked + span { background: #bd161d; color: white; }
+      .sh-switch input:focus-visible + span { outline: 2px solid white; outline-offset: 2px; }
+      .sh-portrait:has([value="day"]:checked) .sh-frame::after,
+      .sh-portrait:has([value="night"]:checked) .sh-frame::before { opacity: .91; }
+      .sh-portrait:has([value="night"]:checked) img { filter: brightness(1.9); }
+      .sh-opening:has([value="day"]:checked) .sh-day strong,
+      .sh-opening:has([value="night"]:checked) .sh-night strong { color: #ff7375; }
+    }
+    .sh-fade img { mask-image: radial-gradient(ellipse,black 43%,transparent 72%); }
+    .sh-cycle img { max-width: 414px; margin-inline: auto; border-radius: 6px; }
+    .sh-rooms { --v3-columns: 1fr 1fr; }
+    .sh-rooms > div { border-top: 1px solid #515155; padding-top: 30px; }
+    .sh-rooms h3, .sh-next span { color: #ff7375; font: 900 13px/1.45 Lato,Arial,sans-serif; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 16px; }
+    .sh-answer { margin-top: clamp(42px,5vw,72px); }
+    .sh-answer figure { justify-self: center; width: min(100%,375px); }
+    .sh-answer figcaption summary { font: 600 15px/1.4 Lato,Arial,sans-serif; padding: 6px 0; }
+    .sh-answer figcaption p { font-size: 14px; }
+    .sh-reflect { position: relative; z-index: 2; }
+    .sh-reflect .ry-checklist li { font: 400 17px/1.55 Lato,Arial,sans-serif; color: #e3e3e4; }
+    .sh-reflect .ry-checklist li::before { border: 0; background: var(--accent); height: 2px; top: .78em; }
+    .sh-reflect .ry-checklist h3 { margin-bottom: 22px; }
+    .sh-close { background: linear-gradient(#09090adb,#09090af7), url('images/webp/trauma-bg.webp') center / cover; }
+    .sh-books { padding-left: 21px; margin-bottom: 0; }
+    .sh-books li { font-size: 16px; }
+    .sh-next { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 30px; padding-block: 54px; }
+    .sh-next span { display: block; margin-bottom: 6px; }
+    .sh-next a { font-size: 18px; }
+    @media (max-width: 960px) {
+      .sh-next { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 800px) {
+      .sh-fade { justify-self: center; width: min(100%,320px); }
+      .sh-portrait { width: min(100%,400px); }
+      .sh-answer figure { width: min(100%,300px); }
+    }
+    @media (max-width: 600px) {
+      .shame .v3-deck { max-width: 100%; }
+      .shame .v3-intro { font-size: 17px; }
+      .shame .v3-links a { text-align: center; line-height: 1.25; }
+      .sh-next { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .shame .sh-cue { animation: none; }
+      .sh-frame::before, .sh-frame::after, .sh-frame img { transition: none; }
+    }
+    @media print {
+      .sh-next, .sh-switch, .sh-reflect::after, .ry-recognise::after, .ry-recognise__bg { display: none; }
+      .sh-reflect .ry-checklist { padding: 0; border: none; box-shadow: none; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -68,7 +152,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Shame & the False Self",
-    "description": "How the false self forms under chronic invalidation, how shame becomes an operating system, and how to reconnect with the self underneath it.",
+    "description": "Austan Sloan on living two lives in addiction, the shame behind the mask and the analytical mind he learned to trust again in recovery.",
     "url": "https://recover-you.ca/shame-grief-false-self",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -185,7 +269,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,374 +336,237 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/dumpster-fire.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Trauma Foundations</span>
-              <h1 class="ry-page-hero__title">Shame &amp; the False Self</h1>
-              <p class="ry-page-hero__sub">The false self: survival&rsquo;s gift, identity&rsquo;s prison.</p>
-            </div></div>
+        <article class="v3 shame" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero" style="background-image: var(--v3-overlay), url('images/webp/false-self.webp')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">Trauma foundations <span>5 min read</span></div>
+              <h1 id="article-title">Shame &amp;<br><em>the False Self</em></h1>
+              <p class="v3-deck">The mask you didn’t know you were wearing.</p>
+              <p class="v3-intro">“I shrank. I softened. I played dumb.”</p>
+              <nav class="v3-links" aria-label="On this page">
+                <a href="#why">Read <span class="sh-cue" aria-hidden="true">↓</span></a>
+                <a href="#anav-integration">Two rooms</a>
+                <a href="#anav-recognise">What about you?</a>
+                <a href="#sources">Research <span aria-hidden="true">↓</span></a>
+              </nav>
+            </div>
+          </header>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="why" class="v3-wrap v3-section v3-grid v3-media sh-opening">
+              <div id="anav-dual-life">
+                <div class="v3-kicker">01 &nbsp; / &nbsp; Austan Sloan</div>
+                <h2>At the height of my addiction I was running two lives simultaneously.</h2>
+                <p class="sh-day"><strong>By day,</strong> shaking hands and closing deals.</p>
+                <p class="sh-night"><strong>By night,</strong> in the worst parts of town, drinking with dealers and homeless addicts. Because they were the only people I didn’t have to perform for.</p>
+                <p>Their chaos felt more honest than the polished fiction of normal life. The mortgages, the families, the small talk. All of it felt like a script I was failing to memorize.</p>
+                <p class="v3-punch">Something had to give.</p>
+              </div>
+              <figure class="sh-portrait">
+                <div class="sh-frame">
+                  <img src="images/webp/living-two-lives.webp" alt="One man split down the middle. In a suit in a bright office on the left, out on a dark street on the right." width="1024" height="1024" decoding="async">
+                </div>
+                <figcaption>
+                  <fieldset class="sh-switch">
+                    <legend class="visually-hidden">Which side of the portrait to highlight</legend>
+                    <label><input type="radio" name="portrait" value="day"><span>By day</span></label>
+                    <label><input type="radio" name="portrait" value="both" checked><span>Both lives</span></label>
+                    <label><input type="radio" name="portrait" value="night"><span>By night</span></label>
+                  </fieldset>
+                </figcaption>
+              </figure>
+            </section>
           </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
 
-        <!-- ==================== ASH FIELD + THE MASK ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+          <section class="v3-band" id="anav-false-self">
+            <div class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">02 &nbsp; / &nbsp; The false self</div>
+                <h2>We called it our personality. We called it resilience. We even called it “fine.”</h2>
+              </div>
+              <div>
+                <p>Some of us got very good at being whoever the room needed. The strong one. The easy one. The one who could walk into a room and tell you how everybody in it was feeling.</p>
+                <p>Ask that same person what <em>they</em> want and you could be there a while.</p>
+                <p>Donald Winnicott used the term <strong>false self</strong> to describe how we can get so good at meeting other people’s expectations that the spontaneous parts of us go into hiding.</p>
+                <p>If anger gets you punished and sadness gets ignored, you might learn to keep both to yourself. Do it long enough and you can lose track of what you feel, even when it’s safe to say it.</p>
+              </div>
+            </div>
+          </section>
 
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">16 min read</span>
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h">The Mask You Didn&rsquo;t Know You Were Wearing: <strong>Shame</strong> and Your <strong>False Self</strong></h2>
-<p>Most of us who grew up with trauma learned early that being ourselves wasn't safe. So we got very good at being someone else. We became whoever the room needed — for survival, for approval, for invisibility. We built a persona and played it so convincingly, for so long, that we stopped noticing it was a performance. We called it our personality. We called it resilience. We even called it "fine."
-</p><p>And there is a particular kind of pain waiting at the end of that work — the crushing weight of discovering your entire life was built on an identity that wasn't yours, and the slow, relentless work of finding out who you actually are underneath it.</p>
-<blockquote class="ry-pullquote">
-<p><em>But it was a mask.</em></p>
-<p>And those masks are heavy.</p>
-</blockquote>
+          <section id="anav-shame-os" class="v3-wrap v3-section v3-grid v3-media">
+            <figure class="sh-fade">
+              <img src="images/webp/shame-os.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="A bowed figure dissolves into faint lines of writing.">
+            </figure>
+            <div>
+              <div class="v3-kicker">03 &nbsp; / &nbsp; The shape I can’t name</div>
+              <h2>I didn’t walk around thinking “I don’t deserve love.”</h2>
+              <p>Those words almost never crossed my mind.</p>
+              <p>And yet every relationship I stayed in too long, every boundary I swallowed, every slow-motion act of self-sabotage was the confession.</p>
+              <p class="v3-punch">The belief was written into my behaviour.</p>
+              <p>That’s what I mean when I say shame became my operating system. It went quiet.</p>
+              <p>Shame takes everything you did to survive and reframes it as a résumé of character defects.</p>
+            </div>
+          </section>
+
+          <section class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media sh-cycle">
+              <div>
+                <div class="v3-kicker">04 &nbsp; / &nbsp; Shame and addiction</div>
+                <h2>I wasn’t trying to destroy. I was trying to stop drowning.</h2>
+                <p>When I look back at my using days, the wreckage, the scorched relationships, the version of myself I barely recognize, it’s tempting to mistake the damage for my essence.</p>
+                <p>Do I take responsibility for my actions? Absolutely. Were they wrong? Yes.</p>
+                <p>But when I strip away the noise and look at what I was after, it was five minutes where I could just breathe.</p>
+                <p>And then I’d have to live with what I’d done to get those five minutes.</p>
+                <p class="v3-punch">I’d use to escape the disgust. And the cycle would start all over again.</p>
+                <p>Here’s what took me decades to understand. The harmful things you did are not proof that you’re harmful. They’re proof you were hurting.</p>
+                <p>That regret you carry. The way your stomach drops when you remember who you were. That’s not the voice of a bad person. That’s the voice of someone whose humanity survived, even when everything else was burning.</p>
+              </div>
+              <figure>
+                <img src="images/webp/cycle-repeats.webp" alt="A spiral of acting out, feeling disgust, using to escape the disgust and feeling deeper shame. The cycle repeats." width="1024" height="1024" loading="lazy" decoding="async">
+              </figure>
+            </div>
+          </section>
+
+          <section id="anav-indignation" class="v3-wrap v3-narrow v3-section">
+            <div class="v3-kicker">05 &nbsp; / &nbsp; Righteous indignation</div>
+            <h2>Some of that shame had been there long before I ever used.</h2>
+            <p>There’s the shame over what I did. Then there’s the shame I carried for what was done to me.</p>
+            <p>Doing the trauma work finally gave me enough distance to ask a different question.</p>
+            <p class="v3-quote v3-callout">“Why was this ever allowed to happen to me in the first place?”</p>
+            <p>What I saw was simple and devastating in equal measure. It was them. It was never me.</p>
+            <p>That didn’t arrive like a revelation. It arrived like a verdict being quietly overturned after decades in the wrong hands.</p>
+            <p>So I went back for the one who was left there. The child. The teenager. The version of me who learned, early and thoroughly, to absorb blame that had never belonged to him.</p>
+            <p class="v3-punch">I went back and I made sure he knew. And I didn’t leave him there again.</p>
+          </section>
+
+          <section id="anav-integration" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">06 &nbsp; / &nbsp; Getting a piece of myself back</div>
+              <h2>Same message. Different rooms with better lighting.</h2>
+              <p class="v3-lead">Growing up, my brain ran on complexity. I took machines apart, mapped systems, found the inefficiency and removed it. That was the one place in the world where I made complete sense to myself.</p>
+              <div class="v3-grid sh-rooms">
+                <div>
+                  <h3>At work</h3>
+                  <p>I once had a boss pull me into a meeting because people were “frustrated” with me.</p>
+                  <p>My performance? My output?</p>
+                  <p class="v3-punch">My vocabulary.</p>
+                  <p>It made them uncomfortable enough to escalate it. To make it a formal conversation. To sit across a desk and explain to me, with genuine concern, that the way I think was a problem for the room.</p>
+                </div>
+                <div>
+                  <h3>In recovery</h3>
+                  <p>The line that followed me the longest came from someone who’d decided their experience was also the blueprint for mine.</p>
+                  <p class="v3-punch">“You can’t outthink your addiction. Look where all that thinking got you.”</p>
+                  <p>It came out like a ceiling being installed. And I nearly let them put it in.</p>
                 </div>
               </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ============ WHAT EXACTLY IS THE FALSE SELF? (media left) ============ -->
-        <section class="ry-split ry-split--reverse" id="anav-false-self">
-          <div class="ry-split__media" style="background-image:url('images/webp/false-self.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> What Exactly Is the False Self?</span>
-<p>The false self is not a pathology or a character flaw. It is a defense mechanism — and a remarkably effective one — that emerges when a child is forced to adapt to chronic invalidation, emotional neglect, or abuse. Coined by psychoanalyst <strong>Donald Winnicott</strong>, it describes the version of ourselves we construct to remain safe in an environment where authenticity is punished or simply ignored.
-</p><p>Over time, the false self becomes so automatic that we stop distinguishing it from who we actually are. It might look like:</p>
-<ul class="p-0">
-<li><strong>Overachieving</strong> or permanently occupying the role of "the strong one."</li>
-<li><strong>Becoming a chameleon</strong> — constantly reshaping yourself to manage other people's comfort.</li>
-<li><strong>Emotional disconnection</strong> — functioning competently while feeling nothing that belongs to you.</li>
-<li><strong>Relational invisibility</strong> — present in every room, genuinely known in none.</li>
-</ul>
-<p>This pattern is almost always rooted in early attachment. Children require caregivers to acknowledge and accept their authentic emotional experience in order to develop a stable, coherent sense of self. When sadness is dismissed, anger is punished, or joy goes unmet, the child learns that their real inner life is either unacceptable or unsafe to express. The false self is what gets built in its place — assembled from whatever pieces of the self were permitted, shaped entirely around the need to secure love and connection in an environment that couldn't offer it unconditionally.</p>
-          </div>
-        </section>
-
-        <!-- ==================== THE DUAL LIFE ==================== -->
-        <section id="anav-dual-life">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h">The Dual Life: A Personal Glimpse</h2>
-<p>At the height of my addiction I was running two lives simultaneously — and the gap between them was disorienting. By day, shaking hands and closing deals. By night, in the worst parts of town, drinking with dealers and homeless addicts — because they were the only people I didn't have to perform for. Their chaos felt more honest than the polished fiction of normal life. The mortgages, the families, the small talk — all of it felt like a script I was failing to memorize.
-</p><blockquote class="ry-pullquote">
-<p>Living that way cracked something open at the center. Dissociation isn't dramatic — it's just the mind's way of surviving a split it can't resolve. <em>That duality wasn't just untenable. It became unsurvivable.</em> Something had to give.</p>
-</blockquote>
-                </div>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <figure class="ry-figure">
-                  <img src="images/webp/living-two-lives.webp" alt="Illustration of living two separate lives at once" width="1024" height="1024" loading="lazy" decoding="async">
-                </figure>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h">Shame: The Unseen Architect</h2>
-<p><span class="ry-hl">Shame is the blueprint behind the False Self.</span> Not the loud, visible kind — the quiet kind. The kind that moves into your bones long before you have language for it. Shame doesn't say, <em>"You made a mistake."</em> It says something far more corrosive:
-</p><ul class="p-0">
-<li><strong>"You are too much"</strong></li>
-<li><strong>"You are not enough"</strong></li>
-<li><strong>"You are unlovable as you are"</strong></li>
-<li><strong>"You will only be safe if you stay hidden"</strong></li>
-</ul>
-                  <figure class="ry-figure ry-figure--side">
-                    <img src="images/webp/cycle-repeats.webp" alt="Man opening a vacuum-sealed phone box as it violently pops open, phone flying upward in shock" width="1024" height="1024" loading="lazy" decoding="async">
-                  </figure>
-<p>Shame doesn't just accompany survival strategies — it fossilizes them into identity. It convinces you that the mask you wore to survive isn't something you can take off. <strong>It is your face now. And in addiction, shame doesn't lurk in the background. It runs the whole operation.</strong>
-</p><p>The cycle runs without mercy: You act out <strong class="ry-hl">→</strong> you feel disgust <strong class="ry-hl">→</strong> you use to escape the disgust <strong class="ry-hl">→</strong> the shame deepens <strong class="ry-hl">→</strong> the noose tightens. Shame takes everything you did to survive and reframes it as a résumé of character defects.</p>
-<p>But here's what almost no one tells you — what took me decades to understand: <strong>the harmful things you did are not proof that you're harmful. They're proof you were hurting.</strong></p>
-<p>People carrying trauma know shame in their bones. People carrying both trauma and addiction know it twice over — shame for what was done to them, and shame for what they did to survive it.</p>
-                  <div class="ry-clear"></div>
-<p>When I look back at my using days — the wreckage, the scorched relationships, the version of myself I barely recognize — it's tempting to mistake the damage for my essence. But when I strip away the noise and look at motive, the truth cuts clean:
-</p><p><strong>I wasn't trying to destroy. I was trying to stop drowning.</strong><br/>
-          Every terrible choice came from the same desperate place: a frantic scramble for five minutes where I could just breathe.</p>
-<p>Do I take responsibility for my actions? Absolutely. Were they wrong? Yes. But motive matters. Intent matters. If malice had been the engine, these memories wouldn't follow me like ghosts. <strong>The shame you feel now is proof that the person who did those things was never the real you.</strong></p>
-<p>That regret you carry. The weight in your chest. The way your stomach drops when you remember who you were.</p>
-<p><strong class="ry-hl">That's not the voice of a bad person.<br/>
-          That's the voice of someone whose humanity survived — even when everything else was burning.</strong></p>
-<blockquote class="ry-pullquote">
-<p>Your pain is not a punishment.<br/>
-            It's a compass — pointing back to the kind of person you're wired to be, and the kind of life you're still capable of building.</p>
-</blockquote>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ============ SHAME AS OPERATING SYSTEM (media right) ============ -->
-        <section class="ry-split" id="anav-shame-os">
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> When Shame Becomes the Operating System</span>
-            <h2 class="ry-eyebrow-h">(aka: The shape I can&rsquo;t name)</h2>
-<p><strong>Shame itself isn't the problem.</strong> It's an emotion, not a verdict — and in its original form, it serves a legitimate purpose. Healthy shame is an internal boundary alarm: a signal that something violated your values, a prompt not to repeat it, a reason not to accept it from someone else.
-</p><p>But here's what I didn't understand for most of my life: <strong>I rarely consciously believed I was unworthy.</strong> I didn't walk around thinking "I don't deserve love." Those words almost never crossed my mind. <em>And yet everything I did — every relationship I stayed in too long, every boundary I swallowed, every slow-motion act of self-sabotage — was the confession.</em> The belief wasn't in my thoughts. It was written into my behaviour.</p>
-<p>That's where it gets dangerous: when shame evolves from a passing emotion into a <strong>pre-verbal blueprint</strong> — a belief so old it formed before language, before memory, before you had any capacity to examine it. At that depth, it doesn't register as a belief. <em>It registers as reality.</em> The water the fish can't see.</p>
-<p>Once shame becomes the operating system, it goes silent. It stops announcing itself. It doesn't say "I'm here" — it just shapes everything: your posture, your choices, the partners you're drawn to, the love you chase, the love you endure. It convinces you that the pain is yours to deserve, and that connection — the thing you were literally wired to need — is something you have to earn, perform, or survive.</p>
-<p>When that's the internal baseline, surface-level changes can't hold. A better environment helps, and sometimes it offers real relief — but the architecture underneath stays exactly as it was. <strong>True recovery only takes root when the shame is named, understood, and returned to where it actually came from — <span class="ry-hl">a byproduct of what happened to you, not evidence of who you are.</span></strong> Without that, you're building a new life on the same fractured foundation. It will hold — until it doesn't.</p>
-            <blockquote class="ry-pullquote">
-              <p>&ldquo;Healing begins the moment you stop treating shame as the truth about who you are &mdash; and start treating it as evidence of where the wound began.&rdquo;</p>
-            </blockquote>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/shame-os.webp');"></div>
-        </section>
-
-        <!-- ==================== RIGHTEOUS INDIGNATION ==================== -->
-        <section id="anav-indignation">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> From Shame to Righteous Indignation</span>
-                <div class="ry-prose">
-<p>There is a moment in healing that almost no one warns you about — when shame doesn't dissolve so much as it <em>shifts</em>. Not into rage. Into something colder, steadier, and far more dangerous to the story that was written about you.
-</p><p>Shame turns violation inward. It asks, <em>"What is wrong with me?"</em> Righteous indignation refuses that question entirely and replaces it with one that actually points somewhere useful: <strong>"Why was this ever allowed to happen to me in the first place?"</strong></p>
-<p>This is not rage. Rage burns fast, consumes everything including you, and leaves the same wreckage it was trying to address. <strong>Righteous indignation is slower. Quieter. Far more durable.</strong> It doesn't destroy — it clarifies. It comes from the bone-deep recognition that something essential was violated, that a line was crossed that should never have been crossed — and that <em>none of the weight of it was ever yours to carry.</em></p>
-<p>Doing the trauma work finally gave me the distance to go back — not to relive it, but to <em>see it clearly for the first time.</em> And what I saw, stripped of the shame I'd been carrying since childhood, was simple and devastating in equal measure: <strong>it was them. It was never me.</strong> That realization didn't arrive like a revelation. It arrived like a verdict being quietly overturned after decades in the wrong hands.</p>
-<p>So I went back for the one who was left there. The child. The teenager. The version of me who learned — early and thoroughly — to absorb blame that had never belonged to him. I went back and I made sure he knew. <strong>And I didn't leave him there again.</strong></p>
-<p>What came out the other side wasn't anger. It was something that felt, for the first time, like solid ground — the unshakeable knowledge that my worth was never the question, and that anyone who treated it as negotiable was wrong. Full stop.</p>
-<blockquote class="ry-pullquote">
-<p>Healing doesn't require forgiving what broke you.<br/>
-            It requires looking it in the eye and saying — clearly, without apology — <em>that should never have happened.</em><br/>
-            And then letting that truth decide what you allow from here.</p>
-</blockquote>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== WHERE GRIEF COMES IN (bridge to the grief page) ==================== -->
-        <section id="anav-grief">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Where Grief Comes In</span>
-                <div class="ry-prose">
-<p>When shame finally starts to lift, something else usually surfaces underneath it: <strong>grief</strong>. For the childhood you didn't get. For the years the mask cost you. For the person you might have been if you'd been allowed to be yourself from the start.</p>
-<p>That grief deserves more than a paragraph, so it has a page of its own.</p>
-                  <div class="ry-callout ry-callout--red">
-                    <span class="ry-callout__eyebrow">// Read Next</span>
-                    <p><strong>The Grief No One Sends Flowers For.</strong> Ambiguous loss, survivor's guilt, grieving the unlived life, and why it can be unfair and still be yours to carry forward.</p>
-                    <a class="ry-btn" href="grief-unlived-life">Grief &amp; the Unlived Life &rarr;</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SO, WHAT ABOUT YOU? ==================== -->
-        <section class="ry-recognise" id="anav-recognise">
-          <div class="ry-recognise__bg" style="background-image:url('images/webp/healthy-brain-bg.webp');" aria-hidden="true"></div>
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-recognise__grid">
-                  <div class="ry-recognise__intro">
-                    <span class="ry-section-eyebrow"><i>//</i> So, what about you?</span>
-<p>The false self is hard to spot — especially when you've worn it so long the mask and the face beneath it have started to feel like the same thing. Most people don't notice the mask. They notice what it costs: the exhaustion, the hollowness, the quiet and persistent sense that what's underneath isn't matching anything on the surface. The mask rarely comes off in a single dramatic moment. It starts by feeling heavy.
-</p><p>If addiction has one grim upside, it's this: eventually, it forces you to look. It dismantles enough of the scaffolding that you can't avoid what's underneath — what your life is actually built on, and what it's been missing all along.</p>
-<p>So how do you know if you're carrying one? Here are some signs the weight you've been holding was never really yours:</p>
-                  </div>
-                  <div class="ry-checklist">
-                    <h3 class="ry-checklist__title">Are you operating from a False Self?</h3>
-                    <ul>
-                      <li>You feel like a fraud even when you're succeeding — as if people are applauding someone who borrowed your name and got lucky.</li>
-                      <li>You shift to fit whoever you're with — not as a choice, but as a reflex you only catch after the fact, if at all.</li>
-                      <li>An inner critic runs constantly in the background — harsh, precise, and completely unmoved by any evidence that you're doing fine.</li>
-                      <li>Your own wants go vague the moment anyone asks — including yourself. Preferences, desires, opinions all seem just out of reach.</li>
-                      <li>You feel most like yourself only in solitude — and even then, only briefly before the noise finds you again.</li>
-                    </ul>
-                    <p class="ry-checklist__note">If any of that landed &mdash; you&rsquo;re not broken. You&rsquo;re someone who adapted to circumstances that made the mask necessary. And this moment, right here, is where that starts to change. <strong>Awareness isn&rsquo;t the whole path. But nothing on the path happens before it.</strong></p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== RECONNECTING ==================== -->
-        <section id="anav-reconnect">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-reconnect">
-                  <div class="ry-prose">
-                    <span class="ry-section-eyebrow"><i>//</i> Reconnecting with the Real You</span>
-<p>The way out isn't more performing. It isn't pushing harder through the discomfort. And it is absolutely not more shame — which has already had more than enough time at the controls.
-</p><p>Healing means getting genuinely curious about who you are when no one's watching and nothing's at stake. It means slowing down long enough to hear your own voice again — not the critic, not the version of you that learned to keep everyone comfortable, not the performer who got very good at reading the room. Just you. The one who's been waiting underneath all of that for longer than you probably realize.</p>
-<p>For those carrying complex trauma, having a therapist or professional alongside this process isn't optional extras — it's often the difference between circling the same drain and actually moving. You don't have to do this alone. More importantly: you probably shouldn't.</p>
-<p>For me, the path runs through writing... </p>
-                  </div>
-                  <div class="ry-reconnect__side">
-                    <article class="ry-reconnect__card">
-                      <h3>Start with Curiosity (No Action Required):</h3>
-                      <ul>
-                        <li><strong>Notice your "no."</strong> Don't say it out loud yet — just notice it...</li>
-                        <li><strong>Track your energy.</strong> What people, places, or conversations leave you depleted?</li>
-                        <li><strong>Ask "What do I want right now?"</strong> Start absurdly small...</li>
-                      </ul>
-                    </article>
-                    <article class="ry-reconnect__card ry-reconnect__card--offset">
-                      <h3>Take Small, Private Actions:</h3>
-                      <ul>
-                        <li><strong>Make one choice that's entirely for you.</strong> Play the song you actually want...</li>
-                        <li><strong>Revisit something you loved before the mask got heavy.</strong></li>
-                        <li><strong>Engage your hands.</strong> Do something tactile with no outcome attached.</li>
-                      </ul>
-                    </article>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== REIGNITING WHAT WAS BURIED ==================== -->
-        <section id="anav-integration">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Reigniting What Was Buried: A Personal Story of Integration</span>
-                <div class="ry-prose">
-                  <blockquote class="ry-pullquote">
-                    <p>Reclaiming your true self means uncovering what you were forced to silence. Here&rsquo;s what that looked like for me.</p>
-                  </blockquote>
-<p>Growing up, my brain ran on complexity. I took machines apart, mapped systems, found the inefficiency and removed it. That wasn't a hobby. It was the one place in the world where I made complete sense to myself.</p>
-<p>But complexity wasn't just unwelcome in a chaotic home — it was treated as a liability everywhere I went. School. Relationships. Work. I once had a boss pull me into a meeting because people were "frustrated" with me. Not my performance. Not my output. <em>My vocabulary.</em> It made them uncomfortable enough to escalate it. To make it a formal conversation. To sit across a desk and explain to me, with genuine concern, that the way I think was a problem for the room.</p>
-<p>Same message. Different rooms with better lighting:</p>
-<ul class="p-0 ry-hl">
-<li><em>"Stop overthinking."</em></li>
-<li><em>"Don't make things complicated."</em></li>
-<li><em>"You're trying too hard."</em></li>
-<li><em>"It's not that deep."</em></li>
-</ul>
-<p>Every environment. Every room. Every relationship. The instruction was always some version of the same thing: <strong>Be smaller. Be simpler. Be less.</strong> And I did. Because that's what trauma teaches with ruthless, patient efficiency — that the cost of taking up your full space is too high to keep paying.</p>
-                  <figure class="ry-figure ry-figure--side">
-                    <img src="images/webp/took-that-personally.webp" alt="And I took that personally" width="500" height="500" loading="lazy" decoding="async">
-                    <figcaption>
+              <div class="v3-grid v3-media sh-answer">
+                <figure>
+                  <img src="images/webp/took-that-personally.webp" width="500" height="500" alt="They said I couldn’t outsmart my addiction … and I took that personally." loading="lazy" decoding="async">
+                  <figcaption>
+                    <details>
+                      <summary>Image credit</summary>
                       <p class="ry-attribution">The image references the &ldquo;and I took that personally&rdquo; meme, originating from <em>The Last Dance</em> (ESPN/Netflix, 2020), modified here for commentary on recovery and cognitive agency. Michael Jordan is not affiliated with or endorsing this site or its content in any way.</p>
-                      <div class="ry-attribution"><p>*Modified image used solely to illustrate a behavioural pattern in the context of addiction recovery education — not to reproduce, distribute, or substitute for the original work. All rights remain with the respective copyright holders.</p></div>
-                    </figcaption>
-                  </figure>
-<p>In recovery, it found a sharper edge. The line that followed me the longest — delivered not with cruelty but with the confidence of someone who had decided their experience was also the blueprint for mine: <em class="ry-hl">"You can't outthink your addiction. Look where all that thinking got you."</em>
-</p><p>What it really meant was: <em>"I couldn't think my way out of this — so I've decided that thinking is the enemy. And since you're here too, that must apply to you as well."</em> It came out like a ceiling being installed. And I nearly let them put it in.</p>
-<p>What I understand now — and what took far too long to land — is that none of it had anything to do with my capacity. It was a reflection of theirs. My way of moving through the world unsettled people who needed things to stay contained. So I did what shame had trained me to do with years of reliable practice: I shrank. I softened. I played dumb. I made myself smaller so other people could feel less threatened. It kept the peace. <strong>The cost was everything I actually was.</strong></p>
-<p>Real integration meant going back into the wreckage and pulling those parts out by hand. The analytical mind. The pattern-seeker. The part that needs to understand the architecture beneath the surface before trusting <strong><em>anything</em></strong> built on top of it. These were never the problem. They were always the foundation. <strong>My foundation.</strong> The thing that — when I finally stopped apologizing for it — turned out to be exactly what recovery required.</p>
-                  <div class="ry-clear"></div>
-<p>So when they told me I was overthinking my own recovery. When they insisted it was simple — just work the steps, don't complicate it. When they treated curiosity like arrogance and depth like a character defect. When they said I'd never outthink something as big as addiction —
-</p><p>They were wrong. Not because I'm exceptional. Because they were applying their answer to my question — and those were never the same question. The thinking didn't cause the addiction. The unexamined pain did. And thinking — rigorously, honestly, without flinching — was exactly how I found my way through it. <strong>The mind they kept telling me to distrust was the one that ultimately saved me.</strong></p>
-<p>I listened quietly when they said it. And in that quiet, something solid came back online — not a new operating system. Not a better one. <strong>The original.</strong> The one that had been running in the background all along, waiting to be trusted again.</p>
-<p>I didn't accept their version of me.</p>
-<p><strong class="ry-hl">I stopped abandoning my own.</strong></p>
+                      <div class="ry-attribution"><p>*Modified image used solely to illustrate a behavioural pattern in the context of addiction recovery education, not to reproduce, distribute, or substitute for the original work. All rights remain with the respective copyright holders.</p></div>
+                    </details>
+                  </figcaption>
+                </figure>
+                <div>
+                  <p>Be smaller. Be simpler. Be less.</p>
+                  <p>And I did. I shrank. I softened. I played dumb. It kept the peace. The cost was everything I actually was.</p>
+                  <p>The analytical mind. The pattern-seeker. The part that needs to understand the architecture beneath the surface before trusting anything built on top of it.</p>
+                  <p>For me, thinking rigorously, honestly, without flinching, was exactly how I found my way through it.</p>
+                  <p class="v3-punch">The mind they kept telling me to distrust was the one that ultimately saved me.</p>
                 </div>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== YOU ARE NOT THE MASK ==================== -->
-        <section class="ry-finalword" id="closing">
-          <div class="ry-finalword__bg" style="background-image:url('images/webp/trauma-bg.webp');"></div>
-          <div class="ry-finalword__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <div class="ry-finalword__panel ry-prose text-center">
-                  <span class="ry-section-eyebrow" style="justify-content:center;">Our False Self</span>
-                  <h2 class="ry-eyebrow-h" style="justify-content:center;">You Are Not the Mask</h2>
-<p>The mask wasn't a flaw. It was a feat of engineering — built under pressure, in real time, by someone who had no other options and no one showing them a better way. That performer, that chameleon, that unshakeable "strong one" — it read every room correctly. It adapted to conditions that had no business existing. It kept you alive in places that had no business asking that of you.</p><p>
-            You don't tear that apart. You don't punish it for existing. You sit with it — and you show it, slowly, with evidence, that the danger has passed. That the strategies it built to keep you safe in that environment don't have to run the whole show anymore. That you are finally safe enough to lead yourself.</p><p>
-            Integration, not elimination. All parts of you, finally working in the same direction.</p><p>
-            Because you are not your trauma response. You are not the mask you wore to survive it. You are the one underneath — who held on, who remembered, and who was always <strong>worth fighting for.</strong>
-</p>
-                </div>
+          <section id="anav-recognise" class="ry-recognise">
+            <div class="ry-recognise__bg" style="background-image:url('images/webp/healthy-brain-bg.webp')" aria-hidden="true"></div>
+            <div class="v3-wrap v3-section v3-grid sh-reflect">
+              <div>
+                <div class="v3-kicker">07 &nbsp; / &nbsp; What about you?</div>
+                <h2>“I don’t care. You pick.”</h2>
+                <p>Sometimes you genuinely couldn’t care less what’s for dinner. Fair enough.</p>
+                <p>Sometimes you knew exactly what you wanted until you saw the look on the other person’s face.</p>
+                <p>Do you catch yourself shifting to fit whoever you’re with? Do you feel like a fraud even when you’re succeeding, as if people are applauding someone who borrowed your name and got lucky?</p>
+                <p>I can’t tell you what’s behind it for you. But it’s worth getting curious about what it’s costing you now.</p>
+              </div>
+              <div id="anav-reconnect" class="ry-checklist">
+                <h3>Start absurdly small.</h3>
+                <ul>
+                  <li>Notice your “no.” You don’t have to say it out loud, especially if it wouldn’t be safe.</li>
+                  <li>When you’ve got the car to yourself, play the song you actually want to hear.</li>
+                  <li>What did you love doing before the mask got heavy? Give yourself ten minutes with it. You don’t have to be any good at it.</li>
+                </ul>
+                <p class="v3-punch">For me, the path runs through writing.</p>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center text-center">
-              <div class="col-12 col-lg-8">
-                <h2 class="ry-eyebrow-h" style="margin-bottom:12px;justify-content:center;">Where to Next?</h2>
-                <p class="ry-lede" style="color:rgba(255,255,255,0.66) !important;">Follow the next step in order, or branch out into related topics.</p>
+          <section id="closing" class="sh-close">
+            <div class="v3-wrap v3-narrow v3-section">
+              <h2>The mask was a feat of engineering.</h2>
+              <p>Built under pressure, in real time, by someone who had no other options and no one showing them a better way.</p>
+              <p>That ability to read a room might be something you’d like to keep. It’d just be nice to count yourself as one of the people in it.</p>
+              <p class="v3-quote v3-callout">I didn’t accept their version of me.<br>I stopped abandoning my own.</p>
+              <div id="anav-grief">
+                <p>Your pain isn’t a punishment. It’s a compass, pointing back to the person you were wired to be and the life you can still build.</p>
+          <p>And then there’s the grief. For the years the mask cost you. For the person you might have been if you’d been allowed to be yourself from the start.</p>
+                <p>That grief deserves more than a paragraph, so it has <a href="grief-unlived-life">a page of its own →</a></p>
               </div>
             </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="grief-unlived-life">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">Grieving What Never Was</div>
-                    <p>The grief no one sends flowers for, and why it can be unfair and still be yours to carry.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="attachment">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Your First Blueprint</div>
-                    <p>Early bonds wire how you experience safety, love, and connection forever.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="toxic-stress">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Toxic Stress</div>
-                    <p>How chronic adversity rewires the developing brain from the inside out.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="identity-values-and-beliefs">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Who Are You, Really?</div>
-                    <p>Rebuilding identity, values, and beliefs trauma dismantled from inside out.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-winnicott-1960">Winnicott, D. W. (1960). <strong>Ego distortion in terms of true and false self.</strong> In <em>The Maturational Processes and the Facilitating Environment</em> (1965). International Universities Press. The foundational psychoanalytic paper describing how the True Self — the authentic, spontaneous self connected to genuine experience — retreats when early caregiving fails to respond to the infant's real signals. The False Self develops as a compliant surface adaptation, concealing the True Self to preserve the relationship. Directly substantiates the page's core framework of identity as an adaptive construction under threat. <a href="https://www.goodreads.com/book/show/59741066-ego-distortion-in-terms-of-true-and-false-self" rel="noopener" target="_blank">View Volume on Goodreads</a></li>
-                  <li id="ref-schore-2003">Schore, A. N. (2003). <strong>Affect Dysregulation and Disorders of the Self.</strong> Norton. Neurobiologically-grounded developmental theory demonstrating that emotional attunement between caregiver and infant is the mechanism through which the right hemisphere — responsible for emotional processing and self-regulation — develops. Disrupted attunement produces affect dysregulation and a fragmented, incoherent sense of self at the neurological level, grounding the False Self framework in measurable developmental biology. <a href="https://www.goodreads.com/book/show/1793294.Affect_Dysregulation_and_Disorders_of_the_Self" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-brown-2012">Brown, B. (2012). <strong>Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead.</strong> Penguin Random House. Research-based examination of how shame — the internalized belief that one is fundamentally flawed rather than that one did something wrong — drives disconnection and the suppression of the authentic self, directly paralleling this page's description of shame as the mortar holding the False Self in place. <a href="https://www.goodreads.com/book/show/13588356-daring-greatly" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-bradshaw-1988">Bradshaw, J. (1988). <strong>Healing the Shame That Binds You.</strong> Health Communications. Links toxic childhood shame — the internalized message that one is defective at the core — to the construction of a False Self and lifelong patterns of self-abandonment, people-pleasing, and compulsive behavior as attempts to manage the unbearable belief that the real self is unacceptable. <a href="https://www.goodreads.com/book/show/98399.Healing_the_Shame_that_Binds_You" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-walker-2013">Walker, P. (2013). <strong>Complex PTSD: From Surviving to Thriving.</strong> Azure Coyote. Explores trauma-driven identity loss and the fawn response as a False Self adaptation — the habitual suppression of authentic needs, feelings, and reactions in exchange for safety, belonging, or the avoidance of conflict that characterizes relational environments where being real is dangerous. <a href="https://www.pete-walker.com/complex_ptsd_book.html" rel="noopener" target="_blank">View on Author Site</a></li>
-                  <li id="ref-vanderkolk-2014">Van der Kolk, B. A. (2014). <strong>The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma.</strong> Viking. Grounds the page's argument that False Self adaptations are not psychological abstractions but somatic realities — showing how trauma reshapes the body and nervous system in ways that make authentic self-expression feel genuinely dangerous, and why recovery involves the body learning safety as much as the mind. <a href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-porges-2011">Porges, S. W. (2011). <strong>The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-Regulation.</strong> Norton. Explains the neurophysiological basis for shutdown, compliance, and appeasement as survival strategies — how chronic threat states recruit the autonomic nervous system into modes that suppress authentic expression, giving the False Self its biological substrate. <a href="https://www.goodreads.com/book/show/9939396-the-polyvagal-theory" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-herman-1992">Herman, J. L. (1992). <strong>Trauma and Recovery: The Aftermath of Violence — from Domestic Abuse to Political Terror.</strong> Basic Books. Foundational trauma text emphasizing identity disruption, shame, and relational repair as central to healing — including the role that bearing witness and being believed plays in allowing the authentic self to re-emerge from behind the adaptive persona built for survival. <a href="https://www.goodreads.com/book/show/542700.Trauma_and_Recovery" rel="noopener" target="_blank">View on Goodreads</a></li>
-                </ol>
-                <p class="ry-sources-note">These references provide the foundational psychological and neurobiological context for the concepts of the False Self and toxic shame. They are for educational context, not medical advice.</p>
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; sources</div>
+              <h2>What the research says about shame</h2>
+              <details>
+                <summary>Where did the idea of a false self come from?</summary>
+                <p id="ref-winnicott-1960">In his 1960 paper, D. W. Winnicott described how going along with what others expect can protect a more vulnerable, spontaneous self.</p>
+                <p>It’s a lens, not a diagnosis. Everybody acts a little differently around their boss than their best friend. That on its own doesn’t mean anything happened to you.</p>
+                <a href="https://doi.org/10.1093/med:psych/9780190271381.003.0023" target="_blank" rel="noopener">Winnicott’s chapter abstract at Oxford Academic ↗</a>
+              </details>
+              <details>
+                <summary>What’s the difference between guilt and shame?</summary>
+                <p>One useful distinction is where the attention goes. Guilt might sound like “I hurt someone.” Shame might sound like “I’m a terrible person.” There’s overlap, and a single experience can bring up both.</p>
+                <p>If you hurt someone, a more useful question may be “What can I do about the harm I caused?” If someone hurt you, feeling ashamed doesn’t make you responsible for what they did.</p>
+                <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/" target="_blank" rel="noopener">Tangney and colleagues on guilt and shame ↗</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6143989/" target="_blank" rel="noopener">A closer look at the distinction ↗</a></p>
+              </details>
+              <details>
+                <summary>Does shame lead to more substance use?</summary>
+                <p>Luoma and colleagues pooled 42 studies. They found a small link between shame and the problems that come with using, but no overall link between shame and how much people used. Over months or years, shame didn’t reliably predict later use.</p>
+                <p>So I won’t pretend the research proves my spiral is everyone’s. It’s mine. What the studies do show is that shame travels with the damage, and that’s reason enough to take it seriously.</p>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/30856404/" target="_blank" rel="noopener">Read the systematic review on PubMed ↗</a>
+              </details>
+              <details>
+                <summary>What else can I read?</summary>
+                <p>These books offer different perspectives on shame, relationships and trauma. Some are clinical theories, others are written for people working through their own experiences.</p>
+                <ul class="sh-books">
+                  <li id="ref-schore-2003">Schore, A. N. (2003). <a href="https://www.goodreads.com/book/show/1793294.Affect_Dysregulation_and_Disorders_of_the_Self" target="_blank" rel="noopener">Affect Dysregulation and Disorders of the Self ↗</a></li>
+                  <li id="ref-brown-2012">Brown, B. (2012). <a href="https://www.goodreads.com/book/show/13588356-daring-greatly" target="_blank" rel="noopener">Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead ↗</a></li>
+                  <li id="ref-bradshaw-1988">Bradshaw, J. (1988). <a href="https://www.goodreads.com/book/show/98399.Healing_the_Shame_that_Binds_You" target="_blank" rel="noopener">Healing the Shame That Binds You ↗</a></li>
+                  <li id="ref-walker-2013">Walker, P. (2013). <a href="https://www.pete-walker.com/complex_ptsd_book.html" target="_blank" rel="noopener">Complex PTSD: From Surviving to Thriving ↗</a></li>
+                  <li id="ref-vanderkolk-2014">Van der Kolk, B. A. (2014). <a href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score" target="_blank" rel="noopener">The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma ↗</a></li>
+                  <li id="ref-porges-2011">Porges, S. W. (2011). <a href="https://www.goodreads.com/book/show/9939396-the-polyvagal-theory" target="_blank" rel="noopener">The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-Regulation ↗</a></li>
+                  <li id="ref-herman-1992">Herman, J. L. (1992). <a href="https://www.goodreads.com/book/show/542700.Trauma_and_Recovery" target="_blank" rel="noopener">Trauma and Recovery: The Aftermath of Violence — from Domestic Abuse to Political Terror ↗</a></li>
+                </ul>
+              </details>
+              <div class="v3-actions">
+                <button type="button" data-v3-print hidden>Print or save as PDF</button>
+                <a class="v3-top" href="#page-hero">Back to top ↑</a>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
+          <nav class="v3-wrap sh-next" id="where-next" aria-label="Related reading">
+            <a class="ry-reveal" data-reveal="up" href="grief-unlived-life"><span>Up next</span>Grief &amp; the Unlived Life →</a>
+            <a class="ry-reveal" data-reveal="up" style="--i:1" href="attachment"><span>Explore</span>Attachment →</a>
+            <a class="ry-reveal" data-reveal="up" style="--i:2" href="toxic-stress"><span>Explore</span>Toxic Stress →</a>
+            <a class="ry-reveal" data-reveal="up" style="--i:3" href="identity-values-and-beliefs"><span>Explore</span>Who Are You, Really? →</a>
+          </nav>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -725,56 +671,7 @@
   <script src="assets/js/ry-nav-fit.js"></script>
 
   <!-- Recover-You custom scripts -->
-  <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
+  <script src="assets/js/ry-v3.js"></script>
 
   <script>
     /* Magnetic CTA hover */

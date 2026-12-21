@@ -13,23 +13,23 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>The Problem with AA: Evolving Beyond One-Size-Fits-All | Recover-You</title>
+  <title>Beyond the Big Book | When AA Doesn’t Fit | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="Respect for the history, but a clear-eyed look at the limits. Discover why 12-step models often fail trauma survivors and how to integrate science into your recovery.">
+  <meta name="description" content="A personal essay by Austan Sloan for anyone who gave AA an honest try and came away blaming themselves. What helped, where the Steps hurt and why I still go sometimes.">
   <meta name="keywords" content="problem with AA, limits of the 12 steps, AA and trauma, powerlessness, character defects, fourth step, trauma-informed addiction treatment, MAT, EMDR, evidence-based recovery">
 
-  <meta property="og:title" content="What Worked in 1945 Won&rsquo;t Win Today&rsquo;s War">
-  <meta property="og:description" content="Respect for the history, a clear-eyed look at the limits. Why the 12-step model often fails trauma survivors.">
+  <meta property="og:title" content="Beyond the Big Book | When AA Doesn’t Fit | Recover-You">
+  <meta property="og:description" content="A personal essay by Austan Sloan for anyone who gave AA an honest try and came away blaming themselves. What helped, where the Steps hurt and why I still go sometimes.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/problem-with-aa">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="The Problem with AA | Recover-You">
-  <meta name="twitter:description" content="You are not broken. You are not resisting. You are not the problem.">
+  <meta name="twitter:title" content="Beyond the Big Book | When AA Doesn’t Fit | Recover-You">
+  <meta name="twitter:description" content="A personal essay by Austan Sloan for anyone who gave AA an honest try and came away blaming themselves. What helped, where the Steps hurt and why I still go sometimes.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/problem-with-aa">
@@ -59,15 +59,175 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .fellowship { --gold:#e8ba80; }
+    .fellowship .on-paper { display:none; }
+    .fellowship :is(section,header)[tabindex="-1"]:focus { outline:none; }
+    .fellowship .v3-hero {
+      --v3-title-size:clamp(84px,8.2vw,125px);
+      --v3-crop:right center / max(74vw,935px) auto;
+      --v3-shade:#09090a 26%,#09090af5 33%,#09090ad4 43%,#09090a40 58%,transparent 68%;
+      --v3-edges:linear-gradient(0deg,#09090a 0%,transparent 23%,transparent 82%,#09090a 100%);
+      min-height:clamp(720px,56vw,900px); padding:136px 0 80px;
+    }
+    .fellowship h1 { margin:0 0 24px; }
+    .fellowship .preface { max-width:min(47%,495px); border-left:2px solid var(--gold); padding-left:22px; }
+    .fellowship .preface .v3-deck { font:900 12px/1.35 Lato,Arial,sans-serif; text-transform:uppercase; color:var(--gold); letter-spacing:.16em; margin-bottom:9px; }
+    .fellowship .preface .v3-intro { max-width:none; line-height:1.45; margin-bottom:9px; text-wrap:pretty; color:#eeeded; }
+    .fellowship .v3-links { margin-top:28px; gap:12px 24px; }
+    .fellowship .v3-links a { text-shadow:0 1px 4px #000; }
+    .fellowship .v3-narrow h3 { margin:1.6em 0 .62em; font-size:clamp(23px,2.1vw,29px); }
+    .fellowship .v3-narrow p a { font-size:inherit; text-decoration-thickness:1px; text-underline-offset:4px; }
+    .fellowship .reading-note { border-top:1px solid #373639; margin-top:32px; padding-top:20px; font-size:16px; color:#bebdc1; }
+    .fellowship .chapter { background:linear-gradient(105deg,#191511,#111112 80%); }
+    .fellowship :is(.chapter,#anav-credits) .v3-kicker, .fellowship .room h3 { color:var(--gold); }
+    .fellowship .room { margin:42px auto; display:grid; grid-template-columns:1fr 1fr; max-width:960px; gap:32px 6%; }
+    .fellowship .room > div { border-top:1px solid #805e3c; padding-top:21px; }
+    .fellowship .room h3 { margin-bottom:10px; }
+    .fellowship :is(#anav-credits,#anav-fury,#anav-safety) > .v3-narrow { margin-inline:auto; }
+    .fellowship .v3-punch { margin-top:1.1em; }
+    .fellowship #anav-safety .v3-quote { margin-block:1.05em; }
+    .fellowship .options { margin-top:44px; padding:26px 0 0; border-top:1px solid #555; }
+    .fellowship .options h3 { margin-top:0; font-size:22px; color:var(--gold); }
+    .fellowship .options p { font-size:17px; }
+    .fellowship #where-next h2 a { font:inherit; text-decoration:none; letter-spacing:inherit; display:inline-block; }
+    .fellowship #where-next h2 span { color:var(--accent); }
+    @media (min-width:1660px) {
+      .fellowship .v3-hero { --v3-crop:left calc(50% + 300px) center / 1350px auto; --v3-shade:#09090a calc(50% - 370px),#09090ae8 calc(50% - 150px),transparent calc(50% + 185px),transparent calc(50% + 670px),#09090a calc(50% + 970px); }
+    }
+    @media (max-width:1100px) {
+      .fellowship .v3-hero { --v3-crop:left 22vw center / 94vw auto; --v3-shade:#09090a 22%,#09090aec 38%,#09090ab8 50%,transparent 64%; }
+      .fellowship .preface { max-width:55%; }
+      .fellowship .v3-links { display:grid; grid-template-columns:1fr 1fr; max-width:min(365px,54%); gap:10px; }
+      .fellowship .v3-links a { justify-content:center; border-radius:3px; font-size:15px; }
+      .fellowship .v3-links a:not(:first-child) { background:#212123; }
+    }
+    @media (max-width:800px) {
+      .fellowship .v3-hero { --v3-title-size:min(16.6vw,96px); --v3-overlay:linear-gradient(180deg,#000 0,#0004 54px,transparent 95px,transparent 46vw,#09090a calc(67vw + 50px)); background-position:center,center top 50px; background-size:cover,100% auto; padding-block:calc(55vw + 48px) 22px; min-height:0; }
+      .fellowship h1 { margin:0 0 18px; }
+      .fellowship .preface, .fellowship .v3-links { max-width:100%; }
+      .fellowship .preface { padding-left:15px; }
+      .fellowship .v3-hero .v3-kicker { letter-spacing:.1em; font-size:11px; margin-bottom:12px; }
+      .fellowship .v3-hero .v3-kicker span { padding-left:8px; margin-left:6px; }
+      .fellowship .v3-links { margin-top:20px; gap:8px; }
+      .fellowship .room { grid-template-columns:1fr; gap:24px; margin-block:30px; }
+      .fellowship #why, .fellowship #anav-credits, .fellowship #anav-bridge { padding-top:70px; }
+      .fellowship #anav-safety .v3-section { padding-top:70px; }
+    }
+    @media (max-width:410px) {
+      .fellowship .v3-links a { font-size:13px; }
+      .fellowship .v3-hero .v3-kicker { font-size:10px; }
+    }
+    /* Keep motion between the photographs and reading layer. */
+    @media screen {
+      .fellowship .aa-field { position:relative; isolation:isolate; }
+      .fellowship .aa-dust { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:0; }
+      .fellowship .aa-field .v3-wrap { position:relative; z-index:1; }
+      .fellowship .aa-switch { position:absolute; bottom:30px; right:4%; z-index:2; padding:10px 16px; min-height:42px; color:#f4dfc7; background:#100c09cc; border:1px solid #e8ba8066; font:700 13px/1.2 Lato,Arial,sans-serif; border-radius:28px; display:flex; align-items:center; gap:8px; cursor:pointer; }
+      .fellowship .aa-switch[hidden] { display:none; }
+      .fellowship .aa-switch:hover { color:white; border-color:#ebc089; }
+      .fellowship .aa-switch svg { height:14px; width:14px; fill:currentColor; }
+      .fellowship .aa-plain { background:#000; }
+      .fellowship .aa-outro { background:#101418; }
+      .fellowship .aa-illustrated { background:#0e0d0c; }
+      .fellowship .aa-dust { opacity:.78; }
+      .fellowship .aa-scene .aa-dust { mask-image:linear-gradient(90deg,transparent 35%,#000 66%); }
+      .fellowship .aa-scene[data-air="coffee"] .aa-dust { mask-image:linear-gradient(90deg,#000 28%,transparent 61%); }
+      .fellowship .aa-scene { position:relative; display:flex; align-items:center; min-height:clamp(420px,35vw,560px); }
+      .fellowship .aa-photo { position:absolute; height:100%; width:min(67vw,1100px); max-width:none; right:max(0px,50% - 850px); object-fit:cover; pointer-events:none; z-index:-1; mask-image:linear-gradient(90deg,transparent,#000 47%,#000 96%,transparent),linear-gradient(0deg,transparent,#000 20%,#000 80%,transparent); mask-composite:intersect; }
+      .fellowship .aa-copy.v3-narrow { margin:0; width:49%; max-width:580px; }
+      .fellowship [data-air="coffee"] .aa-photo { left:max(0px,50% - 740px); width:min(53vw,770px); object-position:center 48%; mask-image:linear-gradient(90deg,transparent,#000 12%,#000 60%,transparent 99%),linear-gradient(0deg,transparent,#000 22%,#000 82%,transparent); }
+      .fellowship [data-air="coffee"] .aa-copy { margin-left:auto; }
+      .fellowship [data-air="coffee"].aa-scene { min-height:clamp(470px,38vw,590px); }
+      .fellowship [data-air="inventory"] .aa-photo { width:min(57vw,920px); object-position:55% center; }
+      .fellowship [data-air="inventory"] .aa-copy { width:52%; }
+      .fellowship .aa-follow { margin-top:clamp(26px,3.2vw,50px); }
+      .fellowship .aa-follow > .v3-quote:first-child { margin-top:0; }
+      .fellowship .room { margin-top:0; }
+      .fellowship .room > div { border-image:linear-gradient(90deg,#daad71,#69482d 63%,#322b22) 1; }
+      .fellowship #anav-bridge { background:radial-gradient(ellipse 50% 53% at 98% 28%,#0e24378c,transparent),#09090a; }
+      .fellowship [data-air="doorway"] .aa-photo { object-position:67% 50%; }
+      .fellowship [data-air="doorway"].aa-scene { min-height:clamp(490px,42vw,675px); }
+      .fellowship [data-air="doorway"] .aa-copy { width:46%; }
+      .fellowship [data-air="doorway"] .v3-kicker { color:var(--gold); }
+      .fellowship #why .v3-quote { border-color:var(--gold); }
+      .fellowship #anav-bridge .v3-quote { border-color:var(--gold); }
+    }
+    @media screen and (max-width:1659px) {
+      .fellowship [data-air] .aa-photo { mask-image:linear-gradient(90deg,transparent,#000 48%),linear-gradient(0deg,transparent,#000 20%,#000 80%,transparent); }
+      .fellowship [data-air="coffee"] .aa-photo { mask-image:linear-gradient(90deg,#000 56%,transparent),linear-gradient(0deg,transparent,#000 22%,#000 82%,transparent); }
+    }
+    @media screen and (max-width:1040px) {
+      .fellowship .aa-copy h2 { font-size:clamp(30px,3.75vw,39px); }
+      .fellowship .aa-scene .aa-copy { width:50%; }
+      .fellowship [data-air="inventory"] .aa-photo { object-position:45% 50%; }
+      .fellowship [data-air="doorway"] .aa-photo { width:61%; object-position:63% center; }
+    }
+    @media screen and (max-width:800px) {
+      .fellowship .aa-switch { top:66px; right:5%; bottom:auto; min-height:38px; font-size:12px; padding:8px 11px; }
+      .fellowship :is(#anav-credits,#anav-shortfalls,#anav-bridge) { padding-top:34px; }
+      .fellowship .aa-scene[data-air] .aa-dust { mask-image:linear-gradient(#000 0,transparent min(69vw,395px)); }
+      .fellowship .aa-scene[data-air="coffee"] .aa-dust { mask-image:linear-gradient(#000 0,#000 min(45vw,245px),transparent min(85vw,470px)); }
+      .fellowship [data-air].aa-scene { display:block; min-height:0; }
+      .fellowship [data-air].aa-scene .aa-photo { position:relative; display:block; width:100%; height:min(69vw,395px); mask-image:linear-gradient(0deg,transparent,#000 24%,#000 77%,transparent 100%); }
+      .fellowship [data-air="coffee"].aa-scene .aa-photo { height:min(85vw,470px); object-position:50% 52%; }
+      .fellowship [data-air].aa-scene .aa-copy { width:100%; max-width:720px; margin:12px auto 0; }
+      .fellowship .aa-follow { margin-top:24px; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .fellowship .aa-switch, .fellowship .aa-dust { display:none!important; }
+    }
+    @media print {
+      .fellowship .aa-wrap, .fellowship .aa-scene, .fellowship .aa-scene > .v3-wrap, .fellowship .aa-follow { display:contents; }
+    }
+    @media print {
+      @page { margin:.65in .75in .7in; }
+      .fellowship #where-next, .fellowship .v3-actions { display:none!important; }
+      .fellowship .v3-section, .fellowship .v3-hero, .fellowship #why, .fellowship #anav-safety .v3-section, .fellowship #anav-credits, .fellowship #anav-bridge { min-height:0; padding:0!important; }
+      .fellowship #why { margin-top:24pt; }
+      .fellowship .on-paper { display:inline; }
+      .fellowship #why .reading-note { margin-top:14pt; padding-top:10pt; font-size:10.5pt; }
+      .fellowship .v3-hero .v3-wrap::before { content:""; display:block; height:107pt; background:url('images/webp/ry-beyond-the-big-book.webp') center 69% / cover no-repeat!important; print-color-adjust:exact; -webkit-print-color-adjust:exact; margin-bottom:15pt; }
+      .fellowship .v3-kicker { font:bold 9pt/1.3 Arial,sans-serif; letter-spacing:.11em; margin-bottom:8pt; }
+      .fellowship .v3-hero .v3-kicker span { display:none; }
+      .fellowship h1 br { display:none; }
+      .fellowship h1 { font:bold 32pt/1.1 Arial,sans-serif; text-transform:none; margin:0 0 17pt; }
+      .fellowship .preface { padding-left:13pt; border-color:#ab1619; max-width:none; }
+      .fellowship .preface .v3-deck { font:bold 10pt/1.2 Arial,sans-serif; margin-bottom:6pt; }
+      .fellowship h2 { font:bold 21pt/1.16 Arial,sans-serif; margin:0 0 12pt; }
+      .fellowship .v3-narrow h3, .fellowship h3 { font:bold 14pt/1.15 Arial,sans-serif; margin:13pt 0 6pt; }
+      .fellowship p, .fellowship .options p, .fellowship .preface .v3-intro, .fellowship .v3-narrow p a { font:11.5pt/1.36 Arial,sans-serif; margin:0 0 8pt; }
+      .fellowship .v3-quote, .fellowship #anav-safety .v3-quote, .fellowship .v3-punch { font:bold 15pt/1.25 Arial,sans-serif; margin:13pt 0; }
+      .fellowship .v3-callout { padding-left:12pt; border-color:#ab1619; }
+      .fellowship :is(#anav-fury,#anav-credits,#anav-shortfalls,#anav-safety,#anav-bridge,#sources) { break-before:page; }
+      .fellowship .room { display:grid; grid-template-columns:1fr 1fr; gap:8pt 20pt; margin:10pt 0; }
+      .fellowship .room > div { padding:0; border-color:#777; }
+      .fellowship .room h3 { font-size:12pt; margin:6pt 0 3pt; }
+      .fellowship .room p, .fellowship :is(#anav-credits,#anav-cochrane) p { font:10.5pt/1.26 Arial,sans-serif; margin-bottom:5pt; }
+      .fellowship #anav-cochrane { margin-top:14pt; }
+      .fellowship #anav-cochrane .v3-punch { font-weight:bold; font-size:12pt; }
+      .fellowship .options { margin:14pt 0 0; padding:0; }
+      .fellowship .options p { font-size:10.5pt; }
+      .fellowship #anav-safety p { font:10.8pt/1.23 Arial,sans-serif; margin:0 0 6pt; }
+      .fellowship #anav-safety .v3-quote { font:bold 13pt/1.25 Arial,sans-serif; margin:9pt 0; }
+      .fellowship #anav-safety h3 { margin:10pt 0 5pt; }
+      .fellowship #anav-bridge p:not(.v3-punch,.v3-quote) { font-size:11pt; line-height:1.31; }
+      .fellowship #sources summary { font:bold 13pt/1.15 Arial,sans-serif; padding:10pt 0 5pt; }
+      .fellowship #sources details[open] { padding-bottom:8pt; }
+      .fellowship #sources details p, .fellowship #sources details a { font:11pt/1.3 Arial,sans-serif; margin-bottom:5pt; }
+      .fellowship a, .fellowship #sources details a { text-decoration:underline; text-decoration-color:#777; text-underline-offset:2px; }
+      .fellowship a[href^="https"]::after { content:none; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "What Worked in 1945 Won't Win Today's War",
-    "description": "A clear-eyed look at where the 12-step model falls short for trauma survivors, what it genuinely gets right, and the modern tools that did not exist in 1939.",
+    "headline": "Beyond the Big Book",
+    "description": "A personal essay by Austan Sloan for anyone who gave AA an honest try and came away blaming themselves. What helped, where the Steps hurt and why I still go sometimes.",
     "url": "https://recover-you.ca/problem-with-aa",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -92,7 +252,7 @@
       <div class="mcurtain ry-mcurtain-single">
         <div class="ry-curtain-inner">
           <img class="ry-curtain-logo" src="images/webp/recover-you-logo-white.webp" alt="Recover-You" width="600" height="200">
-          <span class="ry-curtain-title">THE PROBLEM WITH AA</span>
+          <span class="ry-curtain-title">BEYOND THE BIG BOOK</span>
         </div>
       </div>
     </section>
@@ -184,7 +344,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -252,429 +411,230 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero" data-hero-particles="glass">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/dogma-shattering-glass-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Rethinking Recovery</span>
-              <h1 class="ry-page-hero__title">What Worked in 1945 Won&rsquo;t Win Today&rsquo;s War</h1>
-              <p class="ry-page-hero__sub">Real recovery runs on connection, science, and what we actually know now, not on the ceiling of what 1939 could imagine.</p>
-            </div></div>
+        <article class="v3 fellowship" aria-labelledby="article-title">
+          <header class="v3-hero aa-field" data-air="hall" id="page-hero" tabindex="-1" style="background-image:var(--v3-overlay),url('images/webp/ry-beyond-the-big-book.webp')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; Opinion <span>10 min read</span></div>
+              <h1 id="article-title">Beyond the <br><em>Big Book</em></h1>
+              <div class="preface">
+                <p class="v3-deck">Before you read this</p>
+                <p class="v3-intro"><strong>If Alcoholics Anonymous is helping you, keep going.</strong> I have no interest in talking you out of something that’s keeping you alive.</p>
+                <p class="v3-intro">I’m going to be blunt about parts of AA. I’m writing for the person who gave it everything they had, walked out feeling worse and went home wondering what the hell was wrong with them.</p>
+              </div>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#why">Read on ↓</a><a href="#anav-credits">What AA gets right</a><a href="#anav-safety">The Steps</a><a href="#sources">Sources &amp; PDF</a>
+              </nav>
+            </div>
+            <button class="aa-switch v3-screen" type="button" hidden>
+              <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M4 2h3v12H4zM10 2h3v12h-3z"/></svg>
+              <span>Pause motion</span>
+            </button>
+          </header>
+          <div class="aa-wrap aa-plain">
+            <section id="why" class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">A word to the person still trying</div>
+              <h2>I wanted it to work, too.</h2>
+              <p>Maybe you’ve worked the Steps. Tried to surrender. Opened up in rooms full of strangers. Repeated the slogans until they went hollow in your mouth.</p>
+              <p>And sitting three chairs down from you is somebody who means every word when they tell you AA saved their life.</p>
+              <p>I believe them. What bothers me is how quickly we can go from believing that person to questioning the honesty, willingness or effort of the person sitting three chairs over.</p>
+              <p>I’ve known more people than I can count who went into AA wanting desperately for it to work and came out convinced there was something defective about them because it didn’t. I was one of them.</p>
+              <p class="v3-quote v3-callout">If you’re telling me you tried and it didn’t work for you, I believe you, too.</p>
+              <p>You don’t owe me a list of how many meetings you went to, how many sponsors you had or how many times you went back through the Steps before you’re allowed to say that. A poor fit doesn’t mean you’re broken or in denial.</p>
+              <p class="reading-note">Further down I talk about childhood abuse and my experience with Step Four. <a class="v3-screen" href="#anav-bridge">Skip ahead to what helped me</a><span class="on-paper">You can skip that section and pick up again at “I still walk into those rooms sometimes.”</span></p>
+            </section>
           </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-          <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
-        </section>
 
-        <!-- ==================== PREFACE ==================== -->
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> Preface</span>
-                <div class="ry-prose">
-<p>This page is for anyone who has ever sat in an AA meeting, listened hard, tried honestly, and walked out feeling more broken than when they walked in. You deserve to ask why that happened without being told you're in denial, without being handed another slogan, and without feeling like the failure was your willingness instead of the fit.
-</p><p>If AA is working for you, genuinely working, not just white-knuckling you from one meeting to the next, that's real and worth honouring. This page isn't aimed at you right now. Come back if something stops fitting down the road.</p>
-<p>But if you've worked the steps, tried to surrender, opened up in rooms full of strangers, and repeated the slogans until they went hollow in your mouth, only to feel like you were swimming upstream against your own nervous system, then I need you to hear something almost no one in those rooms is likely to say out loud:</p>
-                  <blockquote class="ry-pullquote ry-pullquote--center">
-                    <p>You are not broken.<br>You are not resisting.<br>You are not the problem.</p>
-                  </blockquote>
-<p>AA helps some people build lives they're genuinely proud of. For others, it was never built to go where they need to go: people carrying complex trauma, nervous systems rewired by years of adversity, brains that don't respond to surrender the way the model assumes. That isn't a personal failing. It's a design limitation.
-</p><p>This page is for the second group: the ones who've spent years trying to shoehorn themselves into a program that was never engineered around their wiring, and quietly concluded the problem had to be them.</p><p>
-          It isn't. You're not failing the program. The program is failing to fit you. And that difference is worth understanding.</p>
+          <div class="v3-band chapter" id="anav-fury">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">What we had then</div>
+              <h2>I would’ve asked for a sponsor.</h2>
+              <p>I love war movies. Oddly enough, this whole comparison first hit me watching <em>Fury</em>. There’s a lull before the last stand. A handful of men sitting together in a crippled tank, passing a bottle, each of them having a pretty good idea what’s coming.</p>
+              <p>My first thought was about the equipment we sent people into battle with back then. My second was about what we were handing somebody fighting for their life with alcohol.</p>
+              <div id="anav-best-weapon">
+                <p>AA started in 1935. The Big Book came out in 1939. Imagine what it meant to sit down with people who’d done the very things you were scared to admit to your family, your doctor, your church. You finally get it out. Nobody flinches. Somebody asks if you’re coming back next week.</p>
+                <p>I’d have wanted in. Hell, I still understand the appeal of that room.</p>
+              </div>
+              <h3>Then I sat through a Big Book discussion.</h3>
+              <p>We were taking turns reading “Me an Alcoholic?” It starts on page 382 of the fourth edition. Here’s a guy with a list of accomplishments a mile long, living a double life. He spends seven years and ten thousand dollars on psychoanalysis. His drinking gets worse. His analyst finally tells him he’s out of answers and suggests AA.</p>
+              <p>Heads were nodding. I sat there with a feeling I can only describe as quiet grief. I knew that double life in my bones. And what I was hearing in the discussion was that professional help was a dead end.</p>
+              <p>I can’t tell you what anybody else in that room took home. I can tell you what I wish we’d spent a little more time on.</p>
+              <p>The man credits his doctor for having the humility to admit he’d run out of ideas. And when that doctor suggests AA, he makes a point of telling him it doesn’t work for everybody.</p>
+              <p>That man found something in AA that seven years of therapy hadn’t given him. I found things in trauma therapy that I couldn’t get from working the Steps. Why is it so easy to accept that it happened in one direction and so bloody hard to accept that it can happen in the other?</p>
+              <p class="v3-punch">I want the person who comes back and says “AA didn’t work for me” to be taken every bit as seriously.</p>
+            </div>
+          </div>
+
+          <section id="anav-credits" class="aa-illustrated v3-section">
+            <div class="aa-scene aa-field" data-air="coffee">
+              <img class="aa-photo v3-screen" loading="lazy" decoding="async" alt="" width="1122" height="1402" src="images/webp/ry-aa-coffee.webp">
+              <div class="v3-wrap">
+                <div class="aa-copy v3-narrow">
+                  <div class="v3-kicker">What AA gets right</div>
+                  <h2>Somebody notices when you go quiet.</h2>
+                  <p>That might sound like a small thing until you’ve been the person going quiet.</p>
+                  <p>AA didn’t invent faith, fellowship, confession or looking after one another. It brought all of that directly into contact with the very thing a lot of us were too ashamed to talk about. It gave the outliers a place to be seen.</p>
                 </div>
               </div>
             </div>
-          </div>
-        </section>
+            <div class="v3-wrap aa-follow">
+              <div class="room">
+                <div>
+                  <h3>Somewhere to go</h3>
+                  <p>It’s free. There’s a time, a place and a familiar routine. When you have absolutely no idea how you’re going to get through tonight, knowing where you’ll be at eight counts for a hell of a lot.</p>
+                </div>
+                <div>
+                  <h3>Someone to call</h3>
+                  <p>A good sponsor can call you on your bullshit and still pick up the phone tomorrow. Anonymity can make it easier to tell the truth in the first place.</p>
+                </div>
+                <div>
+                  <h3>Being the one who answers</h3>
+                  <p>Spend enough years convinced you’re a burden to everyone who loves you. Then have somebody call because they think you can help. That’s what I love about service.</p>
+                </div>
+                <div>
+                  <h3>Somewhere to bring your faith</h3>
+                  <p>For some people, God is the most important part of their recovery. I’d be doing to them exactly what I object to if I insisted I knew better than they did what got them through.</p>
+                </div>
+              </div>
+              <div id="anav-folk-art" class="v3-narrow">
+                <p>I’ve called AA a kind of folk art. One person figures out how to get through a day sober and passes it on to the next person. I have a great deal of respect for what gets handed down that way. This entire website owes something to that idea.</p>
+              </div>
+            </div>
+          </section>
 
-        <!-- ==================== ASH FIELD + FURY ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+          <section id="anav-cochrane" class="v3-band aa-plain">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">The evidence in AA’s favour</div>
+              <h2>Does AA help people stay sober?</h2>
+              <p>If I’m going to ask people to take the research seriously when it backs up my argument, I owe you the same when it complicates it.</p>
+              <p>A <a href="https://www.cochrane.org/evidence/CD012880_alcoholics-anonymous-aa-and-other-12-step-programs-alcohol-use-disorder">2020 Cochrane review</a> looked at 27 studies involving 10,565 people. One of the strongest findings came from two studies that compared structured AA or Twelve-Step Facilitation programs with other established treatments, including cognitive behavioural therapy. More people in the twelve-step programs stayed continuously abstinent over a year.</p>
+              <p>Twelve-Step Facilitation is a way for a clinician to help someone get involved in AA. There’s a world of difference between getting that help and being handed a Big Book on your way out of treatment and told to find a meeting.</p>
+              <p>That finding matters. It also tells me absolutely nothing about whether you were honest enough with your sponsor, why you dreaded going back, or what happened to you when you did your Fourth Step.</p>
+              <p class="v3-punch">Averages don’t have nervous systems. You do.</p>
+            </div>
+          </section>
 
-        <section id="anav-fury">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">24 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/Limits-Of-The-AA-Model.pdf" download="Limits-Of-The-AA-Model-Recover-You.pdf" data-fathom-event="download-pdf-limits-of-the-aa-model" aria-label="Download the full page as a printable PDF, 10 pages, 367 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>10 pages</span><span>367 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> This comparison first hit me while watching the WWII tank film <strong>Fury.</strong></h2>
-<p>I love war movies, but something about <em>Fury</em> landed differently. One of the mechanized battles showed just how brutally outmatched those soldiers were: unreliable tanks, armour that barely deserved the name, horses still dragging supplies through the mud while steel monsters shredded the landscape around them. Everything about the scene radiated fragility and desperation. Men doing their absolute best with equipment that had no business being in the same war.
-</p><p>Then came the scene that stuck with me. The last pause before the last stand: one crippled tank, a few hundred enemy soldiers closing in, a crew that already knew how the night would end. They weren't strategizing. They weren't posturing. They sat together in the dim light, breathing the same air, passing a bottle in the kind of silence that doesn't need to explain itself.</p>
-<p>One of them cracked a joke: <em>"Screw it. Not like I'll be around for the hangover."</em> Dark, resigned, and painfully human. The kind of humour that only exists when everyone in the room already knows the ending.</p>
-<blockquote class="ry-pullquote">
-<p>That's when it hit me: <em>even inside the chaos of World War II, AA was the best weapon anyone had against addiction.</em> I don't say that dismissively. In that world, it really was the most compassionate option available.</p>
-</blockquote>
-<p class="ry-hl">Yet more than three-quarters of a century later, here we are, still handing people the same weapon.</p>
-<p>Eighty years. Warfare moved from trench lines to satellites and precision strikes. Medicine went from penicillin to gene therapy. We mapped the human genome, split the atom, put rovers on Mars, and built therapies that can process decades of trauma in a handful of sessions.</p>
-<p>And yet, in far too many treatment settings, the same Big Book from 1939 is still the primary weapon, and sometimes the only one, we hand someone fighting for their life.</p><p>
-          That should bother us more than it does.</p>
+          <section id="anav-shortfalls" class="aa-illustrated v3-section">
+            <div class="aa-scene aa-field" data-air="inventory">
+              <img class="aa-photo v3-screen" loading="lazy" decoding="async" alt="" width="1536" height="1024" src="images/webp/ry-aa-inventory.webp">
+              <div class="v3-wrap">
+                <div class="aa-copy v3-narrow">
+                  <div class="v3-kicker">Where I part company</div>
+                  <h2>“Didn’t work? Read it again, but this time, mean it.”</h2>
+                  <p>I used to joke that if I ever wrote a self-help book, that would be the fine print. Pretty good deal for the author.</p>
+                  <p>It’s considerably less funny when you’re the one trying to stay alive.</p>
                 </div>
               </div>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+            <div class="v3-wrap aa-follow v3-narrow">
+              <p>On page 58, <a href="https://www.aa.org/sites/default/files/2021-11/en_bigbook_chapt5.pdf">“How It Works”</a> opens with “Rarely have we seen a person fail who has thoroughly followed our path.” A few lines later it describes some people as seemingly born without the capacity for the kind of honesty the program requires.</p>
+              <p>I know people who hear hope in that opening line. I get hung up on the word <em>thoroughly</em>. If the fact that I’m still struggling is all the proof you need that I haven’t done it thoroughly enough, how the hell would either of us ever know if the program was a poor fit?</p>
+              <p>And here’s the really lonely part. You can be sitting in that meeting, wishing more than anything that you could get what everybody else seems to be getting, and be afraid to say so because you already know what the answer’s going to be.</p>
+              <p class="v3-punch">How many times can you tell somebody you’re trying before you start doubting it yourself?</p>
+              <div id="anav-assumption">
+                <h3>The meeting schedule</h3>
+                <p>Having somewhere to be every night can be an enormous relief. What I object to is the suggestion that wanting to spend one of those evenings at home with the family you’re finally getting back is a sign you’re getting complacent.</p>
+                <h3>The name you give yourself</h3>
+                <p>If introducing yourself as an alcoholic helps you stay honest about your relationship with alcohol, I respect that. I’m someone who struggled with addiction. That’s part of my story. It isn’t the whole sentence. I want the same say in how I introduce myself.</p>
+                <h3>Starting over</h3>
+                <p>I understand resetting a sobriety date. What worries me is the person who looks at that new date and decides the last eleven months might as well have never happened. You still made those calls. You still showed up for your kids. You still know things about yourself that you didn’t know eleven months ago.</p>
+                <p>And if you’re afraid to go back and tell the one group of people who might understand, I think we ought to be at least as curious about that fear as we are about the drink.</p>
+              </div>
+            </div>
+          </section>
 
-        <!-- ==================== BEST WEAPON WE HAD ==================== -->
-        <section id="anav-best-weapon">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Why AA Looked Like the Best Weapon We Had</span>
-                <div class="ry-prose">
-<p>To understand why AA became the default, you have to understand the world it was born into. In the 1930s and 40s, psychology still revolved around Freud, "moral weakness," and the conviction that your character was the problem. Medicine offered barbiturates, institutionalization, electroconvulsive shocks, chemical aversion therapy, and yes, lobotomies for something as common as depression. Trauma wasn't recognized as a clinical reality. Neuroscience didn't exist as a field. And virtually every doctor believed something we now know to be completely false:
-</p><blockquote class="ry-pullquote">
-<p><strong>The adult brain was considered fixed: static, unchangeable, incapable of rewiring itself.</strong></p>
-</blockquote>
-<p>If the brain couldn't adapt or heal, then addiction wasn't a pattern you could change. It was a life sentence you had to manage. In that world, AA's structure, community, and ritual didn't just seem helpful. They seemed like the only rational response. If nothing inside you could shift, the only option was to build an external container strong enough to hold you in place.</p>
-<p><span class="ry-hl">And here's the part I mean sincerely: if I'd been alive back then, I would have bowed before AA too.</span> In that era, addiction wasn't a health issue. You were morally weak, spiritually defective, socially repugnant. There was no trauma lens, no nervous-system science, no developmental psychology. Just shame, blame, and whatever the church had on offer. In a society where Christianity shaped the cultural air everyone breathed, AA's spiritual framing wouldn't have felt foreign. It would have felt like finally being spoken to in a language that made sense. Almost overnight, people who had spent their whole lives being cast out could walk into a room and be welcomed without condition. After exhausting the moralizing doctors and the "treatments" we now see as barbaric, I know exactly what I would have concluded:</p>
-<blockquote class="ry-pullquote">
-<p><em>"This is it. This is the most ethical, compassionate thing we have. Where do I get a sponsor?"</em></p>
-</blockquote>
-                  <hr class="ry-rule">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> In the room, nearly a century later</h2>
-<p>Not long ago I sat in an AA meeting. Big Book discussion, everyone taking turns reading aloud. The story was "Me an Alcoholic?" around page 382. It follows a wildly successful man living a double life who spends seven years and ten thousand dollars on psychoanalysis (for context, roughly $235,000 USD / $320,000 CAD today, a sum equivalent to 7-8 years of the median worker's salary in 1940), only to emerge more broken than when he started. His psychiatrist eventually tells him there is nothing more medicine can do and sends him to AA as a last resort. The room received this as revelation. The takeaway was unmistakable: professional help is a dead end. AA is where you actually get saved.
-</p><p>Heads nodded almost in unison. I sat there with a feeling I can only describe as quiet grief. Not for the story itself, which I understood. The double life, the desperate attempts to fix something nobody yet had the tools to name: I knew that feeling in my bones. But the story was written in the late 1930s. Before the ACE study. Before neuroplasticity was even a concept. Before EMDR, ART, MAT (Medication-Assisted Treatment), trauma science, or any real clinical picture of how addiction actually operates in the brain. And it was being read as though it described the current ceiling of what medicine can offer.</p>
-<p>Not as history. As diagnosis. A living lens the people in that room were using to understand their options, their illness, and, most painfully, themselves.</p>
-<blockquote class="ry-pullquote">
-<p>The danger isn't that the story exists. It's that we keep treating 1930s limitations as if they're modern realities, and that people in that room are making life decisions on the basis of them.</p>
-</blockquote>
-<p>That's the tension I can't let go of. In the 1940s, I would have chosen AA, <strong>and I, along with everyone else, would have been right to.</strong> It was the most compassionate, ethical option on the table. But that was eighty years ago. The people in that room deserve to know what's been discovered since.</p>
-<p>The brain rewires. Trauma heals. Identity evolves. We have science now: tools and treatments built on an understanding of addiction that didn't exist when that story was first written. The question was never whether AA was revolutionary in its time.</p><p>
-          The question is whether we're willing to let recovery grow beyond it.</p>
-<p>
-            So if AA made sense in its time, and still helps some people today, the question isn't whether it works. The question is where it stops working, and for whom.
-          </p>
+          <section id="anav-safety" class="v3-band aa-plain">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">When the Steps collide with trauma</div>
+              <h2>What was my part in it?</h2>
+              <p>There’s a distinction I want to make here. There’s what’s written in the Steps. There’s what a particular sponsor or group asks you to do with them. And then there’s what it feels like to be the person on the receiving end.</p>
+              <h3>Powerlessness</h3>
+              <p>Step One talks about being powerless over alcohol. I understand why somebody who has spent years trying to control their drinking might feel an enormous weight come off their shoulders when they finally say that out loud.</p>
+              <p>Some of us spent our childhoods learning just how powerless we were. We got pretty damn good at surrendering. What took work was learning we had a say.</p>
+              <p>I don’t believe anyone is entirely powerless. Even in the darkest moments there’s that small, quiet movement toward wanting things to be different. Reaching for the phone. That impulse, however faint, is power.</p>
+              <h3>God and surrender</h3>
+              <p>I understand the intention behind letting people define a Higher Power for themselves. For someone whose first experience of God came with threats, shame or conditional love, the word itself might be enough to put them back in that place.</p>
+              <p>And for what it’s worth, the God I read about in Scripture is perfectly capable of working through a human being who questions, wrestles, acts and has a say in their own life.</p>
+              <h3>Defects of character</h3>
+              <p>Step Six uses that phrase. It doesn’t give a list that includes people-pleasing, shutting down or watching every change in somebody’s face. My objection is to what happens when those things get put on the list.</p>
+              <p>If reading the mood in your house kept you safe as a kid, you had a damn good reason to learn it. You may want help changing what it costs you today. You’ve probably spent enough years believing there’s something wrong with you.</p>
+              <h3>The Fourth Step</h3>
+              <p>I can see the value in taking an honest inventory of how I hurt people when I was drinking. The Big Book’s discussion of resentments asks, “Where were we to blame?”</p>
+              <p class="v3-quote v3-callout">I was told to find my part in things that happened to me as a child.</p>
+              <p>I know some sponsors would have stopped that conversation dead in its tracks. I wish somebody had stopped mine.</p>
+              <p>A child has no share of the blame for being abused. If somebody used a Step to convince you otherwise, they were wrong. I don’t care how many years of sobriety they had.</p>
+              <p>You can take responsibility for the harm you’ve caused and refuse to take responsibility for what somebody did to you. I needed help learning the difference.</p>
+            </div>
+          </section>
+
+          <section id="anav-bridge" class="aa-illustrated v3-section">
+            <div class="aa-scene aa-field" data-air="doorway">
+              <img class="aa-photo v3-screen" loading="lazy" decoding="async" alt="" width="1536" height="1024" src="images/webp/ry-aa-doorway.webp">
+              <div class="v3-wrap">
+                <div class="aa-copy v3-narrow">
+                  <div class="v3-kicker">Before you go</div>
+                  <h2>I still walk into those rooms sometimes.</h2>
+                  <p>I don’t follow the Twelve Steps. It took me a while to make peace with being able to say both of those things in the same breath.</p>
+                  <p>Sometimes I’ve been isolated too long. I’m worn down, running low, and I want to sit with a bunch of people who understand the fight without needing me to explain it. The curriculum may not offer what I need that night. Sometimes the room does.</p>
                 </div>
               </div>
             </div>
-          </div>
-        </section>
+            <div class="v3-wrap aa-follow v3-narrow">
+              <p class="v3-quote v3-callout">A room doesn’t have to contain everything I need in order to contain something I need.</p>
+              <p>What changed things for me was adding trauma therapy, learning how to settle my nervous system, building a few real relationships and getting curious about what was happening when I wanted to drink. When meetings got to be too much, I could step back without everything else coming down with them.</p>
+              <p>If the people in your group are holding you up, keep them. If you like the people and hate the Steps, you’re allowed to say that, too. And if you’ve had enough of the whole damn thing, I’m not going to send you back to audition for help.</p>
+              <p>My argument is with the treatment centre that hears “I’ve tried that and I’m still in trouble” and sends somebody home with exactly the same plan. When a life is on the line and we have other ways to help, I find that unforgivable.</p>
+              <p><strong>The rooms can stay. The assumption that they’re enough for everyone has to go.</strong></p>
+              <p>To the person three chairs over, you’ve spent enough time going back through your inventory looking for the defect you must have missed.</p>
+              <p class="v3-punch">What did you need that you weren’t getting?</p>
+              <p>That’s where I wish somebody had started with me.</p>
+              <aside class="options" aria-labelledby="options-title">
+                <h3 id="options-title">If you need somewhere to start</h3>
+                <p>If it’s the company you miss, you can <a href="https://www.aa.org/find-aa">try another AA meeting</a> or <a href="https://smartrecovery.org/meeting">find a free SMART Recovery group</a> online or in person.</p>
+                <p>If you’re looking for care, you can ask a clinician about <a href="resources-trauma-therapy">trauma therapy</a> or <a href="https://www.canada.ca/en/health-canada/services/substance-use/treatment.html">treatment for alcohol use</a>, including medication. You can do that while you’re going to meetings.</p>
+              </aside>
+            </div>
+          </section>
 
-        <!-- ============ FOLK ART, NOT SCIENCE (media left) ============ -->
-        <section class="ry-split ry-split--reverse" id="anav-folk-art">
-          <div class="ry-split__media" style="background-image:url('images/webp/folk-art.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h">AA as Folk Art, Not Science</h2>
-        <blockquote class="ry-pullquote">
-        <p>Folk art can be beautiful, meaningful, and deeply human, but it isn't science.</p>
-        </blockquote>
-        <p>I think of AA as a kind of folk art for addiction recovery, shaped by tradition, storytelling, ritual, and shared struggle. Collective wisdom handed down like an heirloom: valuable, heartfelt, often genuinely comforting. But like folk art, it wasn't built through research, peer review, or controlled trials. It emerged from lived experience, which gives it real power, and real limits.</p>
-        <p>Folk remedies help some people. Herbal teas, acupuncture, prayer: these practices have mattered to millions, and that isn't nothing. But we don't prescribe them as the sole treatment for cancer or heart disease, no matter how many people swear by them. We integrate them alongside evidence-based medicine where they help, and we don't shame anyone when they aren't enough. We just reach for something better.</p>
-        <p>AA emerged before neuroplasticity had a name, before developmental trauma was recognized, before anyone understood the biochemical mechanics of addiction. It was built in a world where the brain was considered fixed, trauma was invisible, and shame was treated as a legitimate motivator. The solutions of that era carry the limits of that era, limits we now understand far more clearly.</p>
-        <p>The tragedy isn't that this folk art exists. The tragedy is that we still present it as the gold standard, sometimes the <em>only</em> standard, while treatments with demonstrated benefits sit underused. Naltrexone and acamprosate reduce drinking in alcohol use disorder. Methadone and buprenorphine sharply reduce the risk of death from opioid use disorder. Cognitive behavioural and motivational therapies carry decades of trial evidence. And when PTSD and addiction occur together, integrated trauma-focused care treats both at once rather than forcing a person to pick one.</p>
-        <p>None of these is a universal cure. Each has a specific role, a measurable outcome, and an evidence base. They can be matched to the diagnosis and combined around the person, not withheld in favour of a single pathway.</p>
-        <blockquote class="ry-pullquote">
-        <p>We would never treat diabetes with a 1939 remedy just because many people swore by it. Yet with addiction, a condition woven through with trauma, neurodevelopment, and biology, we routinely do exactly that. And when it doesn't work, we tell the patient they didn't try hard enough.</p>
-        </blockquote>
-        <p>Folk wisdom can be powerful. AA should remain one pathway: meaningful for some, a real entry point for others. But a pathway isn't a map. And when someone says "this isn't working for me," the answer shouldn't be "try harder." It should be "let's find what does."</p>
-          </div>
-        </section>
-
-        <!-- ==================== THE 2020 COCHRANE REVIEW ==================== -->
-        <section id="anav-cochrane">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> An Honesty Check Before the Critique</span>
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h">What the Strongest Evidence Says in AA&rsquo;s Favour</h2>
-<p>If I'm going to hold AA to the standard of evidence, honesty requires that I show you the strongest evidence in its favour, not just the weakest. In 2020, Cochrane published an updated review of AA and Twelve-Step Facilitation for alcohol use disorder: 27 studies, roughly 10,600 participants. Its headline finding surprised many critics. Clinically delivered, manualized Twelve-Step Facilitation produced higher rates of continuous abstinence than other established treatments, including CBT, at 12, 24, and 36 months. On most other drinking outcomes it performed about as well as those treatments, and it showed substantial healthcare cost savings.</p>
-<p>That finding is real, and I won't argue with it. An earlier Cochrane review from 2006 had called the evidence inconclusive; the 2020 update, built on stronger trials, replaced that verdict. So if someone tells you there's no evidence AA works, they're behind the science. For many people with alcohol use disorder, particularly those who connect with the fellowship, AA is a legitimately effective pathway. And notice what the research points to as the engine of that effect: not the theology, not powerlessness, but the thing this page credits AA for getting right. Connection. A new social network of people who aren't drinking.</p>
-<p>So why does this page still exist? Because of what that review measured, and who it measured.</p>
-                </div>
-                <div class="ry-note ry-prose" style="margin-top:30px;">
-                  <span class="ry-note__label">Read the Fine Print Before You Blame Yourself</span>
-<p>The trials mostly tested <strong>manualized Twelve-Step Facilitation:</strong> a structured, clinician-delivered program designed to link people into AA. That is not the same thing as being handed a Big Book and told to work the steps harder. The participants were largely treatment-seeking adults with alcohol use disorder, and the studies were not designed to sort people by trauma history. A treatment can outperform on average and still fail, or harm, a specific subgroup. Averages don't have nervous systems. You do.</p>
-<p>The review measured abstinence and drinking outcomes. It was not built to detect the harms described further down this page: retraumatization, shame spirals, or what happens inside the people who leave and get tallied as dropouts rather than heard as evidence. "Works better on average" and "works for everyone" are different claims. The first is what Cochrane found. The second is what the rooms too often preach.</p>
-<p>So hold both truths at once. If AA is working for you, the science is now firmly on your side; stay. If you gave it an honest effort and it left you worse, the same science does not say you're broken or that you didn't try hard enough. It says the average was never measured on someone wired like you.</p>
-                </div>
+          <section id="sources" class="v3-band aa-plain">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Reading &amp; downloads</div>
+              <h2>Check my reading.</h2>
+              <details>
+                <summary>What the Big Book actually says</summary>
+                <p>Read <a href="https://www.aa.org/sites/default/files/2021-11/en_bigbook_personalstories_partII.pdf#page=106">“Me an Alcoholic?” (pp. 382–387)</a> for yourself. Page 386 is the exchange with the analyst. The rest of the story gives the author plenty of room to explain what AA did for him.</p>
+                <p>In <a href="https://www.aa.org/sites/default/files/2021-11/en_bigbook_chapt5.pdf">“How It Works”</a>, see page 58 for the opening I question, pages 59–60 for the Steps and page 67 for the resentment inventory. My experience of being asked about my childhood is my own.</p>
+                <p><a href="https://www.aa.org/the-start-and-growth-of-aa">AA’s history</a> · <a href="https://www.aa.org/the-twelve-steps">The Twelve Steps</a> · <a href="https://www.aa.org/sites/default/files/literature/smf-127_en.pdf">AA’s preamble and membership requirements</a></p>
+              </details>
+              <details id="ref-kelly-2020">
+                <summary>What the Cochrane review measured</summary>
+                <p><a href="https://www.cochrane.org/evidence/CD012880_alcoholics-anonymous-aa-and-other-12-step-programs-alcohol-use-disorder">Kelly, Humphreys and Ferri (2020)</a> found high-certainty evidence for continuous abstinence at 12 months in the comparison I describe. Those two studies included 1,936 participants. The review found broadly similar results for drinking intensity and alcohol-related consequences across the approaches it compared.</p>
+                <p>Those outcomes can help someone weigh their options. They don’t tell us how a sponsor responded to a disclosure of abuse or how often people experienced what I describe here.</p>
+              </details>
+              <details>
+                <summary>Can I go to AA and get treatment too?</summary>
+                <p>Yes. <a href="https://www.aa.org/sites/default/files/literature/p-11_0522.pdf">AA’s own pamphlet on medication</a> directs medical decisions to qualified clinicians. No sponsor should be making those decisions for you.</p>
+                <p id="ref-mcpheeters-2023"><a href="https://jamanetwork.com/journals/jama/fullarticle/2811435">McPheeters and colleagues (2023)</a> reviewed medications for alcohol use disorder, including naltrexone and acamprosate.</p>
+                <p id="ref-hien-2023-harmony"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10016363/">Project Harmony</a> and the <a href="https://www.ptsd.va.gov/professional/treat/cooccurring/tx_sud_va.asp">National Center for PTSD</a> cover treatment for people with both PTSD and a substance use disorder.</p>
+              </details>
+              <details class="v3-screen">
+                <summary>The original essay</summary>
+                <p>The <a href="assets/website-pdfs/Limits-Of-The-AA-Model.pdf" download="Limits-Of-The-AA-Model-Recover-You.pdf">original ten-page guide (PDF)</a> has the longer version of the <em>Fury</em> comparison. I’ve revised some of the broader claims about trauma here and added the evidence in AA’s favour.</p>
+              </details>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/Beyond-the-Big-Book.pdf" download="Beyond-the-Big-Book.pdf" data-fathom-event="download-pdf-limits-of-the-aa-model">Download this essay (PDF) ↓</a>
+                <button type="button" data-v3-print hidden>Print or save this article</button>
               </div>
             </div>
+          </section>
+          <div class="aa-wrap aa-outro">
+            <section id="where-next" class="v3-wrap v3-section">
+              <div class="v3-kicker">Up next &nbsp; / &nbsp; Mental health</div>
+              <h2><a class="ry-reveal" data-reveal="up" href="misdiagnosed">The Wrong Diagnosis <span aria-hidden="true">→</span></a></h2>
+              <p>What can get missed when trauma, anxiety, depression and ADHD look alike.</p>
+              <div class="v3-actions"><a href="disease-of-addiction">Disease or Disorder?</a><a href="connection">Connection Is Medicine</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+            </section>
           </div>
-        </section>
-
-        <!-- ==================== WHERE AA FALLS SHORT ==================== -->
-        <section id="anav-shortfalls">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Here&rsquo;s what research and clinical practice now show us about where AA falls short</span>
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h">The Problem With AA, As I See It.</h2>
-<p>AA was revolutionary <em>in its time.</em> In a world that saw addiction as a moral failing, it dared to say you weren't bad, you were sick. That shift mattered enormously. It offered dignity when no one else would. But over the decades, what began as one option quietly became the default. Not because the evidence demanded it, but because it got there first and then built walls around itself.
-</p><p>I've known people, too many to count, who walked into AA genuinely wanting it to work and walked out convinced they were defective because it didn't. I was one of them. If that's been your experience, I need you to understand something before you read the list below: <strong>the problem was never you.</strong></p>
-<p>Here's where AA falls short for many people today, and why that matters:</p>
-                </div>
-                <div class="ry-faq" style="margin-top:30px;">
-                  <details>
-                    <summary><span class="ry-faq__n">01</span><span class="ry-faq__q">It can feel like swapping one set of chains for another.</span></summary>
-                    <div class="ry-faq__body">For some people, AA's structure is a relief. For others, especially those with trauma histories or nervous systems that recoil from rigid frameworks, it can feel less like freedom from addiction and more like a lifetime sentence to a different set of rules and rituals. The substance is gone. The compulsory attendance isn't. For someone who spent years being controlled by something they couldn't escape, that trade doesn't always feel like recovery.</div>
-                  </details>
-                  <details>
-                    <summary><span class="ry-faq__n">02</span><span class="ry-faq__q">The identity is permanent, whether you want it or not.</span></summary>
-                    <div class="ry-faq__body">"Once an addict, always an addict." I understand why the framing exists; it's meant to keep people honest about vulnerability. But it also asks you to build your entire identity around the thing you're trying to move beyond. Modern psychology, and the research on post-traumatic growth, tells a very different story: we evolve by integrating our past, not by stapling it permanently to our name tag. I am someone who struggled with addiction. That's part of my story. It isn't the whole sentence.</div>
-                  </details>
-                  <details>
-                    <summary><span class="ry-faq__n">03</span><span class="ry-faq__q">Some of the language is fatalistic, and factually wrong.</span></summary>
-                    <div class="ry-faq__body">The Big Book contains phrases that have no business being read aloud, like clinical truth, in a room full of vulnerable people. <strong>"There are such unfortunates… they seem to have been born that way"</strong> is dehumanizing and implies a kind of hopelessness the neuroscience flatly contradicts. And <strong>"rarely have we seen a person fail who has thoroughly followed our path"</strong> isn't just unverifiable. It's the exact kind of unfalsifiable claim that insulates a program from accountability while parking all the blame on the person who didn't make it.</div>
-                  </details>
-                  <details>
-                    <summary><span class="ry-faq__n">04</span><span class="ry-faq__q">It reinforces all-or-nothing thinking.</span></summary>
-                    <div class="ry-faq__body">In CBT, black-and-white thinking is a recognized cognitive distortion, one that fuels anxiety, depression, and shame spirals. AA bakes it into the architecture. One drink resets the counter. One slip means starting over. One bad night means you failed. For someone whose nervous system already catastrophizes, that framing doesn't build accountability; it builds a shame loop that makes the next relapse more likely, not less.</div>
-                  </details>
-                  <details>
-                    <summary><span class="ry-faq__n">05</span><span class="ry-faq__q">It lacks trauma integration, and for some people, actively makes it worse.</span></summary>
-                    <div class="ry-faq__body">AA's founders couldn't have known what we now understand about trauma and the nervous system. But we do know it now, and that knowledge changes what we should be doing. Running the inventory-and-amends process before a person's wounds are stabilized can be genuinely harmful. Asking a trauma survivor to catalogue their wrongs before you've built any safety or regulation isn't moral inventory. It's an accelerated shame spiral dressed up as spiritual work. This isn't a theoretical concern. For people with C-PTSD or complex developmental trauma, it can be clinically contraindicated.</div>
-                  </details>
-                  <details>
-                    <summary><span class="ry-faq__n">06</span><span class="ry-faq__q">The spiritual framing is a barrier, and sometimes a wound reopener.</span></summary>
-                    <div class="ry-faq__body">"God as you understand Him" is meant to be inclusive. In practice, the steps lean hard on religious language that isn't actually neutral for everyone. For people raised in religious environments that were themselves sites of trauma (shame-based theology, spiritual abuse, conditional love dressed up as faith), being told to surrender to a Higher Power doesn't register as liberation. It registers as the original dynamic showing up in different clothes.</div>
-                  </details>
-                </div>
-                <div class="ry-prose" style="margin-top:34px;">
-<p>It's almost elegant, once you step back and see it:
-</p><p><em>"Relapsed again? Back to the steps. Must've missed something."</em></p>
-<p><strong>The genius of AA's design is that the program itself can never fail; only you can.</strong> That isn't treatment. It's a closed loop with no exit. I used to joke that if I ever wrote a self-help book, the fine print would read:</p>
-<p><strong><em>"Didn't work? Read it again, but this time, mean it."</em></strong></p>
-<p>I've heard it in meetings more times than I can count: <em>"If it wasn't for this meeting, I don't know what I'd do,"</em> or <em>"This week was brutal. I was this close to using before I came here."</em> I don't say that to minimize the moment. For those people, in that moment, the meeting was the lifeline. That's real. But a lifeline tied to a single anchor point is always one bad week from snapping, and I've watched that happen to people who deserved better infrastructure.</p>
-<p>The more layers I added to my recovery, the less any single one of them could take me down. When meetings got to be too much, I could step back without it meaning everything had collapsed. My sobriety stopped being a tightrope and started being something I could actually stand on. That shift, from one pillar to many, was the difference between surviving and building.</p>
-<p>What made it sustainable was grounding recovery in understanding instead of compliance. Once I stopped reading urges as moral failures and started reading them as signals (information from a system that was still hurting) I could respond instead of collapse. A slogan tells you what to do. Understanding tells you why it's happening. And once you know the why, your brain stops hunting for holes in the argument.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== FEATURED QUOTE ==================== -->
-        <section class="ry-quote-section" aria-label="Featured quote">
-          <div class="ry-quote-pattern" aria-hidden="true"></div>
-          <div class="container sk__py-m text-center ry-z2">
-            <div class="row justify-content-center"><div class="col-lg-9 col-md-11">
-              <h4 class="text-white fw-normal mb-3">The main problem with AA is its dichotomised view: it is an illness that you have or haven&rsquo;t got. The idea of permanent disease restricts people&rsquo;s lives.</h4>
-              <p class="ry-quote-cite mb-0">Nick Heather, WIRED</p>
-            </div></div>
-          </div>
-        </section>
-
-        <!-- ============ IT'S THE ASSUMPTION (media right) ============ -->
-        <section class="ry-split" id="anav-assumption">
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h">The Problem Isn&rsquo;t the Program. It&rsquo;s the Assumption.</h2>
-<p>AA, NA, CA, CMA: these programs work for some people. Genuinely, meaningfully, life-changingly work. I have no interest in taking that from anyone. The problem isn't the program finding its people. The problem is what happens next, when someone finds salvation in the rooms and, with the best possible intentions, starts mistaking their personal rescue for a universal prescription. The logic is almost inevitable: <em>"This saved me. It must save everyone. And if it didn't save you, the variable has to be you."</em>
-</p><p>But no one's suffering is a template. The ceiling of one person's pain is the floor of another's. We almost never see the full picture: the trauma history, the nervous-system wiring, the specific biological vulnerability that shapes how a person actually responds to any given approach. What lands as surrender for one person lands as retraumatization for another. The same room that saved one life sent someone else home more broken than they arrived. Both outcomes are real. Only one of them gets talked about.</p>
-<p>And so recovery gets preached as a formula, <em>"Do what I did and you'll get what I got,"</em> which holds up right until it doesn't. When it doesn't, the system rarely examines itself. Instead the person gets told to surrender harder, pray longer, work the steps again, dig deeper for the defect they must have missed. The trauma underneath the addiction stays exactly where it was. And the shame gets a fresh coat.</p>
-<blockquote class="ry-pullquote">
-<p>The tragedy isn't having faith in what saved you. The tragedy is being so certain of your own path that you can't see when it's becoming someone else's obstacle. What heals one person can harm another. Recovery asks for more humility than certainty, and more options than one.</p>
-</blockquote>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/aa-preaching.webp');"></div>
-        </section>
-
-        <!-- ==================== WHAT AA GETS RIGHT ==================== -->
-        <section id="anav-credits">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Just as plainly: The Parts AA Absolutely Gets Right.</span>
-                <div class="ry-prose">
-<p>I've spent a lot of words on what AA gets wrong. That's the point of this page, and I stand by it. But intellectual honesty demands the other side too, and I'd be doing this badly if I didn't name what AA actually got right. Some of it was genuinely ahead of its time. Some of it is still worth building on.
-</p><p>Here's something worth sitting with: in the 1940s, people were already surrounded by spirituality. Churches were full. Prayer was routine. Faith was woven into the cultural fabric. And yet, people were still dying of addiction in silence: ashamed, isolated, out of options. Faith wasn't what was scarce. What was missing was somewhere to bring it that wouldn't turn you away.</p>
-<p>What AA actually introduced was something different: <strong>a new way of experiencing meaning and community at the same time.</strong> The spiritual framing mattered, but what changed lives wasn't the theology. It was the radical, countercultural act of sitting in a circle with people who had been through the same hell, who weren't flinching at your story, and who showed up again next week. Faith gave you hope. <strong>Connection made that hope feel possible.</strong></p>
-<p>That combination, meaning plus belonging, is still one of the most powerful forces in recovery we know of. AA didn't invent it, but it built a container for it at a time when nothing else had. That matters. That's worth keeping.</p>
-                </div>
-                <div class="ry-faq ry-faq--credit" style="margin-top:30px;">
-                  <details>
-                    <summary><span class="ry-faq__n">01</span><span class="ry-faq__q">Connection as medicine.</span></summary>
-                    <div class="ry-faq__body">AA understood something neuroscience would only later confirm: isolation doesn't just hurt people in addiction. It kills them. Sitting in a room with people who have lived the same chaos, made the same choices, carried the same shame, and who aren't flinching at your story, can be the first genuinely safe experience some people have ever had. Long before fMRI scans, social buffering research, or nervous-system co-regulation were even on the map, AA got the most important thing right: <strong>we heal in connection, not in exile.</strong> That truth hasn't aged a day.</div>
-                  </details>
-                  <details>
-                    <summary><span class="ry-faq__n">02</span><span class="ry-faq__q">Structure in chaos.</span></summary>
-                    <div class="ry-faq__body">When your life is in freefall, structure isn't optional; it's survival. The steps, the meeting schedules, the clear expectations and familiar rituals: for someone whose nervous system has been running on chaos and adrenaline, that kind of predictable routine can act as scaffolding while the actual rebuilding begins. It doesn't fix anything on its own. But it can hold you together long enough for something else to.</div>
-                  </details>
-                  <details>
-                    <summary><span class="ry-faq__n">03</span><span class="ry-faq__q">Accountability.</span></summary>
-                    <div class="ry-faq__body">The sponsor/sponsee relationship, at its best, gives you someone who has been where you are, who can see through the stories you tell yourself, and who will notice if you go quiet. That last part is more important than it sounds. For a lot of people in early recovery, the difference between relapsing in secret and reaching out for help is simply knowing that someone will notice, and will show up anyway.</div>
-                  </details>
-                  <details>
-                    <summary><span class="ry-faq__n">04</span><span class="ry-faq__q">Anonymity as a shield.</span></summary>
-                    <div class="ry-faq__body">In a world where addiction carried devastating social consequences (loss of job, family, reputation), the principle of anonymity was genuinely radical. It created one of the first spaces where a person could be fully honest about what they'd done and what they'd become without fear of it following them out the door. That kind of safety is still rare. In cultures where stigma runs deep, it remains one of the most valuable things the rooms have to offer.</div>
-                  </details>
-                  <details>
-                    <summary><span class="ry-faq__n">05</span><span class="ry-faq__q">A place to start.</span></summary>
-                    <div class="ry-faq__body">AA is free. It's accessible. There's almost certainly a meeting within reasonable reach of wherever you are, tonight, if you need it. For a lot of people, it's the first doorway into recovery they ever found. Sometimes the only one visible. A doorway isn't the whole house, but without it, a lot of people never make it inside at all.</div>
-                  </details>
-                  <details>
-                    <summary><span class="ry-faq__n">06</span><span class="ry-faq__q">Emphasis on service.</span></summary>
-                    <div class="ry-faq__body">There's solid psychological grounding behind the idea that helping others reinforces your own recovery. But beyond the research, there's something more personal going on: service shifts the internal story. For someone who spent years convinced they were a burden, a failure, a liability, becoming the person someone else calls changes something no amount of willpower can. It moves you from "I'm broken" to "I'm useful." That transition is not small.</div>
-                  </details>
-                  <details>
-                    <summary><span class="ry-faq__n">07</span><span class="ry-faq__q">The spiritual pillar.</span></summary>
-                    <div class="ry-faq__body">AA tapped into something deeply human: the need for meaning beyond yourself, for something larger than the wreckage of your own choices. For many people, a Higher Power (God, nature, the group, the universe) offers a way out of the crushing isolation of addiction toward something that feels like trust. Like permission to put the weight down. The doctrine matters less than the function: meaning reduces suffering. That's not theology; that's neuroscience. And the fact that AA understood it intuitively, eighty years before the research caught up, is worth acknowledging.</div>
-                  </details>
-                </div>
-                <div class="ry-prose" style="margin-top:34px;">
-<p>Personally, I've always felt AA tries to straddle the line between Christian language and genuine inclusivity, and doesn't quite land on either side. The steps lean hard on "God," and for people with trauma woven into their religious history, that language doesn't register as neutral. I respect the intent behind "God as you understand Him." But intent and impact aren't always the same thing. <strong>It often feels like AA is speaking two languages at once and isn't fully fluent in either.</strong>
-</p><p>Even so, the principle beneath the doctrine is real. Spirituality, in whatever form makes sense to you, can turn a person from isolation toward belonging, from despair toward something that at least points at hope. For me, the power was never in the specific script. It was in what happened when meaning, community, and acceptance showed up in the same room at the same time. That combination, whatever you call it, wherever you find it, is worth carrying forward.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SAFETY NOTE ==================== -->
-        <section id="anav-safety">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> A Critical Safety Note: When the Steps Collide with Trauma</span>
-                <div class="ry-prose">
-<p>Here's something the original AA founders genuinely could not have known: for many trauma survivors, the 12 Steps aren't just unhelpful. They can be <strong>clinically contraindicated.</strong> Like penicillin, which is life-saving for most and dangerous for some, the Steps can stabilize one nervous system and destabilize another. The difference isn't willingness. It isn't faith. It's physiology.
-</p><p>C-PTSD reshapes the brain, the stress response, and the very sense of self. Those changes don't just make the program harder to work. In some cases they make the program actively harmful. Not as an edge case, but as a predictable outcome when a specific kind of nervous system meets a specific kind of demand.</p>
-                  <h3 class="ry-eyebrow-h"><span class="ry-slash">//</span> Where the Harm Happens</h3>
-<p><strong>1. Powerlessness vs. Agency</strong><br/>
-          AA begins with admitting powerlessness. But trauma <em>is</em> the experience of powerlessness; the original, defining wound of it. Many survivors are already living inside a kind of collapsed, defeated helplessness they've spent years clawing their way out of. Asking them to go back in, to recommit to powerlessness as a spiritual starting point, doesn't open a door. It closes the one they were finally standing in.
-</p>
-                </div>
-                <div class="ry-note ry-prose">
-                  <span class="ry-note__label">A Word on Powerlessness, Including the Scriptural Case Against It</span>
-<p>I've been told more times than I can count that I need to admit I'm powerless over my addiction. I understand why the framing exists, and for some people, it's exactly what breaks through the ego and opens a door. But I don't believe anyone is truly powerless. Even in the darkest moments, there's still something: a small, quiet movement toward trying. Toward wanting things to be different. Toward reaching for something, even when you're not sure what that something is or whether it's actually within reach. That impulse, however faint, <em>is</em> power. It's the part of you that hasn't given up. Asking for help isn't surrendering your strength; it's proof you still have some.</p><p>
-              And for anyone who wants to make this argument on scriptural grounds, it's worth noting that the Bible used to justify powerlessness is the same Bible that speaks extensively about the power within us. Not a power we manufacture alone, but the power of a God described as dwelling <em>inside</em> the believer: active, strengthening, present. You can find a verse to support almost any claim if you lift it out of context. Read in full, Scripture doesn't paint a picture of a collapsed, passive supplicant waiting to be rescued. It describes a real, ongoing relationship, one where the human side shows up, wrestles, acts, and is met. Whether that strength comes from the human spirit or from something you'd call the Spirit of God, it's real. And it's enough to start with.
-            </p>
-                </div>
-                <div class="ry-prose">
-<p><strong>2. "Character Defects" vs. Survival Adaptations</strong><br/>
-          What AA labels as defects (shutting down, people-pleasing, hypervigilance, emotional numbing) are, through a trauma lens, adaptations. Strategies that kept someone alive and functioning in environments that would have broken most people. Calling them defects doesn't invite growth. It confirms the belief many survivors already carry: that the problem has always been them. That isn't healing. That's fertilizer for shame.
-</p><p><strong>3. The Fourth Step and Victim-Blame Dynamics</strong><br/>
-          "Where were we to blame?" is a reasonable question in some contexts. In interpersonal conflict between adults, sure. But applied to childhood abuse, chronic neglect, or domestic violence, it doesn't just miss the mark. It mirrors the exact gaslighting the survivor absorbed from their abuser. I was told to find my part in things that happened to me as a child. That step didn't build accountability. It recreated the original injury with a spiritual justification bolted to it. For some people, this step isn't therapeutic. It's dangerous.</p>
-<blockquote class="ry-pullquote">
-<p>When you ask a trauma survivor to surrender to a system that demands self-abnegation, you risk recreating the original dynamic of abuse: <strong>"You are flawed, you are wrong, and you must submit to be saved."</strong> Most trauma survivors have heard that message before. It didn't help them then either.</p>
-</blockquote>
-<p>This isn't an argument that AA harms everyone. It doesn't. It's an argument that for a large share of people carrying unhealed developmental trauma (the group most represented in addiction statistics) the 12 Steps contain specific elements we now know can destabilize, shame, or retraumatize a nervous system that arrived already fragile. That isn't a flaw in the people. It's a gap in the model.</p>
-<p>Modern recovery needs guardrails that 1939 simply didn't have the science to build. The contrast is stark, and worth stating plainly:</p><p>
-          Where AA asks for surrender, trauma recovery rebuilds agency.<br/>
-          Where AA names defects, trauma work offers compassion.<br/>
-          Where AA revisits resentments, trauma work restores safety first.</p><p>
-          These aren't the same process. For many people, they're opposite ones.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== BRIDGING THE GAP ==================== -->
-        <!-- ===== ash field: the last stretch before Where to Next ===== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="anav-bridge">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h">Bridging the <strong>Gap</strong></h2>
-<p>The lesson from history isn't that we should throw out the tools of the past. AA was a genuine breakthrough in the specific world it was built for, with the specific knowledge available at the time. But breakthroughs become barriers the moment we stop asking whether they're still the best we can do. We have to refuse to mistake age for wisdom.
-</p><p><strong>The enemy isn't AA. <span class="ry-hl">The enemy is stagnation.</span></strong></p>
-<p>We now have what Bill W. and Dr. Bob could never have imagined: trauma-specific therapies that process the past without re-opening it; EMDR and ART that update neural patterns frozen in place for decades; neurofeedback that recalibrates a dysregulated brain; Medication-Assisted Treatment that stabilizes the physiology long enough for the real work to begin; somatic and mindfulness tools that rebuild the mind-body connection addiction severs. None of this existed in 1939. All of it exists now. And people are dying in the gap between what we know and what we're willing to use.</p>
-<blockquote class="ry-pullquote">
-<p>Call the war analogy dramatic if you want. The cost of fighting a modern battle with outdated weapons is the same either way: <strong>human lives.</strong></p>
-</blockquote>
-<p>Connection, community, and meaning will always be part of what heals people. AA understood that before anyone else did, and that understanding is worth honouring. But it was never the whole answer, and treating it as if it were has cost people their lives. The rooms can stay. The assumption that they're enough has to go.</p>
-<p>Every year we cling to an incomplete model, people die who might have lived. Not because we lacked the tools, but because we were too attached to the old ones to reach for the new ones.</p><p>
-          That's the only thing about all of this I find unforgivable.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center text-center">
-              <div class="col-12 col-lg-8">
-                <h2 class="ry-eyebrow-h" style="margin-bottom:12px;justify-content:center;">Where to Next?</h2>
-                <p class="ry-lede" style="color:rgba(255,255,255,0.66) !important;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="misdiagnosed">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">The Wrong Diagnosis</div>
-                    <p>How trauma hides as ADHD, anxiety, and depression. Root cause matters.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="disease-of-addiction">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Disease or Disorder?</div>
-                    <p>How understanding addiction evolved, and why the framework still matters.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="connection">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Connection Is Medicine</div>
-                    <p>The Harvard data: human connection is the cornerstone of lasting recovery.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="compassionate-care">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Care Without Coercion</div>
-                    <p>Why forced treatment backfires, and what compassion-first care actually looks like.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-kelly-2020">Kelly, J. F., Humphreys, K., &amp; Ferri, M. (2020). <strong>Alcoholics Anonymous and other 12-step programs for alcohol use disorder.</strong> <em>Cochrane Database of Systematic Reviews, 3</em>, CD012880. The updated Cochrane review discussed on this page: 27 studies and about 10,600 participants. Found that manualized, clinician-delivered Twelve-Step Facilitation produced higher rates of continuous abstinence than other established treatments (including CBT) at 12, 24, and 36 months, with similar results on most other drinking outcomes and substantial healthcare cost savings. Populations were largely treatment-seeking adults with alcohol use disorder; the review did not stratify by trauma history and was not designed to measure the harms discussed on this page. It supersedes the 2006 Cochrane review below. <a href="https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD012880.pub2/full" rel="noopener" target="_blank">View at the Cochrane Library</a></li>
-                  <li id="ref-kaskutas-2009">Kaskutas, L. A. (2009). <strong>Alcoholics Anonymous effectiveness: faith meets science.</strong> <em>Journal of Addictive Diseases, 28</em>(2), 145–157. Also: Ferri, M., Amato, L., &amp; Davoli, M. (2006). <strong>Alcoholics Anonymous and other 12-step programmes for alcohol dependence.</strong> <em>Cochrane Database of Systematic Reviews, 3</em>, CD005032. Kaskutas found AA associated with sustained sobriety in motivated populations but noted high dropout rates and limited evidence for trauma-complex presentations. The 2006 Cochrane review found insufficient evidence to assess AA's effectiveness relative to other treatments, citing methodological limitations and selection bias. Note: that verdict was replaced by the 2020 Cochrane update above, which found stronger evidence in AA/TSF's favour for abstinence in alcohol use disorder. Together the record shows AA helps many people, while the trials were not designed around the neurobiological challenges of trauma survivors. · <a href="https://pubmed.ncbi.nlm.nih.gov/19340677/" rel="noopener" target="_blank">View Kaskutas on PubMed</a> <a href="https://pubmed.ncbi.nlm.nih.gov/16856072/" rel="noopener" target="_blank">View 2006 Cochrane Review on PubMed</a></li>
-                  <li id="ref-herman-1992">Herman, J. L. (1992). <strong>Trauma and Recovery: The Aftermath of Violence — from Domestic Abuse to Political Terror.</strong> Basic Books. Explicitly addresses power and control as central to trauma healing, arguing that restoration of agency, not further surrender of it, is the therapeutic direction for trauma survivors. The disempowerment that often characterizes abusive environments makes models requiring surrender to a higher power mechanically counterproductive for people whose primary wound involves having had their power taken away. <a href="https://www.goodreads.com/book/show/542700.Trauma_and_Recovery" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-donovan-2013">Donovan, D. M., &amp; Floyd, A. S. (2013). <strong>12-step interventions and mutual support programs for substance use disorders.</strong> <em>Psychiatric Clinics of North America, 36</em>(2), 261–275. Reviews the clinical evidence for 12-step approaches, including their documented effectiveness for many participants alongside the evidence for significant dropout rates and population-specific limitations, providing the balanced empirical foundation for the page's position. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3753023/" rel="noopener" target="_blank">View on PMC</a></li>
-                  <li id="ref-mendola-2016">Mendola, C. (2016). <strong>Addiction, 12-step programs, and evidentiary standards for ethically and clinically sound treatment.</strong> <em>AMA Journal of Ethics, 18</em>(6), 587–598. Examines the ethical dimensions of 12-step program recommendations, particularly when evidence standards are applied and when population-specific factors (including trauma history) are not adequately considered in referral decisions. <a href="https://journalofethics.ama-assn.org/article/addiction-12-step-programs-and-evidentiary-standards-ethically-and-clinically-sound-treatment/2016-06" rel="noopener" target="_blank">View Article</a></li>
-                  <li id="ref-lortye-2021">Lortye, E., et al. (2021). <strong>Treating PTSD in substance-use-disorder patients: a randomized controlled trial.</strong> <em>BMC Psychiatry, 21</em>(1). RCT examining trauma-focused treatment outcomes in SUD patients. Supports the evidence that addressing PTSD alongside addiction can improve outcomes compared to treating substance use alone, reinforcing the importance of integrated treatment approaches. <a href="https://bmcpsychiatry.biomedcentral.com/articles/10.1186/s12888-021-03366-0" rel="noopener" target="_blank">View Open Access Article</a></li>
-                  <li id="ref-ogilvie-2022">Ogilvie, R., et al. (2022). <strong>Trauma, stages of change, and post-traumatic growth in addiction recovery.</strong> <em>Journal of Substance Use, 27</em>(2), 185–194. Examines how trauma history interacts with the stages-of-change model, showing that post-traumatic growth is possible within the recovery framework when trauma is explicitly addressed, providing a hopeful counterpoint to the page's critique. <a href="https://www.tandfonline.com/doi/full/10.1080/14659891.2021.1905093" rel="noopener" target="_blank">View Article</a></li>
-                  <li id="ref-chadwick-2022">Chadwick, M., et al. (2022). <strong>Barriers to delivering trauma-focused interventions: a meta-review.</strong> <em>Frontiers in Psychology, 13</em>. Meta-review documenting the systemic, training, and resource barriers that prevent trauma-focused treatment from being delivered even when clinicians recognize its necessity, contextualizing why the gap between evidence and practice is structural, not a matter of individual effort. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9304310/" rel="noopener" target="_blank">View on PMC</a></li>
-                  <li id="ref-amaro-2007">Amaro, H., Chernoff, M., Brown, V., Arévalo, S., &amp; Gatz, M. (2007). <strong>Does integrated trauma-informed substance abuse treatment increase treatment retention?</strong> <em>Journal of Community Psychology, 35</em>(7), 845–862. Examines whether integrating trauma-informed care into SUD treatment improves retention, providing outcome evidence for the practical value of the integrated model this page argues for. <a href="https://psycnet.apa.org/record/2009-02557-003" rel="noopener" target="_blank">View on APA PsycNet</a></li>
-                  <li id="ref-chen-2014">Chen, L., et al. (2017). <strong>Eye movement desensitization and reprocessing (EMDR) for post-traumatic stress disorder in patients with substance use disorders: a systematic review.</strong> <em>Frontiers in Psychology, 8</em>. Reviews the use of EMDR in individuals with co-occurring PTSD and substance use disorders, suggesting that trauma-focused interventions can reduce trauma symptoms and may support improved substance use outcomes when integrated into treatment. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5356401/" rel="noopener" target="_blank">View on PMC</a></li>
-                  <li id="ref-mcpheeters-2023">McPheeters, M., O&rsquo;Connor, E. A., Riley, S., et al. (2023). <strong>Pharmacotherapy for alcohol use disorder: a systematic review and meta-analysis.</strong> <em>JAMA, 330</em>(17), 1653&ndash;1665. Review of 118 clinical trials involving 20,976 participants, supporting oral naltrexone and acamprosate as first-line medications for alcohol use disorder when used with psychosocial care. <a href="https://pubmed.ncbi.nlm.nih.gov/37934220/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-sordo-2017">Sordo, L., Barrio, G., Bravo, M. J., et al. (2017). <strong>Mortality risk during and after opioid substitution treatment: systematic review and meta-analysis of cohort studies.</strong> <em>BMJ, 357</em>, j1550. Found substantially lower all-cause and overdose mortality while people with opioid dependence were retained in methadone or buprenorphine treatment. <a href="https://pubmed.ncbi.nlm.nih.gov/28446428/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-decrescenzo-2018">De Crescenzo, F., Ciabattini, M., D&rsquo;Al&ograve;, G. L., et al. (2018). <strong>Comparative efficacy and acceptability of psychosocial interventions for individuals with cocaine and amphetamine addiction: a systematic review and network meta-analysis.</strong> <em>PLOS Medicine, 15</em>(12), e1002715. Across 50 randomized trials, contingency management combined with the Community Reinforcement Approach produced the clearest abstinence and retention benefits. <a href="https://pubmed.ncbi.nlm.nih.gov/30586362/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-magill-2019">Magill, M., Ray, L., Kiluk, B., et al. (2019). <strong>A meta-analysis of cognitive-behavioral therapy for alcohol or other drug use disorders: treatment efficacy by contrast condition.</strong> <em>Journal of Consulting and Clinical Psychology, 87</em>(12), 1093&ndash;1105. Analysis of 30 randomized trials found CBT more effective than minimal or nonspecific treatment, while also showing why it should be understood as one evidence-based option rather than a universal solution. <a href="https://pubmed.ncbi.nlm.nih.gov/31599606/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-hien-2023-harmony">Hien, D. A., Morgan-L&oacute;pez, A. A., Saavedra, L. M., et al. (2023). <strong>Project Harmony: a meta-analysis with individual patient data on behavioral and pharmacologic trials for comorbid posttraumatic stress and alcohol or other drug use disorders.</strong> <em>American Journal of Psychiatry, 180</em>(2), 155&ndash;166. Pooled 36 randomized trials and found the strongest comparative effects for combinations that included trauma-focused treatment and substance-use pharmacotherapy when PTSD and substance use disorder co-occurred. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10016363/" rel="noopener" target="_blank">View on PMC</a></li>
-                </ol>
-                <p class="ry-sources-note">These sources highlight the evidence base for trauma-informed addiction treatment, the limits of 12-step generalization, and the clinical necessity of integrating trauma care for individuals with C-PTSD or early-life adversity. Educational only, not medical advice.</p>
-              </div>
-            </div>
-          </div>
-        </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -683,8 +643,7 @@
           </div></div>
         </section>
 
-        <script src="assets/js/ry-ash.js"></script>
-        <script src="assets/js/ry-hero-particles.js"></script>
+        <script src="assets/js/ry-aa-atmosphere.js" defer></script>
         <script src="assets/js/ry-reveal.js"></script>
 
         <!-- ============================= -->
@@ -779,155 +738,7 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
-  <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
+  <script src="assets/js/ry-v3.js"></script>
 
   <script>
     /* Privacy policy modal */

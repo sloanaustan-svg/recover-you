@@ -1,381 +1,144 @@
-/* ====================================================================
-   Recover-You — C-PTSD Patterns (page layer)
-   --------------------------------------------------------------------
-   This page is a taxonomy, not an essay: 7 domains, 57 patterns, 228
-   worked examples. The reader's job is recognition, not reading, so
-   everything here is built for scanning and for stopping — finding the
-   one line that lands, and being able to keep it.
+/* CPTSD Patterns · page-specific additions to the V3 article. */
+.cp [hidden] { display: none !important; }
+.cp #ry-patterns, .cp details, .cp #your-list { scroll-margin-top: 105px; }
+.cp .v3-hero {
+  --v3-title-size: clamp(88px,9.8vw,158px);
+  --v3-crop: right -5vw center / 78% auto;
+  --v3-fade: center / 100% min(100%,44vw);
+  --v3-shade: #08090af0 34%, #08090a05 68%;
+}
+.cp h1 em { display: block; }
+.cp .v3-links { gap: 12px 23px; }
+.cp #why { --v3-columns: 1.06fr .94fr; }
+.cp button { cursor: pointer; }
+.cp-message { background: #18191b; padding: clamp(22px,3vw,42px); border: 1px solid #38393b; border-radius: 22px; box-shadow: 0 22px 42px #0004; }
+.cp-stamp { color: #cbcacc; font: 700 12px/1.5 Lato,Arial,sans-serif; text-transform: uppercase; letter-spacing: .12em; }
+.cp .cp-in, .cp .cp-out { max-width: 83%; width: fit-content; padding: 12px 18px; color: white; font-size: 18px; line-height: 1.43; }
+.cp .cp-in { background: #36373c; border-radius: 19px 19px 19px 4px; margin: 24px 0 12px; }
+.cp .cp-out { background: #b51c26; border-radius: 19px 19px 4px 19px; margin-left: auto; }
+.cp-versions { border-block: 1px solid #444; margin: 25px 0 18px; padding: 22px 0; }
+.cp-versions .cp-stamp { color: #ff777b; margin-bottom: 12px; }
+.cp-switch { display: flex; padding: 4px; border-radius: 9px; background: #09090a; margin: 0 0 20px; }
+.cp-switch button { flex: 1; min-width: 0; background: transparent; color: #dbdbdc; border: 0; border-radius: 6px; min-height: 44px; font: 700 16px Lato,Arial,sans-serif; }
+.cp-switch button[aria-pressed="true"] { background: #f3ede2; color: #171819; }
+.cp-switch button:hover { text-decoration: underline; }
+.cp-versions p { font: italic 21px/1.43 Georgia,serif; color: #f2ece3; }
+.cp .cp-question { color: #fff; font-weight: 700; }
+@media (prefers-reduced-motion: no-preference) {
+  .cp-versions p:not([hidden]), .cp .ry-domain[open] .ry-pattern-grid { animation: cp-enter .28s ease-out; }
+  @keyframes cp-enter { from { opacity: 0; transform: translateY(6px); } }
+}
+.cp-fs { display: grid; grid-template-columns: auto 1fr; gap: 0 22px; margin: 0 0 22px; }
+.cp-fs dt, .cp-fs dd { padding: 18px 0; margin: 0; border-top: 1px solid #424347; }
+.cp-fs dt { font: 400 32px/1.1 'Bebas Neue',Impact,sans-serif; color: #ff6065; letter-spacing: .015em; }
+.cp-fs dd { color: #ebebeb; }
+.cp #domain-index > h2 { max-width: 22ch; }
+.cp #domain-index > p { max-width: 72ch; }
+.cp #domain-index .cp-warning, .cp .cp-privacy { font-size: 16px; color: #bdbec0; }
+.cp-warning a { display: inline-block; margin-left: 6px; }
 
-   Requires ry-article.css for the :root tokens.
-   ==================================================================== */
+/* Finder and saved words */
+#ry-patterns { margin-top: 36px; }
+.ry-tools { display: grid; grid-template-columns: 1fr auto; gap: 14px 28px; align-items: center; padding-bottom: 26px; }
+.cp .ry-tools p { grid-column: 1/-1; font-size: 16px; }
+.ry-tools__search { position: relative; }
+.ry-tools__search input { width: 100%; color: #fff; border: 1px solid #69696c; padding: 14px 53px 14px 19px; background: #1a1b1e; font: 400 18px/1.55 Lato,Arial,sans-serif; border-radius: 6px; }
+.ry-tools__search input::-webkit-search-cancel-button { display: none; }
+.ry-tools__search input::placeholder { color: #bdbcbe; }
+.ry-tools__search button { background: none; border: 0; color: white; font: 28px/1 Arial,sans-serif; position: absolute; right: 4px; top: calc(50% - 22px); width: 44px; height: 44px; }
+.cp-results, .cp-return, .cp-actions { display: flex; align-items: center; gap: 12px 24px; flex-wrap: wrap; }
+.cp-results { color: white; font-weight: 700; }
+.cp-return { justify-content: space-between; margin: 25px 4px 0; }
+.cp a#ry-pattern-jump, .cp-actions button, .ry-mark { background: #bd171e; border: 0; border-radius: 5px; padding: 11px 18px; min-height: 44px; color: white; font: 700 16px/1.4 Lato,Arial,sans-serif; text-decoration: none; }
+.cp .ry-domain > summary { position: relative; isolation: isolate; padding: 27px 26px; gap: 26px; min-height: 132px; background: #121315; }
+.cp .ry-domain > summary:focus-visible { outline-offset: -3px; }
+.cp .ry-domain__bg { z-index: -1; position: absolute; inset: 0 0 0 37%; background-position: center; background-size: cover; opacity: .57; mask-image: linear-gradient(90deg,transparent 0%,#000 47%,#0002 78%); }
+.ry-domain__num { color: var(--accent); font: 400 54px/1 'Bebas Neue',Impact,sans-serif; min-width: 1em; }
+.cp-topic { flex: 1; }
+.ry-domain__title, .cp-sample { display: block; }
+.ry-domain__title { font-size: clamp(22px,2.4vw,32px); line-height: 1.2; letter-spacing: -.035em; }
+.cp-sample { font: 400 17px/1.4 Lato,Arial,sans-serif; color: #e0dfe1; margin-top: 6px; text-shadow: 0 1px 3px #000; }
+.ry-domain__meta { font: 700 15px Lato,Arial,sans-serif; color: #ddd; }
+.cp .ry-domain .cp-support { grid-column: 1/-1; padding: 16px 20px; border-left: 2px solid var(--accent); margin: 22px 0; }
+.ry-pattern-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 16px; }
+.ry-pattern { display: grid; grid-template-columns: 1fr auto; align-items: start; align-content: start; column-gap: 16px; background: #151618; border: 1px solid #38383a; border-radius: 6px; padding: clamp(18px,2.1vw,30px); }
+.cp .ry-pattern h3 { color: white; font-size: 20px; line-height: 1.4; align-self: center; letter-spacing: -.02em; margin: 0; }
+.cp .ry-pattern .cp-support { padding-block: 0; margin: 16px 0 0; font-size: 16px; }
+.cp .ry-pattern-grid:not(:has(.ry-pattern:not([hidden]) ~ .ry-pattern:not([hidden]))) { grid-template-columns: minmax(0, 780px); }
+.ry-pattern ul { grid-column: 1/-1; padding: 0; list-style: none; margin: 12px 0 0; }
+.cp .ry-pattern li { font: 400 17px/1.48 Lato,Arial,sans-serif; margin: 0; }
+.cp .ry-pattern label { font: inherit; letter-spacing: 0; display: flex; gap: 12px; align-items: baseline; color: #dad9dc; padding: 10px 0; margin: 0; }
+.ry-pattern li + li { border-top: 1px solid #313235; }
+.ry-pattern input { width: 19px; height: 19px; flex-shrink: 0; accent-color: #c51920; align-self: flex-start; margin-top: 3px; }
+.ry-mark, .cp-actions button:not(:first-child) { background: #252629; border: 1px solid #666; }
+.ry-mark { padding: 9px 13px; }
+.ry-pattern.is-marked { border-color: #e85a5d; }
+.ry-pattern.is-marked label { cursor: pointer; }
+.ry-pattern.is-marked label:hover, .ry-pattern input:checked + span { color: white; }
+.cp .ry-mark[aria-pressed="true"], .cp .ry-mark:hover, .cp .cp-actions button:hover, .cp a#ry-pattern-jump:hover { background: #b0131b; border-color: #e34d53; }
+.cp mark { background: #ffe1ab; color: #131417; padding: 0; }
+#ry-yourlist-body h3 { color: #ff7477; font-size: 19px; margin: 30px 0 12px; }
+#ry-yourlist-body > div { padding: 14px 0; border-top: 1px solid var(--line); break-inside: avoid; }
+#ry-yourlist-body p { padding-left: 18px; margin: 8px 0; }
+.cp .cp-prompt { margin-top: 22px; }
+.cp-actions { gap: 12px; margin: 28px 0 14px; }
+#cp-feedback:not(:empty) { margin: 14px 0; color: white; }
+.cp-next { display: grid; gap: 30px; grid-template-columns: repeat(4,1fr); }
+.cp-next span { display: block; margin-bottom: 8px; }
+.cp-next a { border-top: 1px solid var(--line); padding: 18px 0; }
 
-/* ====================================================================
-   1. THE TOOLBAR
-   Search plus a live count of what has been marked. Sticks below the
-   nav so it stays reachable through 228 examples without the reader
-   having to scroll back for it.
-   ==================================================================== */
-.ry-tools {
-  position: sticky;
-  top: 0;
-  z-index: 40;
-  padding: 14px 0;
-  background: rgba(0, 0, 0, 0.88);
-  border-bottom: 1px solid var(--ry-hairline);
-  /* the page behind this is black, so a blur has something to do here
-     only where cards scroll under it — cheap enough to keep */
-  backdrop-filter: blur(10px);
+@media (max-width: 950px) {
+  .cp .v3-links { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; max-width: 392px; }
+  .cp .v3-links a { background: #232326; border-radius: 4px; justify-content: center; font-size: 15px; }
+  .cp .v3-links a:first-child { background: #bd171e; padding: 0 8px; }
+  .cp-next { grid-template-columns: repeat(2,1fr); }
+  .cp .ry-domain > summary { gap: 16px; padding: 24px 18px; }
 }
-.ry-tools__inner {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  flex-wrap: wrap;
+@media (max-width: 800px) {
+  .cp .v3-hero { --v3-fade: center / 100% min(100%,51vw); --v3-title-size: 11.8vw; --v3-crop: right -14vw center / 91% auto; }
+  .cp .v3-deck { max-width: 49%; }
+  .ry-tools, .ry-pattern-grid { grid-template-columns: minmax(0,1fr); }
+  .cp-results { justify-content: space-between; }
+  .cp-message { max-width: 540px; }
+  .cp .ry-domain__meta { display: none; }
+  .cp .ry-domain__bg { inset: 0 0 0 25%; opacity: .29; }
 }
-.ry-tools__search {
-  position: relative;
-  flex: 1 1 300px;
-  min-width: 0;
-}
-.ry-tools__search input {
-  width: 100%;
-  padding: 12px 44px 12px 44px;
-  border-radius: 999px;
-  border: 1px solid var(--ry-hairline);
-  background: rgba(255, 255, 255, 0.04);
-  color: #fff;
-  font-family: 'Poppins', sans-serif;
-  font-size: 14px;
-  font-weight: 300;
-  transition: border-color .2s ease, background .2s ease;
-}
-.ry-tools__search input::placeholder { color: var(--ry-ink-faint); }
-.ry-tools__search input:focus {
-  outline: none;
-  border-color: rgba(255, 47, 110, 0.55);
-  background: rgba(255, 255, 255, 0.06);
-}
-.ry-tools__icon {
-  position: absolute;
-  left: 17px; top: 50%;
-  transform: translateY(-50%);
-  width: 13px; height: 13px;
-  border: 1.5px solid var(--ry-ink-faint);
-  border-radius: 50%;
-  pointer-events: none;
-}
-.ry-tools__icon::after {
-  content: "";
-  position: absolute;
-  right: -6px; bottom: -4px;
-  width: 7px; height: 1.5px;
-  background: var(--ry-ink-faint);
-  transform: rotate(45deg);
-}
-.ry-tools__clear {
-  position: absolute;
-  right: 10px; top: 50%;
-  transform: translateY(-50%);
-  width: 26px; height: 26px;
-  border: 0;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.1);
-  color: #fff;
-  font-size: 15px;
-  line-height: 1;
-  cursor: pointer;
-  display: none;
-}
-.ry-tools__clear.is-shown { display: block; }
-.ry-tools__clear:hover { background: var(--ry-red); }
-
-.ry-tools__count {
-  font-family: 'Poppins', sans-serif;
-  font-size: 12.5px;
-  font-weight: 300;
-  color: var(--ry-ink-faint);
-  white-space: nowrap;
-}
-.ry-tools__count strong { color: #fff; font-weight: 600; }
-.ry-tools__count b { color: var(--ry-red); font-weight: 600; }
-
-.ry-tools__jump {
-  flex: 0 0 auto;
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 10px 18px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 47, 110, 0.4);
-  background: rgba(255, 47, 110, 0.08);
-  color: #fff;
-  font-family: 'Poppins', sans-serif;
-  font-size: 12.5px;
-  font-weight: 500;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background .2s ease;
-  visibility: hidden;
-}
-.ry-tools__jump.is-shown { visibility: visible; }
-.ry-tools__jump:hover { background: var(--ry-red); color: #fff; }
-
-/* nothing matched the current search */
-.ry-tools__empty {
-  display: none;
-  text-align: center;
-  padding: 70px 24px;
-  font-family: 'Poppins', sans-serif;
-  font-size: 15px;
-  font-weight: 300;
-  color: var(--ry-ink-faint);
-}
-.ry-tools__empty.is-shown { display: block; }
-.ry-tools__empty strong { color: #fff; }
-
-@media (max-width: 575.98px) {
-  .ry-tools { padding: 10px 0; }
-  .ry-tools__count { order: 3; width: 100%; text-align: center; }
-}
-
-/* ====================================================================
-   2. DOMAIN BANDS
-   Each of the seven domains gets its photograph as texture under a
-   heavy scrim. Same treatment as the other image bands on the site:
-   enough to change the surface, not enough to fight the copy.
-   ==================================================================== */
-.ry-domain { position: relative; overflow: hidden; }
-.ry-domain.is-empty { display: none; }
-.ry-domain__bg {
-  position: absolute;
-  inset: 0;
-  background-size: cover;
-  background-position: center;
-  opacity: 0.13;
-}
-.ry-domain::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, #000 0%, rgba(0,0,0,0.62) 26%, rgba(0,0,0,0.62) 74%, #000 100%);
-  pointer-events: none;
-}
-.ry-domain > .container { position: relative; z-index: 2; }
-
-.ry-domain__head {
-  display: flex;
-  align-items: baseline;
-  gap: 20px;
-  flex-wrap: wrap;
-  margin-bottom: 40px;
-  padding-bottom: 22px;
-  border-bottom: 1px solid var(--ry-hairline);
-}
-.ry-domain__num {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(44px, 7vw, 82px);
-  line-height: 0.85;
-  letter-spacing: 0.01em;
-  color: var(--ry-red);
-}
-.ry-domain__title {
-  flex: 1 1 300px;
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(26px, 4vw, 44px);
-  line-height: 1.04;
-  letter-spacing: 0.02em;
-  color: #fff;
-  margin: 0;
-}
-.ry-domain__meta {
-  font-family: 'Poppins', sans-serif;
-  font-size: 12px;
-  font-weight: 400;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--ry-ink-faint);
-  white-space: nowrap;
-}
-
-/* ====================================================================
-   3. PATTERN CARDS
-   Three up on desktop. The label is the thing people scan; the four
-   examples underneath are what make it land, so they are quieter but
-   still full sentences rather than fragments.
-   ==================================================================== */
-.ry-pattern-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-@media (max-width: 991.98px) { .ry-pattern-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 639.98px) { .ry-pattern-grid { grid-template-columns: 1fr; } }
-
-.ry-pattern {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  padding: 28px 26px 24px;
-  border-radius: 14px;
-  border: 1px solid var(--ry-hairline);
-  background: var(--ry-glass-bg);
-  box-shadow: var(--ry-glass-shadow);
-  transition: border-color .22s ease, transform .22s ease, background .22s ease;
-}
-.ry-pattern.is-hidden { display: none; }
-.ry-pattern:hover { border-color: rgba(255, 255, 255, 0.2); transform: translateY(-2px); }
-
-.ry-pattern__label {
-  font-family: 'Poppins', sans-serif;
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 1.4;
-  color: #fff;
-  margin: 0 0 16px;
-  padding-right: 38px;   /* room for the mark control */
-  letter-spacing: 0;
-  text-transform: none;
-}
-.ry-pattern__rule {
-  width: 34px;
-  height: 2px;
-  background: var(--ry-red);
-  margin-bottom: 18px;
-}
-.ry-pattern ul { list-style: none; margin: 0; padding: 0; }
-.ry-pattern li {
-  position: relative;
-  padding-left: 18px;
-  margin-bottom: 13px;
-  font-size: 13.5px;
-  line-height: 1.68;
-  font-weight: 300;
-  color: var(--ry-ink-dim);
-}
-.ry-pattern li:last-child { margin-bottom: 0; }
-.ry-pattern li::before {
-  content: "";
-  position: absolute;
-  left: 0; top: 10px;
-  width: 7px; height: 1px;
-  background: rgba(255, 255, 255, 0.28);
-}
-
-/* a search hit, highlighted in place */
-.ry-hit {
-  background: rgba(255, 47, 110, 0.24);
-  border-radius: 3px;
-  color: #fff;
-  padding: 0 2px;
-}
-
-/* ---- the mark control ----
-   Injected by ry-patterns.js, so it never appears without a handler.
-   A hollow square, not a tick: the reader is deciding, not completing
-   a task, and nothing here is a correct answer. */
-.ry-mark {
-  position: absolute;
-  top: 24px; right: 22px;
-  width: 26px; height: 26px;
-  padding: 0;
-  border: 1.5px solid rgba(255, 255, 255, 0.26);
-  border-radius: 6px;
-  background: transparent;
-  cursor: pointer;
-  transition: border-color .18s ease, background .18s ease;
-}
-.ry-mark:hover { border-color: var(--ry-red); }
-.ry-mark:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-.ry-mark::after {
-  content: "";
-  position: absolute;
-  left: 7px; top: 3px;
-  width: 8px; height: 14px;
-  border: solid #fff;
-  border-width: 0 2px 2px 0;
-  transform: rotate(45deg) scale(0);
-  transition: transform .2s cubic-bezier(.22, 1, .36, 1);
-}
-.ry-pattern.is-marked { border-color: rgba(255, 47, 110, 0.5); background: rgba(255, 47, 110, 0.05); }
-.ry-pattern.is-marked .ry-mark { background: var(--ry-red); border-color: var(--ry-red); }
-.ry-pattern.is-marked .ry-mark::after { transform: rotate(45deg) scale(1); }
-
-/* ====================================================================
-   4. YOUR LIST
-   What the closing copy actually asks for: "pick one pattern that hit
-   closest to home and sit with it". Marking builds the list; this is
-   where it becomes something you can carry out of the page.
-   ==================================================================== */
-.ry-yourlist { display: none; }
-.ry-yourlist.is-shown { display: block; }
-
-.ry-yourlist__panel {
-  padding: clamp(28px, 4vw, 46px);
-  border-radius: 18px;
-  border: 1px solid rgba(255, 47, 110, 0.3);
-  background: linear-gradient(180deg, rgba(255, 47, 110, 0.07) 0%, rgba(255, 255, 255, 0.02) 100%);
-  box-shadow: var(--ry-glass-shadow);
-}
-.ry-yourlist__group { margin-bottom: 26px; }
-.ry-yourlist__group:last-of-type { margin-bottom: 0; }
-.ry-yourlist__domain {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 17px;
-  letter-spacing: 0.12em;
-  color: var(--ry-red);
-  margin: 0 0 12px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--ry-hairline);
-}
-.ry-yourlist ul { list-style: none; margin: 0; padding: 0; }
-.ry-yourlist li {
-  position: relative;
-  padding-left: 20px;
-  margin-bottom: 9px;
-  font-size: 15px;
-  line-height: 1.6;
-  font-weight: 300;
-  color: var(--ry-ink);
-}
-.ry-yourlist li::before {
-  content: "";
-  position: absolute;
-  left: 0; top: 11px;
-  width: 9px; height: 1px;
-  background: var(--ry-red);
-}
-.ry-yourlist__actions {
-  display: flex;
-  gap: 12px;
-  flex-wrap: wrap;
-  margin-top: 30px;
-  padding-top: 24px;
-  border-top: 1px solid var(--ry-hairline);
-}
-.ry-yourlist__note {
-  margin: 18px 0 0;
-  font-size: 13px;
-  line-height: 1.7;
-  font-weight: 300;
-  color: var(--ry-ink-faint);
-}
-
-/* ====================================================================
-   5. PRINT
-   Someone marking patterns is usually doing it to take them somewhere.
-   Printing gives them the list on paper and nothing else.
-   ==================================================================== */
-@media print {
-  body * { visibility: hidden; }
-  .ry-yourlist, .ry-yourlist * { visibility: visible; }
-  .ry-yourlist {
-    position: absolute;
-    left: 0; top: 0; width: 100%;
-    display: block !important;
+@media (max-width: 600px) {
+  .cp .v3-hero {
+    --v3-mobile-title: 15.9vw;
+    --v3-mobile-crop: center 52px / 100% auto;
+    --v3-overlay: linear-gradient(#09090a 52px,transparent calc(52px + 8vw),transparent calc(52px + 29vw),#09090a calc(52px + 55vw));
+    --v3-mobile-space: calc(52px + 48vw);
   }
-  .ry-yourlist__actions, .ry-yourlist__note { display: none; }
-  .ry-yourlist__panel { border: 0; background: none; padding: 0; }
-  .ry-yourlist__domain { color: #000; }
-  .ry-yourlist li { color: #000; }
-  .ry-yourlist li::before { background: #000; }
+  .cp h1 em { display: inline; }
+  .cp .v3-deck { max-width: none; }
+  .cp .v3-hero .v3-kicker { letter-spacing: .09em; }
+  .cp .v3-links a { font-size: clamp(13px,3.9vw,15px); }
+  .cp .ry-domain > summary { gap: 11px; padding: 19px 11px; min-height: 115px; }
+  .ry-domain__num { font-size: 32px; }
+  .cp-sample { font-size: 15px; }
+  .cp .ry-pattern h3 { font-size: 18px; overflow-wrap: anywhere; }
+  .cp .ry-pattern li { font-size: 16px; }
+  .ry-pattern { padding: 16px; gap: 8px; }
+  .ry-mark { font-size: 15px; padding-inline: 9px; }
+  .cp-switch button { font-size: 15px; }
+  .cp-fs { gap: 0 14px; }
+  .cp-next { grid-template-columns: 1fr; gap: 0; }
+  .cp-results { gap: 8px; font-size: 15px; }
+  .cp a#ry-pattern-jump { padding-inline: 12px; }
+}
+
+@media print {
+  .cp-list-print .cp > :not(#your-list), .cp .cp-actions, #cp-feedback, .cp-privacy, .cp .cp-switch, .cp .ry-tools,
+  .cp .cp-return, .cp .ry-mark, .cp .ry-pattern input, .cp .cp-next, .cp .ry-domain__bg, .cp .cp-warning a, .cp .ry-domain__meta,
+  .cp .ry-yourlist a, body:not(.cp-list-print) .cp #your-list, .ry-ticker-wrap { display: none !important; }
+  .cp .cp-versions p[hidden], .cp .ry-domain[hidden], .cp .ry-pattern[hidden], .cp .ry-pattern-grid, .cp .ry-pattern, .cp .ry-domain > summary { display: block !important; }
+  .cp .ry-domain, .cp .ry-ashfield { break-inside: auto; overflow: visible; }
+  .cp .ry-domain > summary { min-height: 0; padding: 10pt 0; break-after: avoid; }
+  .cp .ry-domain__num { float: left; margin-right: 12pt; font-size: 22pt; }
+  .cp .ry-pattern { border: 0; border-bottom: 1px solid #bbb; border-radius: 0; padding: 8pt 0; break-inside: avoid; }
+  .cp .ry-pattern h3 { font-size: 13pt; }
+  .cp .ry-pattern label, .cp .ry-pattern li { padding: 1pt 0; margin: 0; font-size: 11pt; }
+  .cp .cp-message { box-shadow: none; break-inside: avoid; }
+  .cp .cp-versions p, .cp .ry-pattern-grid { animation: none !important; }
 }

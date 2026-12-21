@@ -1,151 +1,4 @@
-/* ====================================================================
-   Recover-You — What Is Complex PTSD (page layer)
-   --------------------------------------------------------------------
-   Everything here is specific to this page: the six-domain grid, the
-   "who it applies to" grid, and the ITQ self-reflection tool with its
-   radar map. Shared components stay in ry-article.css.
-
-   Colour tokens (--ry-glass-bg, --ry-hairline, --ry-ink-dim, --ry-red)
-   are inherited from ry-article.css, which must load first.
-   ==================================================================== */
-
-/* ====================================================================
-   1. WHO IT APPLIES TO
-   Six categories, no ranking. Deliberately not numbered — numbering
-   would imply an order of severity, and the whole point of the section
-   is that no one's entry is more legitimate than anyone else's.
-   ==================================================================== */
-.ry-who-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin: 36px 0 8px;
-}
-.ry-who-card {
-  position: relative;
-  padding: 26px 24px 24px;
-  border-radius: 14px;
-  border: 1px solid var(--ry-hairline);
-  background: var(--ry-glass-bg);
-  box-shadow: var(--ry-glass-shadow);
-  transition: border-color .25s ease, transform .25s ease;
-}
-.ry-who-card:hover {
-  border-color: rgba(255, 47, 110, 0.35);
-  transform: translateY(-2px);
-}
-.ry-who-card__mark {
-  display: block;
-  width: 26px;
-  height: 2px;
-  background: var(--ry-red);
-  margin-bottom: 16px;
-}
-.ry-who-card h3 {
-  font-family: 'Poppins', sans-serif;
-  font-size: 15.5px;
-  font-weight: 600;
-  line-height: 1.4;
-  color: #fff;
-  margin: 0 0 10px;
-  letter-spacing: 0;
-  text-transform: none;
-}
-.ry-who-card p {
-  margin: 0;
-  font-size: 13.5px;
-  line-height: 1.7;
-  font-weight: 300;
-  color: var(--ry-ink-dim);
-}
-
-@media (max-width: 991.98px) { .ry-who-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 575.98px) { .ry-who-grid { grid-template-columns: 1fr; } }
-
-/* ====================================================================
-   2. THE SIX DOMAINS
-   These *are* ordered — 01–03 are the PTSD core, 04–06 the
-   self-organization domains — so the number is part of the content,
-   not decoration. The tag carries the grouping; the accent bar changes
-   colour with it so the two halves read apart at a glance without
-   needing to read the tags.
-   ==================================================================== */
-.ry-domain-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin: 36px 0 8px;
-}
-.ry-domain-card {
-  position: relative;
-  padding: 30px 26px 26px;
-  border-radius: 14px;
-  border: 1px solid var(--ry-hairline);
-  background: var(--ry-glass-bg);
-  box-shadow: var(--ry-glass-shadow);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-}
-.ry-domain-card::before {
-  content: "";
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 2px;
-  background: rgba(255, 255, 255, 0.28);
-}
-.ry-domain-card--dso::before { background: var(--ry-red); }
-
-.ry-domain-card__num {
-  display: block;
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 13px;
-  letter-spacing: 0.16em;
-  color: var(--ry-ink-faint);
-  margin-bottom: 10px;
-}
-.ry-domain-card h3 {
-  font-family: 'Poppins', sans-serif;
-  font-size: 17px;
-  font-weight: 600;
-  line-height: 1.35;
-  color: #fff;
-  margin: 0 0 12px;
-  letter-spacing: 0;
-  text-transform: none;
-}
-.ry-domain-card p {
-  margin: 0 0 20px;
-  font-size: 13.5px;
-  line-height: 1.72;
-  font-weight: 300;
-  color: var(--ry-ink-dim);
-  flex: 1 1 auto;
-}
-.ry-domain-card__tag {
-  align-self: flex-start;
-  display: inline-block;
-  padding: 5px 12px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  font-family: 'Poppins', sans-serif;
-  font-size: 10.5px;
-  font-weight: 500;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.7);
-}
-.ry-domain-card--dso .ry-domain-card__tag {
-  border-color: rgba(255, 47, 110, 0.45);
-  color: #ff8fb0;
-}
-
-@media (max-width: 991.98px) { .ry-domain-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 575.98px) { .ry-domain-grid { grid-template-columns: 1fr; } }
-
-/* ====================================================================
-   3. THE ITQ SELF-REFLECTION
-   ==================================================================== */
+/* Recover-You · ITQ reflection and animated response map */
 .ry-itq {
   margin-top: 36px;
   padding: clamp(26px, 4vw, 44px);
@@ -746,4 +599,122 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .ry-radar__area, .ry-readout__bar > i, .ry-itq__q, .ry-itq__scale label > span { transition: none; }
+}
+
+/* V3 article and comparison */
+.wct [hidden] { display: none !important; }
+.wct .v3-hero {
+  --v3-title-size: clamp(61px,8.2vw,135px);
+  --v3-crop: right 48% / 57% auto;
+  --v3-shade: #08090a 43%, #09090a85 56%, transparent 69%;
+  --v3-fade: center / 100% min(100%, 40.4vw);
+  --v3-edges: linear-gradient(0deg,#080b0d 0%,transparent 14%,transparent 74%,#080b0d);
+}
+.wct .v3-deck { max-width: 21em; text-wrap: balance; }
+.wct .v3-links { gap: 12px 22px; }
+.wct .v3-grid { --v3-columns: 1fr 1fr; }
+.wct .wc-domains { counter-reset: topic; }
+.wct .wc-domains > div { counter-reset: none; }
+.wct .wc-domains h3 { color: #ff767a; font: 700 14px/1.55 Lato,Arial,sans-serif; text-transform: uppercase; letter-spacing: .13em; }
+.wc-domains dl { margin: 21px 0 0; }
+.wc-domains dt { position: relative; padding: 22px 0 5px 55px; border-top: 1px solid var(--line); color: white; font: 600 21px/1.38 Poppins,Arial,sans-serif; letter-spacing: -.02em; }
+.wc-domains dt::before { counter-increment: topic; content: counter(topic, decimal-leading-zero); position: absolute; left: 0; top: 22px; color: #ff5255; font: 400 34px/1 'Bebas Neue',Impact,sans-serif; }
+.wc-domains dd { margin: 0 0 24px 55px; color: #d2d1d3; }
+.wct .wc-gloss { margin-top: 20px; max-width: 74ch; }
+.wct #reflect h2 { max-width: 26ch; margin-bottom: 38px; }
+.wc-compare { align-items: center; }
+.wc-demo { color: #231f1e; background: #f5f0e5; border-radius: 6px; padding: clamp(20px,3vw,40px); box-shadow: 0 9px #b7b1a4, 0 22px 32px #0004; }
+.wc-slip { font: 700 13px/1.5 'Courier New',monospace; letter-spacing: .075em; text-transform: uppercase; color: #8b1519; margin-bottom: 10px; }
+.wct .wc-demo h3 { color: #171615; font-size: clamp(23px,2vw,32px); margin-bottom: 22px; }
+.wc-toggle { display: flex; gap: 6px; }
+.wc-toggle button { flex: 1; font: 700 17px/1.2 Lato,Arial,sans-serif; min-height: 46px; border: 1px solid #a59f94; color: #211f1b; border-radius: 4px; background: transparent; }
+.wc-toggle button:hover { text-decoration: underline; }
+.wc-toggle button[aria-pressed=true] { color: white; background: #aa1518; border-color: #aa1518; }
+.wc-toggle button:focus-visible { outline-color: #222; }
+.wct .wc-demo p { color: #28211c; font: italic 22px/1.4 Georgia,serif; margin: 24px 0; }
+.wct .wc-demo .wc-caption { margin: 16px 0 0; font: 700 17px/1.45 Lato,Arial,sans-serif; }
+.wc-demo dl { display: grid; grid-template-columns: 1fr auto; gap: 6px 14px; border-top: 1px solid #aca498; padding-top: 16px; }
+.wc-demo dt { font: 400 17px/1.5 Lato,Arial,sans-serif; }
+.wc-demo dd { margin: 0; color: #96171c; font: 700 22px/1.25 'Courier New',monospace; }
+.wc-mean { border-top: 2px solid #333; font-weight: 700; padding-top: 14px; display: flex; justify-content: space-between; gap: 14px; align-items: center; }
+.wct .wc-mean strong { color: #92191c; border: 2px solid; border-radius: 50%; font: 700 25px/40px 'Courier New',monospace; width: 44px; flex-shrink: 0; text-align: center; transform: rotate(-8deg); }
+@media (prefers-reduced-motion: no-preference) {
+  .wc-demo [aria-live] > div:not([hidden]) { animation: wc-answer .3s ease-out; }
+  @keyframes wc-answer { from { opacity: 0; transform: translateY(5px); } }
+}
+.wct .wc-next { display: grid; grid-template-columns: repeat(4,1fr); gap: 24px; }
+.wc-next a { border-top: 1px solid var(--line); padding: 20px 0; }
+.wc-next span { display: block; margin-bottom: 8px; }
+.wct #wc-tool { max-width: 880px; }
+.wct #wc-tool > p { max-width: 69ch; }
+.wct #wc-open { margin-top: 32px; }
+.wct #wc-open > summary { color: #fff; background: #ad121c; border-radius: 5px; padding: 16px 22px; }
+.wct #wc-open > summary::after { color: white; }
+.wct .wc-credit { font-size: 16px; margin-top: 26px; color: #c8c8c8; }
+.wct .ry-itq__group { margin: 38px 0 16px; }
+.wct .ry-itq__q-text, .wct .ry-itq__group-note { font: 400 17px/1.54 Lato,Arial,sans-serif; margin: 0 0 17px; }
+.wct .ry-itq__scale label > span { font: 400 15px/1.35 Lato,Arial,sans-serif; }
+.wct .ry-itq__scale input:checked + span { border-color: #ff6f73; background: #70131a; color: white; }
+.wct .ry-itq__scale input:checked + span .ry-itq__num { color: white; }
+.wct #ry-itq-submit:disabled { opacity: .6; cursor: not-allowed; }
+.wct #ry-itq-submit, .wct #ry-itq-reset, .wct #wc-reset-map { padding: 12px 18px; min-height: 46px; font: 700 16px/1.4 Lato,Arial,sans-serif; color: white; border: 1px solid #767679; border-radius: 4px; background: #242528; }
+.wct #ry-itq-submit { background: #b8131d; border-color: #d1212c; }
+.wct #ry-map-empty:empty { display: none; }
+.wct #ry-map { padding: 10px 0 70px; }
+.wct #ry-map-title { font: 700 clamp(28px,3vw,46px)/1.2 Poppins,Arial,sans-serif; margin-bottom: 18px; }
+.wct .ry-map__heading > p:last-child, .wct .ry-map__legend, .wct .ry-map__help p, .wct .ry-map__summary p, .wct .ry-plan__sub, .wct .ry-plan__card li, .wct .ry-map__resources p { font: 400 17px/1.55 Lato,Arial,sans-serif; color: #ddd; }
+.wct .ry-readout__head { margin: 0 0 6px; }
+.wct .ry-readout__name { font: 700 17px/1.4 Lato,Arial,sans-serif; }
+.wct .ry-readout__band { color: #ffb0af; font: 400 15px/1.4 Lato,Arial,sans-serif; text-transform: none; letter-spacing: 0; white-space: normal; }
+.wct .ry-readout__desc, .wct .ry-radar-frame figcaption { font: 400 15px/1.45 Lato,Arial,sans-serif; }
+.wct .ry-readout__desc { margin: 6px 0 0; }
+.wct .ry-radar__label { font: 700 17px Lato,Arial,sans-serif; }
+.wct .wc-demo .wc-scale { font: 400 16px/1.45 Lato,Arial,sans-serif; margin: -10px 0 16px; }
+.wct .ry-readout__row .ry-readout__band { font-size: 16px; margin: 6px 0 0; color: #f2d9d9; }
+.wct .ry-map__heading > p:last-child { text-wrap: pretty; }
+.wct .ry-map__heading .ry-itq__eyebrow { font: 700 12px/1.5 Lato,Arial,sans-serif; }
+.wct .ry-itq__actions .ry-btn { letter-spacing: 0; text-transform: none; }
+.wct .ry-map__portrait { overflow: hidden; }
+.wct .ry-map__help, .wct .ry-plan__head { margin-top: 36px; }
+@media (max-width: 1020px) {
+  .wct .v3-links { display: grid; grid-template-columns: 1fr 1fr; max-width: 368px; gap: 9px; }
+  .wct .v3-links a { border-radius: 4px; justify-content: center; font-size: 15px; }
+  .wct .v3-links a:not(:first-child) { background: #232326; }
+  .wct .v3-deck { max-width: 48%; }
+  .wct .v3-hero { --v3-fade: center / 100% min(100%, 40.4vw); --v3-edges: linear-gradient(0deg,#080b0d 1%,transparent 25%,transparent 81%,#080b0d); }
+}
+@media (max-width: 800px) {
+  .wct .v3-hero {
+    min-height: 0; --wc-offset: clamp(54px,12.8vw,94px); padding: calc(66vw + var(--wc-offset)) 0 28px;
+    --v3-overlay: linear-gradient(#09090a var(--wc-offset),transparent calc(var(--wc-offset) + 8vw),transparent calc(var(--wc-offset) + 50vw),#09090a calc(var(--wc-offset) + 65vw));
+    background: none, none center var(--wc-offset) / 100% auto no-repeat, #09090a;
+  }
+  .wct .v3-hero h1 { font-size: min(14.6vw,95px); }
+  .wct .v3-deck { max-width: 22em; }
+  .wct .wc-next { grid-template-columns: repeat(2,1fr); }
+  .wct .wc-gloss { margin-top: 38px; }
+  .wct .wc-domains dd { margin-left: 40px; }
+  .wct .wc-domains dt { padding-left: 40px; }
+  .wct .ry-map__grid { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 600px) {
+  .wct .v3-links a { font-size: clamp(13px,3.8vw,15px); }
+  .wct .wc-next { grid-template-columns: 1fr; gap: 0; }
+  .wct .ry-itq { margin-top: 18px; padding: 18px 10px; }
+  .wct .ry-itq__q { padding: 20px 10px; }
+  .wct .ry-itq__scale { grid-template-columns: 1fr; }
+  .wct .ry-itq__scale label > span { flex-direction: row; min-height: 44px; gap: 18px; padding: 8px 16px; }
+  .wct .ry-itq__num { font-size: 22px; }
+  .wct .ry-itq__actions { gap: 12px; }
+  .wct .ry-itq__progress { width: 100%; }
+  .wct .ry-map__portrait { padding-inline: 12px; }
+}
+@media print {
+  .wct .wc-toggle, .wct #wc-open, .wct .wc-next, .wct .v3-screen, .wct .wc-credit, .ry-ticker-wrap { display: none !important; }
+  .wct .wc-demo [aria-live] > div[hidden] { display: block !important; }
+  .wct .wc-demo { box-shadow: none; border: 1px solid #999; break-inside: avoid; }
+  .wct .v3-hero { padding: 0; }
+  .wct .v3-hero h1 { font-size: 34pt; }
+  .wct .ry-ashfield { overflow: visible; }
+  .wct .wc-demo [aria-live] > div { animation: none !important; }
 }

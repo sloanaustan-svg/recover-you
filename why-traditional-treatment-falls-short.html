@@ -13,23 +13,23 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>The Missing Piece: Why Traditional Treatment Often Fails | Recover-You</title>
+  <title>The System Is Broken | Why Addiction Treatment Can Fall Short | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="What standard addiction treatment does well, what it consistently leaves out for trauma survivors, and why trauma-informed care is not the same thing as trauma treatment.">
+  <meta name="description" content="Austan Sloan on life after inpatient treatment in Calgary. An illustrated story explores why old fears can persist in sobriety and what to ask before discharge.">
   <meta name="keywords" content="traditional addiction treatment, trauma-informed care vs trauma treatment, why rehab fails, childhood trauma recovery, integrated treatment, Alberta trauma therapy, relapse after treatment">
 
-  <meta property="og:title" content="Why Traditional Treatment Often Falls Short">
-  <meta property="og:description" content="You&rsquo;re not broken. The model is incomplete.">
+  <meta property="og:title" content="The System Is Broken | Why Traditional Treatment Often Falls Short">
+  <meta property="og:description" content="Austan Sloan on life after inpatient treatment in Calgary. An illustrated story explores why old fears can persist in sobriety and what to ask before discharge.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/why-traditional-treatment-falls-short">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Why Traditional Treatment Often Falls Short | Recover-You">
-  <meta name="twitter:description" content="The system treats the symptom. Recovery requires the root.">
+  <meta name="twitter:title" content="The System Is Broken | Why Traditional Treatment Often Falls Short | Recover-You">
+  <meta name="twitter:description" content="Austan Sloan on life after inpatient treatment in Calgary. An illustrated story explores why old fears can persist in sobriety and what to ask before discharge.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/why-traditional-treatment-falls-short">
@@ -59,16 +59,208 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Falls Short page layer (the ledger, the four brains, the breaks) -->
-  <link href="assets/css/ry-short.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .shortfall .v3-hero {
+      --v3-crop:left 36vw top 74px / max(67vw,900px) auto;
+      --v3-edges:linear-gradient(0deg,#09090a 1%,transparent 27%,transparent 86%,#000 95%);
+      --v3-shade:#080809 36%,#080809e0 43%,transparent 63%;
+      --v3-title-size:min(8.45vw,130px); --v3-mobile-title:16.7vw;
+      --v3-mobile-space:calc(58vw + 56px); --v3-mobile-crop:center top 54px / 100% auto;
+      min-height:clamp(680px,54vw,890px); padding-block:152px 84px;
+    }
+    .shortfall .v3-deck { max-width:min(45%,495px); text-wrap:balance; }
+    .shortfall .v3-intro { max-width:min(395px,45%); text-wrap:pretty; margin-bottom:8px; }
+    .shortfall .v3-links { gap:8px 22px; margin-top:26px; }
+    .shortfall .v3-links a { text-shadow:0 2px 5px #000; }
+    .shortfall .plate-section { background:#060607; }
+    .shortfall #typical-model .v3-lead { margin-bottom:26px; }
+    .shortfall .response { background:black; border:1px solid #343338; border-radius:14px; display:grid; grid-template-columns:52% 48%; align-items:center; }
+    .shortfall .brain-display { padding:14px 0 22px; }
+    .shortfall .anatomy { position:relative; width:100%; aspect-ratio:3/2; margin:auto; isolation:isolate; }
+    .shortfall .anatomy::before, .shortfall .anatomy > div, .shortfall .anatomy canvas { position:absolute; inset:0; width:100%; height:100%; }
+    .shortfall .anatomy::before, .shortfall .anatomy > div { content:""; background:url('images/webp/ry-four-responses.webp') left bottom / 200% 200% no-repeat; opacity:var(--alarm,1); }
+    .shortfall .anatomy > div { background-position:left top; opacity:var(--rest,0); mix-blend-mode:screen; }
+    .shortfall .anatomy canvas { mix-blend-mode:screen; }
+    .shortfall .signal-key, .shortfall .signal-key span { display:flex; align-items:center; justify-content:center; }
+    .shortfall .signal-key { gap:clamp(11px,2vw,25px); font:700 14px/1.25 Lato,Arial,sans-serif; color:#dddce2; margin:4px auto; flex-wrap:wrap; }
+    .shortfall .signal-key svg { width:23px; margin-right:6px; fill:none; stroke:#b4a0ff; stroke-width:2; }
+    .shortfall .signal-key span:nth-child(2) svg { stroke:#ffad4a; }
+    .shortfall .signal-key span:nth-child(3) svg { stroke:#73e4db; }
+    .shortfall .response-copy { padding:32px clamp(28px,4vw,64px) 32px 12px; }
+    .shortfall .stage-list { padding:0; list-style:none; margin:0; }
+    .shortfall .stage-list li { margin:0 0 24px; --tint:#c6baff; }
+    .shortfall .stage-list li:nth-child(2), .shortfall .stage-list li:nth-child(3) { --tint:#ffbb66; }
+    .shortfall .stage-list li:last-child { --tint:#8fe1df; margin:0; }
+    .shortfall .stage-list span { display:block; color:var(--tint); margin-bottom:13px; font:900 13px/1.25 Lato,Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+    .shortfall .stage-list h3 { font:600 clamp(27px,2.5vw,38px)/1.16 Poppins,Arial,sans-serif; margin:0 0 16px; }
+    .shortfall .stage-list p { font-size:clamp(17px,1.43vw,20px); line-height:1.5; text-wrap:pretty; }
+    .shortfall .stage-strip, .shortfall .playback { display:none; }
+    .shortfall .plate-note { color:#bdbcc1; font-size:15px; max-width:none; margin:16px 0; }
+    .shortfall .v3-quote { margin-bottom:0; max-width:39ch; }
+    .shortfall #typical-model .v3-quote { max-width:46ch; }
+    .shortfall .after-sober { max-width:65ch; margin:22px 0 0; font-size:20px; }
+    @media screen {
+      .shortfall .running .stage-list { display:grid; }
+      .shortfall .running .stage-list li { grid-area:1/1; margin:0; visibility:hidden; }
+      .shortfall .running .stage-list li.current { visibility:visible; }
+      .shortfall .response button { position:relative; cursor:pointer; background:none; color:#bdbcc6; border:0; font:700 16px/1.3 Lato,Arial,sans-serif; padding:0; touch-action:manipulation; }
+      .shortfall .response button:focus-visible { outline:2px solid white; outline-offset:-3px; }
+      .shortfall .running .playback { display:flex; gap:10px; margin-top:24px; }
+      .shortfall .running .response-copy { display:flex; flex-direction:column-reverse; }
+      .shortfall .playback button { display:inline-flex; align-items:center; justify-content:center; border:1px solid #48484e; border-radius:50px; color:white; min-width:44px; height:44px; }
+      .shortfall .playback svg { fill:none; width:19px; stroke:currentColor; stroke-width:1.9; }
+      .shortfall .playback .toggle-sequence { min-width:112px; gap:8px; background:#eeeef1; color:#111116; border:0; }
+      .shortfall .toggle-sequence svg { fill:currentColor; stroke:none; }
+      .shortfall .playback button:hover { background:#242429; }
+      .shortfall .playback .toggle-sequence:hover { background:white; }
+      .shortfall .running .stage-strip { grid-column:1/-1; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); border-top:1px solid #333337; }
+      .shortfall .stage-strip button { display:flex; flex-direction:column; align-items:center; padding:10px 0 16px; }
+      .shortfall .stage-strip .anatomy { width:min(100%,122px); margin:0 0 5px; mix-blend-mode:screen; }
+      .shortfall .stage-strip button:hover, .shortfall .stage-strip button[aria-pressed=true] { color:#fff; background:linear-gradient(#202025,#0000); }
+      .shortfall .stage-strip button::before, .shortfall .stage-strip button::after { content:""; position:absolute; height:3px; left:0; right:0; top:-2px; }
+      .shortfall .stage-strip button[aria-pressed=true]::before { background:#873036; }
+      .shortfall .stage-strip button[aria-pressed=true]::after { background:#ff555c; transform:scaleX(var(--progress,1)); transform-origin:left; }
+    }
+    @media (max-width:950px) {
+      .shortfall .response { grid-template-columns:49% 51%; }
+      .shortfall .signal-key { font-size:12px; gap:10px; }
+      .shortfall .signal-key svg { width:18px; margin-right:4px; }
+    }
+    @media (max-width:800px) {
+      .shortfall .response { display:flex; flex-direction:column; align-items:stretch; }
+      .shortfall .response-copy { padding:22px; }
+      .shortfall .running .response-copy { flex-direction:column; }
+      .shortfall .running .playback { margin:0 0 18px; }
+      .shortfall .playback .toggle-sequence { margin-right:auto; min-width:100px; }
+      .shortfall .stage-list span { font-size:11px; margin-bottom:8px; }
+      .shortfall .stage-list h3 { margin-bottom:10px; font-size:25px; }
+      .shortfall .stage-list p { line-height:1.4; }
+      .shortfall .stage-strip button { font-size:clamp(11px,2.9vw,16px); padding:11px 0 15px; }
+      .shortfall .running .stage-strip { grid-template-columns:1fr .92fr 1.36fr 1fr 1.12fr; }
+      .shortfall .stage-strip .anatomy { width:min(16vw,98px); }
+    }
+    @media (max-width:420px) {
+      .shortfall .response-copy { padding:16px; }
+      .shortfall .signal-key { gap:8px; font-size:11px; }
+      .shortfall .signal-key svg { width:15px; }
+      .shortfall .stage-list h3 { font-size:23px; }
+      .shortfall .stage-list p { font-size:16px; }
+      .shortfall .stage-strip button { font-size:clamp(10px,3.05vw,12px); }
+    }
+
+    .shortfall .story-band { background:#151413; }
+    .shortfall .story { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); padding:0; margin:26px 0; list-style:none; border-radius:10px; overflow:hidden; background:#080909; }
+    .shortfall .story li { display:grid; grid-template-rows:auto auto 1fr 1.65fr; margin:0; padding:0; }
+    .shortfall .scene { aspect-ratio:3/4; background:url('images/webp/ry-treatment-story.webp') var(--x,0%) center / 400% 100% no-repeat; }
+    .shortfall .story li:nth-child(2) { --x:33.333333%; }
+    .shortfall .story li:nth-child(3) { --x:66.666667%; }
+    .shortfall .story li:nth-child(4) { --x:100%; }
+    .shortfall .story h3, .shortfall .record, .shortfall .ask { padding-inline:clamp(16px,1.55vw,24px); }
+    .shortfall .story h3 { position:relative; padding-top:27px; margin:0; font-size:clamp(18px,1.52vw,22px); border-top:1px solid #bd9057; }
+    .shortfall .story h3::before { content:""; position:absolute; top:-6px; left:clamp(16px,1.55vw,24px); width:11px; height:11px; border-radius:50%; background:#ffbf71; box-shadow:0 0 0 5px #382819,0 0 25px #ff8b32a6; }
+    .shortfall .story span { font-size:11px; letter-spacing:.1em; margin:0 0 6px; }
+    .shortfall .record, .shortfall .ask { font-size:17px; line-height:1.45; padding-block:18px 24px; }
+    .shortfall .record { --hue:#aaaab1; color:#dad9d7; }
+    .shortfall .ask { --hue:#ffbd75; border-top:1px solid #544234; background:#211c17; color:#fff; font-weight:700; font-size:18px; }
+    .shortfall .story li + li :is(.ask,.record,h3) { border-left:1px solid #ffffff18; }
+    .shortfall .story-close { max-width:65ch; }
+    .shortfall .breaks { background:linear-gradient(90deg,#09090a 0%,#09090a 51%,#09090aca 62%,transparent 90%),linear-gradient(#09090a,transparent 25%,transparent 70%,#09090a),url('images/webp/broken.webp') right center / 52% auto no-repeat; }
+    .shortfall .break-copy { max-width:min(620px,61%); }
+    .shortfall #care h2 { margin-bottom:14px; }
+    .shortfall .contrast { display:grid; grid-template-columns:1fr 1fr; gap:5%; }
+    .shortfall .contrast > div { border-top:2px solid #8fe1df; padding:24px 0; }
+    .shortfall .contrast > div + div { border-color:#ffc577; }
+    .shortfall .contrast h3 { margin-bottom:14px; }
+    .shortfall .contrast p:last-child { color:#fff; font-size:20px; font-weight:700; }
+    .shortfall .care-note { border-left:3px solid var(--accent); padding-left:18px; max-width:68ch; margin-top:18px; }
+    .shortfall #where-next h2 a { font:inherit; text-decoration:none; letter-spacing:inherit; display:inline-block; }
+    .shortfall #where-next h2 span { color:var(--accent); }
+    @media (min-width:1650px) {
+      .shortfall .v3-hero { --v3-crop:left calc(50% + 340px) center / 1270px auto; --v3-shade:#080809 calc(50% - 295px),transparent calc(50% + 180px),transparent calc(50% + 775px),#09090a calc(50% + 975px); }
+    }
+    @media (max-width:1100px) {
+      .shortfall .v3-hero { --v3-crop:left 26vw center / 88vw auto; --v3-shade:#09090a 28%,#09090aea 44%,transparent 65%; }
+      .shortfall .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:9px; max-width:min(375px,54%); }
+      .shortfall .v3-links a { justify-content:center; border-radius:3px; }
+      .shortfall .v3-links a:not(:first-child) { background:#202124; }
+      .shortfall .story { grid-template-columns:1fr 1fr; gap:1px; }
+      .shortfall .scene { aspect-ratio:1.15; background-size:400% auto; background-position-y:51%; }
+      .shortfall .story li { grid-template-rows:auto auto auto 1fr; }
+      .shortfall .story h3 { font-size:21px; }
+    }
+    @media (max-width:820px) {
+      .shortfall .v3-deck, .shortfall .v3-intro { max-width:53%; }
+      .shortfall .v3-links a { font-size:14px; }
+      .shortfall .breaks { background:linear-gradient(90deg,#09090a 0%,#09090aee 45%,#09090acc 100%),url('images/webp/broken.webp') right center / cover; }
+      .shortfall .break-copy { max-width:100%; }
+    }
+    @media (max-width:700px) {
+      .shortfall .v3-hero { --v3-title-size:var(--v3-mobile-title); --v3-overlay:linear-gradient(180deg,#000 0,#0007 55px,transparent 88px,transparent 44vw,#09090a calc(67vw + 51px)); padding-block:var(--v3-mobile-space) 25px; min-height:0; background-position:center,center top 54px; background-size:cover,100% auto; }
+      .shortfall .v3-hero .v3-kicker { letter-spacing:.07em; font-size:11px; }
+      .shortfall .v3-hero .v3-kicker span { padding-left:9px; margin-left:6px; }
+      .shortfall .v3-intro, .shortfall .v3-deck, .shortfall .v3-links { max-width:100%; }
+      .shortfall .contrast { grid-template-columns:1fr; }
+      .shortfall .contrast { gap:0; }
+      .shortfall .v3-lead { margin-bottom:25px; }
+      .shortfall .story h3 { font-size:19px; }
+    }
+    @media (max-width:560px) {
+      .shortfall .story { grid-template-columns:1fr; gap:18px; background:transparent; }
+      .shortfall .story li { border-radius:8px; overflow:hidden; background:#090909; }
+      .shortfall .story .scene { aspect-ratio:1.45; background-position-y:54%; }
+      .shortfall .story h3 { padding-top:20px; font-size:21px; }
+      .shortfall .story .record, .shortfall .story .ask { padding:14px 18px; font-size:17px; }
+      .shortfall .story span { font-size:11px; margin-bottom:5px; }
+    }
+    @media (max-width:390px) {
+      .shortfall .v3-hero .v3-kicker { font-size:10px; letter-spacing:.03em; }
+      .shortfall .v3-links a { font-size:13px; }
+    }
+    @media print {
+      @page { margin: .5in .55in; }
+      .shortfall #where-next, .shortfall .v3-actions, .shortfall .brain-display, .shortfall .scene { display:none !important; }
+      .shortfall .v3-hero, .shortfall .v3-section, .shortfall #why, .shortfall .v3-band > .v3-section { min-height:0; padding:7pt 0 !important; }
+      .shortfall .v3-intro, .shortfall .v3-deck, .shortfall .v3-quote, .shortfall .break-copy { max-width:none; }
+      .shortfall h1 { font-size:30pt; }
+      .shortfall h1 br { display:none; }
+      .shortfall h2, .shortfall h3, .shortfall .v3-deck, .shortfall .v3-quote, .shortfall .v3-punch { font:bold 15pt/1.2 Arial,sans-serif; margin:4pt 0 6pt; }
+      .shortfall .v3-kicker, .shortfall summary { margin:0 0 4pt; padding:4pt 0 0; break-after:avoid; }
+      .shortfall p, .shortfall .v3-lead, .shortfall .plate-note, .shortfall .contrast p:last-child { font:11pt/1.32 Arial,sans-serif; margin:0 0 5pt; }
+      .shortfall #what-treatment-does, .shortfall #where-it-breaks, .shortfall #sources { break-before:page; }
+      .shortfall .response, .shortfall .response-copy, .shortfall .stage-list { display:block; margin:0; padding:0; border:none; }
+      .shortfall .stage-list li { display:grid; grid-template-columns:123pt 1fr; margin:0; padding:4pt 0; border-top:.5pt solid #999; break-inside:avoid; }
+      .shortfall .stage-list li span { font:bold 8.5pt/1.15 Arial,sans-serif; letter-spacing:0; margin:0; }
+      .shortfall .stage-list li h3 { display:none; }
+      .shortfall .stage-list li p, .shortfall .plate-note { font:10pt/1.2 Arial,sans-serif; margin:0; }
+      .shortfall .after-sober, .shortfall #typical-model .v3-lead { font:10.5pt/1.2 Arial,sans-serif; margin:0 0 6pt; }
+      .shortfall #why p, .shortfall .v3-hero p.v3-intro { font:11pt/1.25 Arial,sans-serif; margin:0 0 4pt; }
+      .shortfall #why .v3-punch, .shortfall #typical-model .v3-quote { font:bold 12pt/1.2 Arial,sans-serif; margin:6pt 0; max-width:none; }
+      .shortfall .story h3 { font:bold 12pt/1.2 Arial,sans-serif; margin:0 0 4pt; }
+      .shortfall .story span { margin-bottom:3pt; font:bold 8.5pt/1.25 Arial,sans-serif; }
+      .shortfall .story { display:block; margin:10pt 0; }
+      .shortfall .story li { display:grid; grid-template-columns:1fr 1.15fr 2fr; grid-template-rows:auto; border-top:1px solid #999; padding:10pt 0; }
+      .shortfall .story li :is(h3,.record,.ask) { padding:0 7pt; border:none !important; }
+      .shortfall .story h3::before { display:none; }
+      .shortfall .record, .shortfall .ask { font:11pt/1.25 Arial,sans-serif; }
+      .shortfall .contrast { display:grid; grid-template-columns:1fr 1fr; gap:15pt; }
+      .shortfall .contrast > div { padding:7pt 0; border-color:#555; }
+      .shortfall .contrast h3 { margin-bottom:5pt; }
+      .shortfall #sources summary { font:bold 13pt/1.15 Arial,sans-serif; }
+      .shortfall #sources details[open] { padding:5pt 0; }
+      .shortfall #sources details p, .shortfall #sources details a { font:10.5pt/1.3 Arial,sans-serif; margin-bottom:5pt; }
+      .shortfall #sources details a { font-weight:bold; text-decoration-color:#777; text-underline-offset:2px; }
+      .shortfall #sources details a::after { font:8pt/1.15 Arial,sans-serif; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Why Traditional Treatment Often Falls Short",
-    "description": "What standard addiction treatment offers, what it leaves out for trauma survivors, and why the distinction between trauma-informed and trauma treatment matters.",
+    "headline": "The System Is Broken: Why Traditional Treatment Often Falls Short",
+    "description": "Austan Sloan on life after inpatient treatment in Calgary. An illustrated story explores why old fears can persist in sobriety and what to ask before discharge.",
     "url": "https://recover-you.ca/why-traditional-treatment-falls-short",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -93,7 +285,7 @@
       <div class="mcurtain ry-mcurtain-single">
         <div class="ry-curtain-inner">
           <img class="ry-curtain-logo" src="images/webp/recover-you-logo-white.webp" alt="Recover-You" width="600" height="200">
-          <span class="ry-curtain-title">FALLS SHORT</span>
+          <span class="ry-curtain-title">THE SYSTEM IS BROKEN</span>
         </div>
       </div>
     </section>
@@ -185,7 +377,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,432 +444,208 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/treatment-falls-short.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">A Critical Lens</span>
-              <h1 class="ry-page-hero__title">Why Traditional Treatment Often Falls Short</h1>
-              <p class="ry-page-hero__sub">You&rsquo;re Not Broken. The Model Is Incomplete.</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
-
-        <!-- ==================== I DID EVERYTHING RIGHT ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">10 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/Why-Traditional-Treatment-Falls-Short.pdf" download="Why-Traditional-Treatment-Falls-Short-Recover-You.pdf" data-fathom-event="download-pdf-why-traditional-treatment-falls-short" aria-label="Download the full Why Traditional Treatment Often Falls Short page as a printable PDF, 7 pages, 342 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>7 pages</span><span>342 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> I did everything right. Got sober. Followed the program. <strong>I was certain sobriety was the answer.</strong> It wasn&rsquo;t. Not even close.</h2>
-                <div class="ry-prose">
-<p>The first time I entered inpatient treatment, I believed the problem had a name and the name was alcohol. It was the most visible thing in a life full of wreckage, so I assumed removing it would let everything else settle back into place.
-</p><p>For a while, it looked like it had. Clear-headed. Optimistic. Repairing relationships, rebuilding finances. I fell in love with Calgary during treatment, found work, relocated from Edmonton. From the outside, I was a success story.</p>
-<p><strong>Inside, I was quietly coming apart.</strong></p>
-<blockquote class="ry-pullquote">
-<p>What followed was the worst relapse of my life. It nearly killed me, and it came close to destroying every relationship that mattered. In hindsight, it was never a question of <em>if</em>. Only <em>when</em>. Alcohol was never the problem. <u>It was the solution</u>. Crude and borrowed, but mine. Without it, I was exposed. Decades of unprocessed pain with no container and no tools. I had stripped away the symptom and left the cause completely untouched. Not because I failed. Because no one ever told me there was a cause.</p>
-</blockquote>
-<p>This is the gap traditional treatment so often leaves open. It stabilizes, educates, and supports. For many people, that's genuinely life-saving. But for trauma survivors, stability is not the same as recovery. When the substance is removed, we don't return to a healthy baseline. We return to the trauma, the dysregulation, the unresolved grief. Only now without the thing that once made it survivable.</p>
-<p>When treatment doesn't reach what's underneath the addiction, sobriety doesn't feel like freedom. It feels like standing in a burning building with the fire alarm finally silenced.</p>
-                </div>
-              </div>
+        <article class="v3 shortfall" aria-labelledby="article-title">
+          <header class="v3-hero" id="page-hero" tabindex="-1" style="background-image:var(--v3-overlay),url('images/webp/treatment-falls-short.webp')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">Addiction treatment &nbsp; / &nbsp; A critical look <span>5 min read</span></div>
+              <h1 id="article-title">The System <br><em>Is Broken</em></h1>
+              <p class="v3-deck">Why traditional treatment often falls short</p>
+              <p class="v3-intro">I did everything right. Got sober. Followed the program. I was certain sobriety was the answer.</p>
+              <p class="v3-intro"><strong>It wasn’t. Not even close.</strong></p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#why">My story ↓</a><a href="#typical-model">After alcohol</a><a href="#the-wall">The care gap</a><a href="#sources">Research &amp; PDFs</a>
+              </nav>
             </div>
+          </header>
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="why" class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; Calgary</div>
+              <h2>From the outside, I was a success story.</h2>
+              <p>The first time I entered inpatient treatment, I believed the problem had a name and the name was alcohol. It was the most visible thing in a life full of wreckage, so I assumed removing it would let everything else settle back into place.</p>
+              <p>For a while, it looked like it had. Clear-headed. Optimistic. Repairing relationships, rebuilding finances. I fell in love with Calgary during treatment, found work, relocated from Edmonton.</p>
+              <p class="v3-punch">Inside, I was quietly coming apart.</p>
+              <p>What followed was the worst relapse of my life. It nearly killed me, and it came close to destroying every relationship that mattered.</p>
+              <p>Alcohol was doing enormous damage. It was also the solution I’d found to decades of unprocessed pain. Crude and borrowed, but mine.</p>
+              <p>When that pain went untreated, being sober often felt worse than using. I never admitted that out loud.</p>
+            </section>
           </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
 
-        <!-- ==================== THE LEDGER ==================== -->
-        <section id="what-treatment-does">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> What Traditional Treatment Actually Does</h2>
-                <div class="ry-prose">
-<p>To be clear: most addiction programs do what they're designed to do, and they do it well. The priority is immediate and correct. <strong>Help a person stop using and regain enough stability to function.</strong> The structure, the medical oversight, the peer support. These things save lives. I wouldn't be writing this without them.
-</p><p>Where these programs struggle isn't in what they do. It's in what they don't ask. They're built to manage behaviour in the present, not to understand where it came from. They restore functioning: sleep, nutrition, routine, accountability. They teach addiction science and relapse prevention. They give people a fighting chance at the first 30 days. But the origins of the behaviour, the nervous system that learned to need the substance, rarely enter the room.</p>
-<p>The pillars below represent what most treatment centres actually offer. Each one is legitimate. The problem isn't any individual piece. It's what the model, as a whole, consistently leaves out.</p>
-                </div>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <div class="ry-ledgers">
-                  <div class="ry-ledger--offered">
-                    <span class="ry-ledger__head">What treatment offers</span>
-                    <ol class="ry-ledger">
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">01</span>
-                      <span class="ry-ledger__name">Detox & Stabilization</span>
-                      <p class="ry-ledger__body">Supporting withdrawal safely, monitoring vital signs, and helping the body re-establish basic physical stability. This is where sleep, appetite, hydration, and nervous-system regulation begin to recover.</p>
-                    </li>
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">02</span>
-                      <span class="ry-ledger__name">Education & Relapse Prevention</span>
-                      <p class="ry-ledger__body">Teaching how substances affect the brain, identifying high-risk situations, understanding triggers, and learning practical skills like “urge surfing,” delay strategies, and building healthier routines.</p>
-                    </li>
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">03</span>
-                      <span class="ry-ledger__name">Group Therapy & Peer Support</span>
-                      <p class="ry-ledger__body">A structured space for sharing experiences, building accountability, practicing communication skills, and creating a sense of connection with others who understand the struggle firsthand.</p>
-                    </li>
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">04</span>
-                      <span class="ry-ledger__name">12-Step or Faith-Based Programs</span>
-                      <p class="ry-ledger__body">Encouraging self-reflection, accountability, spiritual growth, and community. These frameworks offer structure and consistency, and for many, a sense of belonging and meaning.</p>
-                    </li>
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">05</span>
-                      <span class="ry-ledger__name">Aftercare Planning</span>
-                      <p class="ry-ledger__body">Creating a plan for ongoing support: therapy, meetings, structure, habits, and accountability. The goal is maintaining progress once the protected environment of treatment ends.</p>
-                    </li>
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">06</span>
-                      <span class="ry-ledger__name">Medication Management</span>
-                      <p class="ry-ledger__body">Using medications to reduce cravings, ease withdrawal, stabilize sleep, and support mood. Often essential tools for early recovery and maintaining stability.</p>
-                    </li>
-                    </ol>
-                  </div>
-                  <div class="ry-ledger--needed">
-                    <span class="ry-ledger__head">What trauma survivors also need</span>
-                    <ol class="ry-ledger">
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">01</span>
-                      <span class="ry-ledger__name">Trauma Processing & Integration</span>
-                      <p class="ry-ledger__body">Safe, evidence-based approaches to reprocess overwhelming memories, so the past stops intruding on the present.</p>
-                    </li>
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">02</span>
-                      <span class="ry-ledger__name">Nervous System Regulation</span>
-                      <p class="ry-ledger__body">Learning tools to calm an overactive stress response and shift the body out of chronic fight-or-flight.</p>
-                    </li>
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">03</span>
-                      <span class="ry-ledger__name">Attachment & Trust Repair</span>
-                      <p class="ry-ledger__body">Relearning safety in connection. Building the capacity to trust, depend, and be depended on.</p>
-                    </li>
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">04</span>
-                      <span class="ry-ledger__name">Identity & Self-Worth Rebuilding</span>
-                      <p class="ry-ledger__body">Reconstructing a sense of self that isn’t built around survival, performance, or self-protection.</p>
-                    </li>
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">05</span>
-                      <span class="ry-ledger__name">Shame & Self-Compassion Work</span>
-                      <p class="ry-ledger__body">Shifting from self-blame to self-understanding. Rebuilding the ability to see yourself as worthy.</p>
-                    </li>
-                    <li class="ry-ledger__item">
-                      <span class="ry-ledger__n">06</span>
-                      <span class="ry-ledger__name">Body-Based Therapies</span>
-                      <p class="ry-ledger__body">Using EMDR, ART, somatic therapy, yoga, or other modalities to release trauma held in the body, not just the mind.</p>
-                    </li>
-                    </ol>
+          <section id="typical-model" class="plate-section" aria-labelledby="timeline-title">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Trauma, alcohol &amp; sobriety</div>
+              <h2 id="timeline-title">What’s left when the drinking stops?</h2>
+              <p class="v3-lead">Somebody slams a door down the hall. Imagine how that same sound might feel to one person at five points in their life.</p>
+              <div class="response" id="trauma-model" role="group" aria-label="One person’s experience over time">
+                <div class="brain-display" aria-hidden="true">
+                  <div class="anatomy"><div></div><canvas width="768" height="512"></canvas></div>
+                  <div class="signal-key">
+                    <span><svg viewBox="0 0 24 16"><path d="M1 13L9 9 14 3 23 1M9 9L16 10 21 15M14 3L8 1"/></svg>On guard</span>
+                    <span><svg viewBox="0 0 24 16"><ellipse cx="12" cy="8" rx="10" ry="5" transform="rotate(-20 12 8)"/></svg>Drinking for relief</span>
+                    <span><svg viewBox="0 0 24 16"><path d="M1 9 Q6 2 12 8 T23 7"/></svg>Settling</span>
                   </div>
                 </div>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-note" style="margin-top:34px;">
-                  <span class="ry-note__label">What&rsquo;s Often Overlooked for Childhood Trauma Survivors</span>
-<p>Most addiction programs focus on stabilizing behaviour. But childhood trauma survivors carry an entirely different set of challenges beneath the surface. We don't just manage cravings. We're living with fear, shame, hypervigilance, and a stress system that never learned how to turn itself off.
-</p><p>Sobriety removes the substance. It doesn't automatically repair the dysregulation that made escape feel necessary in the first place. In my case, when the underlying pain wasn't addressed, being sober often felt worse than using. I never admitted that out loud. For many of us, recovery isn't just about abstinence. It's about safety, understanding, and learning how to calm a brain that has been in survival mode for decades.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== TYPICAL ADDICTION MODEL ==================== -->
-        <section class="ry-diptych-section" id="typical-model">
-          <div class="ry-diptych-section__bg" style="background-image:url('images/webp/healthy-brain-bg.webp');"></div>
-          <div class="ry-diptych-section__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Typical Addiction Model</h2>
-                <ul class="ry-models">
-                  <li class="ry-model">
-                    <figure class="ry-model__figure">
-                      <img src="images/healthy-brain.png" alt="Healthy brain model" width="1600" height="1200" loading="lazy" decoding="async">
-                    </figure>
-                    <h3 class="ry-model__name">Healthy Brain.</h3>
-                    <p class="ry-model__lede">A balanced system. Emotion, reason, and reward working in sync.</p>
-                    <ul class="ry-model__points">
-                      <li>Amygdala fires at real threats, then powers down</li>
-                      <li>Stress response turns off when danger passes</li>
-                      <li>Prefrontal cortex regulates impulses and aligns actions with values</li>
-                      <li>Dopamine rewards authentic pleasure and motivation</li>
-                      <li>Balance fosters trust, curiosity, and resilience</li>
-                    </ul>
-                  </li>
-                  <li class="ry-model">
-                    <figure class="ry-model__figure">
-                      <img src="images/addicted-brain.png" alt="Addicted brain model without trauma history" width="1600" height="1200" loading="lazy" decoding="async">
-                    </figure>
-                    <h3 class="ry-model__name">The Brain Under Addiction<br/>(Without Trauma History).</h3>
-                    <p class="ry-model__lede">Reward circuitry hijacked. The substance becomes the system's primary reference point for relief.</p>
-                    <ul class="ry-model__points">
-                      <li>Dopamine loops fixate on substances/behaviors</li>
-                      <li>Absence of the drug feels like a threat</li>
-                      <li>Stress response stays overactive, driving craving</li>
-                      <li>Prefrontal control weakens, impulse overrides values</li>
-                      <li>Daily life narrows to seeking and escape</li>
-                    </ul>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <p class="ry-turn"><i>//</i> <strong>Now add trauma.</strong> The same circuitry. A different story underneath.</p>
-
-        <!-- ==================== TRAUMA & ADDICTION MODEL ==================== -->
-        <section class="ry-diptych-section" id="trauma-model">
-          <div class="ry-diptych-section__bg" style="background-image:url('images/webp/trauma-brain-bg.webp');"></div>
-          <div class="ry-diptych-section__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Trauma &amp; Addiction Model</h2>
-                <ul class="ry-models">
-                  <li class="ry-model">
-                    <figure class="ry-model__figure">
-                      <img src="images/childhood-trauma-brain.png" alt="Childhood trauma PTSD and CPTSD brain model" width="1600" height="1200" loading="lazy" decoding="async">
-                    </figure>
-                    <h3 class="ry-model__name">Childhood Trauma<br/>(PTSD &amp; CPTSD) Brain.</h3>
-                    <p class="ry-model__lede">An alarm system stuck on. Safety never fully registers.</p>
-                    <ul class="ry-model__points">
-                      <li>Amygdala scans constantly, even in safe moments</li>
-                      <li>Stress response floods the body with cortisol</li>
-                      <li>Prefrontal development disrupted, regulation is harder</li>
-                      <li>Dopamine reward blunted, joy and motivation feel distant</li>
-                      <li>Trust and safety struggle to take root</li>
-                    </ul>
-                  </li>
-                  <li class="ry-model ry-model--collide">
-                    <figure class="ry-model__figure">
-                      <img src="images/addiction-trauma-brain.png" alt="Trauma and addiction collision brain model" width="1600" height="1200" loading="lazy" decoding="async">
-                    </figure>
-                    <h3 class="ry-model__name">When Trauma and Addiction Collide.</h3>
-                    <p class="ry-model__lede">Two forces compounding each other. The alarm never powers down, and the only available relief is the substance.</p>
-                    <ul class="ry-model__points">
-                      <li>Amygdala never powers down</li>
-                      <li>Stress response runs hot, fueling dysregulation</li>
-                      <li>Reward pathways lock onto compulsive relief, not true pleasure</li>
-                      <li>Prefrontal cortex struggles to regulate impulses</li>
-                      <li>Homeostasis breaks, sobriety alone cannot restore balance</li>
-                    </ul>
-                    <p class="ry-model__tail">Without addressing trauma, expecting the brain to reset through sobriety alone is unrealistic. Childhood wounds don't simply course-correct in standard treatment. They require direct healing for true balance to return.</p>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE WALL I KEPT HITTING ==================== -->
-        <section id="the-wall">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The Wall I Kept Hitting: What Traditional Treatment Missed</h2>
-                <div class="ry-prose">
-<p>Every program I went through could stabilize me. None of them reached what was driving the addiction. I was told to work the program while quietly doing the real work elsewhere. Trauma therapy in one office, nervous-system regulation in another, attachment repair wherever I could find someone willing to go there.
-</p><blockquote class="ry-pullquote">
-<p>The deeper I went, the more I realized these weren't alternative theories or fringe ideas. <span class="ry-hl">They were the foundations that had been missing all along.</span> The ones that finally made healing feel possible instead of performative. And I had to find every single one of them myself.</p>
-</blockquote>
-<p>The graphic below shows that gap clearly. What the standard, symptom-focused model provides, and what disappears when trauma isn't treated as part of the root system.</p>
-                </div>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10">
-                <figure class="ry-figure ry-chartwide" style="margin:34px 0 0;">
-                  <div class="ry-sheet ry-sheet--diagram">
-                    <img src="images/webp/typical-vs-trauma-focused-treatment.webp" alt="Comparison chart of standard symptom-focused treatment against trauma-focused treatment" width="1024" height="768" loading="lazy" decoding="async">
+                <div class="response-copy">
+                  <div class="playback">
+                    <button type="button" class="toggle-sequence"><svg aria-hidden="true" viewBox="0 0 20 20"><path/></svg><span>Play</span></button>
+                    <button type="button" class="stage-back" aria-label="Previous stage"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="m12 4-6 6 6 6"/></svg></button>
+                    <button type="button" class="stage-next" aria-label="Next stage"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="m8 4 6 6-6 6"/></svg></button>
                   </div>
-                  <figcaption>What the standard, symptom-focused model provides, and what disappears when trauma isn&rsquo;t treated as part of the root system.</figcaption>
-                </figure>
-                <p style="text-align:center;margin-top:22px;"><a class="ry-btn ry-btn--ghost" href="assets/typical-vs-trauma-focused-treatment.pdf" target="_blank" rel="noopener">Download PDF</a></p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== WHERE THE MODEL BREAKS ==================== -->
-        <section class="ry-diptych-section" id="where-it-breaks">
-          <div class="ry-diptych-section__bg" style="background-image:url('images/webp/broken.webp');"></div>
-          <div class="ry-diptych-section__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where the Model Breaks</h2>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <ul class="ry-breaks ry-breaks--lead">
-                  <li class="ry-break ry-break--lead">
-                    <h3 class="ry-break__title">Even when you're ready, <strong>where the hell do you go?</strong></h3>
-                    <div class="ry-break__body ry-prose">
-<p>In every treatment centre I've been in, the overwhelming majority of people had significant trauma in their history. That wasn't a clinical observation. It was just obvious from the conversations. But even if every one of them decided today to finally address that trauma directly, the system couldn't absorb it. There isn't enough qualified support to go around. Not even close.</p> <p>Within Alberta Health Services, and now Recovery Alberta, trauma-specific therapy is severely under-resourced. Waitlists run months, sometimes over a year. Specialized providers are scarce. And if your trauma doesn't fit a narrow diagnostic profile, or doesn't look severe enough on paper, you can fall through entirely. People do. Regularly.</p> <p>The honest answer: trauma-specific care does exist in Alberta. It just lives almost entirely in private practice. Therapists trained in ART, EMDR, IFS, somatic work. They're out there. The gap isn't knowledge. It's access. A single session can run $175 to $250. Employer benefits cover it, if you have them. Most people sitting in a residential treatment centre don't. They're not in treatment because life was going well. They've often lost jobs, housing, relationships. The people who need this care the most are the ones the private system was never built to reach.</p> <blockquote class="ry-pullquote"> <p><strong>In addiction, a waitlist isn't an inconvenience. It can be a death sentence. That's not hyperbole. That's what I watched happen.</strong></p> </blockquote> <p>Through private conversations with clinicians over the years, I've learned that many working inside the system see these gaps clearly and are just as frustrated. They're doing what they can inside a structure that isn't keeping pace with the science, the need, or the people in front of them.</p> <p>The question isn't whether people want help. It's whether the system is equipped to give it when they finally ask. Too often, it isn't. And what gets offered instead, care that doesn't match the actual problem, isn't recovery. It's a holding pattern with a better name.</p>
-                    </div>
-                  </li>
-                </ul>
-                <ul class="ry-breaks">
-                  <li class="ry-break">
-                    <h3 class="ry-break__title">Diagnosis-Driven. Not Causality-Driven.</h3>
-                    <div class="ry-break__body ry-prose">
-<p>The DSM-5 gives clinicians a shared language, and that matters. But it also pulls the focus toward <em>whether</em> a symptom exists rather than <em>why</em> it does. I was treated for anxiety, depression, and substance use for years without anyone looking underneath them at the nervous-system dysregulation driving everything. It felt like treating a fever without ever asking what was causing the infection. The fever came down. The infection stayed.</p>
-                    </div>
-                  </li>
-                  <li class="ry-break">
-                    <h3 class="ry-break__title">Funding Structures That Fragment Care</h3>
-                    <div class="ry-break__body ry-prose">
-<p>The Canadian system reinforced separation at every level. Addiction in one lane. Trauma in another. Mental illness somewhere else entirely. Even when a clinician recognized the connections, funding rules, referral criteria, and eligibility requirements often forced them to treat each issue in isolation. What was one interconnected problem got divided into disconnected parts, managed by people who weren't allowed to talk to each other.</p>
-                    </div>
-                  </li>
-                  <li class="ry-break">
-                    <h3 class="ry-break__title">Trauma Isn't Always Obvious. It's Rarely Asked About.</h3>
-                    <div class="ry-break__body ry-prose">
-<p>Emotional neglect. Chronic unpredictability. Persistent invalidation. None of it felt like "trauma" to me at the time, and many of the clinicians I saw weren't trained to recognize it either. It wasn't until I started trauma-specific work that the full picture came into focus. Naming it was the first thing that made the addiction, the anxiety, and the shame-driven behaviour stop feeling inexplicable. They weren't random. They were responses.</p>
-                    </div>
-                  </li>
-                  <li class="ry-break">
-                    <h3 class="ry-break__title">Siloed Treatment. Disconnected Stories.</h3>
-                    <div class="ry-break__body ry-prose">
-<p>One program for addiction. Another for anxiety. Another for depression. Rarely did anyone step back and ask: <em>what's the bigger story here?</em> The DSM acknowledges comorbidity with PTSD, but in practice that link often went unexplored. Nobody was looking for the thread that connected everything. Without the narrative, treatment became patchwork. And patchwork doesn't hold.</p>
-                    </div>
-                  </li>
-                  <li class="ry-break">
-                    <h3 class="ry-break__title">The Medical Model Doesn't Do Narrative</h3>
-                    <div class="ry-break__body ry-prose">
-<p>It excels at naming what's wrong. It rarely asks what happened to you. No one ever asked me: what did you have to believe to survive? How did your nervous system adapt in ways that once protected you but now work against you? Trauma work asked those questions. It reframed behaviour as communication rather than pathology. That reframe was the beginning of something that actually held.</p>
-                    </div>
-                  </li>
-                  <li class="ry-break ry-break--accent">
-                    <h3 class="ry-break__title">The System Is Changing. Slowly.</h3>
-                    <div class="ry-break__body ry-prose">
-<p>The ACE Study confirmed what survivors had already lived: childhood adversity reshapes the brain and drives significant long-term risk for addiction and mental illness. Trauma-informed approaches are gaining ground. Integrated models are beginning to appear. And people who once suffered silently are building the resources they couldn't find. Which is exactly why this site exists. The gap is real. So is the momentum closing it.</p>
-                    </div>
-                  </li>
-                </ul>
-                <ul class="ry-breaks ry-breaks--close">
-                  <li class="ry-break ry-break--wide">
-                    <span class="ry-break__kicker">A Critical Distinction:</span>
-                    <h3 class="ry-break__title">Trauma-Informed Care ≠ Trauma Treatment</h3>
-                    <div class="ry-break__body ry-prose">
-<p>Many facilities advertise "trauma-informed care." What that actually means is that staff have been trained to recognize trauma and avoid retraumatizing people. It does not guarantee they are equipped, or permitted, to treat it.</p> <blockquote class="ry-pullquote"> <p><strong>Trauma-informed is an orientation. Trauma treatment is a clinical intervention. They are not the same thing, and the difference matters enormously.</strong></p> </blockquote> <p>Actual trauma treatment requires trained clinicians using evidence-based approaches. EMDR, ART, somatic therapies. The work processes overwhelming experiences, regulates the nervous system, and rebuilds a person's internal narrative. A program that is merely aware of trauma is not doing that work.</p> <p>The danger is when the label becomes a substitute for the work. When systems adopt trauma-informed language and stop there, as if acknowledgment alone heals anything. It doesn't. Awareness creates a safer space to hold pain. It does not resolve it.</p> <p>If you or someone you care about is exploring treatment, ask directly: <strong>do they offer trauma-specific therapy, not just trauma-informed care?</strong> If not, can they connect you to external trauma services, or allow you to bring in your own clinician? Those are the right questions. The answers will tell you everything.</p>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== FINAL WORD ==================== -->
-        <section class="ry-finalword" id="final-word">
-          <div class="ry-finalword__bg" style="background-image:url('images/webp/treatment-falls-short.webp');"></div>
-          <div class="ry-finalword__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <div class="ry-finalword__panel ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> Recovery Begins Beneath the Surface</span>
-                  <h2 class="ry-eyebrow-h">The System Treats the Symptom.<br>Recovery Requires the Root.</h2>
-<p>Addiction is rarely just about the substance. It's about pain, protection, and patterns that run deeper than willpower can reach. For trauma survivors, lasting freedom doesn't come from removing the escape. It comes from healing whatever made escape feel necessary in the first place.
-</p>
-                  <blockquote class="ry-pullquote">I had to learn to heal the wound before I could put down the anesthetic. <strong>For good.</strong></blockquote>
+                  <ol class="stage-list">
+                    <li><span>01 &nbsp; / &nbsp; Before alcohol</span><h3>You listen for footsteps.</h3><p>Growing up, a slamming door meant trouble. Even years later, in a home where you’re safe, your heart pounds while you wait for the next sound.</p></li>
+                    <li><span>02 &nbsp; / &nbsp; Temporary relief</span><h3>Your shoulders finally drop.</h3><p>After a drink, you can sit through dinner without listening for every noise in the hall. For a little while, you get some rest.</p></li>
+                    <li><span>03 &nbsp; / &nbsp; Dependence</span><h3>Now you’re watching the clock.</h3><p>The door slams. You’re on edge again and wondering when you can drink. Lately, you’ve felt shaky and anxious between drinks, too.</p></li>
+                    <li><span>04 &nbsp; / &nbsp; Sobriety</span><h3>You’re still listening for footsteps.</h3><p>You’ve been sober for months. You’re sleeping better. Then a door slams and you’re right back to that familiar dread. It was there long before your first drink.</p></li>
+                    <li><span>05 &nbsp; / &nbsp; Integrated recovery</span><h3>This time, you settle.</h3><p>With help for both the drinking and the trauma, you’ve practised noticing when you’re safe. The door still makes you jump. You catch your breath and go back to dinner.</p></li>
+                  </ol>
                 </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="problem-with-aa">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">Beyond the Big Book</div>
-                    <p>Why AA works for some and falls short for others — what fills the gap.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="misdiagnosed">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Wrong Diagnosis</div>
-                    <p>How trauma hides as ADHD, anxiety, and depression — root cause matters.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="trauma-avoidant">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Trauma-Avoidant Care</div>
-                    <p>When 'trauma-informed' becomes a label without substance — how to tell.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="better-model-of-care">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">More Than Managed</div>
-                    <p>Why stabilizing symptoms isn't healing — and what trauma-aware care must add.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
+                <div class="stage-strip" role="group" aria-label="Choose a stage">
+                  <button type="button" aria-label="1. Before alcohol">Before</button>
+                  <button type="button" aria-label="2. Temporary relief">Relief</button>
+                  <button type="button" aria-label="3. Dependence">Dependence</button>
+                  <button type="button" aria-label="4. Sobriety">Sobriety</button>
+                  <button type="button" aria-label="5. Integrated recovery">Recovery</button>
                 </div>
+                <div class="visually-hidden" role="status" aria-atomic="true"></div>
               </div>
+              <p class="plate-note">The colours illustrate one possible experience. They don’t measure brain activity or predict how recovery will unfold.</p>
+              <p class="v3-quote v3-callout">Sobriety removes the substance. It doesn’t automatically repair the dysregulation that made escape feel necessary in the first place.</p>
+              <p class="after-sober">I was sober. And I was back to living with the very thing I’d spent years drinking to escape.</p>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-najavits-2002">Najavits, L. M. (2002). <strong>Seeking Safety: A Treatment Manual for PTSD and Substance Abuse.</strong> Guilford Press. Developed specifically because standard SUD treatment was failing trauma survivors — addressing the substance but not the co-occurring PTSD. Documents that PTSD and SUD are mutually reinforcing and that treating addiction without trauma leaves a significant vulnerability to relapse. Directly substantiates this page's central structural argument: standard treatment's limitation is not a failure of effort but of design. <a href="https://www.goodreads.com/book/show/593291.Seeking_Safety" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-khantzian-1997">Khantzian, E. J. (1997). <strong>The self-medication hypothesis of substance use disorders: a reconsideration and recent applications.</strong> <em>Harvard Review of Psychiatry, 4</em>(5), 231–244. Argues that substance use is motivated primarily by the need to relieve painful affect rooted in trauma rather than to achieve euphoria — and that specific substances are selected for their pharmacological effects on specific emotional states. Removing the substance without addressing the underlying affect creates the crisis described on this page: sobriety as exposure, not resolution. <a href="https://pubmed.ncbi.nlm.nih.gov/9385000/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-mahon-2025">Mahon, D. (2025). <strong>A systematic review of trauma informed care in substance use settings.</strong> <em>Community Mental Health Journal, 61</em>(4), 734–753. Systematic review documenting the current state of trauma-informed care implementation in addiction treatment — confirming both the evidence for its effectiveness and the systemic gaps in its adoption, providing contemporary clinical context for this page's argument. <a href="https://link.springer.com/article/10.1007/s10597-024-01395-z" rel="noopener" target="_blank">View at Springer</a></li>
-                  <li id="ref-samhsa-2014">SAMHSA. (2014). <strong>Trauma-Informed Care in Behavioral Health Services.</strong> Treatment Improvement Protocol (TIP) 57. U.S. Department of Health &amp; Human Services. Federal clinical guidance for integrating trauma-informed approaches into behavioral health and SUD treatment settings — formally acknowledging the gap between trauma's known role in addiction and the treatment infrastructure built to address it. <a href="https://www.nctsn.org/sites/default/files/resources/resource-guide/samhsa_trauma.pdf" rel="noopener" target="_blank">Download PDF</a></li>
-                  <li id="ref-felitti-1998">Felitti, V. J., Anda, R. F., et al. (1998). <strong>Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults.</strong> <em>American Journal of Preventive Medicine, 14</em>(4), 245–258. The original ACE Study — the decades of research that make the connection between trauma and addiction impossible to ignore, and that expose the inadequacy of treatment models that address only the substance. <a href="https://doi.org/10.1016/S0749-3797(98)00017-8" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-mate-2008">Maté, G. (2008). <strong>In the Realm of Hungry Ghosts: Close Encounters with Addiction.</strong> Knopf Canada. Ground-level clinical and human argument that addiction is most accurately understood as a response to the unbearable pain of early adversity — making the structural case that any treatment approach ignoring this root cause is addressing only the symptom. <a href="https://drgabormate.com/book/in-the-realm-of-hungry-ghosts/" rel="noopener" target="_blank">View on Dr. Maté's Site</a></li>
-                  <li id="ref-porges-2011">Porges, S. W. (2011). <strong>The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-Regulation.</strong> Norton. Explains the neurophysiological reality that makes purely behavioural treatment inadequate for trauma survivors — that the autonomic nervous system must be addressed directly, and that no amount of cognitive restructuring will produce safety in a body still braced for threat. <a href="https://www.goodreads.com/book/show/9939396-the-polyvagal-theory" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-briere-scott-2019">Briere, J., &amp; Scott, C. (2019). <strong>Principles of Trauma Therapy: A Guide to Symptoms, Evaluation, and Treatment</strong> (3rd ed.). SAGE Publications. Differential diagnosis and trauma-informed treatment planning framework — documenting the clinical complexity of co-occurring trauma and SUD and why standard protocols require structural modification to serve this population. <a href="https://www.goodreads.com/book/show/1113117.Principles_of_Trauma_Therapy" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-hopper-2010">Hopper, E. K., Bassuk, E. L., &amp; Olivet, J. (2010). <strong>Shelter from the storm: trauma-informed care in homelessness services settings.</strong> <em>Open Health Services and Policy Journal, 3</em>, 80–100. Documents the implementation of trauma-informed approaches in service settings and the structural barriers that prevent standard systems from delivering them — contextualizing this page's argument that the gap between knowledge and practice is systemic, not incidental. <a href="https://www.researchgate.net/publication/239323916_Shelter_from_the_Storm_Trauma-Informed_Care_in_Homelessness_Services_Settings" rel="noopener" target="_blank">View on Research Gate</a></li>
-                  <li id="ref-nida-2020">National Institute on Drug Abuse. (2020). <strong>Drugs, Brains, and Behavior: The Science of Addiction.</strong> NIH. Authoritative overview of the neurobiological basis of addiction — establishing why abstinence alone does not restore normal regulation and why the brain changes produced by chronic substance use require more than willpower and behavioral accountability to reverse. <a href="https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/preface" rel="noopener" target="_blank">Access NIDA Publication</a></li>
-                </ol>
-                <p class="ry-sources-note">These references explore the systemic limitations of traditional treatment, the neurobiology of trauma and addiction, and the evidence supporting integrated, trauma-informed care approaches. Educational only — not clinical advice.</p>
+          <section id="what-treatment-does" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">What treatment got right</div>
+            <h2>I wouldn’t be writing this without it.</h2>
+            <p>The structure, the medical oversight, the peer support. These things save lives. For someone trying to get through withdrawal, sleep through the night or get a meal down, that work can’t wait.</p>
+            <p>Medication can help with cravings. Relapse prevention gives you a plan for high-risk situations. Groups, including 12-step meetings, can give you somewhere to go and people who understand why you showed up.</p>
+            <p>Every program I went through could stabilize me. None of them reached what was driving the addiction.</p>
+            <p>Trauma therapy in one office, nervous-system regulation in another, attachment repair wherever I could find someone willing to go there.</p>
+            <p class="v3-punch">And I had to find every single one of them myself.</p>
+          </section>
+
+          <section id="the-wall" class="story-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">What a treatment record can miss</div>
+              <h2>Where does the story start?</h2>
+              <p class="v3-lead">Imagine this person goes to treatment. Read what might make it into the file. Then look at what you’d learn by asking one more question.</p>
+              <ol class="story" role="list">
+                <li>
+                  <div class="scene" aria-hidden="true"></div>
+                  <h3>Growing up</h3>
+                  <div class="record"><span>In the file</span>No trauma disclosed.</div>
+                  <div class="ask"><span>Ask, with permission</span>“What did you have to listen for at home?”</div>
+                </li>
+                <li>
+                  <div class="scene" aria-hidden="true"></div>
+                  <h3>Before treatment</h3>
+                  <div class="record"><span>In the file</span>Drinks most evenings.</div>
+                  <div class="ask"><span>Ask about relief</span>“What gets easier after the first drink?”</div>
+                </li>
+                <li>
+                  <div class="scene" aria-hidden="true"></div>
+                  <h3>In treatment</h3>
+                  <div class="record"><span>In the file</span>Attends every group.</div>
+                  <div class="ask"><span>Ask about safety</span>“Is there anything you’d rather talk about in private?”</div>
+                </li>
+                <li>
+                  <div class="scene" aria-hidden="true"></div>
+                  <h3>Going home</h3>
+                  <div class="record"><span>In the file</span>Referral provided.</div>
+                  <div class="ask"><span>Ask about access</span>“Has anyone called you back? What’s the plan until they do?”</div>
+                </li>
+              </ol>
+              <p class="story-close">That last entry can be completely accurate even if the person goes home with nobody to call tonight.</p>
+              <a class="v3-screen" href="assets/website-pdfs/The-System-Is-Broken-Visual-Guide.pdf" download="Recover-You-Visual-Guide.pdf">Take both graphics with you (2-page PDF) ↓</a>
+            </div>
+          </section>
+
+          <section id="where-it-breaks" class="breaks">
+            <div class="v3-wrap v3-section">
+              <div class="break-copy">
+                <div class="v3-kicker">The gap in Alberta</div>
+                <h2>Even when you’re ready, where the hell do you go?</h2>
+                <p>In every treatment centre I’ve been in, the overwhelming majority of people had significant trauma in their history. That wasn’t a clinical observation. It was just obvious from the conversations.</p>
+                <p>Emotional neglect. Chronic unpredictability. Persistent invalidation. None of it felt like “trauma” to me at the time. I was treated for anxiety, depression and substance use for years before I understood how they fit together.</p>
+                <p>Now imagine you’ve finally decided you’re ready to talk. The program ends on Friday. The first appointment you can afford is months away. The therapist who can see you sooner is private, and the benefits went with the job.</p>
+                <p class="v3-punch">In addiction, a waitlist isn’t an inconvenience. It can be a death sentence. That’s not hyperbole. That’s what I watched happen.</p>
+                <p>Through private conversations with clinicians over the years, I’ve learned that many working inside the system see these gaps clearly and are just as frustrated.</p>
+          <p>The question isn’t whether people want help. It’s whether the system is equipped to give it when they finally ask.</p>
+                <div class="v3-actions"><a href="resources-trauma-therapy">Trauma therapy resources</a><a href="https://www.recoveryalberta.ca/Page14060.aspx">Recovery Alberta helplines</a></div>
               </div>
             </div>
+          </section>
+
+          <section id="care" class="v3-wrap v3-section">
+            <div class="v3-kicker">Before you choose a program</div>
+            <h2>“We’re trauma-informed.”</h2>
+            <p class="v3-lead">Good. Now ask what that means on a Tuesday afternoon when you’re sitting in their office.</p>
+            <div class="contrast">
+              <div>
+                <h3>Trauma-informed care</h3>
+                <p>How staff work with you. They explain what will happen, ask permission, give you choices and respect your right to stop.</p>
+                <p>“Can I talk to someone privately without having to tell my story in group?”</p>
+              </div>
+              <div>
+                <h3>Trauma-focused treatment</h3>
+                <p>Therapy that directly addresses trauma symptoms with a trained clinician. A program can be trauma-informed without offering this service.</p>
+                <p>“Who provides that therapy here? If I need a referral, can we make the call together?”</p>
+              </div>
+            </div>
+            <p class="care-note">You get a say in the timing. You can ask about options today without agreeing to discuss the details of what happened.</p>
+            <div class="v3-actions"><a href="trauma-addiction-evidence">The evidence for treating both together</a><a href="trauma-avoidant">When trauma care keeps getting postponed</a></div>
+          </section>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="final-word" class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">Back to Calgary</div>
+              <h2>All those good things were real.</h2>
+              <p>The job. The move. The relationships I was repairing. So was the pain I couldn’t bring myself to talk about.</p>
+              <p>If all you’d asked me was whether I was sober, you’d have missed the part I couldn’t say out loud.</p>
+              <p class="v3-quote v3-callout">I had to learn to heal the wound before I could put down the anesthetic. For good.</p>
+            </section>
           </div>
-        </section>
+
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; downloads</div>
+              <h2>Behind the graphics</h2>
+              <details>
+                <summary>Why can I still feel on edge when I’m sober?</summary>
+                <p>For some people, the feeling of being on guard was there before the drinking began. Alcohol may have dulled it for a while. Once you stop drinking, you can feel that old fear again, even as other parts of your life improve.</p>
+                <p>In a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3712622/">28-day study of people stopping alcohol or cocaine use</a>, trauma symptoms eased on average. People with PTSD still reported substantial symptoms at the end of the study. It didn’t measure how people felt before they first used substances.</p>
+                <p>The violet branches show the same fear before drinking and in sobriety. The gold loop represents drinking for relief. Its disappearance means the person has stopped drinking. Cravings can still occur. Teal represents being able to settle again. These are symbols, and care for trauma can start alongside addiction care.</p>
+              </details>
+              <details>
+                <summary>Does trauma explain everyone’s drinking?</summary>
+                <p>No. Relief was part of my story. The <a id="ref-khantzian-1997" href="https://pubmed.ncbi.nlm.nih.gov/9385000/">self-medication hypothesis</a> offers one way of understanding that experience. The <a id="ref-felitti-1998" href="https://doi.org/10.1016/S0749-3797(98)00017-8">ACE Study</a> links childhood adversity with higher risks across groups. It can’t tell you why one person drinks.</p>
+                <p>For treatment options, see <a href="https://www.canada.ca/en/health-canada/services/substance-use/treatment.html">Health Canada’s overview</a> and <a href="https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help">NIAAA on alcohol treatment</a>.</p>
+              </details>
+              <details>
+                <summary>What evidence supports care for both conditions?</summary>
+                <p><a id="ref-samhsa-2014" href="https://library.samhsa.gov/sites/default/files/sma15-4420.pdf">SAMHSA’s guide to trauma-informed care (PDF)</a> describes how a service can build safety and choice into daily practice. <a id="ref-mahon-2025" href="https://pubmed.ncbi.nlm.nih.gov/39641885/">Mahon’s review</a> found variation in the quality of evidence across programs.</p>
+                <p>For people with PTSD and a substance use disorder, options include cognitive processing therapy, prolonged exposure and eye movement desensitization and reprocessing (EMDR) alongside addiction care. The <a href="https://www.ptsd.va.gov/professional/treat/cooccurring/tx_sud_va.asp">National Center for PTSD</a> reviews the evidence and the role of patient preference.</p>
+              </details>
+              <details>
+                <summary>Earlier comparison chart and original artwork</summary>
+                <p>My earlier drawings used labels that could make these experiences look fixed. The old chart also suggests a predictable effect on relapse and mortality. It’s a sketch of my argument, and those outcomes can’t be predicted from it. The new examples above are illustrations, too.</p>
+                <p><a href="assets/typical-vs-trauma-focused-treatment.pdf" download="Original-Treatment-Comparison.pdf">Original chart (PDF) ↓</a> · <a href="images/webp/typical-vs-trauma-focused-treatment.webp">View image</a></p>
+                <p>Earlier diagrams &nbsp; <a href="images/healthy-brain.png">Balance</a> · <a href="images/addicted-brain.png">Addiction</a> · <a href="images/childhood-trauma-brain.png">Childhood trauma</a> · <a href="images/addiction-trauma-brain.png">Overlap</a></p>
+              </details>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/Why-Traditional-Treatment-Falls-Short.pdf" download="Why-Traditional-Treatment-Falls-Short-Recover-You.pdf" data-fathom-event="download-pdf-why-traditional-treatment-falls-short">Original article (7-page PDF) ↓</a>
+                <button type="button" data-v3-print hidden>Print or save this article</button>
+              </div>
+            </div>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Up next &nbsp; / &nbsp; Alcoholics Anonymous</div>
+            <h2><a class="ry-reveal" data-reveal="up" href="problem-with-aa">Beyond the Big Book <span aria-hidden="true">→</span></a></h2>
+            <p>Where AA helped, where it fell short, and what else someone in recovery might need.</p>
+            <div class="v3-actions"><a href="misdiagnosed">The Wrong Diagnosis</a><a href="trauma-avoidant">Trauma-Avoidant Care</a><a href="better-model-of-care">More Than Managed</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -782,153 +749,178 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
+    // The coloured paths illustrate experiences. They carry no measured values.
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      'use strict';
+      const box = document.querySelector('.shortfall .response');
+      if (!box) return;
+      const $ = s => box.querySelector(s);
+      const picture = $('.brain-display .anatomy');
+      const ctx = $('canvas').getContext('2d');
+      if (!ctx) return;
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+      const steps = Array.from(box.querySelectorAll('.stage-list li'));
+      const buttons = Array.from(box.querySelectorAll('.stage-strip button'));
+      const toggle = $('.toggle-sequence');
+      const dwell = [8000, 7200, 8300, 13700, 9500];
+      // Violet branches, amber loop, teal fibres, strength of travelling pulses
+      const colours = [[.97,0,0,1],[.37,.67,.08,.19],[.82,1,0,.92],[.97,0,0,1],[.09,0,.98,.12]];
+      const makeCanvas = () => Object.assign(document.createElement('canvas'), {width:768, height:512});
+      const gold = makeCanvas();
+      const pen = gold.getContext('2d');
+      let seed = 1463;
+      const random = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+      // Bundled curves, cached once. Each strand follows a slightly different arc.
+      const loop = [[175,250],[255,160],[493,72],[490,186],[487,274],[314,328],[332,230],[348,151],[593,223],[552,98]];
+      function bundle(width, colour, drift) {
+        const pts = loop.map(p=>p.map(a=>a+(random()-.5)*drift));
+        pen.beginPath();
+        pen.moveTo(...pts[0]);
+        for(let i=1;i<pts.length;i+=3) pen.bezierCurveTo(...pts[i],...pts[i+1],...pts[i+2]);
+        pen.lineWidth=width;
+        pen.strokeStyle=colour;
+        pen.stroke();
       }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
+      pen.globalCompositeOperation='lighter';
+      for (let j=0;j<28;j++) bundle(4+j*2, 'rgba(245,87,4,.016)',8);
+      for (let j=0;j<78;j++) bundle(.4+random(), 'rgba(255,117,10,.28)', j*.9);
+      bundle(3,'#ff9329',0);
+      bundle(1.3,'#ffe0aa',0);
+      const branches = [
+        [[335,229],[354,199],[359,165],[348,144],[322,119],[301,98],[264,74],[252,53]],
+        [[335,229],[354,199],[359,165],[390,144],[405,111],[415,69],[443,43],[481,38]],
+        [[335,229],[359,216],[393,206],[431,167],[474,148],[510,139],[555,112],[588,111]],
+        [[335,229],[373,209],[421,193],[470,204],[526,188],[563,213],[598,220],[638,250]],
+        [[335,229],[295,245],[258,237],[235,213],[231,181],[201,163],[178,151]],
+        [[335,229],[283,246],[235,243],[194,253],[162,281],[122,292]],
+        [[335,229],[349,276],[382,280],[421,308],[458,332],[479,363],[509,392],[562,410]],
+        [[335,229],[351,277],[307,312],[279,346],[255,352]],
+        [[335,229],[351,277],[386,280],[416,252],[461,224],[514,221],[576,248],[612,295],[611,321]]
+      ];
+      const calm = [[[184,255],[236,177],[333,229],[466,115],[492,185],[571,242]],[[277,86],[322,126],[333,229],[404,266],[511,302],[457,372]]];
+      function point(coords,t) {
+        const v=t*(coords.length-1), i=Math.floor(v), a=coords[i], b=coords[i+1]||a;
+        return a.map((x,k)=>x+(b[k]-x)*(v-i));
       }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
+      function arc(t) {
+        const q=t*3, i=Math.floor(q)*3, u=q-Math.floor(q), r=1-u;
+        return [0,1].map(k=>r*r*r*loop[i][k]+3*r*r*u*loop[i+1][k]+3*r*u*u*loop[i+2][k]+u*u*u*loop[i+3][k]);
+      }
+      function light(c,x,y,r,rgb,strength) {
+        if(strength<=0) return;
+        const g=c.createRadialGradient(x,y,0,x,y,r);
+        g.addColorStop(0,'#fff');
+        g.addColorStop(.1,'rgba('+rgb+',.95)');
+        g.addColorStop(.38,'rgba('+rgb+',.37)');
+        g.addColorStop(1,'rgba('+rgb+',0)');
+        c.fillStyle=g;
+        c.globalAlpha=Math.min(1,strength);
+        c.fillRect(x-r,y-r,r*2,r*2);
+      }
+      function paint(el,c,values,t) {
+        const [alarm,drink,rest,spark]=values;
+        el.style.setProperty('--alarm',alarm.toFixed(3));
+        el.style.setProperty('--rest',rest.toFixed(3));
+        c.clearRect(0,0,768,512);
+        c.globalCompositeOperation='lighter';
+        if(drink>.001) {
+          c.globalAlpha=drink;
+          c.drawImage(gold,0,0);
+          for(let j=0;j<4;j++){
+            const u=(t/3900+j/4)%1;
+            light(c,...arc(u),38,'255,147,24',drink*Math.sin(u*Math.PI));
+            light(c,...arc(u),10,'255,230,135',drink);
+          }
         }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
+        branches.forEach((path,j)=>{
+          const u=(t/2600+.11+(j%3)*.29)%1;
+          light(c,...point(path,u),31,'148,122,255',spark*Math.sin(u*Math.PI));
+          light(c,...point(path,u),9,'219,216,255',spark*Math.sin(u*Math.PI));
         });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+        calm.forEach((path,j)=>{
+          for(let k=0;k<3;k++) light(c,...point(path,(t/6200+k/3+j*.2)%1),32,'95,243,223',rest*.8);
+        });
+      }
+      buttons.forEach((b,i)=>{
+        const mini=picture.cloneNode(true);
+        mini.setAttribute('aria-hidden','true');
+        b.prepend(mini);
+        paint(mini,mini.querySelector('canvas').getContext('2d'),colours[i],1100);
       });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
+      let index=reduce.matches?3:0, playing=!reduce.matches, visible=false;
+      let elapsed=0, clock=1100, frame=0, last=0, finished=false;
+      let start=colours[index], change=1;
+      function current(){
+        const smooth=change*change*(3-2*change);
+        return start.map((v,i)=>v+(colours[index][i]-v)*smooth);
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
+      function draw(){
+        paint(picture,ctx,current(),clock);
+        box.style.setProperty('--progress',playing?elapsed/dwell[index]:1);
+      }
+      function sync(){
+        steps.forEach((s,i)=>{
+          s.classList.toggle('current',i===index);
+          buttons[i].setAttribute('aria-pressed',String(i===index));
         });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
+        $('.toggle-sequence span').textContent=finished?'Replay':playing?'Pause':'Play';
+        $('.toggle-sequence path').setAttribute('d',playing?'M4 3h4v14H4zM12 3h4v14h-4z':'M5 3L17 10L5 17Z');
+        draw();
+      }
+      function select(i,manual){
+        start=current();
+        if(manual) playing=false;
+        change=reduce.matches||i===index||!visible?1:0;
+        index=i; elapsed=0; finished=false;
+        if(manual) $('[role=status]').textContent=Array.from(steps[i].children).map(x=>x.textContent).join(' ');
+        sync(); schedule();
+      }
+      function tick(now){
+        frame=0;
+        if(!visible||document.hidden) return;
+        if(last && now-last<32){schedule(); return;}
+        const delta=last?Math.min(100,now-last):0;
+        last=now;
+        clock+=delta;
+        change=Math.min(1,change+delta/(playing?1650:680));
+        if(playing) elapsed+=delta;
+        if(elapsed>=dwell[index]){
+          if(index<4) select(index+1,false);
+          else {playing=false;finished=true;sync();}
+        } else draw();
+        schedule();
+      }
+      function schedule(){
+        if(!frame && visible && !document.hidden && (playing||change<1)) frame=requestAnimationFrame(tick);
+      }
+      buttons.forEach((b,i)=>{
+        b.addEventListener('click',()=>select(i,true));
+        b.addEventListener('keydown',e=>{
+          const dest={ArrowLeft:(i+4)%5,ArrowRight:(i+1)%5,Home:0,End:4}[e.key];
+          if(typeof dest!=='number') return;
+          e.preventDefault(); buttons[dest].focus({preventScroll:true}); select(dest,true);
         });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
+      });
+      $('.stage-back').addEventListener('click',()=>select((index+4)%5,true));
+      $('.stage-next').addEventListener('click',()=>select((index+1)%5,true));
+      toggle.addEventListener('click',()=>{
+        playing=!playing;
+        last=0;
+        if(finished) select(0,false);
+        else {if(!playing) change=1;sync();schedule();}
+      });
+      reduce.addEventListener('change',e=>{if(e.matches){playing=false;change=1;sync();}});
+      document.addEventListener('visibilitychange',()=>{last=0;schedule();});
+      box.classList.add('running');
+      sync();
+      new IntersectionObserver(entries=>{
+        const e=entries[entries.length-1];
+        visible=e.intersectionRatio>=.65||e.intersectionRect.height>innerHeight*.75;
+        last=0;
+        schedule();
+      },{threshold:[0,.2,.3,.4,.5,.65,.8,1]}).observe(box);
     })();
   </script>
 

@@ -13,23 +13,23 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>Chart Your Life: Mapping the Patterns of Your History | Recover-You</title>
+  <title>Chart Your Life | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="An exercise for plotting your own history on a single chart &mdash; addictions, cross-addictions, life events, periods of trauma, survival behaviours and sobriety &mdash; and reading the pattern that comes out.">
+  <meta name="description" content="Austan Sloan on the behaviour he traced back to childhood when he charted his substance use. Explore a six-layer example and download the printable recovery timeline and worksheet.">
   <meta name="keywords" content="chart your life, recovery timeline exercise, life mapping trauma, addiction timeline, visualising recovery, self-reflection worksheet">
 
-  <meta property="og:title" content="Chart Your Life">
-  <meta property="og:description" content="A data-driven look at your own story.">
+  <meta property="og:title" content="Chart Your Life | Recover-You">
+  <meta property="og:description" content="Austan Sloan on the behaviour he traced back to childhood when he charted his substance use. Explore a six-layer example and download the printable recovery timeline and worksheet.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/chart-your-life">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Chart Your Life | Recover-You">
-  <meta name="twitter:description" content="Converting chaos into clarity.">
+  <meta name="twitter:description" content="Austan Sloan on the behaviour he traced back to childhood when he charted his substance use. Explore a six-layer example and download the printable recovery timeline and worksheet.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/chart-your-life">
@@ -59,8 +59,195 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Chart-your-life page layer (the six chart layers, drawn) -->
-  <link href="assets/css/ry-cyl.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
+  <style>
+    @media screen {
+      .chart-your-life [tabindex="-1"]:focus { outline:none; }
+      .chart-your-life .v3-hero { --v3-title-size:min(9vw,130px); position:relative; overflow:hidden; background:#09090a; min-height:clamp(610px,49vw,800px); }
+      .chart-your-life .v3-hero .ry-page-hero__bg { position:absolute; inset:52% 0 auto auto; width:min(60vw, calc(50% + 154px)); height:auto; aspect-ratio:3/2; background:center/cover no-repeat; transform:translateY(-50%); filter:brightness(1.48); mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(180deg,transparent,#000 12% 75%,transparent); mask-composite:intersect; }
+      .chart-your-life .v3-hero .v3-wrap { position:relative; z-index:2; }
+      .chart-your-life .v3-deck, .chart-your-life .v3-intro { max-width:43%; text-wrap:pretty; }
+      .chart-your-life .v3-links { width:fit-content; }
+      .chart-your-life figure.ry-figure { max-width:540px; margin-inline:auto; }
+      .chart-your-life .ry-figure img { border-radius:4px; }
+      .chart-your-life .ry-zoom-btn { position:static; margin-top:12px; }
+      .chart-your-life #change { position:relative; isolation:isolate; background:radial-gradient(ellipse 43% 72% at 0 32%,#b284401a,transparent),radial-gradient(ellipse 38% 68% at 100% 72%,#e0b84e0c,transparent),#121315; }
+      .chart-your-life .room-light { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; }
+      .chart-your-life #change .ry-hero-particles-toggle { bottom:16px; right:clamp(72px,7vw,96px); top:auto; }
+      .chart-your-life #change .ry-hero-particles-toggle:not([hidden]) + .v3-wrap { padding-bottom:max(76px,clamp(64px,7vw,102px)); }
+      .chart-your-life p a { font-size:inherit; }
+      .chart-your-life #where-next h2 a { font:inherit; text-decoration:none; letter-spacing:inherit; display:inline-block; }
+      .chart-your-life #where-next h2 span { color:var(--accent); }
+      .chart-your-life .v3-punch, .chart-your-life .v3-quote { text-wrap:pretty; }
+    }
+    @media screen and (max-width:1100px) {
+      .chart-your-life .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+      .chart-your-life .v3-links a { justify-content:center; }
+      .chart-your-life .v3-links a:not(:first-child) { background:#212124; border-radius:3px; }
+    }
+    @media screen {
+      .chart-your-life {--gold:#edc58b;--v3-columns:1.1fr .9fr}
+      .chart-your-life .paper-only {display:none}
+      .chart-your-life .v3-hero {--v3-title-size:min(7.6vw,113px);--v3-mobile-title:14vw;background:#0c0b09}
+      .chart-your-life .v3-hero .ry-page-hero__bg {width:min(65vw,1200px);right:-4%;top:51%;filter:brightness(1.06);mask-image:linear-gradient(90deg,transparent 4%,#000 29%),linear-gradient(transparent,#000 14% 77%,transparent)}
+      .chart-your-life .v3-hero h1 {text-shadow:0 2px 18px #000b}
+      .chart-your-life .v3-hero em {font-size:1.25em}
+      .chart-your-life .v3-links {gap:14px 21px}
+      .chart-your-life .v3-links a {text-shadow:0 2px 6px #000}
+      .chart-your-life .v3-lead {margin-bottom:1.2em}
+    }
+    @media screen and (max-width:1100px) {
+      .chart-your-life .v3-hero .v3-kicker span {display:block;border:none;padding:0;margin:3px 0 0}
+      .chart-your-life .v3-links {gap:9px}
+    }
+    @media screen and (max-width:800px) {
+      .chart-your-life .v3-hero .ry-page-hero__bg {width:74vw;right:-6%;top:47%}
+    }
+    @media screen and (max-width:600px) {
+      .chart-your-life .v3-hero {min-height:0;padding:calc(61vw + 44px) 0 76px}
+      .chart-your-life .v3-hero .ry-page-hero__bg {width:105vw;right:0;top:40px;transform:none;mask-image:linear-gradient(transparent,#000 16% 74%,transparent)}
+      .chart-your-life .v3-hero .v3-kicker {font-size:10px;letter-spacing:.09em}
+      .chart-your-life .v3-hero .v3-kicker span {display:inline-block;margin-left:8px;padding-left:8px;border-left:1px solid #fff6}
+      .chart-your-life .v3-deck {max-width:none}
+      .chart-your-life .v3-links {width:100%}
+      .chart-your-life .v3-links a {padding-inline:6px}
+      .chart-your-life .v3-wrap.v3-section {padding-top:76px}
+    }
+    .chart-your-life .mark {width:29px;display:inline-block;flex:none;position:relative;height:0;background:transparent;padding:0;border-top:3px solid var(--ink)}
+    .chart-your-life .mark.gaming {border-top-style:dashed}
+    .chart-your-life .mark.isolation {border-top-style:dotted;border-top-width:4px}
+    .chart-your-life .mark.events {border:0}
+    .chart-your-life .events:before {content:"";position:absolute;width:10px;height:10px;top:-5px;left:9px;background:var(--ink);transform:rotate(45deg)}
+    .chart-your-life .mark.period {height:13px;border:1px solid var(--ink);background:repeating-linear-gradient(-60deg,transparent 0 4px,var(--ink) 4px 5px)}
+    .chart-your-life .mark.sober {border:0;background:linear-gradient(to right,var(--ink) 58%,transparent 58%);height:6px}
+    .chart-your-life .mark.sober:after {content:"";position:absolute;right:0;top:-3px;border-bottom:11px solid var(--ink);border-inline:6px solid transparent}
+    .chart-your-life .plot {display:block;width:100%;height:auto}
+    .chart-your-life .compact {display:none}
+    @media screen {
+      .chart-your-life #seeing,.chart-your-life #origin {--v3-columns:.85fr 1.15fr;background:#171513}
+      .chart-your-life #example {max-width:1030px}
+      .chart-your-life #example .ry-figure {max-width:none}
+      .chart-your-life .original-plate {margin-top:26px}
+      .chart-your-life .original-plate summary {font-size:17px}
+      .chart-your-life .demo {max-width:none;background:linear-gradient(160deg,#191d24,#101215 80%);border:1px solid #ffffff29;border-radius:9px;padding:clamp(20px,3vw,36px);margin-top:36px}
+      .chart-your-life .chart-head,.chart-your-life .presets,.chart-your-life .tracks {display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+      .chart-your-life .chart-head {justify-content:space-between;margin-bottom:19px}
+      .chart-your-life .chart-head h3 {margin:0}
+      .chart-your-life .demo button {background:transparent;display:inline-flex;gap:9px;align-items:center;justify-content:center;font:700 15px/1.25 Lato,Arial,sans-serif;padding:9px 12px;min-height:42px;border:1px solid #ffffff40;border-radius:5px;color:#fff}
+      .chart-your-life .presets button[aria-pressed=true] {color:#19191b;background:#efbf8b;border-color:#efbf8b}
+      .chart-your-life .tracks button {border-color:transparent;padding-inline:6px;border-radius:0;border-bottom:1px solid var(--ink)}
+      .chart-your-life .tracks {justify-content:space-between;gap:9px}
+      .chart-your-life .tracks button[aria-pressed=false] {border-bottom-color:#ffffff25;color:#a8abb1}
+      .chart-your-life .tracks button[aria-pressed=false] i {opacity:.35}
+      .chart-your-life .demo button:hover {border-color:#fff}
+      .chart-your-life .tracks button:hover {background:#ffffff0d}
+      .chart-your-life .drawing {margin:28px 0 0}
+      .chart-your-life [data-track].off {opacity:0}
+      .chart-your-life .demo figcaption {border-top:1px solid var(--line);padding-top:20px}
+      .chart-your-life .demo .readout {font:700 clamp(17px,1.65vw,20px)/1.42 Lato,Arial,sans-serif;margin:0;color:#ffdbab}
+      .chart-your-life .demo .key {font:400 16px/1.5 Lato,Arial,sans-serif;letter-spacing:0;color:#d0d0d1;margin-top:9px}
+      .chart-your-life .demo .key:empty {display:none}
+      .chart-your-life .axes,.chart-your-life .layers {display:grid;grid-template-columns:1fr 1fr;gap:0 6%}
+      .chart-your-life .axes {margin:26px 0 38px;background:#171614;padding:22px 26px;border-left:3px solid var(--gold)}
+      .chart-your-life .axes p {margin:0}
+      .chart-your-life .axes strong {display:block}
+      .chart-your-life .layers>div {border-top:1px solid var(--line);padding-block:25px}
+      .chart-your-life .layers h3 {display:flex;align-items:center;gap:17px;margin-bottom:12px}
+      .chart-your-life .endnote {max-width:740px;margin-top:15px}
+      .chart-your-life #further .v3-section {padding-bottom:44px}
+      .chart-your-life #further ul {padding-left:22px;margin-bottom:22px}
+      .chart-your-life #further li {color:white;margin-bottom:9px}
+      .chart-your-life #further li::marker {color:var(--gold)}
+      .chart-your-life .reflection {border-top:1px solid #fff3;text-align:center;padding:43px 0 70px}
+      .chart-your-life .reflection .v3-quote {color:var(--gold);margin:0 auto;max-width:740px;text-wrap:balance}
+      .chart-your-life #try-it {--v3-columns:1fr 1fr;align-items:center}
+      .chart-your-life .download {border-top:3px solid var(--gold);padding:clamp(24px,3vw,44px);background:linear-gradient(135deg,#26201b,#171616)}
+      .chart-your-life .download h3 {font-size:30px;margin-bottom:18px}
+      .chart-your-life .download .v3-kicker {color:var(--gold)}
+      .chart-your-life .download [download] {background:#c71b22;padding:13px 19px;border-radius:3px;text-decoration:none}
+      .chart-your-life .download [download]:hover {color:white;background:#a41119}
+      .chart-your-life #change {background:radial-gradient(ellipse 55% 105% at 0% 20%,#372418,transparent),#141313}
+      .chart-your-life .v3-quote:last-child {margin-bottom:0}
+    }
+    @media screen and (prefers-reduced-motion:no-preference) {
+      .chart-your-life [data-track] {transition:opacity .25s}
+    }
+    @media screen and (max-width:1000px) {
+      .chart-your-life .tracks {display:grid;grid-template-columns:repeat(3,1fr)}
+      .chart-your-life .tracks button {justify-content:flex-start}
+    }
+    @media screen and (max-width:800px) {
+      .chart-your-life #seeing figure,.chart-your-life #origin figure {order:2}
+      .chart-your-life .v3-grid figure.ry-figure {max-width:380px}
+      .chart-your-life .axes,.chart-your-life .layers {grid-template-columns:1fr}
+      .chart-your-life .axes {gap:16px}
+      .chart-your-life .layers h3 {font-size:20px}
+    }
+    @media screen and (max-width:700px) {
+      .chart-your-life .tracks {grid-template-columns:1fr 1fr}
+      .chart-your-life .wide {display:none}
+      .chart-your-life .compact {display:block;max-width:480px;margin:auto}
+      .chart-your-life .chart-head {gap:16px}
+      .chart-your-life #example {width:96%}
+      .chart-your-life #example>:not(.demo) {margin-inline:4vw}
+      .chart-your-life .demo {padding:17px 12px}
+      .chart-your-life .tracks button {font-size:clamp(13px,3.7vw,16px);gap:6px;padding-inline:1px}
+      .chart-your-life .tracks i {width:24px}
+      .chart-your-life .demo .key {font-size:15px}
+      .chart-your-life .reflection {padding-bottom:45px}
+    }
+    @media print {
+      @page { margin:.65in .75in .7in; }
+      .chart-your-life #where-next,.chart-your-life .v3-actions,.chart-your-life .ry-zoom-btn,.chart-your-life .v3-hero .v3-kicker span,.chart-your-life br { display:none!important; }
+      .chart-your-life .v3-section,.chart-your-life .v3-hero,.chart-your-life #why { min-height:0; padding:0!important; }
+      .chart-your-life .v3-narrow { max-width:none; }
+      .chart-your-life .v3-kicker { font:bold 9pt/1.3 Arial,sans-serif; letter-spacing:.11em; margin-bottom:7pt; }
+      .chart-your-life h1 { font:bold 29pt/1.08 Arial,sans-serif; text-transform:none; margin:0 0 7pt; }
+      .chart-your-life h2 { font:bold 20pt/1.15 Arial,sans-serif; margin:0 0 10pt; }
+      .chart-your-life h3 { font:bold 14pt/1.15 Arial,sans-serif; margin:12pt 0 5pt; }
+      .chart-your-life p,.chart-your-life p a,.chart-your-life .v3-lead { font:11.5pt/1.35 Arial,sans-serif; margin:0 0 8pt; }
+      .chart-your-life .v3-quote,.chart-your-life .v3-punch { font:bold 14pt/1.25 Arial,sans-serif; margin:11pt 0; }
+      .chart-your-life .v3-callout { padding-left:12pt; border-color:#ab1619; }
+      .chart-your-life .v3-deck { font:bold 13pt/1.2 Arial,sans-serif; margin:0 0 4pt; }
+      .chart-your-life #try-it * { background:transparent!important; }
+      .chart-your-life #try-it summary { font:bold 13pt/1.15 Arial,sans-serif; padding:12pt 0 8pt; }
+      .chart-your-life #try-it details[open] { padding-bottom:9pt; }
+      .chart-your-life #try-it details p,.chart-your-life #try-it details a { font:11pt/1.32 Arial,sans-serif; margin-bottom:7pt; }
+      .chart-your-life a,.chart-your-life #try-it details a { text-decoration:underline; text-decoration-color:#777; text-underline-offset:2px; }
+      .chart-your-life a[href^="https"]::after { content:none; }
+      .chart-your-life :focus-visible { outline:none!important; }
+    }
+    @media print {
+      .chart-your-life #example,.chart-your-life #exercise,.chart-your-life #further,.chart-your-life #origin {break-before:page}
+      .chart-your-life #reading,.chart-your-life #seeing,.chart-your-life #change,.chart-your-life #try-it,.chart-your-life #why-hard {margin-top:16pt;border-top:1px solid #999;padding-top:14pt!important}
+      .chart-your-life .v3-kicker {color:#9d191d!important}
+      .chart-your-life .v3-deck {margin-bottom:18pt}
+      .chart-your-life .v3-punch,.chart-your-life .v3-quote {font-size:13pt;margin:9pt 0}
+      .chart-your-life .demo h3 {margin-top:4pt}
+      .chart-your-life .demo button {border:0;padding:0;margin-right:6pt;font:9pt Arial,sans-serif}
+      .chart-your-life .demo .tracks {display:flex;justify-content:space-between}
+      .chart-your-life .mark {--ink:black;width:25px;vertical-align:middle;margin-right:4px;print-color-adjust:exact}
+      .chart-your-life .mark.sober {border-bottom:3px solid #222}
+      .chart-your-life .events:before {background:#111!important;print-color-adjust:exact}
+      .chart-your-life .plot text {fill:#171717}
+      .chart-your-life .plot [data-track] {filter:brightness(.58)}
+      .chart-your-life .plot [data-track="events"] {stroke:#333;fill:#333}
+      .chart-your-life .demo figcaption p {font:10.5pt/1.25 Arial,sans-serif;margin-bottom:4pt}
+      .chart-your-life .layers p,.chart-your-life #further li {font:11pt/1.27 Arial,sans-serif;margin-bottom:6pt}
+      .chart-your-life #repeat {border-left:2pt solid #a51919;padding-left:9pt;margin-top:16pt}
+      .chart-your-life .layers>div {break-inside:avoid}
+      .chart-your-life #change p,.chart-your-life #origin p,.chart-your-life #try-it p {font-size:11pt;line-height:1.24;margin-bottom:6pt}
+      .chart-your-life :is(#change,#origin,#try-it) h2 {font-size:17pt;margin-bottom:6pt}
+      .chart-your-life #try-it .download .v3-kicker,.chart-your-life #try-it .download h3 {display:none}
+      .chart-your-life #try-it .download p {display:inline}
+      .chart-your-life #try-it .download .paper-only {display:block}
+      .chart-your-life #change,.chart-your-life #try-it {padding-top:9pt!important;margin-top:10pt}
+      .chart-your-life .key,.chart-your-life .readout {display:none}
+      .chart-your-life .paper-only {font:11pt/1.3 Arial,sans-serif}
+      .chart-your-life .plot [data-track].off {opacity:1}
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -68,7 +255,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Chart Your Life",
-    "description": "How to plot your own history as a single chart, and what the shape of it tends to reveal.",
+    "description": "Austan Sloan on the behaviour he traced back to childhood when he charted his substance use. Explore a six-layer example and download the printable recovery timeline and worksheet.",
     "url": "https://recover-you.ca/chart-your-life",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -185,7 +372,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,266 +439,185 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/chart-your-life-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">The Exercise</span>
-              <h1 class="ry-page-hero__title">Chart Your Life</h1>
-              <p class="ry-page-hero__sub">A Data-Driven Look at Your Own Story</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
+        <article class="v3 chart-your-life" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero" data-hero-particles="calm" tabindex="-1">
+            <div class="ry-page-hero__bg v3-screen" style="background-image:url('images/webp/chart-your-life-hero.webp')"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; The exercise <span>6 min read</span></div>
+              <h1 id="article-title">Chart Your <br><em>Life</em></h1>
+              <p class="v3-deck">A data-driven look at your own story.</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#why">Start here ↓</a><a href="#example">See an example</a><a href="#exercise">How to plot</a><a href="#try-it">Worksheet PDF</a>
+              </nav>
+            </div>
+            <button class="ry-hero-particles-toggle v3-screen" type="button" hidden>Pause animation</button>
+          </header>
 
-        <!-- ==================== IMPORTANT NOTE ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+          <section id="why" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">Before you begin</div>
+            <h2>This exercise can be uncomfortable.</h2>
+            <p>It asks you to look back at things you may have spent years trying not to look at. Memories tied to trauma, shame, regret or loss.</p>
+            <p>You don’t have to write out the details. “The Event.” “That Period.” “That Year.” As long as you know what they mean, they’ll do the job. You can leave things off altogether.</p>
+            <p>If you’re feeling vulnerable about revisiting your past, don’t do this alone. Bring a counsellor, therapist, sponsor or someone you genuinely trust into the process.</p>
+            <p class="v3-punch v3-callout">And if at any point it becomes too much, stop. Your safety matters more than finishing the exercise.</p>
+          </section>
 
-        <section id="why">
-          <div class="container" style="padding-top:56px;">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-readtime">10 min read</span>
-                <div class="ry-callout ry-callout--red" style="margin-top:0;">
-                  <span class="ry-callout__eyebrow">Important Note</span>
-                  <div class="ry-prose">
-                  <strong>This exercise can be uncomfortable.</strong>
-                  <p>It asks you to look back at things you may have spent years trying not to look at — memories tied to trauma, shame, regret, or loss. <span class="ry-hl">This isn't about reliving those moments or writing them out in detail.</span> You're simply acknowledging them and placing them on the timeline. If you need distance, use vague labels: "The Event," "That Period," "That Year." As long as you know what they mean, they'll do the job. The goal is visual clarity, not emotional excavation.</p>
-                  <p>If you're feeling vulnerable about revisiting your past, <strong class="text-decoration-underline">don't do this alone.</strong> Bring a counsellor, therapist, sponsor, or someone you genuinely trust into the process. And if at any point it becomes too much — stop. You can return to it when you're ready, or work through it with support. Your safety matters more than finishing the exercise. The point was never to relive the pain. It's to finally understand it.</p>
-                  </div>
-                </div>
+          <section id="seeing" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <figure class="ry-figure" data-ry-zoom="images/webp/perspective-data.webp" data-ry-zoom-alt="A man studies the lines on a wall of charts." data-ry-zoom-label="Enlarge illustration">
+                <img src="images/webp/perspective-data.webp" width="600" height="600" loading="lazy" alt="A man studies the lines on a wall of charts.">
+              </figure>
+              <div>
+                <div class="v3-kicker">Seeing your story differently</div>
+                <h2>One piece of paper.</h2>
+                <p>There’s something quietly powerful about seeing your life laid out chronologically on a single piece of paper. Not as a list of memories. As a graph.</p>
+                <p>When I completed my chart in treatment, the first thing that hit me was how almost every spike in use lined up with a life event. I already knew about each event. I already knew about each escalation. But seeing them overlap on paper made the connection impossible to ignore.</p>
+                <p>It was painful and strangely relieving. Some fluctuations didn’t have a clear explanation. Memory gaps, missing context, or the fog that comes with years of use. That was fine.</p>
+                <p class="v3-punch">Perfect accuracy was never the point. Honesty was.</p>
               </div>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+          </section>
 
-        <!-- ==================== SEEING YOUR STORY DIFFERENTLY ==================== -->
-        <section class="ry-split ry-split--reverse" id="seeing">
-          <div class="ry-split__media" style="background-image:url('images/webp/perspective-data.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> Perspective</span>
-            <h2 class="ry-eyebrow-h">Seeing Your Story Differently</h2>
-            <em class="ry-hl">There's something quietly powerful about seeing your life laid out chronologically on a single piece of paper.</em>
-            <p>Not as a list of memories. As a graph. When you start plotting key events, emotions, choices, and consequences, patterns emerge that memory alone doesn't always show you. You begin to see not just what happened, but how it connects — how one moment fed the next, how stress and coping collided, and how the story that felt random starts to reveal its own logic.</p>
-            <p>This isn't about judgment or nostalgia. It's about perspective. A visual map of your history with addiction, trauma, and behaviour — a way to get outside your own head and see it from a distance. Once it's in front of you, something tends to shift. The chaos stops looking like chaos and starts looking like cause and effect. And cause and effect you can actually work with.</p>
-            <p>If you've lived a life of chaos and real loss — I won't pretend this is a fun afternoon. But if you can bring genuine honesty to it, you may land somewhere worth the discomfort: the realisation that you aren't broken. You just finally have the full picture in front of you. And for the first time, you actually make sense.</p>
-          </div>
-        </section>
+          <section id="example" class="v3-wrap v3-section">
+            <div class="v3-kicker">A fictional timeline</div>
+            <h2>What came before the drinking?</h2>
+            <p class="v3-lead">Look at the alcohol line on its own. Then add isolation. How far back does that line go?</p>
+          <figure class="demo" aria-label="Fictional recovery timeline">
+            <div class="chart-head">
+              <h3>Age 10 to 40</h3>
+              <div class="presets v3-screen" hidden><button type="button" data-mode="one">Alcohol only</button><button type="button" data-mode="all">Show all</button></div>
+            </div>
+            <div class="tracks" role="group" aria-label="Show or hide each layer"><button type="button" data-layer="alcohol" aria-pressed="true" style="--ink:#ff9877"><i aria-hidden="true" class="mark alcohol"></i>Alcohol</button><button type="button" data-layer="gaming" aria-pressed="true" style="--ink:#83d9ff"><i aria-hidden="true" class="mark gaming"></i>Gaming</button><button type="button" data-layer="isolation" aria-pressed="true" style="--ink:#ffda7a"><i aria-hidden="true" class="mark isolation"></i>Isolation</button><button type="button" data-layer="events" aria-pressed="true" style="--ink:#f2eef1"><i aria-hidden="true" class="mark events"></i>Life events</button><button type="button" data-layer="period" aria-pressed="true" style="--ink:#cca8ff"><i aria-hidden="true" class="mark period"></i>Trauma period</button><button type="button" data-layer="sober" aria-pressed="true" style="--ink:#7cdfb1"><i aria-hidden="true" class="mark sober"></i>Sobriety &amp; relapse</button></div>
+            <div class="drawing"><svg class="plot wide" viewBox="0 0 964 377" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" font-size="16" font-family="Lato,Arial,sans-serif" fill="#c2c4cb"><path d="M110,268.0 H932" stroke="#44434a"/><text x="98" y="272.0" text-anchor="end" fill="#c2c4cb">None</text><path d="M110,219.0 H932" stroke="#44434a"/><text x="98" y="223.0" text-anchor="end" fill="#c2c4cb">Rarely</text><path d="M110,170.0 H932" stroke="#44434a"/><text x="98" y="174.0" text-anchor="end" fill="#c2c4cb">Sometimes</text><path d="M110,121.0 H932" stroke="#44434a"/><text x="98" y="125.0" text-anchor="end" fill="#c2c4cb">Often</text><path d="M110,72.0 H932" stroke="#44434a"/><text x="98" y="76.0" text-anchor="end" fill="#c2c4cb">Daily</text><path d="M110.0,47 V313" stroke="#494851" stroke-dasharray="3 5"/><text x="110.0" y="340" text-anchor="middle" fill="#c2c4cb">10</text><path d="M247.0,47 V313" stroke="#494851" stroke-dasharray="3 5"/><text x="247.0" y="340" text-anchor="middle" fill="#c2c4cb">15</text><path d="M384.0,47 V313" stroke="#494851" stroke-dasharray="3 5"/><text x="384.0" y="340" text-anchor="middle" fill="#c2c4cb">20</text><path d="M521.0,47 V313" stroke="#494851" stroke-dasharray="3 5"/><text x="521.0" y="340" text-anchor="middle" fill="#c2c4cb">25</text><path d="M658.0,47 V313" stroke="#494851" stroke-dasharray="3 5"/><text x="658.0" y="340" text-anchor="middle" fill="#c2c4cb">30</text><path d="M795.0,47 V313" stroke="#494851" stroke-dasharray="3 5"/><text x="795.0" y="340" text-anchor="middle" fill="#c2c4cb">35</text><path d="M932.0,47 V313" stroke="#494851" stroke-dasharray="3 5"/><text x="932.0" y="340" text-anchor="middle" fill="#c2c4cb">40</text><text x="98" y="340" text-anchor="end" fill="#c2c4cb">Age</text><g data-track="period" fill="#cca8ff" stroke="#cca8ff"><rect x="110.0" y="64" width="164.39999999999998" height="204" fill-opacity=".14" stroke="none"/><path d="M110.0,268 V64 H274.4 V268" stroke-dasharray="3 3" fill="none"/></g><g data-track="events" fill="#f2eef1" stroke="#f2eef1"><path d="M247.0,29 l6,6 -6,6 -6,-6Z"/><text x="247.0" y="19" text-anchor="middle" stroke="none">Move</text><path d="M521.0,29 l6,6 -6,6 -6,-6Z"/><text x="521.0" y="19" text-anchor="middle" stroke="none">Loss</text><path d="M795.0,29 l6,6 -6,6 -6,-6Z"/><text x="795.0" y="19" text-anchor="middle" stroke="none">New job</text></g><g data-track="sober" fill="#7cdfb1" stroke="#7cdfb1"><path d="M603.2,297 H712.8" stroke-width="8"/><path d="M877.2,297 H932.0" stroke-width="8"/><path d="M740.2,289 l7,13 h-14 Z"/></g><g data-track="isolation" fill="#ffda7a" stroke="#ffda7a"><polyline points="110.0,219.0 164.8,170.0 247.0,72.0 329.2,121.0 384.0,121.0 466.2,170.0 548.4,72.0 630.6,170.0 712.8,219.0 795.0,170.0 932.0,219.0" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7"/><circle cx="110.0" cy="219.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="164.8" cy="170.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="247.0" cy="72.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="329.2" cy="121.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="384.0" cy="121.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="466.2" cy="170.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="548.4" cy="72.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="630.6" cy="170.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="712.8" cy="219.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="795.0" cy="170.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="932.0" cy="219.0" r="4.4" stroke-width="2" fill="#13151a"/></g><g data-track="gaming" fill="#83d9ff" stroke="#83d9ff"><polyline points="247.0,219.0 329.2,170.0 384.0,219.0 466.2,121.0 521.0,170.0 603.2,121.0 658.0,72.0 740.2,121.0 822.4,219.0 932.0,170.0" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/><circle cx="247.0" cy="219.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="329.2" cy="170.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="384.0" cy="219.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="466.2" cy="121.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="521.0" cy="170.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="603.2" cy="121.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="658.0" cy="72.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="740.2" cy="121.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="822.4" cy="219.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="932.0" cy="170.0" r="4.4" stroke-width="2" fill="#13151a"/></g><g data-track="alcohol" fill="#ff9877" stroke="#ff9877"><polyline points="329.2,219.0 384.0,170.0 438.8,219.0 521.0,72.0 575.8,121.0 603.2,268.0 712.8,268.0 740.2,170.0 795.0,121.0 849.8,219.0 877.2,268.0 932.0,268.0" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><circle cx="329.2" cy="219.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="384.0" cy="170.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="438.8" cy="219.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="521.0" cy="72.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="575.8" cy="121.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="603.2" cy="268.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="712.8" cy="268.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="740.2" cy="170.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="795.0" cy="121.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="849.8" cy="219.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="877.2" cy="268.0" r="4.4" stroke-width="2" fill="#13151a"/><circle cx="932.0" cy="268.0" r="4.4" stroke-width="2" fill="#13151a"/></g></svg><svg class="plot compact" viewBox="0 0 348 345" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" font-size="12" font-family="Lato,Arial,sans-serif" fill="#c2c4cb"><path d="M76,236.0 H332" stroke="#44434a"/><text x="64" y="240.0" text-anchor="end" fill="#c2c4cb">None</text><path d="M76,195.0 H332" stroke="#44434a"/><text x="64" y="199.0" text-anchor="end" fill="#c2c4cb">Rarely</text><path d="M76,154.0 H332" stroke="#44434a"/><text x="64" y="158.0" text-anchor="end" fill="#c2c4cb">Sometimes</text><path d="M76,113.0 H332" stroke="#44434a"/><text x="64" y="117.0" text-anchor="end" fill="#c2c4cb">Often</text><path d="M76,72.0 H332" stroke="#44434a"/><text x="64" y="76.0" text-anchor="end" fill="#c2c4cb">Daily</text><path d="M76.0,47 V281" stroke="#494851" stroke-dasharray="3 5"/><text x="76.0" y="308" text-anchor="middle" fill="#c2c4cb">10</text><path d="M118.67,47 V281" stroke="#494851" stroke-dasharray="3 5"/><text x="118.67" y="308" text-anchor="middle" fill="#c2c4cb">15</text><path d="M161.33,47 V281" stroke="#494851" stroke-dasharray="3 5"/><text x="161.33" y="308" text-anchor="middle" fill="#c2c4cb">20</text><path d="M204.0,47 V281" stroke="#494851" stroke-dasharray="3 5"/><text x="204.0" y="308" text-anchor="middle" fill="#c2c4cb">25</text><path d="M246.67,47 V281" stroke="#494851" stroke-dasharray="3 5"/><text x="246.67" y="308" text-anchor="middle" fill="#c2c4cb">30</text><path d="M289.33,47 V281" stroke="#494851" stroke-dasharray="3 5"/><text x="289.33" y="308" text-anchor="middle" fill="#c2c4cb">35</text><path d="M332.0,47 V281" stroke="#494851" stroke-dasharray="3 5"/><text x="332.0" y="308" text-anchor="middle" fill="#c2c4cb">40</text><text x="64" y="308" text-anchor="end" fill="#c2c4cb">Age</text><g data-track="period" fill="#cca8ff" stroke="#cca8ff"><rect x="76.0" y="64" width="51.2" height="172" fill-opacity=".14" stroke="none"/><path d="M76.0,236 V64 H127.2 V236" stroke-dasharray="3 3" fill="none"/></g><g data-track="events" fill="#f2eef1" stroke="#f2eef1"><path d="M118.67,29 l6,6 -6,6 -6,-6Z"/><text x="118.67" y="19" text-anchor="middle" stroke="none">Move</text><path d="M204.0,29 l6,6 -6,6 -6,-6Z"/><text x="204.0" y="19" text-anchor="middle" stroke="none">Loss</text><path d="M289.33,29 l6,6 -6,6 -6,-6Z"/><text x="289.33" y="19" text-anchor="middle" stroke="none">New job</text></g><g data-track="sober" fill="#7cdfb1" stroke="#7cdfb1"><path d="M229.6,265 H263.73" stroke-width="8"/><path d="M314.93,265 H332.0" stroke-width="8"/><path d="M272.27,257 l7,13 h-14 Z"/></g><g data-track="isolation" fill="#ffda7a" stroke="#ffda7a"><polyline points="76.0,195.0 93.07,154.0 118.67,72.0 144.27,113.0 161.33,113.0 186.93,154.0 212.53,72.0 238.13,154.0 263.73,195.0 289.33,154.0 332.0,195.0" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7"/><circle cx="76.0" cy="195.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="93.07" cy="154.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="118.67" cy="72.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="144.27" cy="113.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="161.33" cy="113.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="186.93" cy="154.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="212.53" cy="72.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="238.13" cy="154.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="263.73" cy="195.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="289.33" cy="154.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="332.0" cy="195.0" r="3" stroke-width="2" fill="#13151a"/></g><g data-track="gaming" fill="#83d9ff" stroke="#83d9ff"><polyline points="118.67,195.0 144.27,154.0 161.33,195.0 186.93,113.0 204.0,154.0 229.6,113.0 246.67,72.0 272.27,113.0 297.87,195.0 332.0,154.0" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/><circle cx="118.67" cy="195.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="144.27" cy="154.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="161.33" cy="195.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="186.93" cy="113.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="204.0" cy="154.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="229.6" cy="113.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="246.67" cy="72.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="272.27" cy="113.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="297.87" cy="195.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="332.0" cy="154.0" r="3" stroke-width="2" fill="#13151a"/></g><g data-track="alcohol" fill="#ff9877" stroke="#ff9877"><polyline points="144.27,195.0 161.33,154.0 178.4,195.0 204.0,72.0 221.07,113.0 229.6,236.0 263.73,236.0 272.27,154.0 289.33,113.0 306.4,195.0 314.93,236.0 332.0,236.0" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><circle cx="144.27" cy="195.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="161.33" cy="154.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="178.4" cy="195.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="204.0" cy="72.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="221.07" cy="113.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="229.6" cy="236.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="263.73" cy="236.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="272.27" cy="154.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="289.33" cy="113.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="306.4" cy="195.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="314.93" cy="236.0" r="3" stroke-width="2" fill="#13151a"/><circle cx="332.0" cy="236.0" r="3" stroke-width="2" fill="#13151a"/></g></svg></div>
+            <figcaption>
+              <p class="paper-only">Isolation shows up at 10. Drinking starts at 18. Shading marks an unsafe home from 10 to 16. Bars show time sober from alcohol. The triangle marks a return to drinking at 33.</p>
+              <p class="readout" aria-live="polite">Isolation shows up at 10. Drinking starts at 18. Eight years disappear if you only chart the alcohol.</p>
+              <p class="key">Diamonds mark life events. Shading marks an unsafe home from 10 to 16. Green bars show time sober from alcohol. The triangle marks a return to drinking at 33.</p>
+            </figcaption>
+          </figure>
+            <details class="original-plate v3-screen">
+              <summary>See the original illustrated example</summary>
+              <p>This separate fictional chart includes references to childhood abuse, self-harm and a suicide attempt. You can skip it.</p>
+              <figure class="ry-figure" data-ry-zoom="images/webp/chart-your-life.webp" data-ry-zoom-alt="A fictional timeline of alcohol, methamphetamine, cannabis and nicotine use alongside childhood abuse, losses, relationships, treatment and sobriety." data-ry-zoom-label="View full chart">
+                <img src="images/webp/chart-your-life.webp" alt="This chart marks abuse at home before substance use, tracks four substances alongside losses and family events, and marks two years in treatment and sobriety." width="1920" height="1080" loading="lazy">
+              </figure>
+            </details>
+          </section>
 
-        <!-- ==================== THE EXERCISE ==================== -->
-        <section id="exercise">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> The Exercise</span>
-                <h2 class="ry-eyebrow-h">The Exercise: Plotting Your Story</h2>
-                <div class="ry-prose">
-                  <p>This exercise turns your personal history into a visual map. You'll need graph paper (or the printable PDF below), a pen, and a few different coloured markers or highlighters. Two axes: the <strong>X-axis</strong> (horizontal) represents your age, from early childhood to now. The <strong>Y-axis</strong> (vertical) represents frequency or intensity of use or behaviour, from "none" at the bottom to "constant" at the top. Don't get hung up on exact dates or precise numbers. Approximate honestly. The goal isn't accuracy for its own sake — it's pattern recognition.</p>
-                </div>
-                <blockquote class="ry-pullquote">
-                <p>What you're doing here is converting chaos into clarity. When patterns take shape on paper, they stop feeling random — and start feeling understandable.</p>
-                </blockquote>
-                <div class="ry-prose">
-                  <p>You'll layer several categories on the same chart:</p>
-                </div>
+          <section id="reading" class="v3-band">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">What I saw on mine</div>
+              <h2>The line I kept moving back</h2>
+              <p>When I added the cross-addictions, the picture got sharper. I could see my brain doing what it had always done. Reaching for something, anything, whenever life became too much to sit with.</p>
+              <p class="v3-punch">But what shifted everything was tracking the behavioural patterns. Not the substances. The behaviours.</p>
+              <p>One of the lines I charted was lying and manipulation, something I’d always blamed on the addiction. I assumed it started with using. But the further I sat with the chart, the further back that line went.</p>
+              <p class="v3-quote v3-callout">It didn’t start with addiction. It started in childhood. It formed in survival.</p>
+              <p>That realization was uncomfortable. It was also the most clarifying thing I’d seen in years.</p>
+            </div>
+          </section>
 
-                <!-- each layer shows the mark the copy asks for; the marks
-                     vary in form, never in colour. See ry-cyl.css. -->
-                <ul class="ry-layers">
-                  <li class="ry-layer">
-                    <span class="ry-layer__mark ry-layer__mark--line" aria-hidden="true"></span>
-                    <span class="ry-layer__name">Primary Addictions</span>
-                    <p class="ry-layer__body">In one colour, draw a line for each primary substance — alcohol, stimulants, opioids, whatever applies. Plot when it began and how frequency or intensity shifted over time.</p>
-                  </li>
-                  <li class="ry-layer">
-                    <span class="ry-layer__mark ry-layer__mark--lines" aria-hidden="true"></span>
-                    <span class="ry-layer__name">Cross-Addictions</span>
-                    <p class="ry-layer__body">In different colours, layer in other compulsive behaviours: nicotine, gambling, workaholism, food, sex, gaming, screens. Anything that became part of how you coped.</p>
-                  </li>
-                  <li class="ry-layer">
-                    <span class="ry-layer__mark ry-layer__mark--dot" aria-hidden="true"></span>
-                    <span class="ry-layer__name">Significant Life Events</span>
-                    <p class="ry-layer__body">Mark meaningful moments with a dot or symbol — the painful ones and the positive ones. A divorce, a death, a move, a breakup, a new relationship, a loss of any kind.</p>
-                  </li>
-                  <li class="ry-layer">
-                    <span class="ry-layer__mark ry-layer__mark--band" aria-hidden="true"></span>
-                    <span class="ry-layer__name">Periods of Trauma</span>
-                    <p class="ry-layer__body">For ongoing difficulties — childhood neglect, abuse, a toxic relationship — draw a shaded or continuous line across the duration. This makes the weight of long-term stress visible in a way that single events don't capture.</p>
-                  </li>
-                  <li class="ry-layer">
-                    <span class="ry-layer__mark ry-layer__mark--line" aria-hidden="true"></span>
-                    <span class="ry-layer__name">Behavioural Patterns</span>
-                    <p class="ry-layer__body">In another colour, track the frequency of key survival behaviours. Not flaws — adaptive strategies you developed to manage pain. Lying, people-pleasing, isolation, control, self-sabotage. These patterns often predate substance use by years and show exactly where your coping system first took shape.</p>
-                  </li>
-                  <li class="ry-layer">
-                    <span class="ry-layer__mark ry-layer__mark--broken" aria-hidden="true"></span>
-                    <span class="ry-layer__name">Sobriety and Relapse</span>
-                    <p class="ry-layer__body">Mark periods of sobriety clearly, and note when relapses occurred. No judgment — just data.</p>
-                  </li>
+          <section id="exercise" class="v3-wrap v3-section">
+            <div class="v3-kicker">Plotting your story</div>
+            <h2>One sheet of paper. Six layers.</h2>
+            <p class="v3-lead">Grab some graph paper or use <a href="#try-it">the printable worksheet</a>. A pen and a few coloured markers will do. If all you’ve got is one pen, use different lines and symbols.</p>
+            <div class="axes">
+              <p><strong>Across the bottom, write your age.</strong> Start wherever you want. Each column can be a year, a few years or a chapter of your life.</p>
+              <p><strong>Up the side, mark how often.</strong> Put a dot at the height that fits, then connect the dots. Leave gaps where you don’t remember. A blank is different from “none.”</p>
+            </div>
+            <div class="layers"><div style="--ink:#ff9877"><h3><i aria-hidden="true" class="mark alcohol"></i>Primary addictions</h3><p>Draw a solid line for each primary substance. When did you start? When did your use pick up, taper off or stop?</p></div><div style="--ink:#83d9ff"><h3><i aria-hidden="true" class="mark gaming"></i>Cross-addictions</h3><p>Use a dashed line for anything else that became part of how you coped. Gambling, work, gaming, spending. Whatever applies.</p></div><div style="--ink:#ffda7a"><h3><i aria-hidden="true" class="mark isolation"></i>Behavioural patterns</h3><p>Use a dotted line for lying, people-pleasing, isolation, control, or another way you learned to manage pain. How far back does it go?</p></div><div style="--ink:#f2eef1"><h3><i aria-hidden="true" class="mark events"></i>Significant life events</h3><p>Mark a moment with a diamond and a word or two. A move, a death, a new relationship, a win. Include the good stuff too.</p></div><div style="--ink:#cca8ff"><h3><i aria-hidden="true" class="mark period"></i>Periods of trauma</h3><p>Shade the stretch of time. An unsafe home, neglect, a toxic relationship. A rough start and end are enough.</p></div><div style="--ink:#7cdfb1"><h3><i aria-hidden="true" class="mark sober"></i>Sobriety and relapse</h3><p>Draw a bar for a stretch of sobriety. Mark a return to use with a triangle. No judgment. Just data.</p></div></div>
+            <p class="endnote">These are guidelines, not rules. If something feels relevant, put it in, even if you’re not sure why. Sometimes the connection only becomes visible once it’s on the page.</p>
+          </section>
+          <section id="further" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">Reading it back</div>
+                <h2>What made it possible to stay stopped?</h2>
+              <p>Once the chart is done, don’t rush past it. Sit with it. Look at the stretches of sobriety and the moments of relapse.</p>
+                <ul>
+                  <li>What was happening around me? Who was I with?</li>
+                  <li>What changed right before I slipped?</li>
+                  <li>What was different during the times I held on?</li>
                 </ul>
-                <p class="ry-layers-note">The marks above show the <em>shape</em> of each layer, not its colour. The page asks for &ldquo;one colour&rdquo;, &ldquo;different colours&rdquo;, &ldquo;another colour&rdquo; and deliberately never says which &mdash; it&rsquo;s your chart, and what matters is that the layers stay apart from each other.</p>
+                <p>You’re not looking for villains or excuses. You’re looking for conditions. Some of the most valuable insights won’t come from understanding why you used. They’ll come from understanding why you stopped, and what made it possible to stay stopped, even briefly.</p>
+              </div>
+              <figure class="ry-figure" data-ry-zoom="images/webp/data-questions.webp" data-ry-zoom-alt="A man with a pencil considers the patterns on his chart." data-ry-zoom-label="Enlarge illustration">
+                <img src="images/webp/data-questions.webp" alt="A man with a pencil considers the patterns on his chart." width="600" height="600" loading="lazy">
+              </figure>
+            </div>
+            <div id="repeat" class="v3-wrap reflection">
+              <p>One question for every spike, dip and turning point</p>
+              <p class="v3-quote">“What version of me was trying to survive there?”</p>
+            </div>
+          </section>
 
-                <div class="ry-prose" style="margin-top:30px;">
-                  <p>Below is a fictional example of what a completed chart might look like. Fill it out in whatever way works best for you — these are guidelines, not rules. If something feels relevant, put it in, even if you're not sure why. Sometimes the connection only becomes visible once it's on the page.</p>
-                </div>
+          <section id="why-hard" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">The cost of looking</div>
+            <h2>Why it hits so hard</h2>
+            <p>Reducing your life to data points is confronting. I remember staring at my finished chart and feeling a heaviness I hadn’t expected. There were no “got married” or “bought a house” markers. Just trauma, loss and use.</p>
+            <p>That wasn’t the fault of the exercise. It was just the honest shape of my story at that point in time.</p>
+            <p>Maybe your chart tells a similar story. Maybe it reveals something entirely different. Maybe you won’t see any clear pattern at first. Seeing two things line up on paper doesn’t prove one caused the other. You don’t owe every spike an explanation.</p>
+            <p class="v3-punch">Take a long, honest look at what you’ve mapped and recognize it for what it is. A record of what you’ve carried. The good, the devastating, and the ugly-as-hell. And yet here you are, still in it.</p>
+          </section>
 
-                <figure class="ry-figure" data-ry-zoom="images/webp/chart-your-life.webp" data-ry-zoom-alt="Example recovery timeline chart showing substance use, trauma periods, and behavioural patterns plotted by age" data-ry-zoom-label="View full chart">
-                  <div class="ry-sheet ry-sheet--plate">
-                    <img src="images/webp/chart-your-life.webp" alt="Example recovery timeline chart showing substance use, trauma periods, and behavioural patterns plotted by age" width="1920" height="1080" loading="lazy" decoding="async">
-                  </div>
-                </figure>
+          <section id="origin" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <figure class="ry-figure" data-ry-zoom="images/webp/origin-note-chart.webp" data-ry-zoom-alt="A woman at a desk studies a wall of notes linked by a line of light." data-ry-zoom-label="Enlarge illustration">
+                <img src="images/webp/origin-note-chart.webp" alt="A woman at a desk studies a wall of notes linked by a line of light." width="1024" height="1024" loading="lazy">
+              </figure>
+              <div>
+                <div class="v3-kicker">Credit where it’s due</div>
+                <h2>What I added</h2>
+                <p>This exercise isn’t something I invented. It was introduced to me during treatment. But it created enough clarity that I’ve carried it forward ever since.</p>
+                <p>The one significant change I made was adding a section for behavioural patterns. Tracking things like lying, people-pleasing, isolation or anger made something visible that a substance-only chart never could.</p>
+                <p>A lot of what I was looking at was emotional habit, formed long before any substance entered the picture.</p>
+                <p class="v3-punch">That layer turned the chart from a drug history into what I call a portrait of adaptation.</p>
               </div>
             </div>
+          </section>
 
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> Reading It Back</span>
-                <h2 class="ry-eyebrow-h">What You'll Likely Notice</h2>
-                <div class="ry-prose">
-                  <p>W hen I completed my chart in treatment, the first thing that hit me was how almost every spike in use lined up with a life event. I already knew about each event. I already knew about each escalation. But seeing them overlap on paper made the connection impossible to ignore. It was painful — and strangely relieving — because it meant there was usually a reason. A driver. Not an excuse, but a cause. Some fluctuations didn't have a clear explanation, which probably came down to memory gaps, missing context, or the fog that comes with years of use. That was fine. Perfect accuracy was never the point. Honesty was.</p>
-                  <p>When I added the cross-addictions, the picture got sharper. I could see my brain doing what it had always done — reaching for something, anything, whenever life became too much to sit with. But what shifted everything was tracking the behavioural patterns. Not the substances. The behaviours. One of the lines I charted was lying and manipulation — something I'd always blamed on the addiction. I assumed it started with using. But the further I sat with the chart, the further back that line went. It didn't start with addiction. It started in childhood. It formed in survival. That realisation was uncomfortable. It was also the most clarifying thing I'd seen in years.</p>
-                  <p>Maybe your chart tells a similar story. Maybe it reveals something entirely different. Maybe you won't see any clear pattern at first — and if that's where you land, take a long honest look at everything you've mapped and recognize it for what it is: a record of what you've carried. The good, the devastating, and the ugly-as-hell. And yet here you are, still in it. Either way, the data tells the truth. And truth is where understanding starts.</p>
-                </div>
-              </div>
+          <section id="try-it" class="v3-wrap v3-section v3-grid">
+            <div>
+              <div class="v3-kicker">Your turn</div>
+              <h2>Try it yourself</h2>
+              <p class="v3-punch">This chart is for insight, not ammunition.</p>
+              <p>Don’t use it against yourself, and don’t use it against anyone else. If you’re sitting down to do this, or supporting someone who is, that’s an act of courage. Treat it accordingly.</p>
+              <p>The goal is to understand the system you’ve been surviving in. Not to pile more shame onto how you survived it.</p>
             </div>
-          </div>
-        </section>
-
-        <!-- ==================== QUOTE ==================== -->
-        <section class="ry-quote-section ry-sh-quote" id="repeat" aria-label="featured quote">
-          <div class="container sk__py-l text-center">
-            <blockquote class="ry-pullquote ry-pullquote--center" style="font-size:clamp(20px,2.8vw,30px);">We repeat what we don’t repair.<br/> Not because we want to — but because it’s what the system knows.</blockquote>
-            <p class="ry-quote-cite">— Adapted Clinical Insight</p>
-          </div>
-        </section>
-
-        <!-- ==================== TAKING IT FURTHER ==================== -->
-        <section class="ry-split" id="further">
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> After the Chart</span>
-            <h2 class="ry-eyebrow-h">Taking It Further</h2>
-            <p>Once the chart is done, don't rush past it. Sit with it. Look at the stretches of sobriety and the moments of relapse and actually ask the questions: <em>What was happening around me? Who was I with? What changed right before I slipped? What was different during the times I held on?</em></p>
-            <p>You're not looking for villains or excuses. You're looking for <strong>conditions</strong>. Some of the most valuable insights won't come from understanding why you used — they'll come from understanding why you stopped, and what made it possible to stay stopped, even briefly. Those moments carry clues about safety, structure, support, and needs that were finally being met.</p>
-            <p>For every spike, dip, and turning point, try asking: <em class="ry-hl">"What version of me was trying to survive there?"</em> That one question can change the entire tone of this exercise. It moves you from <em>"What is wrong with me?"</em> to <em>"Of course I coped that way — look at what I was carrying."</em></p>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/data-questions.webp');"></div>
-        </section>
-
-        <!-- ==================== WHY IT HITS SO HARD ==================== -->
-        <section id="why-hard">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> The Cost of Looking</span>
-                <h2 class="ry-eyebrow-h">Why It Hits So Hard</h2>
-                <div class="ry-prose">
-                  <p>Reducing your life to data points is confronting. I remember staring at my finished chart and feeling a heaviness I hadn't expected. There were no "got married" or "bought a house" markers — just trauma, loss, and use. That wasn't the fault of the exercise. It was just the honest shape of my story at that point in time.</p>
-                  <p>But seeing it laid out gave me something I'd never had before — a throughline. For the first time I could actually trace how I became who I was, and why certain ways of coping had taken such deep root. A blur of fragmented memories became a coherent sequence I could study, learn from, and eventually start changing.</p>
-                  <p>This chart is a tool, not a verdict. It explains your story. It does not define your future.</p>
-                </div>
-
-                <h2 class="ry-eyebrow-h" style="margin-top:52px;">Why Visualization Matters</h2>
-                <div class="ry-prose">
-                  <p>The brain processes visual information differently than language. Translating your story into an image bypasses the usual defenses — the rationalizations, the minimizing, the "it wasn't that bad." Patterns that were invisible become visible. And visibility creates accountability in a way that thinking about it, or even talking about it, often doesn't.</p>
-                  <p>For many of us, it's the first time we can literally see the connection between trauma and behaviour. Once you see it, you can't unsee it. And that's usually where something real begins to shift.</p>
-                </div>
-                <div class="ry-note">
-                  <span class="ry-note__label">Neuroscience note</span>
-                  <p><strong class="ry-hl">Neuroscience note:</strong> Translating experience into visual formats activates areas of the brain involved in spatial reasoning and emotional integration, including the hippocampus and prefrontal cortex. This bridge between implicit emotional memory and explicit understanding is a core element in many trauma-informed approaches — it's part of why getting it out of your head and onto the page makes it feel less like chaos and more like something you can actually work with.</p>
-                </div>
+            <div class="download">
+              <div class="v3-kicker">Printable worksheet &nbsp; / &nbsp; 4 pages</div>
+              <h3>Chart Your Life</h3>
+              <p>Start with the example, jot down what you remember, then plot it on the blank grid. The last page has room for what you notice.</p>
+              <p><strong>Just need the graph?</strong> Print page 3 in landscape.</p>
+              <div class="v3-actions v3-screen">
+                <a href="assets/chart-your-life.pdf" download="Chart-Your-Life-Recover-You.pdf">Download worksheet (PDF) ↓</a>
+                <button type="button" data-v3-print hidden>Print article</button>
               </div>
+              <p class="paper-only"><a href="https://recover-you.ca/assets/chart-your-life.pdf">recover-you.ca/assets/chart-your-life.pdf</a></p>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== A NOTE ON ORIGIN ==================== -->
-        <section class="ry-split ry-split--reverse" id="origin">
-          <div class="ry-split__media" style="background-image:url('images/webp/origin-note-chart.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> Credit Where It&rsquo;s Due</span>
-            <h2 class="ry-eyebrow-h">A Note on Origin</h2>
-            <em class="ry-hl">This exercise isn't something I invented — it was introduced to me during treatment. But it created enough clarity that I've carried it forward ever since.</em>
-            <p>The one significant change I made was adding a section for behavioural patterns — and that single addition transformed what the chart could show. Tracking things like lying, people-pleasing, isolation, or anger made something visible that a substance-only chart never could: not all of this is chemical. A lot of it is emotional habit, formed long before any substance entered the picture. That layer turned the chart from a drug history into what I call a <em>portrait of adaptation.</em></p>
-            <p>The goal is straightforward: get what's in your head onto paper. Map the relationships, the relapses, the losses, the wins, and the people who showed up — or didn't — in each chapter. The clearer the picture, the better your understanding of yourself becomes. This isn't about labeling or diagnosing. It's about curiosity. It's a starting point for better questions — for you, and for anyone walking alongside your recovery.</p>
-            <p>When I finished mine, I remember feeling exposed — like my entire history had been compressed into one panoramic view I couldn't look away from. But that discomfort didn't last long before something else moved in: understanding. Seeing the threads between trauma, coping, and adaptation made my story make sense. And sometimes that's the whole thing — finally seeing that you didn't end up here randomly.</p>
-          </div>
-        </section>
-
-        <!-- ==================== TRY IT YOURSELF ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="try-it">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> Your Turn</span>
-                <h2 class="ry-eyebrow-h">Try It Yourself</h2>
-                <div class="ry-prose">
-                  <p>You have the framework. The rest comes down to honesty, patience, and a willingness to look at your story without flinching. This isn't punishment — it's data collection. A sample chart, a printable PDF, and a step-by-step instruction sheet are linked below. When you're ready, find somewhere quiet, take a breath, and start. You're not creating art. You're mapping reality — the actual sequence of events, patterns, and responses that brought you to this moment.</p>
-                  <p>One thing before you begin: this chart is for <strong>insight</strong>, not ammunition. Don't use it against yourself, and don't use it against anyone else. If you're sitting down to do this — or supporting someone who is — that's an act of courage. Treat it accordingly. The goal is to understand the system you've been surviving in. Not to pile more shame onto how you survived it.</p>
-                </div>
-                <p style="margin-top:28px;"><a class="ry-cta" href="assets/chart-your-life.pdf" download>Download (PDF) &darr;</a></p>
-
-                <h2 class="ry-eyebrow-h" style="margin-top:56px;">The Data Scientist in the Mirror</h2>
-                <div class="ry-prose">
-                  <p>When I finished my own chart, I felt gutted. On paper it looked like tragedy stacked on tragedy. But underneath that, it was data. The lines didn't just trace damage — they traced adaptation, survival, persistence. Every desperate move my nervous system made to keep me alive with whatever tools it had at the time. Seeing it all rendered as a visual sequence was unexpectedly grounding. I wasn't random. I wasn't hopeless. I was predictable, reactive, human. And that was the first time that felt like something I could work with.</p>
-                  <p>That's what this exercise is really for. Not to shame the person in the story — to finally study the pattern. When you chart your addiction alongside trauma, relationships, beliefs, and behaviours, something shifts in how you relate to your own history. You stop being only the subject of the experiment. You become the researcher. And from that position, you're in a far better place to decide what actually needs to change next.</p>
-                  <p>When you're ready — use the PDF above, map it honestly, and sit with what it shows you. Not because you're broken. Because your story deserves to make sense.</p>
-                </div>
-              </div>
+          <section id="change">
+            <canvas class="room-light v3-screen" aria-hidden="true"></canvas>
+            <button class="ry-hero-particles-toggle v3-screen" type="button" hidden>Pause animation</button>
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">Closing reflection</div>
+              <h2>The data scientist in the mirror</h2>
+              <p>When I finished my own chart, I felt gutted. On paper it looked like tragedy stacked on tragedy. But underneath that, it was data. The lines didn’t just trace damage. They traced adaptation, survival, persistence. Every desperate move my nervous system made to keep me alive with whatever tools it had at the time.</p>
+              <p class="v3-quote v3-callout">I wasn’t random. I wasn’t hopeless. I was predictable, reactive, human. And that was the first time that felt like something I could work with.</p>
+              <p>When you chart your addiction alongside trauma, relationships, beliefs and behaviours, something shifts in how you relate to your own history. You stop being only the subject of the experiment. You become the researcher. And from that position, you’re in a far better place to decide what actually needs to change next.</p>
+              <p class="plan"><strong>Not because you’re broken. Because your story deserves to make sense.</strong></p>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
+          </section>
+          <section id="where-next">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Up next &nbsp; / &nbsp; Healing &amp; tools</div>
+              <h2><a class="ry-reveal" data-reveal="up" href="distorted-thinking">Your Mental Crystal Ball <span aria-hidden="true">→</span></a></h2>
+              <p>The cognitive distortions keeping you stuck and how to catch them.</p>
+              <div class="v3-actions"><a href="regulation-tools">Calm Your Nervous System</a><a href="life-traps">Your Life Traps</a><a href="role-of-therapy">Make Therapy Work</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
             </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="distorted-thinking">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">Your Mental Crystal Ball</div>
-                    <p>The cognitive distortions keeping you stuck — and how to catch them.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="regulation-tools">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Calm Your Nervous System</div>
-                    <p>Practical tools for telling your body the danger has passed.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="distorted-thinking">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Your Mental Crystal Ball</div>
-                    <p>The cognitive distortions keeping you stuck — and how to catch them.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="life-traps">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Your Life Traps</div>
-                    <p>The 11 schema patterns that silently run your behaviour from the background.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -521,9 +626,9 @@
           </div></div>
         </section>
 
-        <script src="assets/js/ry-ash.js"></script>
-        <script src="assets/js/ry-zoom.js"></script>
+        <script src="assets/js/ry-hero-particles.js"></script>
         <script src="assets/js/ry-reveal.js"></script>
+        <script src="assets/js/ry-zoom.js"></script>
 
         <!-- ============================= -->
         <!-- FOOTER -->
@@ -617,153 +722,144 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
+    (() => {
+      const demo = document.querySelector('.demo');
+      const buttons = Array.from(demo.querySelectorAll('[data-layer]'));
+      const all = buttons.map(el => el.dataset.layer);
+      const active = new Set(all);
+      const descriptions = {
+        alcohol: 'Drinking starts at 18 and peaks at 25.',
+        gaming: 'Gaming becomes daily at 30.',
+        isolation: 'Isolation starts at 10 and becomes daily at 15.',
+        events: 'A move at 15, a loss at 25, a new job at 35.',
+        period: 'An unsafe home from ages 10 to 16.',
+        sober: 'Sober from alcohol from 28 to 32, a return to drinking at 33, then sober again from 38 to 40.'
+      };
+      function render() {
+        const on = k => active.has(k);
+        for (const el of buttons) el.setAttribute('aria-pressed', String(on(el.dataset.layer)));
+        demo.querySelectorAll('[data-track]').forEach(el => el.classList.toggle('off',!on(el.dataset.track)));
+        for (const el of demo.querySelectorAll('[data-mode]')) {
+          el.setAttribute('aria-pressed', String(el.dataset.mode === 'one' ? on('alcohol') && active.size === 1 : active.size === all.length));
         }
+        let note = 'Choose a layer above to put it on the timeline.';
+        if (active.size === 1) note = descriptions[[...active][0]];
+        else if (on('alcohol') && on('isolation')) note = 'Isolation shows up at 10. Drinking starts at 18. Eight years disappear if you only chart the alcohol.';
+        else if (on('sober') && on('gaming')) note = 'At 30, this person is sober from alcohol. Gaming is daily. What would you want to know about that stretch?';
+        else if (on('alcohol') && on('events')) note = 'The loss and the peak in drinking both fall at 25. What else was going on that year?';
+        else if (active.size) note = all.filter(on).slice(0,2).map(k=>descriptions[k]).join(' ');
+        demo.querySelector('.readout').textContent = note;
+        demo.querySelector('.key').textContent = [
+          on('events') && 'Diamonds mark life events.',
+          on('period') && 'Shading marks an unsafe home from 10 to 16.',
+          on('sober') && 'Bars show time sober from alcohol. The triangle marks a return to drinking at 33.'
+        ].filter(Boolean).join(' ');
       }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+      for (const button of buttons) button.addEventListener('click', () => {
+        const key = button.dataset.layer;
+        if (active.has(key)) active.delete(key); else active.add(key);
+        render();
       });
+      demo.querySelectorAll('[data-mode]').forEach(button=>button.addEventListener('click',()=>{
+        active.clear();
+        (button.dataset.mode === 'one' ? ['alcohol'] : all).forEach(k=>active.add(k));
+        render();
+      }));
+      demo.querySelector('.presets').hidden = false;
+      render();
     })();
-  </script>
+    // A few points of light at the edges of the change, synced to the hero control.
+    (() => {
+      const section = document.getElementById('change');
+      const canvas = section.querySelector('.room-light');
+      const ctx = canvas.getContext('2d');
+      if (!ctx || !window.IntersectionObserver || !window.ResizeObserver) return;
+      const toggle = section.querySelector('.ry-hero-particles-toggle');
+      const gallery = document.querySelector('#page-hero .ry-hero-particles-toggle');
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      let w, h, margin, motes = [], visible = false, paused = false;
+      let frame = 0, last = 0, time = 0;
 
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
+      const lights = ['255,211,139','255,242,210'].map(rgb => {
+        const sprite = document.createElement('canvas');
+        sprite.width = sprite.height = 48;
+        const pen = sprite.getContext('2d');
+        const glow = pen.createRadialGradient(24,24,0,24,24,24);
+        for (const [stop,alpha] of [[0,1],[.15,.94],[.28,.42],[.5,.12],[1,0]]) {
+          glow.addColorStop(stop, 'rgba(' + rgb + ',' + alpha + ')');
+        }
+        pen.fillStyle = glow;
+        pen.fillRect(0,0,48,48);
+        return sprite;
+      });
 
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
+      function draw() {
+        ctx.clearRect(0,0,w,h);
+        for (const p of motes) {
+          const y = ((p.y * h - time * p.speed) % h + h) % h;
+          const x = p.x * w + 13 * Math.sin(time * .45 + p.phase);
+          const edge = Math.min(x,w-x);
+          const fade = Math.max(0,Math.min(1,edge/12,y/60,(h-y)/60));
+          const side = Math.max(0,Math.min(1,(margin + 30 - edge) / Math.min(90,margin+18)));
+          const flicker = .78 + .22 * Math.sin(time * .8 + p.phase);
+          ctx.globalAlpha = fade * flicker * (.13 + .8 * side) * p.alpha;
+          ctx.drawImage(p.light,x-p.r,y-p.r,2*p.r,2*p.r);
         }
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
 
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
+      function tick(now) {
+        if (!last || now-last >= 32) {
+          if (last) time += Math.min(.08,(now-last)/1000);
+          last = now;
+          draw();
+        }
+        frame = requestAnimationFrame(tick);
+      }
 
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
+      function sync() {
+        toggle.hidden = reduced.matches;
+        toggle.textContent = paused ? 'Resume animation' : 'Pause animation';
+        if (frame) cancelAnimationFrame(frame);
+        frame = last = 0;
+        if (reduced.matches) ctx.clearRect(0,0,w,h);
+        else if (visible && !paused && !document.hidden && motes.length) frame = requestAnimationFrame(tick);
+      }
+
+      function resize() {
+        w = section.clientWidth;
+        h = section.clientHeight;
+        if (!w || !h || reduced.matches) return sync();
+        margin = (w - section.querySelector('.v3-wrap').clientWidth) / 2;
+        const dpr = Math.min(devicePixelRatio || 1,1.6,Math.sqrt(3400000/(w*h)));
+        canvas.width = Math.round(w*dpr);
+        canvas.height = Math.round(h*dpr);
+        ctx.setTransform(dpr,0,0,dpr,0,0);
+        const count = Math.min(185,Math.max(48,Math.round(w*h/8300)));
+        motes.length = Math.min(count,motes.length);
+        while (motes.length < count) {
+          const near = Math.random(), soft = Math.random() < .14;
+          const edge = Math.random() * (margin + 12) / w;
+          motes.push({
+            x: Math.random() < .55 ? Math.random() : Math.random() < .5 ? edge : 1-edge,
+            y: Math.random(), phase: Math.random()*Math.PI*2, speed: 5 + near*12,
+            r: (2.4 + near*near*4.8) * (soft ? 1.9 : 1),
+            alpha: (.52 + near*.4) * (soft ? .28 : 1),
+            light: lights[Math.random() < .7 ? 0 : 1]
+          });
+        }
+        draw();
+        sync();
+      }
+
+      gallery.addEventListener('click', () => { paused = !paused; sync(); });
+      toggle.addEventListener('click', () => gallery.click());
+      document.addEventListener('visibilitychange',sync);
+      reduced.addEventListener('change',resize);
+      new ResizeObserver(resize).observe(section);
+      new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(section);
+      resize();
     })();
   </script>
 

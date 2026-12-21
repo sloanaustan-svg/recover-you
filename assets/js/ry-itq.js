@@ -1,24 +1,6 @@
-/* ====================================================================
-   Recover-You — ITQ self-reflection
-   --------------------------------------------------------------------
-   Twelve items across the six ICD-11 domains, rated 0–4, rendered as a
-   radar map plus a per-domain readout and a tailored starting plan.
-
-   Deliberate choices, carried over from the ACE test on aces-high:
-
-   * Nothing is stored or transmitted. No localStorage, no analytics
-     event carrying an answer, no query string. The reflection exists
-     only in this page and vanishes on reload. Given what is being
-     asked, that matters more than any convenience saved state buys.
-   * No diagnostic score, cutoff, or pass/fail. The output is a landscape.
-     The page argues at length that falling one domain short of a
-     diagnostic cutoff changes a checkbox and nothing else, so the tool
-     must not contradict that by producing a number to clear.
-   * The radar is drawn natively in SVG rather than pulled from a chart
-     library. Six axes and one polygon do not justify 200KB of
-     dependency, a CDN request, or a "the chart failed to load"
-     fallback branch that has to be written and never tested.
-   ==================================================================== */
+/* Recover-You · voluntary ITQ-based reflection.
+   The map averages pairs for illustration only. It omits functioning items.
+   No diagnostic algorithm, risk labels, ranking, storage or submission. */
 (function () {
   'use strict';
 
@@ -29,32 +11,32 @@
   var DOMAINS = [
     { key: 'reexp', label: 'Re-experiencing', group: 'ptsd',
       axis: ['Re-experiencing'],
-      desc: 'Dreams or memories that make the past feel as though it is happening again.',
+      cues: ["Dreams","Reliving"],
       items: ['Having upsetting dreams that replay part of the experience, or that are clearly related to it.',
               'Powerful images or memories that come into your mind in which it feels like the experience is happening again, here and now.'] },
     { key: 'avoid', label: 'Avoidance', group: 'ptsd',
       axis: ['Avoidance'],
-      desc: 'Steering away from the reminders, inside and out, that bring the experience back.',
+      cues: ["Internal reminders","External reminders"],
       items: ['Avoiding internal reminders of the experience (for example, thoughts, feelings, or physical sensations).',
               'Avoiding external reminders of the experience (for example, people, places, conversations, objects, activities, or situations).'] },
     { key: 'threat', label: 'Sense of Current Threat', group: 'ptsd',
-      axis: ['Sense of', 'Current Threat'],
-      desc: 'Feeling on guard or easily startled, even when the danger may have passed.',
+      axis: ['Current', 'threat'],
+      cues: ["On guard","Startled"],
       items: ['Being "super-alert", watchful, or on guard.',
               'Feeling jumpy or easily startled.'] },
     { key: 'affect', label: 'Affect Dysregulation', group: 'dso',
-      axis: ['Affect', 'Dysregulation'],
-      desc: 'How easily emotions surge or shut down, and how long it takes to settle.',
+      axis: ['Emotional regulation'],
+      cues: ["Slow to settle","Numb"],
       items: ['When I am upset, it takes me a long time to calm down.',
               'I feel numb or emotionally shut down.'] },
     { key: 'self', label: 'Negative Self-Concept', group: 'dso',
-      axis: ['Negative', 'Self-Concept'],
-      desc: 'The beliefs trauma can write about your own worth and value.',
+      axis: ['Low self-', 'worth'],
+      cues: ["Feeling like a failure","Feeling worthless"],
       items: ['I feel like a failure.',
               'I feel worthless.'] },
     { key: 'relate', label: 'Disturbances in Relationships', group: 'dso',
-      axis: ['Disturbances in', 'Relationships'],
-      desc: 'How close, connected, and safe it feels to be near other people.',
+      axis: ['Feeling', 'distant'],
+      cues: ["Feeling cut off","Trouble staying close"],
       items: ['I feel distant or cut off from people.',
               'I find it hard to stay emotionally close to people.'] }
   ];
@@ -95,13 +77,9 @@
     ]
   };
 
-  function band(pct) {
-    if (pct >= 75) return 'Strongly present';
-    if (pct >= 50) return 'Moderately present';
-    if (pct >= 25) return 'A little present';
-    return 'Little or none';
+  function describePair(d) {
+    return d.values.map(function (n, i) { return d.cues[i] + ' — ' + SCALE[n].toLowerCase(); }).join(' · ');
   }
-
   var SVGNS = 'http://www.w3.org/2000/svg';
   function svg(name, attrs) {
     var el = document.createElementNS(SVGNS, name);
@@ -115,12 +93,12 @@
      without them a polygon is just a shape.
      ------------------------------------------------------------------ */
   function drawRadar(host, perDomain) {
-    var SIZE = 460, C = SIZE / 2, R = 144, N = perDomain.length;
+    var SIZE = 460, C = SIZE / 2, R = 132, N = perDomain.length;
 
     var s = svg('svg', {
       viewBox: '0 0 ' + SIZE + ' ' + SIZE,
       role: 'img',
-      'aria-label': 'Your six-domain reflection. ' + perDomain.map(function (d) { return d.label + ', ' + band(d.pct); }).join('. ')
+      'aria-label': 'Your six-domain reflection. ' + perDomain.map(function (d) { return d.label + ', ' + describePair(d); }).join('. ')
     });
     var defs = svg('defs');
     var gradient = svg('linearGradient', { id: 'ry-radar-fill', x1: '0%', y1: '0%', x2: '100%', y2: '100%' });
@@ -154,14 +132,14 @@
     // axis labels, pushed outside the outer ring and anchored by side so
     // long two-word labels never cross the shape
     perDomain.forEach(function (d, i) {
-      var p = pt(i, R + 15), x = p[0], y = p[1];
+      var p = pt(i, R + 14), x = p[0], y = p[1] + (i === 3 ? 16 : 0);
       var anchor = 'middle';
       if (x > C + 6) anchor = 'start';
       else if (x < C - 6) anchor = 'end';
       var lines = d.axis;
-      var t = svg('text', { x: x, y: y - (lines.length - 1) * 6, 'text-anchor': anchor, 'class': 'ry-radar__label' });
+      var t = svg('text', { x: x, y: y - (lines.length - 1) * 9, 'text-anchor': anchor, 'class': 'ry-radar__label' });
       lines.forEach(function (ln, k) {
-        var ts = svg('tspan', { x: x, dy: k === 0 ? 0 : 13 });
+        var ts = svg('tspan', { x: x, dy: k === 0 ? 0 : 18 });
         ts.textContent = ln;
         t.appendChild(ts);
       });
@@ -181,7 +159,7 @@
       var q = pt(k, R * d.pct / 100);
       var dot = svg('circle', { cx: q[0].toFixed(1), cy: q[1].toFixed(1), r: 4, 'class': 'ry-radar__dot' });
       var title = svg('title');
-      title.textContent = d.label + ' · Average response ' + (d.raw / 2) + ' of 4 · ' + band(d.pct);
+      title.textContent = d.label + ' · Average response ' + (d.raw / 2) + ' of 4 · ' + describePair(d);
       dot.appendChild(title);
       s.appendChild(dot);
     });
@@ -196,6 +174,20 @@
   }
 
   function init() {
+    var toggle = document.querySelector('.wc-toggle');
+    var buttons = Array.from(toggle.querySelectorAll('button'));
+    function compare(active) {
+      buttons.forEach(function (button) {
+        button.setAttribute('aria-pressed', String(active === button));
+        document.getElementById(button.getAttribute('aria-controls')).hidden = active !== button;
+      });
+    }
+    buttons.forEach(function (button) {
+      button.addEventListener('click', function () { compare(button); });
+    });
+    compare(buttons[0]);
+    toggle.hidden = false;
+
     var form = document.getElementById('ry-itq-form');
     if (!form) return;
 
@@ -203,6 +195,7 @@
     var dsoWrap = document.getElementById('ry-itq-dso');
     if (!ptsdWrap || !dsoWrap) return;
 
+    form.addEventListener('submit', function (event) { event.preventDefault(); });
     var answers = {};
     var qIndex = 0;
 
@@ -226,6 +219,13 @@
     var progressEl = document.getElementById('ry-itq-progress');
     var emptyEl = document.getElementById('ry-map-empty');
     var mapEl = document.getElementById('ry-map');
+
+    var panel = document.getElementById('wc-open');
+    panel.hidden = false;
+    panel.addEventListener('toggle', function () {
+      panel.querySelector('summary').textContent = panel.open ? 'Close the reflection' : 'Open the 12 questions';
+      document.getElementById('map').hidden = !panel.open;
+    });
 
     function setProgress() {
       var n = Object.keys(answers).length;
@@ -254,23 +254,25 @@
       setProgress();
       mapEl.classList.remove('is-shown');
       emptyEl.style.display = '';
-      emptyEl.textContent = 'Your map will appear here once you complete the reflection above.';
+      emptyEl.textContent = '';
       ['ry-radar', 'ry-readout', 'ry-map-summary', 'ry-plan'].forEach(function (id) {
         document.getElementById(id).innerHTML = '';
       });
     });
 
+    document.getElementById('wc-reset-map').addEventListener('click', function () {
+      resetBtn.click();
+      panel.querySelector('summary').focus();
+    });
+
     submitBtn.addEventListener('click', function () {
       if (Object.keys(answers).length < TOTAL) return;
       var perDomain = DOMAINS.map(function (d) {
-        var raw = 0;
-        Object.keys(answers).forEach(function (id) {
-          if (id.indexOf(d.key + '_') !== 0) return;
-          var v = answers[id] || 0;
-          raw += v;
-        });
-        return { key: d.key, label: d.label, axis: d.axis, desc: d.desc, group: d.group,
-                 raw: raw, pct: Math.round((raw / 8) * 100) };
+        var values = Array.from(form.querySelectorAll('input[name^="' + d.key + '_"]:checked'),
+          function (input) { return Number(input.value); });
+        var raw = values[0] + values[1];
+        return { key: d.key, label: d.label, axis: d.axis,
+                 cues: d.cues, values: values, raw: raw, pct: raw * 12.5 };
       });
 
       // reveal first, so the radar host has real dimensions to draw into
@@ -284,48 +286,25 @@
       readout.innerHTML = perDomain.map(function (d) {
         return '<div class="ry-readout__row">' +
                '<p class="ry-readout__head"><span class="ry-readout__name">' + d.label + '</span>' +
-               '<span class="ry-readout__band">' + band(d.pct) + '</span></p>' +
+               '</p>' +
                '<div class="ry-readout__bar"><i data-w="' + d.pct + '"></i></div>' +
-               '<p class="ry-readout__desc">' + d.desc + '</p></div>';
+               '<p class="ry-readout__band">' + describePair(d) + '</p></div>';
       }).join('');
 
-      // ---- narrative summary (dimensional; no diagnosis language) ----
-      var sorted = perDomain.slice().sort(function (a, b) { return b.pct - a.pct; });
-      var strongest = sorted.filter(function (d) { return d.raw === sorted[0].raw; });
-      var html = '';
-      if (sorted[0].pct < 25) {
-        html = '<p>Your answers sit toward the lower end of this reflection. That doesn’t erase what happened to you or explain everything you may be dealing with. If something is making daily life hard, it deserves attention even if this map doesn’t capture it.</p>';
-      } else if (strongest.length === 6) {
-        html = '<p>Your responses are at the same level across all six domains. There isn’t one obvious starting point in the shape alone. Start with what is costing you the most in daily life, or what feels manageable to work on.</p>';
-      } else {
-        html = '<p>Your strongest responses are in <strong>' + strongest.map(function (d) { return d.label; }).join(', ') + '</strong>. Notice where that meets your actual life. Lost sleep? Plans cancelled? Feeling far away from people you care about? That everyday cost matters more than the shape on the screen.</p>';
-      }
-      html += '<p><strong>Pick one thing you want a little more room around.</strong> Write down when it happens, what it interrupts, and what helps even slightly. Keep that note for yourself or bring it to someone who can help. You don’t have to wait for a label to take your experience seriously.</p>';
-      document.getElementById('ry-map-summary').innerHTML = html;
+      // Keep domain order. A larger average need not mean a higher priority.
+      document.getElementById('ry-map-summary').innerHTML =
+        '<p><strong>What did the questions miss?</strong> Pick one answer you wish you could explain. ' +
+        'What happened the last time? What did you have to cancel, hide or work around? ' +
+        'If the map misses the hardest part of your week, start with that.</p>';
 
-      // ---- where to start ----
-      function planCard(d) {
-        return '<div class="ry-plan__card"><p class="ry-plan__card-head">' +
-               '<span class="ry-readout__name">' + d.label + '</span>' +
-               '<span class="ry-readout__band">' + band(d.pct) + '</span></p><ul>' +
-               PLAN[d.key].map(function (t) { return '<li>' + t + '</li>'; }).join('') +
-               '</ul></div>';
-      }
-      var planEl = document.getElementById('ry-plan');
-      if (sorted[0].pct < 25) {
-        planEl.innerHTML = '<h3 class="ry-plan__head">Take what is useful to you</h3>' +
-          '<p class="ry-plan__sub">There’s no need to make a project out of every domain. If something here fits your experience, open the ideas and choose one small step.</p>' +
-          '<details class="ry-plan__rest"><summary>Explore ideas for the six domains</summary>' + sorted.map(planCard).join('') + '</details>';
-      } else {
-        var featured = sorted.filter(function (d) { return d.pct >= 25; }).slice(0, 2);
-        var rest = sorted.filter(function (d) { return featured.indexOf(d) === -1; });
-        var tied = rest.some(function (d) { return d.raw === featured[featured.length - 1].raw; });
-        planEl.innerHTML = '<h3 class="ry-plan__head">A place to begin</h3>' +
-          '<p class="ry-plan__sub">' + (tied ? 'Several areas are tied, so the first ideas follow domain order. All the others are below. ' : 'These ideas start with your stronger responses. ') + 'Choose what fits your life. Try one small step and notice what changes. You can leave the rest for another day.</p>' +
-          featured.map(planCard).join('') +
-          (rest.length ? '<details class="ry-plan__rest"><summary>Explore the other ' + rest.length + ' domains</summary>' +
-            rest.map(planCard).join('') + '</details>' : '');
-      }
+      document.getElementById('ry-plan').innerHTML =
+        '<h3 class="ry-plan__head">Where would you like to start?</h3>' +
+        '<p class="ry-plan__sub">Choose what matters to you, even if it gave you the smallest point on the map.</p>' +
+        perDomain.map(function (d) {
+          return '<details><summary>' + d.label + '</summary><div class="ry-plan__card"><ul>' +
+            PLAN[d.key].map(function (idea) { return '<li>' + idea + '</li>'; }).join('') +
+            '</ul></div></details>';
+        }).join('');
 
       // animate the bars after paint, so the transition has a start state
       requestAnimationFrame(function () {
@@ -342,6 +321,16 @@
     setProgress();
   }
 
+  function showReference() {
+    var target = document.getElementById(location.hash.slice(1));
+    var details = target && target.closest('#sources details');
+    if (details) {
+      details.open = true;
+      requestAnimationFrame(function () { details.scrollIntoView({ block: 'start' }); });
+    }
+  }
+  window.addEventListener('hashchange', showReference);
+  window.addEventListener('load', showReference);
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
   } else {

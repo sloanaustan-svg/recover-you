@@ -14,21 +14,21 @@
   <title>Site Map | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
   <meta name="description" content="Explore every Recover-You page, from trauma foundations and recovery tools to Alberta treatment resources and lived-experience guidance.">
   <meta name="robots" content="index, follow">
 
   <meta property="og:title" content="Site Map | Recover-You">
   <meta property="og:description" content="A complete guide to the trauma, recovery, treatment, and Alberta resource pages on Recover-You.">
-  <meta property="og:image" content="images/webp/resources-hero.webp">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/resources-hero.webp">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://recover-you.ca/sitemap">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Site Map | Recover-You">
   <meta name="twitter:description" content="Find every guide, resource, and recovery tool on Recover-You.">
-  <meta name="twitter:image" content="images/webp/resources-hero.webp">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/resources-hero.webp">
 
   <link rel="canonical" href="https://recover-you.ca/sitemap">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -50,7 +50,100 @@
   <link href="assets/css/theme-colors.css" rel="stylesheet">
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <link href="assets/css/ry-sitemap.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .atlas [hidden] {display:none!important}
+    .atlas [id] {scroll-margin-top:100px}
+    .atlas .v3-hero {min-height:0; padding:128px 0 38px; background:radial-gradient(ellipse 42% 68% at 70% 54%,#2a231e88,transparent),linear-gradient(#010102,#09090a)}
+    .atlas .cover {position:relative}
+    .atlas .folds {position:absolute; top:51%; right:1%; width:45%; max-height:114%; transform:translateY(-50%); filter:drop-shadow(0 14px 12px #000a)}
+    .atlas .v3-kicker {margin-bottom:10px}
+    .atlas h1 {font-size:clamp(82px,9.2vw,126px); margin:0}
+    .atlas .cover p {font:600 clamp(18px,1.54vw,22px)/1.42 Poppins,Arial,sans-serif; letter-spacing:-.025em; color:#f2f0ed; margin:4px 0 12px}
+    .atlas .shortcuts {display:flex; gap:26px; flex-wrap:wrap}
+    .atlas .shortcuts a,.atlas a.back,.atlas a.up {display:inline-flex; align-items:center; gap:8px; min-height:44px; text-decoration:none}
+    .atlas .shortcuts a::after {content:"→"; color:var(--accent); font-size:20px}
+    .atlas #directory {padding:10px 0 60px}
+    .atlas .controls,.atlas .sort,.atlas .lookup {display:flex; align-items:center; gap:12px}
+    .atlas .controls {gap:18px; margin:0 0 20px}
+    .atlas .lookup,.atlas .sort {border-radius:7px; background:#171719; border:1px solid #515154}
+    .atlas .lookup {flex:1; padding:0 15px 0 18px; color:#ff6365; min-width:0}
+    .atlas .lookup:focus-within {border-color:#ff7a78; box-shadow:0 0 0 1px #ff7a78}
+    .atlas input[type=search] {font:400 18px/1.3 Lato,Arial,sans-serif; letter-spacing:0; height:54px; flex:1; width:100%; min-width:0; padding:0; border:0; outline:0; box-shadow:none; color:white; background:none; margin:0}
+    .atlas input::placeholder {color:#c3c1c2; opacity:1}
+    .atlas input::-webkit-search-cancel-button {display:none}
+    .atlas button {margin:0; padding:0; min-height:44px; border:none; background:none; color:#ff8383; font:700 16px/1.3 Lato,Arial,sans-serif; text-transform:none; letter-spacing:0; cursor:pointer}
+    .atlas button:hover {color:white}
+    .atlas .sort {gap:2px; padding:5px}
+    .atlas .sort button {padding:0 20px; border-radius:4px; color:#cfcdcf}
+    .atlas .sort button:hover {color:white; background:#2b2b2e}
+    .atlas .sort [aria-pressed=true],.atlas .sort [aria-pressed=true]:hover {background:#bf1b22; color:white}
+    .atlas #total {min-width:72px; text-align:right; color:#c3c0bc; font-size:16px; font-variant-numeric:tabular-nums}
+    .atlas .jumps {display:flex; flex-wrap:wrap; gap:6px 12px; justify-content:space-between; margin-bottom:36px; border-bottom:1px solid var(--line); padding-bottom:15px}
+    .atlas .jumps a {display:flex; gap:9px; align-items:center; color:#e2deda; min-height:44px; text-decoration:none}
+    .atlas .jumps a::after {content:"↓"; color:var(--accent)}
+    .atlas .jumps a:hover {color:#ff8383}
+    .atlas .topics {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:60px 4%; align-items:start}
+    .atlas h2 {display:flex; align-items:center; gap:12px; font-size:clamp(22px,1.94vw,26px); margin:0 0 16px; line-height:1.3}
+    .atlas h2 span {font:400 25px/1 'Bebas Neue',Impact,sans-serif; color:var(--accent); letter-spacing:.02em}
+    .atlas ul,.atlas li {list-style:none; padding:0; margin:0}
+    .atlas li {border-bottom:1px solid #ffffff23; break-inside:avoid}
+    .atlas li:first-child {border-top:1px solid var(--line)}
+    .atlas li a {display:flex; align-items:center; gap:10px; padding:11px 1px; min-height:50px; font:700 17px/1.4 Lato,Arial,sans-serif; color:#eceaeb; text-decoration:none}
+    .atlas li a:not([aria-current])::after {content:""; width:8px; height:8px; flex:none; border-right:1.5px solid #a9a6a5; border-top:1.5px solid #a9a6a5; margin:0 6px 0 auto; transform:rotate(45deg)}
+    .atlas li a:is(:hover,:focus-visible)::after {border-color:var(--accent)}
+    .atlas li a:is(:hover,:focus-visible) {color:#ff8585}
+    .atlas li small {margin-left:auto; color:#f79191; font-size:14px}
+    .atlas .alphabet {columns:3; column-gap:46px; margin-top:32px}
+    .atlas a.up {display:none}
+    .atlas a.back {margin-top:38px; color:#ff8989}
+    .atlas .empty {padding:40px 0}
+    .atlas .empty button {text-decoration:underline; text-underline-offset:4px}
+    .atlas .empty:not([hidden]) + .back {display:none}
+    @media (max-width:1100px) {
+      .atlas .topics {grid-template-columns:repeat(2,minmax(0,1fr)); gap:45px 6%}
+      .atlas .alphabet {columns:2}
+      .atlas .jumps {display:grid; grid-template-columns:repeat(3,1fr); gap:0 20px}
+    }
+    @media (max-width:760px) {
+      .atlas .v3-hero {padding:108px 0 20px}
+      .atlas .folds {width:40%; top:25%; right:0}
+      .atlas h1 {font-size:clamp(59px,13vw,86px)}
+      .atlas .cover p {margin-top:22px}
+      .atlas .controls {flex-wrap:wrap; justify-content:space-between; gap:15px; margin-bottom:15px}
+      .atlas .lookup {flex-basis:100%}
+      .atlas .sort {padding:3px}
+      .atlas .sort button {padding:0 15px}
+      .atlas .jumps {grid-template-columns:repeat(2,1fr); margin-bottom:30px}
+    }
+    @media (max-width:670px) {
+      .atlas .topics {grid-template-columns:1fr; gap:28px}
+      .atlas .alphabet {columns:1}
+      .atlas a.up {display:inline-flex; color:#c4c1c0; font-size:15px; margin-top:5px}
+      .atlas .topics:not([hidden]) ~ a.back {display:none}
+      .atlas .v3-kicker {font-size:10px; letter-spacing:.1em}
+      .atlas .v3-kicker span {margin-left:6px; padding-left:9px}
+      .atlas .shortcuts {gap:0 20px}
+      .atlas .cover p {font-size:clamp(16px,4.4vw,19px); margin-bottom:6px}
+      .atlas .jumps {gap:1px 14px}
+      .atlas .jumps a {font-size:15px; gap:4px; line-height:1.23}
+      .atlas .folds {top:23%; width:43%}
+    }
+    @media (max-width:385px) {
+      .atlas .v3-kicker span {display:none}
+      .atlas .shortcuts a {font-size:15px; gap:5px}
+      .atlas .lookup {gap:8px; padding:0 10px}
+      .atlas input[type=search] {font-size:16px}
+      .atlas .jumps a {font-size:14px}
+    }
+    @media print {
+      .atlas .controls,.atlas .jumps,.atlas .shortcuts,.atlas a.up,.atlas a.back,.atlas .folds {display:none}
+      .atlas .v3-hero {padding:0}
+      .atlas .topics {display:block; columns:2}
+      .atlas .topics section {break-inside:avoid; margin:0 0 16pt}
+      .atlas li a {font-size:10pt; padding:3pt; min-height:0}
+    }
+  </style>
   <script src="assets/vendor/jquery/jquery.min.js"></script>
 
   <script type="application/ld+json">
@@ -63,34 +156,59 @@
     "isPartOf": { "@type": "WebSite", "name": "Recover-You", "url": "https://recover-you.ca/" }
   }
   </script>
+  <noscript>
+    <style>
+      .sk__master-curtain, #main-nav, .sk__mobile-menu-bar, .sk__back-to-top-wrap, #open-privacy-policy, #cookie-banner { display:none!important }
+      html, body, #primary, #smooth-wrapper, #smooth-content { opacity:1!important; visibility:visible!important; position:static!important; height:auto!important; overflow:visible!important }
+      body { overflow-x:hidden!important }
+      .atlas .v3-hero { padding-top:38px }
+    </style>
+  </noscript>
 </head>
+<body class="sk__article-page dark-shade-1-bg ry-article-page">
 
-<body class="sk__article-page dark-shade-1-bg ry-article-page ry-sitemap-page">
   <main id="primary" class="site-main">
+
+    <!-- Site-wide reading progress bar -->
+    <div aria-hidden="true" id="reading-progress"><div id="reading-progress-fill"></div></div>
+
+    <!-- Master Curtain Effect -->
+    <!-- Built from real DOM rather than a background image so the optional
+         page title below the logo always sits a fixed distance beneath it,
+         at every viewport ratio. Builders inject .ry-curtain-title; the
+         home page deliberately has none. -->
     <section class="sk__master-curtain">
       <div class="mcurtain ry-mcurtain-single">
         <div class="ry-curtain-inner">
           <img class="ry-curtain-logo" src="images/webp/recover-you-logo-white.webp" alt="Recover-You" width="600" height="200">
-          <span class="ry-curtain-title">SITE MAP</span>
+          <span class="ry-curtain-title">Site Map</span>
         </div>
       </div>
     </section>
 
+    <!-- Back to top button -->
     <div class="sk__back-to-top-wrap">
       <a class="sk__back-to-top" href="#smooth-content"><span class="sk__back-to-top"></span></a>
     </div>
 
+    <!-- Mobile menu bar -->
     <div class="sk__mobile-menu-bar"></div>
     <a class="sk__mobile-main-logo" href="index"><img alt="Recover-You" src="images/recover-you-logo-white.png"></a>
 
+    <!-- Navigation -->
     <nav id="main-nav" style="opacity: 0;" class="sk__menu navbar sk__navbar navbar-expand-lg navbar-dark static-top">
+
       <a class="navbar-brand" href="index"><img id="sk__main-logo" alt="Recover-You" src="images/recover-you-logo-white.png"></a>
+
       <ul class="navbar-nav ms-auto">
+
         <li data-nav-custom-content class="custom-content sk__mobile-menu-logo">
           <a class="sk__mobile-navbar-brand" href="index"><img alt="Recover-You" src="images/recover-you-logo-white.png"></a>
         </li>
+
         <li class="nav-item"><a class="nav-link" href="index">Home</a></li>
 
+        <!-- 1. Orientation -->
         <li class="nav-item menu-item-has-children">
           <a class="nav-link" href="#">Start Here</a>
           <ul class="sk__submenu-ul">
@@ -103,9 +221,11 @@
           </ul>
         </li>
 
+        <!-- 2-4. Trauma Foundations -->
         <li class="nav-item menu-item-has-children">
           <a class="nav-link" href="#">Trauma Foundations</a>
           <ul class="sk__submenu-ul">
+
             <li class="nav-item menu-item-has-children">
               <a class="nav-link" href="#">Core Concepts</a>
               <ul class="sk__sub-submenu-ul">
@@ -121,6 +241,7 @@
                 <li class="nav-item"><a class="nav-link" href="dunedin-study">The Dunedin Study</a></li>
               </ul>
             </li>
+
             <li class="nav-item menu-item-has-children">
               <a class="nav-link" href="#">Brain &amp; Body</a>
               <ul class="sk__sub-submenu-ul">
@@ -136,10 +257,12 @@
                 <li class="nav-item"><a class="nav-link" href="the-hijacked-engine">The Hijacked Engine</a></li>
               </ul>
             </li>
+
             <li class="nav-item"><a class="nav-link" href="trauma-addiction-evidence">Treating Trauma and Addiction Together</a></li>
           </ul>
         </li>
 
+        <!-- 5. A Critical Lens -->
         <li class="nav-item menu-item-has-children">
           <a class="nav-link" href="#">A Critical Lens</a>
           <ul class="sk__submenu-ul">
@@ -150,13 +273,14 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
+        <!-- 6-9. Healing & Tools -->
         <li class="nav-item menu-item-has-children">
           <a class="nav-link" href="#">Healing &amp; Tools</a>
           <ul class="sk__submenu-ul">
+
             <li class="nav-item menu-item-has-children">
               <a class="nav-link" href="#">Therapeutic Models</a>
               <ul class="sk__sub-submenu-ul">
@@ -168,6 +292,7 @@
                 <li class="nav-item"><a class="nav-link" href="role-of-therapy">The Role of Therapy</a></li>
               </ul>
             </li>
+
             <li class="nav-item menu-item-has-children">
               <a class="nav-link" href="#">Practical Tools &amp; Skills</a>
               <ul class="sk__sub-submenu-ul">
@@ -179,6 +304,7 @@
                 <li class="nav-item"><a class="nav-link" href="connection">Connection</a></li>
               </ul>
             </li>
+
             <li class="nav-item menu-item-has-children">
               <a class="nav-link" href="#">Identity &amp; Growth</a>
               <ul class="sk__sub-submenu-ul">
@@ -187,9 +313,11 @@
                 <li class="nav-item"><a class="nav-link" href="the-resilience-lie">The Resilience Lie</a></li>
               </ul>
             </li>
+
           </ul>
         </li>
 
+        <!-- 9. Resources -->
         <li class="nav-item menu-item-has-children">
           <a class="nav-link" href="resources">Resources</a>
           <ul class="sk__submenu-ul">
@@ -205,186 +333,223 @@
         </li>
 
         <li class="nav-item"><a class="nav-link" href="contact">Contact</a></li>
+
       </ul>
     </nav>
-
+    <!-- /.sk__menu -->
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/resources-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Every Pathway</span>
-              <h1 class="ry-page-hero__title">Site Map</h1>
-              <p class="ry-page-hero__sub">Every guide, tool, critical question, and Alberta resource in one place.</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#directory" aria-label="Scroll to the site directory"><span class="icon-chevron-down"></span></a>
-        </section>
 
-        <section class="ry-sitemap-intro">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose text-center">
-                  <span class="ry-section-eyebrow"><i>//</i> Find Your Way Through</span>
-                  <h2 class="ry-eyebrow-h">Recovery is complicated. <strong>Finding the right page should not be.</strong></h2>
-                  <p class="ry-lede">Start with the question that brought you here, then follow the links that make your experience clearer.</p>
-                </div>
+        <article class="v3 atlas" aria-labelledby="atlas-title">
+          <header id="page-hero" class="v3-hero ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <div class="v3-wrap cover">
+              <div class="v3-kicker">Recover-You <span>Directory</span></div>
+              <h1 id="atlas-title">Site <em>Map</em></h1>
+              <p>Recovery is complicated.<br>Finding the right page shouldn’t be.</p>
+              <div class="shortcuts"><a href="start-here">Start Here</a><a href="resources">Alberta Resources</a></div>
+              <svg class="folds" viewBox="0 0 520 330" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="streets" width="88" height="52" patternUnits="userSpaceOnUse" patternTransform="skewX(-17) rotate(7)">
+                    <path fill="#514734" opacity=".68" d="M0 0h26v12H0zm0 15h26v9H0zm0 12h14v18H0zm17 0h9v18h-9zm14-27h18v19H31zm21 0h28v19H52zM31 23h49v9H31zm0 12h31v10H31zm34 0h15v10H65z"/>
+                    <path stroke="#433724" d="M84 0v52M0 49h88"/>
+                  </pattern>
+                  <pattern id="hatch" width="4" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+                    <path stroke="#16130f" stroke-width="1.6" d="M1 0v5"/>
+                  </pattern>
+                  <linearGradient id="paper" x1="0" y1="0" x2=".1" y2="1">
+                    <stop stop-color="#b7a889"/><stop offset=".48" stop-color="#ffefce"/><stop offset="1" stop-color="#c5b491"/>
+                  </linearGradient>
+                  <linearGradient id="crease">
+                    <stop stop-color="#110f0d" stop-opacity=".68"/><stop offset=".08" stop-color="#372717" stop-opacity=".49"/><stop offset="1" stop-color="#231e16" stop-opacity=".06"/>
+                  </linearGradient>
+                  <linearGradient id="enamel" x1=".15" x2=".7" y2="1">
+                    <stop stop-color="#ff6050"/><stop offset=".5" stop-color="#e8201c"/><stop offset="1" stop-color="#93060d"/>
+                  </linearGradient>
+                  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".59" numOctaves="3" stitchTiles="stitch"/></filter>
+                  <path id="paperedge" d="M94 106 214 64 310 105 432 67 487 249 329 300 199 246 21 299Z"/>
+                  <clipPath id="sheet"><use href="#paperedge"/></clipPath>
+                  <path id="river" d="M80 67Q167 160 138 198T193 212C279 138 196 67 291 133S327 287 514 219"/>
+                  <path id="roads" d="M-8 262 165 172 254 186 309 144 425 121 505 181M145 316 173 202 220 155 241 34M262 282 274 234 380 217 487 125M14 181 114 180 161 61M347 325 387 251 365 69"/>
+                  <path id="journey" d="M93 232 118 181Q123 171 132 170L184 159Q194 157 195 166L193 203Q192 214 204 217L238 228Q245 231 250 225L285 187Q292 178 300 182L329 195Q338 200 347 193L386 162"/>
+                </defs>
+                <g transform="rotate(-6 260 165)">
+                  <use href="#paperedge" y="8" fill="#65503b" stroke="#160f08" stroke-width="4"/>
+                  <use href="#paperedge" y="4" fill="#312c25" stroke="#e9d9b3" stroke-width="2"/>
+                  <use href="#paperedge" fill="url(#paper)" stroke="#f5dbac" stroke-width="1.8"/>
+                  <g clip-path="url(#sheet)">
+                    <path fill="url(#streets)" d="M0 0h520v320H0z"/>
+                    <use href="#river" stroke="#dac9a6" stroke-width="29"/>
+                    <use href="#river" stroke="#383b36" stroke-width="22"/>
+                    <use href="#river" stroke="#8d897a" stroke-width="2" stroke-dasharray="13 5"/>
+                    <use href="#roads" stroke="#30271d" stroke-width="10"/>
+                    <use href="#roads" stroke="#eee0c2" stroke-width="8"/>
+                    <use href="#roads" stroke="#8a775d" stroke-width="1.2" stroke-dasharray="6 2"/>
+                    <use href="#paperedge" stroke="#eee1be" stroke-width="21"/>
+                    <use href="#paperedge" stroke="#4b3725" stroke-width="8"/>
+                    <use href="#paperedge" stroke="#eee1be" stroke-width="6"/>
+                    <path d="M214 64 310 105 329 300 199 246Z" fill="url(#crease)"/>
+                    <path d="M214 64 310 105 329 300 199 246Z" fill="url(#hatch)" opacity=".53"/>
+                    <path d="M310 105 432 67 487 249 329 300Z" fill="url(#crease)" opacity=".63"/>
+                    <path d="M214 64 199 246M310 105 329 300" stroke="#f7e6c3" stroke-width="2"/>
+                    <use href="#journey" stroke="#ffe8bf" stroke-width="9"/>
+                    <use href="#journey" stroke="#ae1310" stroke-width="6"/>
+                    <use href="#journey" stroke="#ff6151" stroke-width="3" stroke-dasharray="9 6"/>
+                    <circle cx="93" cy="232" r="12" fill="#bd1617" stroke="#fff0d1" stroke-width="3"/>
+                    <circle cx="93" cy="232" r="4" fill="#ffe9c8"/>
+                    <path filter="url(#grain)" opacity=".48" style="mix-blend-mode:multiply" d="M0 0h520v330H0z"/>
+                  </g>
+                  <ellipse cx="386" cy="162" rx="28" ry="8" fill="#130b04" opacity=".68"/>
+                  <ellipse cx="386" cy="162" rx="18" ry="5" stroke="#f94939" stroke-width="3"/>
+                  <g transform="rotate(6 386 162)">
+                    <path fill="#360607" stroke="#210600" stroke-width="4" d="M386 162C362 126 331 99 331 66A55 55 0 1 1 441 66C441 98 410 133 386 162Z"/>
+                    <path fill="url(#enamel)" stroke="#ff6751" stroke-width="1.5" d="M386 159C364 124 332 95 332 64A52 52 0 0 1 436 64Q436 92 386 159Z"/>
+                    <path d="M338 61A47 47 0 0 1 398 20" stroke="#ffb2a1" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M434 53Q428 96 382 151L386 159Q442 87 434 53Z" fill="url(#hatch)" opacity=".5"/>
+                    <circle cx="384" cy="64" r="23" fill="#160e0c" stroke="#ab1818" stroke-width="4"/>
+                    <path d="M363 76A24 24 0 0 0 406 75" stroke="#ff8772" stroke-width="2"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </header>
+          <div id="directory" class="v3-wrap">
+            <div class="controls" hidden>
+              <div role="search" class="lookup">
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
+                <input type="search" id="lookup" aria-label="Search pages by title or topic" placeholder="Search by title or topic" autocomplete="off" spellcheck="false">
+                <button type="button" id="reset-search" hidden>Clear</button>
               </div>
+              <div role="group" aria-label="Organize pages" class="sort">
+                <button type="button" aria-pressed="true" id="by-topic">By topic</button>
+                <button type="button" aria-pressed="false" id="by-name">A–Z</button>
+              </div>
+              <span id="total" role="status" aria-atomic="true"></span>
             </div>
-          </div>
-        </section>
-
-        <section class="ry-sitemap-directory" id="directory">
-          <div class="container sk__py-l">
-            <div class="ry-sitemap-grid">
-              <article class="ry-sitemap-card">
-                <span class="ry-sitemap-card__eyebrow">01 · Orientation</span>
-                <h2>Start Here</h2>
-                <ul class="ry-sitemap-list">
-                  <li><a href="index">Home</a></li>
-                  <li><a href="why-this-site-exists">Why This Site Exists</a></li>
-                  <li><a href="about-me">About Me</a></li>
-                  <li><a href="start-here">Start Here</a></li>
-                  <li><a href="faq">Frequently Asked Questions</a></li>
-                  <li><a href="for-coaches">For Frontline Workers</a></li>
-                  <li><a href="for-loved-ones">For Loved Ones</a></li>
-                  <li><a href="contact">Contact</a></li>
+            <nav class="jumps" aria-label="Jump to a section">
+              <a href="#orientation">Getting Started</a>
+              <a href="#foundations">Trauma Foundations</a>
+              <a href="#biology">Brain &amp; Body</a>
+              <a href="#critical">A Critical Lens</a>
+              <a href="#healing">Healing &amp; Tools</a>
+              <a href="#resources-list">Resources</a>
+            </nav>
+            <div class="topics">
+              <section id="orientation" aria-labelledby="orientation-title">
+                <h2 id="orientation-title"><span aria-hidden="true">01</span>Getting Started</h2>
+                <ul>
+                  <li data-tags="recover you homepage"><a href="index"><span>Home</span></a></li>
+                  <li data-tags="reading order guide new"><a href="start-here"><span>Start Here</span></a></li>
+                  <li data-tags="the debt i paid"><a href="why-this-site-exists"><span>Why This Site Exists</span></a></li>
+                  <li data-tags="about me my story from chaos to clarity author"><a href="about-me"><span>About Austan Sloan</span></a></li>
+                  <li data-tags="faq answers"><a href="faq"><span>Frequently Asked Questions</span></a></li>
+                  <li data-tags="coaches professionals"><a href="for-coaches"><span>For Frontline Workers</span></a></li>
+                  <li data-tags="family friends partners help someone"><a href="for-loved-ones"><span>For Loved Ones</span></a></li>
+                  <li data-tags="email austan sloan"><a href="contact"><span>Contact</span></a></li>
+                  <li data-tags="sitemap directory"><a href="sitemap" aria-current="page"><span>Site Map</span><small>You are here</small></a></li>
                 </ul>
-              </article>
-
-              <article class="ry-sitemap-card">
-                <span class="ry-sitemap-card__eyebrow">02 · The Foundation</span>
-                <h2>Core Trauma Concepts</h2>
-                <ul class="ry-sitemap-list">
-                  <li><a href="what-is-trauma">What Is Trauma</a></li>
-                  <li><a href="what-is-cptsd">What Is C-PTSD</a></li>
-                  <li><a href="attachment">Attachment Styles</a></li>
-                  <li><a href="toxic-stress">Toxic Stress</a></li>
-                  <li><a href="shame-grief-false-self">Shame &amp; the False Self</a></li>
-                  <li><a href="grief-unlived-life">Grief &amp; the Unlived Life</a></li>
-                  <li><a href="cptsd-behaviours">CPTSD Patterns</a></li>
-                  <li><a href="four-trauma-responses">The Four Trauma Responses</a></li>
-                  <li><a href="aces-high">ACEs &amp; Risk</a></li>
-                  <li><a href="dunedin-study">The Dunedin Study</a></li>
+                <a class="up" href="#directory">Back to sections ↑</a>
+              </section>
+              <section id="foundations" aria-labelledby="foundations-title">
+                <h2 id="foundations-title"><span aria-hidden="true">02</span>Trauma Foundations</h2>
+                <ul>
+                  <li data-tags="definition"><a href="what-is-trauma"><span>What Is Trauma?</span></a></li>
+                  <li data-tags="cptsd c-ptsd itq"><a href="what-is-cptsd"><span>What Is Complex PTSD?</span></a></li>
+                  <li data-tags="before you had words"><a href="attachment"><span>Attachment Styles</span></a></li>
+                  <li data-tags="childhood stress"><a href="toxic-stress"><span>Toxic Stress</span></a></li>
+                  <li data-tags="grief"><a href="shame-grief-false-self"><span>Shame &amp; the False Self</span></a></li>
+                  <li data-tags="ambiguous loss flowers"><a href="grief-unlived-life"><span>Grief &amp; the Unlived Life</span></a></li>
+                  <li data-tags="behaviours behaviors complex ptsd"><a href="cptsd-behaviours"><span>CPTSD Patterns</span></a></li>
+                  <li data-tags="fight flight freeze fawn"><a href="four-trauma-responses"><span>The Four Trauma Responses</span></a></li>
+                  <li data-tags="adverse childhood experiences risk score"><a href="aces-high"><span>ACEs High</span></a></li>
+                  <li data-tags="research childhood"><a href="dunedin-study"><span>The Dunedin Study</span></a></li>
                 </ul>
-              </article>
-
-              <article class="ry-sitemap-card ry-sitemap-card--wide">
-                <span class="ry-sitemap-card__eyebrow">03 · The Biology</span>
-                <h2>Brain &amp; Body</h2>
-                <div class="ry-sitemap-columns">
-                  <div class="ry-sitemap-group">
-                    <h3>Nervous System &amp; Change</h3>
-                    <ul class="ry-sitemap-list">
-                      <li><a href="genetic-predisposition">Genetic Predisposition</a><span class="ry-sitemap-desc">Is there an addiction gene? How inherited risk and lived experience shape vulnerability. Predisposition ≠ predestination.</span></li>
-                      <li><a href="brain-on-fire">Brain on Fire</a></li>
-                      <li><a href="when-sobriety-feels-worse">When Sobriety Feels Worse</a></li>
-                      <li><a href="neuroplasticity">Neuroplasticity</a></li>
-                      <li><a href="critical-window">Critical Windows</a></li>
-                      <li><a href="epigenetics">Epigenetics</a></li>
-                    </ul>
-                  </div>
-                  <div class="ry-sitemap-group">
-                    <h3>Development &amp; Addiction</h3>
-                    <ul class="ry-sitemap-list">
-                      <li><a href="trauma-does-not-expire">Trauma Doesn't Expire</a></li>
-                      <li><a href="dohad">DOHaD: Developmental Origins</a></li>
-                      <li><a href="metabolism">Metabolism</a></li>
-                      <li><a href="the-hijacked-engine">The Hijacked Engine</a></li>
-                      <li><a href="trauma-addiction-evidence">Treating Trauma and Addiction Together</a></li>
-                    </ul>
-                  </div>
-                </div>
-              </article>
-
-              <article class="ry-sitemap-card">
-                <span class="ry-sitemap-card__eyebrow">04 · Ask Better Questions</span>
-                <h2>A Critical Lens</h2>
-                <ul class="ry-sitemap-list">
-                  <li><a href="why-traditional-treatment-falls-short">Why Traditional Treatment Falls Short</a></li>
-                  <li><a href="problem-with-aa">Limits of the AA Model</a></li>
-                  <li><a href="misdiagnosed">When Trauma Is Misdiagnosed</a></li>
-                  <li><a href="disease-of-addiction">The Disease of Addiction Debate</a></li>
-                  <li><a href="dsm-explained">DSM vs ICD</a></li>
-                  <li><a href="better-model-of-care">What Better Care Requires</a></li>
-                  <li><a href="trauma-avoidant">When Trauma Is Avoided</a></li>
-                  <li><a href="compassionate-care">Compassionate Care: A Critique</a></li>
+                <a class="up" href="#directory">Back to sections ↑</a>
+              </section>
+              <section id="biology" aria-labelledby="biology-title">
+                <h2 id="biology-title"><span aria-hidden="true">03</span>Brain &amp; Body</h2>
+                <ul>
+                  <li data-tags="genetic predisposition inherited risk"><a href="genetic-predisposition"><span>Is There an Addiction Gene?</span></a></li>
+                  <li data-tags="toxic stress addiction"><a href="brain-on-fire"><span>Brain on Fire</span></a></li>
+                  <li data-tags="sober dysregulation"><a href="when-sobriety-feels-worse"><span>When Sobriety Feels Worse</span></a></li>
+                  <li data-tags="learning change"><a href="neuroplasticity"><span>Neuroplasticity</span></a></li>
+                  <li data-tags="brain development"><a href="critical-window"><span>Critical Windows</span></a></li>
+                  <li data-tags="genes"><a href="epigenetics"><span>Epigenetics</span></a></li>
+                  <li data-tags="trauma doesn&#x27;t expire"><a href="trauma-does-not-expire"><span>Trauma Can Endure</span></a></li>
+                  <li data-tags="developmental origins health disease"><a href="dohad"><span>Your First 1,000 Days (DOHaD)</span></a></li>
+                  <li data-tags="enzymes alcohol"><a href="metabolism"><span>Know Your Machinery (Metabolism)</span></a></li>
+                  <li data-tags="addiction"><a href="the-hijacked-engine"><span>The Hijacked Engine</span></a></li>
+                  <li data-tags="treating trauma and addiction together evidence"><a href="trauma-addiction-evidence"><span>The Reckoning</span></a></li>
                 </ul>
-              </article>
-
-              <article class="ry-sitemap-card">
-                <span class="ry-sitemap-card__eyebrow">05 · Rebuild</span>
-                <h2>Healing &amp; Tools</h2>
-                <div class="ry-sitemap-group">
-                  <h3>Therapeutic Models</h3>
-                  <ul class="ry-sitemap-list">
-                    <li><a href="cbt">Cognitive Behavioural Therapy</a></li>
-                    <li><a href="dbt">Dialectical Behaviour Therapy</a></li>
-                    <li><a href="life-traps">Life Traps &amp; Schema Therapy</a></li>
-                    <li><a href="healing-trauma">Healing Trauma &amp; Post-Traumatic Growth</a></li>
-                    <li><a href="types-of-therapy">Therapy Types</a></li>
-                    <li><a href="role-of-therapy">The Role of Therapy</a></li>
-                  </ul>
-                </div>
-                <div class="ry-sitemap-group">
-                  <h3>Practical Tools &amp; Skills</h3>
-                  <ul class="ry-sitemap-list">
-                    <li><a href="chart-your-life">Chart Your Life</a></li>
-                    <li><a href="distorted-thinking">Distorted Thinking</a></li>
-                    <li><a href="regulation-tools">Regulation Tools</a></li>
-                    <li><a href="reality-test">Reality Testing</a></li>
-                    <li><a href="relationships">Relationships in Recovery</a></li>
-                    <li><a href="connection">Connection</a></li>
-                  </ul>
-                </div>
-                <div class="ry-sitemap-group">
-                  <h3>Identity &amp; Growth</h3>
-                  <ul class="ry-sitemap-list">
-                    <li><a href="identity-values-and-beliefs">Identity, Values &amp; Beliefs</a></li>
-                    <li><a href="spirituality">Spirituality</a></li>
-                    <li><a href="the-resilience-lie">The Resilience Lie</a></li>
-                  </ul>
-                </div>
-              </article>
-
-              <article class="ry-sitemap-card ry-sitemap-card--wide">
-                <span class="ry-sitemap-card__eyebrow">06 · Alberta Pathways</span>
-                <h2>Resources</h2>
-                <div class="ry-sitemap-columns">
-                  <div class="ry-sitemap-group">
-                    <h3>Finding Care</h3>
-                    <ul class="ry-sitemap-list">
-                      <li><a href="resources">All Resources</a></li>
-                      <li><a href="resources-detox">Detox &amp; Stabilization</a></li>
-                      <li><a href="resources-treatment-centres">Treatment Centres</a></li>
-                      <li><a href="resources-trauma-therapy">Trauma Therapy &amp; Mental Health</a></li>
-                    </ul>
-                  </div>
-                  <div class="ry-sitemap-group">
-                    <h3>Knowledge &amp; Navigation</h3>
-                    <ul class="ry-sitemap-list">
-                      <li><a href="resources-alberta-health">Navigating Alberta Health</a></li>
-                      <li><a href="resources-books-tools">Books, Journals &amp; Tools</a></li>
-                      <li><a href="resources-prominent-voices">Prominent Voices</a></li>
-                      <li><a href="tfr-model">The TFR Model</a></li>
-                    </ul>
-                  </div>
-                </div>
-              </article>
+                <a class="up" href="#directory">Back to sections ↑</a>
+              </section>
+              <section id="critical" aria-labelledby="critical-title">
+                <h2 id="critical-title"><span aria-hidden="true">04</span>A Critical Lens</h2>
+                <ul>
+                  <li data-tags="why traditional treatment falls short"><a href="why-traditional-treatment-falls-short"><span>The System Is Broken</span></a></li>
+                  <li data-tags="limits model alcoholics anonymous 12 steps problem"><a href="problem-with-aa"><span>Beyond the Big Book (AA)</span></a></li>
+                  <li data-tags="misdiagnosis"><a href="misdiagnosed"><span>When Trauma Is Misdiagnosed</span></a></li>
+                  <li data-tags="debate"><a href="disease-of-addiction"><span>The Disease of Addiction</span></a></li>
+                  <li data-tags="diagnosis explained"><a href="dsm-explained"><span>The Diagnostic Divide (DSM vs. ICD)</span></a></li>
+                  <li data-tags="what better care requires model"><a href="better-model-of-care"><span>More Than Managed</span></a></li>
+                  <li data-tags="trauma avoidant"><a href="trauma-avoidant"><span>When Trauma Is Avoided</span></a></li>
+                </ul>
+                <a class="up" href="#directory">Back to sections ↑</a>
+              </section>
+              <section id="healing" aria-labelledby="healing-title">
+                <h2 id="healing-title"><span aria-hidden="true">05</span>Healing &amp; Tools</h2>
+                <ul>
+                  <li data-tags="behavioral"><a href="cbt"><span>Cognitive Behavioural Therapy (CBT)</span></a></li>
+                  <li data-tags="behavior painful middle"><a href="dbt"><span>Dialectical Behaviour Therapy (DBT)</span></a></li>
+                  <li data-tags="lifetraps"><a href="life-traps"><span>Life Traps &amp; Schema Therapy</span></a></li>
+                  <li data-tags="healing trauma ptg"><a href="healing-trauma"><span>Post-Traumatic Growth</span></a></li>
+                  <li data-tags="types trauma focused emdr art pe ifs schema cbt dbt"><a href="types-of-therapy"><span>Which Therapy Fits?</span></a></li>
+                  <li data-tags="role of therapy therapist"><a href="role-of-therapy"><span>Make Therapy Work</span></a></li>
+                  <li data-tags="timeline"><a href="chart-your-life"><span>Chart Your Life</span></a></li>
+                  <li data-tags="distorted thinking cognitive distortions"><a href="distorted-thinking"><span>Your Mental Crystal Ball</span></a></li>
+                  <li data-tags="regulation tools grounding"><a href="regulation-tools"><span>Calm Your Nervous System</span></a></li>
+                  <li data-tags="reality testing"><a href="reality-test"><span>The Reality Test</span></a></li>
+                  <li data-tags="relationships in recovery"><a href="relationships"><span>Love After Trauma</span></a></li>
+                  <li data-tags="relationships"><a href="connection"><span>Connection Is Medicine</span></a></li>
+                  <li data-tags="identity values beliefs"><a href="identity-values-and-beliefs"><span>Who Are You, Really?</span></a></li>
+                  <li data-tags="faith"><a href="spirituality"><span>Whatever Moves You (Spirituality)</span></a></li>
+                  <li data-tags=""><a href="the-resilience-lie"><span>The Resilience Lie</span></a></li>
+                </ul>
+                <a class="up" href="#directory">Back to sections ↑</a>
+              </section>
+              <section id="resources-list" aria-labelledby="resources-list-title">
+                <h2 id="resources-list-title"><span aria-hidden="true">06</span>Resources</h2>
+                <ul>
+                  <li data-tags="all resources alberta help"><a href="resources"><span>Resources Hub</span></a></li>
+                  <li data-tags="alberta withdrawal management"><a href="resources-detox"><span>Detox &amp; Stabilization</span></a></li>
+                  <li data-tags="alberta rehab residential addiction centers"><a href="resources-treatment-centres"><span>Treatment Centres</span></a></li>
+                  <li data-tags="alberta trauma therapy mental health"><a href="resources-trauma-therapy"><span>Finding a Trauma Therapist</span></a></li>
+                  <li data-tags="ahs mental health addiction crisis help"><a href="resources-alberta-health"><span>Navigating Alberta Health</span></a></li>
+                  <li data-tags="reading recovery"><a href="resources-books-tools"><span>Books, Journals &amp; Tools</span></a></li>
+                  <li data-tags="authors experts"><a href="resources-prominent-voices"><span>Prominent Voices</span></a></li>
+                  <li data-tags="trauma focused recovery"><a href="tfr-model"><span>The TFR Model</span></a></li>
+                </ul>
+                <a class="up" href="#directory">Back to sections ↑</a>
+              </section>
             </div>
+            <ul class="alphabet" aria-label="Pages in alphabetical order" hidden></ul>
+            <div class="empty" hidden>
+              <p>Couldn’t find that one. Try a shorter search or <button type="button">show all pages</button>.</p>
+            </div>
+            <a class="back" href="#directory">Back to directory ↑</a>
           </div>
-        </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
-            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
-            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
           </div></div>
         </section>
 
+        <!-- ============================= -->
+        <!-- FOOTER -->
+        <!-- ============================= -->
         <footer class="dark-shade-2-bg position-relative ry-footer">
           <div class="footer-tint sk__gradient-background-tint"></div>
           <div class="container sk__py-m">
@@ -396,26 +561,36 @@
                 <span class="ry-footer-tagline">Trauma-aware. Science-backed. Forged inside Alberta's system.</span>
               </div>
             </div>
+
             <span class="divider sk__subtle-divider d-block my-4"></span>
+
             <div class="row align-items-center text-center text-lg-start">
               <div class="col-lg-4 mb-3 mb-lg-0">
                 <a href="contact">Get In Touch</a>
                 <span class="ry-footer-sep">|</span>
                 <a href="#" id="open-privacy-policy">Privacy Policy</a>
                 <span class="ry-footer-sep">|</span>
-                <a href="sitemap" aria-current="page">Site Map</a>
+                <a href="sitemap">Site Map</a>
               </div>
               <div class="col-lg-4 mb-3 mb-lg-0 text-center">
-                <span class="ry-footer-copy">&copy; 2025 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
+                <span class="ry-footer-copy">&copy; 2025–2026 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
               </div>
-              <div class="col-lg-4 text-lg-end"><span class="ry-footer-copy">Calgary, Alberta</span></div>
+              <div class="col-lg-4 text-lg-end">
+                <span class="ry-footer-copy">Calgary, Alberta</span>
+              </div>
             </div>
           </div>
         </footer>
+        <!-- /.ry-footer -->
       </div>
+      <!-- /#smooth-content -->
     </div>
-  </main>
+    <!-- /#smooth-wrapper -->
 
+  </main>
+  <!-- /main#primary.site-main -->
+
+  <!-- Privacy Policy Modal -->
   <div class="privacy-modal" id="privacy-modal" aria-hidden="true">
     <div class="privacy-modal__backdrop" data-close-policy=""></div>
     <div class="privacy-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
@@ -424,9 +599,10 @@
         <button type="button" class="privacy-modal__close" aria-label="Close privacy policy" data-close-policy="">&times;</button>
       </div>
       <div class="privacy-modal__body">
-        <p><strong>Last updated:</strong> March 2026</p>
-        <p>If you reach out through the contact form, I'll collect your name, email, and message &mdash; nothing more. That information is used only to get back to you. It's not shared, sold, or used for anything else.</p>
-        <p>This site uses two analytics tools to help me understand how people find and use it. Google Analytics is only active if you choose to allow analytics cookies. Netlify Web Analytics runs quietly in the background using general server data &mdash; no cookies, no individual tracking.</p>
+        <p><strong>Last updated:</strong> December 2026</p>
+        <p>The contact form asks for your email and message. Your name, topic and location are optional. If you include them, they come through with your message. That information is used only to get back to you. It's not shared, sold, or used for anything else.</p>
+        <p>I use Fathom Analytics to see how people find and use this site. Fathom runs without analytics cookies. My hosting provider, Netlify, may also compile traffic statistics from server logs through Netlify Web Analytics.</p>
+        <p>Google Analytics loads with analytics cookies turned off by default. If you decline, Google can still receive measurements without those cookies. If you accept, Google can also use analytics cookies.</p>
         <p>A few third-party services help keep the site running &mdash; things like hosting and the contact form. Some of these are based outside Canada, so your information may be processed there. I've chosen providers I trust, but I want you to know.</p>
         <p>Please don't share anything urgent or crisis-related through the contact form &mdash; it's not monitored in real time. If you're in immediate distress, please reach out to a crisis line or emergency services.</p>
         <p>Questions about this policy, or want to see or correct something I have about you? You can reach me through the contact page &mdash; I'm happy to help.</p>
@@ -434,9 +610,12 @@
     </div>
   </div>
 
+  <!-- Cookie Consent Banner -->
   <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent banner" aria-live="polite">
     <div class="cookie-banner-inner">
-      <p class="cookie-banner-text"><strong>Optional analytics:</strong> I use optional analytics to understand how people use the site, where pages lose people, and what needs improvement. You can decline and still use the site normally. If you decline, I may ask again later in case your preferences change.</p>
+      <p class="cookie-banner-text">
+        <strong>Analytics cookies</strong> · Can Google Analytics use cookies to help me understand how people use this site? You can decline and still use the site normally. Cookieless analytics can still run either way. I may ask again later.
+      </p>
       <div class="cookie-banner-actions">
         <button id="cookie-decline" class="cookie-btn cookie-btn-decline" type="button">Decline</button>
         <button id="cookie-accept" class="cookie-btn cookie-btn-accept" type="button">Accept</button>
@@ -444,24 +623,125 @@
     </div>
   </div>
 
+  <!-- Vendor Scripts -->
   <script src="assets/vendor/bootstrap/5.1.3/bootstrap.min.js"></script>
   <script src="assets/vendor/offcanvas-nav/hc-offcanvas-nav.js"></script>
   <script src="assets/vendor/greensock/gsap.min.js"></script>
   <script src="assets/vendor/greensock/ScrollTrigger.min.js"></script>
   <script src="assets/vendor/greensock/ScrollSmoother.min.js"></script>
   <script src="assets/vendor/greensock/ScrollToPlugin.min.js"></script>
+  <script src="assets/vendor/slick/1.8.1/slick.min.js"></script>
+
+  <!-- Main Theme JS -->
   <script src="assets/js/theme.js"></script>
+
+  <!-- Local file:// preview only; no-op on a real server -->
   <script src="assets/js/ry-local-preview.js"></script>
+
+  <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
+  <script src="assets/js/ry-ash.js"></script>
+  <script src="assets/js/ry-v3.js"></script>
   <script>
+    (() => {
+      'use strict';
+      const root = document.querySelector('.atlas');
+      const find = selector => root.querySelector(selector);
+      const field = find('#lookup');
+      const topics = find('.topics');
+      const alphabet = find('.alphabet');
+      const reset = find('#reset-search');
+      const byTopic = find('#by-topic');
+      const byName = find('#by-name');
+      const groups = Array.from(topics.querySelectorAll('section'));
+      const normalize = text => text.toLowerCase().replace(/[’']/g,'').replace(/&/g,' and ')
+        .replace(/\bc[- ]ptsd\b/g,'cptsd').replace(/[^a-z0-9]+/g,' ').trim();
+      const entries = Array.from(topics.querySelectorAll('li'), item => {
+        const title = item.querySelector('span').textContent;
+        const section = item.closest('section');
+        const subject = section.querySelector('h2').lastChild.textContent;
+        return {item, title, list:item.parentElement, words:normalize([title,item.dataset.tags,subject].join(' ')).split(' ')};
+      });
+      const sorted = [...entries].sort((a,b) => a.title.localeCompare(b.title,'en',{ignorePunctuation:true}));
+      let az = false;
+      function filter() {
+        const terms = normalize(field.value).split(' ').filter(Boolean);
+        let count = 0;
+        for (const {item,words} of entries) {
+          item.hidden = !terms.every(t => words.some(w => w.startsWith(t)));
+          if (!item.hidden) count++;
+        }
+        for (const group of groups) {
+          group.hidden = !group.querySelector('li:not([hidden])');
+          find('.jumps a[href="#'+group.id+'"]').hidden = group.hidden;
+        }
+        reset.hidden = !field.value;
+        find('.empty').hidden = count!==0;
+        find('.jumps').hidden = az || count===0;
+        find('#total').textContent = count + (count===1 ? ' page' : ' pages');
+      }
+      function order(next) {
+        az = next;
+        for (const {item,list} of az ? sorted : entries) (az ? alphabet : list).append(item);
+        topics.hidden = az;
+        alphabet.hidden = !az;
+        byTopic.setAttribute('aria-pressed',String(!az));
+        byName.setAttribute('aria-pressed',String(az));
+        filter();
+      }
+      function clear() {
+        field.value = '';
+        filter();
+        field.focus();
+      }
+      field.addEventListener('input',filter);
+      field.addEventListener('keydown',event => {
+        if (event.key==='Escape' && field.value) { event.preventDefault(); clear(); }
+      });
+      reset.addEventListener('click',clear);
+      find('.empty button').addEventListener('click',clear);
+      byTopic.addEventListener('click',()=>order(false));
+      byName.addEventListener('click',()=>order(true));
+
+      // Keep native section links below the fixed navigation, including browser history.
+      function reveal(hash) {
+        const target = document.getElementById(hash.slice(1));
+        if (!target || !root.contains(target)) return;
+        if (groups.includes(target)) {
+          if (az) order(false);
+          if (target.hidden) { field.value=''; filter(); }
+        }
+        return target;
+      }
+      root.addEventListener('click',event => {
+        const a = event.target.closest('a[href^="#"]');
+        if (!a || event.metaKey || event.shiftKey || event.ctrlKey || event.altKey) return;
+        const target = reveal(a.hash);
+        if (target) { event.stopPropagation(); target.tabIndex=-1; }
+      },true);
+      function follow() {
+        const target = reveal(location.hash);
+        if (target) requestAnimationFrame(()=>target.scrollIntoView({behavior:'instant'}));
+      }
+      find('.controls').hidden = false;
+      window.addEventListener('pageshow',event=>{filter(); if (!event.persisted) follow();});
+      window.addEventListener('hashchange',follow);
+      filter();
+      reveal(location.hash);
+    })();
+  </script>
+  <script>
+    /* Privacy policy modal */
     (function () {
       const modal = document.getElementById('privacy-modal');
       const dialog = modal ? modal.querySelector('.privacy-modal__dialog') : null;
       const openBtn = document.getElementById('open-privacy-policy');
       const closeBtns = document.querySelectorAll('[data-close-policy]');
       if (!modal || !dialog || !openBtn) return;
+
       let lastFocusedElement = null;
+
       function openPolicy(e) {
         e.preventDefault();
         lastFocusedElement = document.activeElement;
@@ -472,6 +752,7 @@
         if (firstFocusable) firstFocusable.focus(); else { dialog.setAttribute('tabindex', '-1'); dialog.focus(); }
       }
       function closePolicy() {
+        if (document.activeElement && modal.contains(document.activeElement)) document.activeElement.blur();
         modal.classList.remove('is-open');
         modal.setAttribute('aria-hidden', 'true');
         document.body.classList.remove('policy-modal-open');
@@ -484,35 +765,43 @@
   </script>
 
   <script>
+    /* Cookie consent */
     (function () {
       const CONSENT_KEY = 'ry_cookie_consent';
       const CONSENT_EXPIRY_KEY = 'ry_cookie_consent_expiry';
+      const DECLINE_DAYS = 180;
       const banner = document.getElementById('cookie-banner');
       const acceptBtn = document.getElementById('cookie-accept');
       const declineBtn = document.getElementById('cookie-decline');
+
       function grantAnalytics() { gtag('consent', 'update', { 'analytics_storage': 'granted' }); }
       function denyAnalytics() { gtag('consent', 'update', { 'analytics_storage': 'denied' }); }
-      function hideBanner() { if (banner) banner.style.display = 'none'; }
       function showBanner() { if (banner) banner.style.display = 'block'; }
+      function hideBanner() { if (banner) banner.style.display = 'none'; }
+      function setDeclineExpiry(days) { localStorage.setItem(CONSENT_EXPIRY_KEY, String(Date.now() + days * 86400000)); }
+      function clearDeclineExpiry() { localStorage.removeItem(CONSENT_EXPIRY_KEY); }
+      function isDeclineExpired() {
+        const expiry = localStorage.getItem(CONSENT_EXPIRY_KEY);
+        if (!expiry) return true;
+        return Date.now() > Number(expiry);
+      }
       function applyConsentState() {
         const consent = localStorage.getItem(CONSENT_KEY);
-        const expiry = Number(localStorage.getItem(CONSENT_EXPIRY_KEY) || 0);
         if (consent === 'accepted') { grantAnalytics(); hideBanner(); return; }
-        if (consent === 'declined' && Date.now() < expiry) { denyAnalytics(); hideBanner(); return; }
-        denyAnalytics(); showBanner();
+        if (consent === 'declined') {
+          denyAnalytics();
+          if (isDeclineExpired()) { localStorage.removeItem(CONSENT_KEY); localStorage.removeItem(CONSENT_EXPIRY_KEY); showBanner(); }
+          else hideBanner();
+          return;
+        }
+        denyAnalytics();
+        showBanner();
       }
-      if (acceptBtn) acceptBtn.addEventListener('click', function () {
-        localStorage.setItem(CONSENT_KEY, 'accepted');
-        localStorage.removeItem(CONSENT_EXPIRY_KEY);
-        grantAnalytics(); hideBanner();
-      });
-      if (declineBtn) declineBtn.addEventListener('click', function () {
-        localStorage.setItem(CONSENT_KEY, 'declined');
-        localStorage.setItem(CONSENT_EXPIRY_KEY, String(Date.now() + 180 * 86400000));
-        denyAnalytics(); hideBanner();
-      });
+      if (acceptBtn) acceptBtn.addEventListener('click', function () { localStorage.setItem(CONSENT_KEY, 'accepted'); clearDeclineExpiry(); grantAnalytics(); hideBanner(); });
+      if (declineBtn) declineBtn.addEventListener('click', function () { localStorage.setItem(CONSENT_KEY, 'declined'); setDeclineExpiry(DECLINE_DAYS); denyAnalytics(); hideBanner(); });
       applyConsentState();
     })();
   </script>
+
 </body>
 </html>

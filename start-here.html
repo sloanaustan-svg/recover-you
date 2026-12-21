@@ -16,21 +16,22 @@
   <title>Start Here | How to Navigate Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="A guided order for reading Recover-You: ten phases moving from orientation, through trauma science and a critical look at the systems meant to help, to practical tools and resources.">
+  <meta name="description" content="Find a starting point for trauma and addiction recovery. Explore ten phases, practical exercises, free PDF guides and support in Alberta.">
   <meta name="keywords" content="start here, trauma recovery roadmap, addiction recovery guide, C-PTSD reading order, trauma psychoeducation, Recover-You">
 
   <meta property="og:title" content="Start Here | How to Navigate Recover-You">
-  <meta property="og:description" content="Recover-You is organized as a deliberate roadmap, not a collection of articles. This is the order to read it in, and why.">
-  <meta property="og:image" content="images/og-home.jpg">
-  <meta property="og:type" content="article">
+  <meta property="og:description" content="Find a starting point for trauma and addiction recovery. Explore ten phases, practical exercises, free PDF guides and support in Alberta.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/start-here-hero.webp">
+  <meta property="og:image:alt" content="A person looking at a maze of roads and signs for different recovery options.">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://recover-you.ca/start-here">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Start Here | Recover-You">
-  <meta name="twitter:description" content="Ten phases, in a deliberate order. Where to begin and why the sequence matters.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:description" content="Find a starting point for trauma and addiction recovery. Explore ten phases, practical exercises, free PDF guides and support in Alberta.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/start-here-hero.webp">
 
   <link rel="canonical" href="https://recover-you.ca/start-here">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,17 +60,17 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Start Here page layer -->
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
   <link href="assets/css/ry-start-here.css" rel="stylesheet">
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": "CollectionPage",
     "name": "Start Here",
     "url": "https://recover-you.ca/start-here",
-    "description": "A guided reading order for Recover-You, organised into ten phases.",
+    "description": "Find a starting point for trauma and addiction recovery. Explore ten phases, practical exercises, free PDF guides and support in Alberta.",
     "isPartOf": { "@type": "WebSite", "name": "Recover-You", "url": "https://recover-you.ca" },
     "author": { "@type": "Person", "name": "Austan Sloan" }
   }
@@ -99,7 +100,7 @@
 
     <!-- Back to top button -->
     <div class="sk__back-to-top-wrap">
-      <a class="sk__back-to-top" href="#smooth-content"><span class="sk__back-to-top"></span></a>
+      <a class="sk__back-to-top" href="#smooth-content" aria-label="Back to top"><span class="sk__back-to-top"></span></a>
     </div>
 
     <!-- Mobile menu bar -->
@@ -184,7 +185,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -252,513 +252,449 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= -->
-        <!-- HERO -->
-        <!-- ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/start-here-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row">
-              <div class="col-12 col-lg-9">
-                <span class="ry-hero-eyebrow">How to navigate Recover-You</span>
-                <h1 class="ry-page-hero__title">Start <span class="ry-red-letter">Here</span></h1>
-                <p class="ry-page-hero__sub">Ten phases, in a deliberate order. This is the map I needed twenty-five years ago.</p>
+        <article class="v3 start-v3" aria-labelledby="start-title">
+          <header class="v3-hero" id="page-hero" style="background-image: var(--v3-overlay), url('images/webp/start-here-hero.webp')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">Recover-You <span>Trauma &amp; addiction</span></div>
+              <h1 id="start-title">Start <em>Here</em></h1>
+              <p class="v3-deck">This is the map I needed<br>twenty-five years ago.</p>
+              <p class="v3-intro">I had no idea where to turn or even what questions to ask.</p>
+              <nav class="v3-links" aria-label="On this page">
+                <a href="#why">Find a starting point <span aria-hidden="true">↓</span></a>
+                <a href="#phases">All ten phases <span aria-hidden="true">↓</span></a>
+              </nav>
+            </div>
+          </header>
+
+          <nav class="sh-help" aria-label="Immediate help and treatment in Alberta">
+            <div class="v3-wrap">
+              <strong>Need help now?</strong>
+              <a href="resources-alberta-health#call-map-title">Crisis support</a>
+              <a href="resources-detox">Detox</a>
+              <a href="resources-treatment-centres">Treatment centres</a>
+            </div>
+          </nav>
+
+          <div class="ry-ashfield" id="ashfield">
+            <canvas class="ry-ash-canvas" id="ry-ash" aria-hidden="true"></canvas>
+            <section class="v3-wrap v3-section v3-grid" id="why">
+              <div>
+                <div class="v3-kicker">Pick one question</div>
+                <h2>What brought you here?</h2>
+                <p>I built Recover-You for people trying to make sense of trauma and addiction. You’re welcome here if only one of those words fits. Or if you’re still trying to figure that out.</p>
+                <p>Everything here is free. If you’re drawing a blank, I’d start with <a href="what-is-trauma">What Is Trauma?</a></p>
+              </div>
+              <nav class="sh-questions" aria-label="Choose a starting point">
+                <a href="regulation-tools#rt-in-the-moment-tools-under-5-minutes">I’m overwhelmed. What can I try right now?</a>
+                <a href="when-sobriety-feels-worse">I got sober. Why do I feel worse?</a>
+                <a href="#again">I relapsed. Now what?</a>
+                <a href="cptsd-behaviours">Why do I say yes when I mean no?</a>
+                <a href="for-loved-ones">Someone I love is using. What can I do?</a>
+                <a href="for-coaches">Where do I start with a client?</a>
+              </nav>
+            </section>
+          </div>
+
+          <section class="v3-band" id="again">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">A note from Austan</div>
+                <h2>If this isn’t your first attempt</h2>
+                <p>I know what it feels like to believe I’ve failed before I’ve even started. That feeling intensified every time I restarted recovery. Each attempt seemed to begin with more evidence against me, courtesy of the last spectacular relapse.</p>
+                <p>I see relapse differently now. A relapse is evidence that something in the plan failed. <strong>It is not proof that you are a failure.</strong></p>
+                <p>Left unexamined, relapse becomes a painful millstone engraved with our supposed inadequacy. <strong>Examined honestly, it becomes data.</strong></p>
+              </div>
+              <div class="sh-example">
+                <div class="v3-kicker">For example</div>
+                <p class="v3-punch">“I fucked up.”</p>
+                <p>That tells me how you feel about it. What was going on an hour before?</p>
+                <p>“It was Friday. By six everybody had gone home and I was alone again.”</p>
+                <p>Now you’ve got a question you can ask <em>on Thursday.</em></p>
+                <p class="v3-punch">“Can you come over tomorrow at six?”</p>
+                <a href="connection">Finding someone you can reach out to <span aria-hidden="true">→</span></a>
               </div>
             </div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
+          </section>
 
-        <!-- ============================================================ -->
-        <!-- ASH FIELD                                                     -->
-        <!-- Wraps the two text sections below so one continuous particle  -->
-        <!-- field drifts across both instead of restarting at the seam.   -->
-        <!-- ============================================================ -->
-        <div class="ry-ashfield" id="ashfield">
-          <canvas class="ry-ash-canvas" id="ry-ash" aria-hidden="true"></canvas>
+          <section id="three-layers" class="v3-wrap v3-section v3-grid">
+            <div>
+              <div class="v3-kicker">The reading order</div>
+              <h2>Why I put it in this order</h2>
+              <p>“Change your behaviour. Build resilience. Try harder.” How the hell do you change a pattern you can’t even see yet?</p>
+            </div>
+            <ol class="sh-layers">
+              <li><strong>Understand the pattern.</strong> I weave my own experience through the research. See what sounds familiar. Leave room for the parts that don’t fit.</li>
+              <li><strong>Question the help you got.</strong> If you went through treatment and nobody ever asked about trauma, what might they have missed?</li>
+              <li><strong>Decide what to try next.</strong> Compare therapies, try a practical exercise or find a program you can call.</li>
+            </ol>
+          </section>
 
-        <!-- ============================= -->
-        <!-- WHY / ORIENTATION -->
-        <!-- ============================= -->
-        <section class="ry-why" id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-
-                <h2 class="ry-why-head"><span class="ry-quote-slash">//</span> Stop Guessing. <strong>Follow the Logic.</strong></h2>
-                <p class="ry-lede">Recover-You is a free, survivor-built psychoeducation resource for people navigating trauma and addiction recovery. It is organized as a deliberate roadmap, not a collection of articles.</p>
-
-                <div class="ry-crisis-note" role="note">
-                  <span class="ry-crisis-note__label">In crisis or in need of treatment right now?</span>
-                  <p>Stabilization comes first. Skip the roadmap and go directly to <a href="resources-alberta-health#crisis">Crisis Support</a>. You can also use the <a href="resources-treatment-centres">Treatment Centre Directory</a> to begin getting your name on waitlists. <em>You cannot renovate a house that is still on fire.</em></p>
+          <section class="v3-band" id="phases" aria-labelledby="sh-map-title">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">The roadmap</div>
+              <h2 id="sh-map-title">Ten phases, at your pace</h2>
+              <p>Open a phase to see its pages. The PDF links download free guides. Some are earlier versions of the articles.</p>
+              <div class="sh-search v3-screen" role="search" hidden>
+                <label for="sh-query">Search the roadmap</label>
+                <div class="sh-input">
+                  <input type="search" id="sh-query" placeholder="Try shame, therapy or detox" autocomplete="off" spellcheck="false" aria-controls="sh-map">
+                  <button type="button" hidden>Clear</button>
                 </div>
-
-                <p>Recovery feels impossible when you are trying to solve symptoms without understanding the system that created them. You are told to change your behaviour, build resilience, and try harder without ever being shown <strong>what happened</strong>, <strong>what adapted</strong>, or <strong>why it still shows up today.</strong></p>
-
-                <p><strong>This site is written primarily for people carrying the compounded weight of trauma and addiction,</strong> but it is not exclusive to that experience. Trauma can take hold in the body and shape behaviour whether addiction is present or not. Every page works toward one goal: helping you <strong>name what happened</strong> and understand how it shaped the patterns you are now trying to change. If you are in Alberta and looking for care, the <a href="resources-alberta-health">Alberta system navigation guide</a> is here too.</p>
-
-                <p class="ry-why-personal"><em>This is the map I desperately needed 25 years ago. I had no idea where to turn or even what questions to ask. I cannot promise smooth sailing, but I can promise you will be better prepared for what lies ahead than I ever was.</em></p>
-
-                <div class="ry-start-note">
-                  <span class="ry-start-note__label"><i>//</i> If this is not your first attempt</span>
-                  <p>I know what it feels like to believe I have failed before I have even started. That feeling intensified every time I restarted recovery. Each attempt seemed to begin with more evidence against me, courtesy of the last spectacular relapse.</p>
-                  <p><strong>I see relapse differently now.</strong> A relapse is evidence that something in the plan failed. It is not proof that you are a failure. Ask who, what, when, where, and why. Use the answers to change the path forward.</p>
-                  <p class="mb-0">Left unexamined, relapse becomes a painful millstone engraved with our supposed inadequacy. Examined honestly, it becomes data. It can strengthen recovery instead of dismantling it.</p>
-                </div>
-
+                <span role="status" aria-atomic="true"></span>
+              </div>
+              <div id="sh-map">
+                <details id="phase-1" open>
+                  <summary>
+                    <span class="sh-number">01</span>
+                    <span><strong>Orientation</strong>Meet the person behind the site and see how to use it.</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      <a href="why-this-site-exists">Why This Site Exists</a>
+                      <span>Why I built Recover-You and what I hope it saves you from going through.</span>
+                    </li>
+                    <li>
+                      <a href="about-me">About Me</a>
+                      <span>Two decades of addiction and the anxiety that stayed after I got sober.</span>
+                    </li>
+                    <li>
+                      <a href="faq">FAQ</a>
+                      <span>Common questions about the site, the tools and the TFR Model.</span>
+                    </li>
+                    <li>
+                      <a href="for-coaches">For Frontline Workers</a>
+                      <span>Ways to use a page with a client and bring their questions into a session.</span>
+                    </li>
+                    <li>
+                      <a href="for-loved-ones">For Loved Ones</a>
+                      <span>What loving someone through addiction costs, including the morning after a relapse.</span>
+                    </li>
+                  </ul>
+                </details>
+                <details id="phase-2">
+                  <summary>
+                    <span class="sh-number">02</span>
+                    <span><strong>Trauma foundations</strong>Start with what happened, what was missing and what you learned to do.</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      <a href="what-is-trauma">What Is Trauma</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/What-Trauma-Really-Is.pdf" download aria-label="Download What Is Trauma as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>How do you know what you missed if you’ve never known anything different?</span>
+                    </li>
+                    <li>
+                      <a href="what-is-cptsd">What Is C-PTSD</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/What-Is-CPTSD.pdf" download aria-label="Download What Is C-PTSD as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Six areas of complex PTSD and an optional reflection. What would a questionnaire miss about you?</span>
+                    </li>
+                    <li>
+                      <a href="attachment">Attachment Styles</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Attachment-Styles.pdf" download aria-label="Download Attachment Styles as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>How close feels too close? Explore trust, distance and the Survival to Security workbook.</span>
+                    </li>
+                    <li>
+                      <a href="toxic-stress">Toxic Stress</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Toxic-Stress.pdf" download aria-label="Download Toxic Stress as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>What a child faces when stress keeps coming and there’s nobody to turn to.</span>
+                    </li>
+                    <li>
+                      <a href="shame-grief-false-self">Shame &amp; the False Self</a>
+                      <span>The distance between who you are and who you learned to be around other people.</span>
+                    </li>
+                    <li>
+                      <a href="grief-unlived-life">Grief &amp; the Unlived Life</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Grief-And-The-Unlived-Life.pdf" download aria-label="Download Grief &amp; the Unlived Life as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Grieving what never happened, what might have been and the guilt that can come with it.</span>
+                    </li>
+                    <li>
+                      <a href="cptsd-behaviours">CPTSD Patterns</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/CPTSD-Patterns.pdf" download aria-label="Download CPTSD Patterns as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Explore 57 patterns, from fawning to shutting down, and choose examples to take to therapy.</span>
+                    </li>
+                    <li>
+                      <a href="four-trauma-responses">The Four Trauma Responses</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Four-Trauma-Responses.pdf" download aria-label="Download The Four Trauma Responses as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Fight, flight, freeze and fawn in everyday life.</span>
+                    </li>
+                    <li>
+                      <a href="aces-high">ACEs &amp; Risk</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/ACEs-High.pdf" download aria-label="Download ACEs &amp; Risk as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>What a count of adverse childhood experiences can tell us about groups and where it falls short for one person.</span>
+                    </li>
+                    <li>
+                      <a href="dunedin-study">The Dunedin Study</a>
+                      <span>Following the same people from childhood into adulthood to study temperament and self-control.</span>
+                    </li>
+                  </ul>
+                </details>
+                <details id="phase-3">
+                  <summary>
+                    <span class="sh-number">03</span>
+                    <span><strong>Brain &amp; body</strong>Explore the biology behind stress, addiction and change.</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      <a href="genetic-predisposition">Genetic Predisposition: Is There an Addiction Gene?</a>
+                      <span>Where family history fits alongside environment and experience.</span>
+                    </li>
+                    <li>
+                      <a href="brain-on-fire">Brain on Fire</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Brain-On-Fire.pdf" download aria-label="Download Brain on Fire as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>How stress and substance use can feed into each other.</span>
+                    </li>
+                    <li>
+                      <a href="when-sobriety-feels-worse">When Sobriety Feels Worse</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/When-Sobriety-Feels-Worse.pdf" download aria-label="Download When Sobriety Feels Worse as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>What can surface when the substance is gone and the anxiety is still there.</span>
+                    </li>
+                    <li>
+                      <a href="neuroplasticity">Neuroplasticity</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Neuroplasticity.pdf" download aria-label="Download Neuroplasticity as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>How the brain learns a pattern and what it takes to learn another one.</span>
+                    </li>
+                    <li>
+                      <a href="critical-window">Critical Windows</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/The-Critical-Window.pdf" download aria-label="Download Critical Windows as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Why timing matters in childhood development.</span>
+                    </li>
+                    <li>
+                      <a href="epigenetics">Epigenetics</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Epigenetics.pdf" download aria-label="Download Epigenetics as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>How life experiences can influence the way genes are expressed.</span>
+                    </li>
+                    <li>
+                      <a href="trauma-does-not-expire">Why Trauma Doesn't Expire</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Why-Trauma-Doesnt-Expire.pdf" download aria-label="Download Why Trauma Doesn't Expire as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>The question that comes up years later. Shouldn’t I be over this by now?</span>
+                    </li>
+                    <li>
+                      <a href="dohad">DOHaD: Developmental Origins</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/DOHaD.pdf" download aria-label="Download DOHaD: Developmental Origins as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Developmental origins of health and disease, from early conditions to adult health.</span>
+                    </li>
+                    <li>
+                      <a href="metabolism">Metabolism</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Know-Your-Machinery.pdf" download aria-label="Download Metabolism as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Why two people can respond differently to the same substance or medication.</span>
+                    </li>
+                    <li>
+                      <a href="the-hijacked-engine">The Hijacked Engine</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/The-Hijacked-Engine.pdf" download aria-label="Download The Hijacked Engine as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>How reward, reminders and cravings fit together.</span>
+                    </li>
+                  </ul>
+                </details>
+                <details id="phase-4">
+                  <summary>
+                    <span class="sh-number">04</span>
+                    <span><strong>Treating trauma and addiction together</strong>What does the research say about working on both?</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      <a href="trauma-addiction-evidence">Treating Trauma and Addiction Together</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/When-Trauma-And-Addiction-Overlap.pdf" download aria-label="Download Treating Trauma and Addiction Together as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Project Harmony, integrated care and the limits of “addiction first, trauma later.”</span>
+                    </li>
+                  </ul>
+                </details>
+                <details id="phase-5">
+                  <summary>
+                    <span class="sh-number">05</span>
+                    <span><strong>A critical lens</strong>Look at where treatment can fall short and what to ask for.</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      <a href="why-traditional-treatment-falls-short">Why Traditional Treatment Falls Short</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Why-Traditional-Treatment-Falls-Short.pdf" download aria-label="Download Why Traditional Treatment Falls Short as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>What happens between getting stable and going home?</span>
+                    </li>
+                    <li>
+                      <a href="problem-with-aa">Limits of the AA Model</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Limits-Of-The-AA-Model.pdf" download aria-label="Download Limits of the AA Model as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Where Alcoholics Anonymous and 12-step support can help and where they can fall short.</span>
+                    </li>
+                    <li>
+                      <a href="misdiagnosed">When Trauma Is Misdiagnosed</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/When-Trauma-Is-Misdiagnosed.pdf" download aria-label="Download When Trauma Is Misdiagnosed as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>What my diagnoses looked like on paper and how it felt on my side of the desk.</span>
+                    </li>
+                    <li>
+                      <a href="disease-of-addiction">The “Disease of Addiction” Debate</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/The-Disease-Of-Addiction-Debate.pdf" download aria-label="Download The “Disease of Addiction” Debate as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>What the disease model explains and what it can miss.</span>
+                    </li>
+                    <li>
+                      <a href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/DSM-vs-ICD.pdf" download aria-label="Download DSM vs ICD (Diagnosis Explained) as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>A guide to two diagnostic manuals and where complex PTSD fits.</span>
+                    </li>
+                    <li>
+                      <a href="better-model-of-care">What Better Care Requires</a>
+                      <span>Twelve things to look for in a recovery program.</span>
+                    </li>
+                    <li>
+                      <a href="trauma-avoidant">When Trauma Is Avoided</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/When-Trauma-Is-Avoided.pdf" download aria-label="Download When Trauma Is Avoided as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>What does “trauma-informed” actually mean once you’re through the door?</span>
+                    </li>
+                  </ul>
+                </details>
+                <details id="phase-6">
+                  <summary>
+                    <span class="sh-number">06</span>
+                    <span><strong>Therapeutic models</strong>Compare approaches and what you might work on in a session.</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      <a href="cbt">CBT</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/CBT.pdf" download aria-label="Download CBT as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Cognitive behavioural therapy and the links between thoughts, feelings and actions.</span>
+                    </li>
+                    <li>
+                      <a href="dbt">DBT</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/DBT.pdf" download aria-label="Download DBT as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Dialectical behaviour therapy, distress tolerance and sitting with urges.</span>
+                    </li>
+                    <li>
+                      <a href="life-traps">Life Traps (Schema Therapy)</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Life-Traps.pdf" download aria-label="Download Life Traps (Schema Therapy) as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>How familiar beliefs can keep showing up in new situations.</span>
+                    </li>
+                    <li>
+                      <a href="healing-trauma">Healing Trauma (Post-Traumatic Growth)</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Post-Traumatic-Growth.pdf" download aria-label="Download Healing Trauma (Post-Traumatic Growth) as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>What growth after trauma might mean to you.</span>
+                    </li>
+                    <li>
+                      <a href="types-of-therapy">Therapy Types</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/Which-Therapy-Does-What.pdf" download aria-label="Download Therapy Types as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>Compare common therapies and what each one focuses on.</span>
+                    </li>
+                    <li>
+                      <a href="role-of-therapy">The Role of Therapy</a>
+                      <a class="sh-pdf" href="assets/website-pdfs/The-Role-Of-Therapy.pdf" download aria-label="Download The Role of Therapy as PDF">PDF <span aria-hidden="true">↓</span></a>
+                      <span>What to expect from therapy and what to ask a therapist.</span>
+                    </li>
+                  </ul>
+                </details>
+                <details id="phase-7">
+                  <summary>
+                    <span class="sh-number">07</span>
+                    <span><strong>Practical tools &amp; skills</strong>Try an exercise or take a question to your next appointment.</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      <a href="chart-your-life">Chart Your Life</a>
+                      <span>Draw a timeline of turning points and look for patterns.</span>
+                    </li>
+                    <li>
+                      <a href="distorted-thinking">Distorted Thinking</a>
+                      <span>Catch the assumptions that slip into the story you tell yourself.</span>
+                    </li>
+                    <li>
+                      <a href="regulation-tools">Regulation Tools</a>
+                      <span>Grounding and other exercises to try when you feel overwhelmed.</span>
+                    </li>
+                    <li>
+                      <a href="reality-test">Reality Testing</a>
+                      <span>Sort what you know from what you’re afraid might happen.</span>
+                    </li>
+                    <li>
+                      <a href="relationships">Relationships in Recovery</a>
+                      <span>Boundaries, intimacy and relapse in relationships.</span>
+                    </li>
+                    <li>
+                      <a href="connection">Connection</a>
+                      <span>Recognizing people you can let your guard down around.</span>
+                    </li>
+                  </ul>
+                </details>
+                <details id="phase-8">
+                  <summary>
+                    <span class="sh-number">08</span>
+                    <span><strong>Identity &amp; growth</strong>Consider what you want your life to look like from here.</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      <a href="identity-values-and-beliefs">Identity, Values &amp; Beliefs</a>
+                      <span>Which beliefs did you inherit and which would you choose today?</span>
+                    </li>
+                    <li>
+                      <a href="spirituality">Spirituality</a>
+                      <span>Finding meaning and a sense of direction on your own terms.</span>
+                    </li>
+                    <li>
+                      <a href="the-resilience-lie">The Resilience Lie</a>
+                      <span>What gets left out when someone tells you to be more resilient.</span>
+                    </li>
+                  </ul>
+                </details>
+                <details id="phase-9">
+                  <summary>
+                    <span class="sh-number">09</span>
+                    <span><strong>Resources</strong>Find care in Alberta, books, tools and the framework behind this site.</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      <a href="resources">Resources</a>
+                      <span>Browse all support directories and reading lists in one place.</span>
+                    </li>
+                    <li>
+                      <a href="resources-alberta-health">Navigating Alberta Health</a>
+                      <span>Crisis support, intake numbers and what to say on the first call.</span>
+                    </li>
+                    <li>
+                      <a href="resources-detox">Detox &amp; Stabilization</a>
+                      <span>Find withdrawal support and contact details in Alberta.</span>
+                    </li>
+                    <li>
+                      <a href="resources-treatment-centres">Treatment Centres</a>
+                      <span>Compare residential programs and find out how to apply.</span>
+                    </li>
+                    <li>
+                      <a href="resources-trauma-therapy">Trauma Therapy &amp; Mental Health</a>
+                      <span>Look for a therapist, counselling or community support.</span>
+                    </li>
+                    <li>
+                      <a href="resources-books-tools">Books, Journals &amp; Tools</a>
+                      <span>Reading, workbooks and exercises to explore at your own pace.</span>
+                    </li>
+                    <li>
+                      <a href="resources-prominent-voices">Prominent Voices</a>
+                      <span>Explore the work of people writing and speaking about trauma and recovery.</span>
+                    </li>
+                    <li>
+                      <a href="tfr-model">Trauma-Focused Recovery Model (TFR Model)</a>
+                      <span>How the different parts of trauma-focused recovery fit together.</span>
+                    </li>
+                  </ul>
+                </details>
+                <details id="phase-10">
+                  <summary>
+                    <span class="sh-number">10</span>
+                    <span><strong>Contact</strong>Send me a question, a correction or a resource I’ve missed.</span>
+                  </summary>
+                  <ul>
+                    <li>
+                      <a href="contact">Contact</a>
+                      <span>I read what you send. I can’t promise a quick reply, so please use crisis support for anything urgent.</span>
+                    </li>
+                  </ul>
+                </details>
+              </div>
+              <div class="v3-actions">
+                <a href="why-this-site-exists">Read from the beginning <span aria-hidden="true">→</span></a>
+                <a href="#why">Back to the questions <span aria-hidden="true">↑</span></a>
+                <button type="button" hidden data-v3-print>Print or save the full roadmap</button>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ============================= -->
-        <!-- THREE LAYERS -->
-        <!-- ============================= -->
-        <section class="ry-layers" id="three-layers">
-          <div class="container sk__py-m">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Start Here</span>
-                <h2 class="ry-layers-head">A Guided Order, for a Reason</h2>
-                <p class="ry-lede">Recover-You moves through three deliberate layers. Knowing that upfront changes how you experience it.</p>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-layer-stack">
-
-                  <div class="ry-layer">
-                    <span class="ry-layer-num">01</span>
-                    <div class="ry-layer-body">
-                      <h3>Education, grounded in lived experience</h3>
-                      <p>The science is woven together with my own relationship to it, because concepts land differently when you can feel them. The goal is recognition. You begin to see yourself in the patterns, release some shame, and understand the <em>why</em> behind what you have been carrying.</p>
-                    </div>
-                  </div>
-
-                  <div class="ry-layer">
-                    <span class="ry-layer-num">02</span>
-                    <div class="ry-layer-body">
-                      <h3>A critical look at the systems meant to help</h3>
-                      <p>This is not cynicism. It is validation. If treatment never mentioned trauma, or &ldquo;trauma-informed care&rdquo; meant very little in practice, your frustration is real and widely shared. <strong class="ry-emph">You are not crazy. You are not broken.</strong> These are systemic failures, not personal ones.</p>
-                    </div>
-                  </div>
-
-                  <div class="ry-layer">
-                    <span class="ry-layer-num">03</span>
-                    <div class="ry-layer-body">
-                      <h3>The path forward</h3>
-                      <p>Evidence-based therapies, practical tools, and a resource centre that moves from detox to trauma-specific care. Programs are explained clearly and linked directly to application pages where available.</p>
-                    </div>
-                  </div>
-
-                </div>
-
-                <div class="ry-layers-foot">
-                  <p><strong>You do not have to read it on a screen.</strong> Many of the longer pages can be downloaded as free, printable PDFs, formatted so you can read offline, mark them up, or pass them to someone who needs them. Look for the <span class="ry-pdf-pill ry-pdf-pill--demo">PDF</span> tag in the roadmap below.</p>
-                  <p class="mb-0">When circumstances allow, follow the sequence. Each section builds on the last. You can arrive completely lost and leave with a clearer understanding of what is happening, what may help, and where to take the next practical step.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ============================= -->
-        <!-- QUOTE BREAK -->
-        <!-- ============================= -->
-        <section class="ry-quote-section ry-sh-quote" aria-label="Featured quote">
-          <div class="ry-quote-pattern" aria-hidden="true"></div>
-          <div class="container sk__py-m text-center ry-z2">
-            <div class="row justify-content-center">
-              <div class="col-lg-9 col-md-11">
-                <h4 class="text-white fw-normal mb-3">Trauma is a fact of life.<br>It does not have to be a life sentence.</h4>
-                <p class="ry-quote-cite mb-0">Peter Levine</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ============================= -->
-        <!-- THE ROADMAP / PHASES -->
-        <!-- ============================= -->
-        <section class="ry-phases-section" id="phases">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> The Roadmap</span>
-                <h2 class="ry-layers-head">Ten Phases, In Order</h2>
-                <p class="ry-lede mb-0">Most of the longer pages below are also free, printable PDFs. Follow the sequence where you can &mdash; but nothing here is locked. Go where you need to go.</p>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <div class="ry-phases">
-        <article class="ry-phase ry-phase--orient" id="phase-1">
-          <div class="ry-phase-rail">
-            <span class="ry-phase-badge">1</span>
-          </div>
-          <div class="ry-phase-card">
-            <span class="ry-phase-label">Orientation</span>
-            <h3 class="ry-phase-title"><span class="ry-phase-name">Orientation</span><span class="ry-phase-tag">Get your bearings</span></h3>
-            <p class="ry-phase-sub">Understand the purpose, the voice, and how to navigate the site without feeling overwhelmed.</p>
-            <p class="ry-phase-why"><strong>Why start here:</strong> Before diving into trauma science or tools, you need context and direction. This section explains why the site exists, who it is for, and how it is organized so you can move at your own pace without shame or information overload.</p>
-            <ul class="ry-page-list">
-            <li>
-              <a class="ry-page-link" href="why-this-site-exists">Why This Site Exists</a>
-              <span class="ry-page-desc">The personal and systemic reasons this resource was built, and why standard recovery approaches so often fall short for trauma survivors.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="about-me">About Me</a>
-              <span class="ry-page-desc">My story of decades of addiction through a trauma lens, and what finally shifted when the real drivers were named.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="faq">FAQ</a>
-              <span class="ry-page-desc">Answers to common questions about this site, its approach, the TFR Model, the tools, and where to find help.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="for-coaches">For Frontline Workers</a>
-              <span class="ry-page-desc">A guide to using this site as a psychoeducation bridge when trauma cannot be discussed directly with clients. It can help clients arrive at their next session understanding the <em>why</em> and ready for questions that move the work forward.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="for-loved-ones">For Loved Ones</a>
-              <span class="ry-page-desc">For people who have loved someone through addiction. It covers what that costs, what helps, what quietly makes things worse, and what to do the morning after a relapse.</span>
-            </li>
-            </ul>
-            <div class="ry-pill-row"><span class="ry-pill"><i>//</i>context</span><span class="ry-pill"><i>//</i>direction</span><span class="ry-pill"><i>//</i>how to use</span><span class="ry-pill"><i>//</i>common questions</span><span class="ry-pill"><i>//</i>frontline workers</span></div>
-          </div>
+          <figure class="v3-wrap v3-section">
+            <blockquote class="v3-quote">“Trauma is a fact of life.<br>It does not have to be a life sentence.”</blockquote>
+            <figcaption>Peter Levine</figcaption>
+          </figure>
         </article>
-
-        <article class="ry-phase ry-phase--core" id="phase-2">
-          <div class="ry-phase-rail">
-            <span class="ry-phase-badge">2</span>
-          </div>
-          <div class="ry-phase-card">
-            <span class="ry-phase-label">Foundations</span>
-            <h3 class="ry-phase-title"><span class="ry-phase-name">Trauma Foundations</span><span class="ry-phase-tag">What happened and why it still matters</span></h3>
-            <p class="ry-phase-sub">Understand trauma beyond labels: what it is, how it shapes the nervous system, and why it drives so many adult patterns.</p>
-            <p class="ry-phase-why"><strong>Why this comes next:</strong> You can't make sense of anxiety, addiction, shame, or emotional chaos until you understand the nervous system that learned to survive them. This section reframes your patterns as intelligent adaptations, not personal failures.</p>
-            <ul class="ry-page-list">
-            <li>
-              <a class="ry-page-link" href="what-is-trauma">What Is Trauma</a><a class="ry-pdf-pill" href="assets/website-pdfs/What-Trauma-Really-Is.pdf" aria-label="Download What Is Trauma as PDF">PDF</a>
-              <span class="ry-page-desc">Trauma as a survival response, not only the event itself, and why “it wasn't that bad” is often part of the response.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="what-is-cptsd">What Is C-PTSD</a><a class="ry-pdf-pill" href="assets/website-pdfs/What-Is-CPTSD.pdf" aria-label="Download What Is C-PTSD as PDF">PDF</a>
-              <span class="ry-page-desc">What repeated, inescapable harm can do to identity, emotion, and connection. It includes the six ICD-11 domains and a private self-reflection.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="attachment">Attachment Styles</a><a class="ry-pdf-pill" href="assets/website-pdfs/Attachment-Styles.pdf" aria-label="Download Attachment Styles as PDF">PDF</a>
-              <span class="ry-page-desc">How early relationships shape expectations around safety, closeness, trust, and self-worth.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="toxic-stress">Toxic Stress</a><a class="ry-pdf-pill" href="assets/website-pdfs/Toxic-Stress.pdf" aria-label="Download Toxic Stress as PDF">PDF</a>
-              <span class="ry-page-desc">How prolonged stress without a buffering adult reshapes the brain and body, creating a biological foundation for later struggles.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="shame-grief-false-self">Shame &amp; the False Self</a>
-              <span class="ry-page-desc">How toxic shame becomes an operating system, and how the false self forms to survive it.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="grief-unlived-life">Grief &amp; the Unlived Life</a><a class="ry-pdf-pill" href="assets/website-pdfs/Grief-And-The-Unlived-Life.pdf" aria-label="Download Grief &amp; the Unlived Life as PDF">PDF</a>
-              <span class="ry-page-desc">Ambiguous loss, survivor's guilt and grieving the life trauma took, and why it can be unfair and still be yours to carry forward.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="cptsd-behaviours">CPTSD Patterns</a><a class="ry-pdf-pill" href="assets/website-pdfs/CPTSD-Patterns.pdf" aria-label="Download CPTSD Patterns as PDF">PDF</a>
-              <span class="ry-page-desc">The four trauma responses and how they show up in adult behaviour.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="four-trauma-responses">The Four Trauma Responses</a><a class="ry-pdf-pill" href="assets/website-pdfs/Four-Trauma-Responses.pdf" aria-label="Download The Four Trauma Responses as PDF">PDF</a>
-              <span class="ry-page-desc">A deeper look at fight, flight, freeze, and fawn, including subtypes, the fawn/feign distinction, and why effective patterns can be hard to spot.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="aces-high">ACEs &amp; Risk</a><a class="ry-pdf-pill" href="assets/website-pdfs/ACEs-High.pdf" aria-label="Download ACEs &amp; Risk as PDF">PDF</a>
-              <span class="ry-page-desc">How adverse childhood experiences create dose-dependent risks for addiction, mental health concerns, and physical disease.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="dunedin-study">The Dunedin Study</a>
-              <span class="ry-page-desc">Landmark research tracking how early temperament and self-control relate to adult outcomes across decades.</span>
-            </li>
-            </ul>
-            <div class="ry-pill-row"><span class="ry-pill"><i>//</i>foundations</span><span class="ry-pill"><i>//</i>survival wiring</span><span class="ry-pill"><i>//</i>patterns</span></div>
-          </div>
-        </article>
-
-        <article class="ry-phase ry-phase--core" id="phase-3">
-          <div class="ry-phase-rail">
-            <span class="ry-phase-badge">3</span>
-          </div>
-          <div class="ry-phase-card">
-            <span class="ry-phase-label">Foundations</span>
-            <h3 class="ry-phase-title"><span class="ry-phase-name">Brain &amp; Body</span><span class="ry-phase-tag">How trauma reshapes biology</span></h3>
-            <p class="ry-phase-sub">The biological mechanisms that make trauma and addiction feel so persistent, and what can change them.</p>
-            <p class="ry-phase-why"><strong>Why this matters:</strong> Understanding the “why” behind your symptoms can reduce shame and give you a target. This section explains how trauma and addiction reshape the brain and nervous system, and why sobriety alone is often not enough.</p>
-            <ul class="ry-page-list">
-            <li>
-              <a class="ry-page-link" href="genetic-predisposition">Genetic Predisposition: Is There an Addiction Gene?</a>
-              <span class="ry-page-desc">Predisposition ≠ predestination. How inherited risk, development, environment, and experience shape vulnerability, and why family history is not a verdict.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="brain-on-fire">Brain on Fire</a><a class="ry-pdf-pill" href="assets/website-pdfs/Brain-On-Fire.pdf" aria-label="Download Brain on Fire as PDF">PDF</a>
-              <span class="ry-page-desc">How trauma vulnerability and addiction create a self-reinforcing loop in the brain.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="when-sobriety-feels-worse">When Sobriety Feels Worse</a><a class="ry-pdf-pill" href="assets/website-pdfs/When-Sobriety-Feels-Worse.pdf" aria-label="Download When Sobriety Feels Worse as PDF">PDF</a>
-              <span class="ry-page-desc">Why removing the substance can expose a dysregulated nervous system and make early recovery feel unbearable.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="neuroplasticity">Neuroplasticity</a><a class="ry-pdf-pill" href="assets/website-pdfs/Neuroplasticity.pdf" aria-label="Download Neuroplasticity as PDF">PDF</a>
-              <span class="ry-page-desc">How the brain wires for survival and addiction, and how it can rewire for recovery.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="critical-window">Critical Windows</a><a class="ry-pdf-pill" href="assets/website-pdfs/The-Critical-Window.pdf" aria-label="Download Critical Windows as PDF">PDF</a>
-              <span class="ry-page-desc">Why early childhood is a powerful period for brain development and why missed developmental needs can be difficult to address later.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="epigenetics">Epigenetics</a><a class="ry-pdf-pill" href="assets/website-pdfs/Epigenetics.pdf" aria-label="Download Epigenetics as PDF">PDF</a>
-              <span class="ry-page-desc">How environment can influence gene expression without changing DNA, shaping vulnerability and resilience.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="trauma-does-not-expire">Why Trauma Doesn't Expire</a><a class="ry-pdf-pill" href="assets/website-pdfs/Why-Trauma-Doesnt-Expire.pdf" aria-label="Download Why Trauma Doesn't Expire as PDF">PDF</a>
-              <span class="ry-page-desc">What can happen biologically and neurologically when trauma goes unaddressed across a lifetime, and why intervention still matters.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="dohad">DOHaD: Developmental Origins</a><a class="ry-pdf-pill" href="assets/website-pdfs/DOHaD.pdf" aria-label="Download DOHaD: Developmental Origins as PDF">PDF</a>
-              <span class="ry-page-desc">How early-life conditions can shape long-term physiology, metabolism, and disease risk.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="metabolism">Metabolism</a><a class="ry-pdf-pill" href="assets/website-pdfs/Know-Your-Machinery.pdf" aria-label="Download Metabolism as PDF">PDF</a>
-              <span class="ry-page-desc">Why people respond differently to substances, medications, and stress based on individual biology.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="the-hijacked-engine">The Hijacked Engine</a><a class="ry-pdf-pill" href="assets/website-pdfs/The-Hijacked-Engine.pdf" aria-label="Download The Hijacked Engine as PDF">PDF</a>
-              <span class="ry-page-desc">How trauma can make the brain’s reward system more vulnerable to addiction and cue-driven behaviour.</span>
-            </li>
-            </ul>
-            <div class="ry-pill-row"><span class="ry-pill"><i>//</i>biology</span><span class="ry-pill"><i>//</i>rewiring</span><span class="ry-pill"><i>//</i>mechanisms</span></div>
-          </div>
-        </article>
-
-        <article class="ry-phase ry-phase--core" id="phase-4">
-          <div class="ry-phase-rail">
-            <span class="ry-phase-badge">4</span>
-          </div>
-          <div class="ry-phase-card">
-            <span class="ry-phase-label">Foundations</span>
-            <h3 class="ry-phase-title"><span class="ry-phase-name">Treating Trauma and Addiction Together</span><span class="ry-phase-tag">The evidence for integrated care</span></h3>
-            <p class="ry-phase-sub">A focused look at co-occurring PTSD and substance use disorder, and why integrated care is becoming harder to dismiss.</p>
-            <p class="ry-phase-why"><strong>Why this comes last in this section:</strong> After looking at trauma, the nervous system, toxic stress, and the biology of addiction, this page shifts from mechanism to treatment evidence. Project Harmony does not prove that trauma causes every addiction, and it does not argue for rushing people into trauma work. What it does show is harder to ignore: when PTSD and substance use disorder overlap, keeping them in separate treatment silos by default is no longer well supported by the evidence.</p>
-            <ul class="ry-page-list">
-            <li>
-              <a class="ry-page-link" href="trauma-addiction-evidence">Treating Trauma and Addiction Together</a><a class="ry-pdf-pill" href="assets/website-pdfs/When-Trauma-And-Addiction-Overlap.pdf" aria-label="Download Treating Trauma and Addiction Together as PDF">PDF</a>
-              <span class="ry-page-desc">What Project Harmony clarifies about PTSD, substance use, integrated care, clinical caution, and the limits of the old “addiction first, trauma later” model.</span>
-            </li>
-            </ul>
-            <div class="ry-pill-row"><span class="ry-pill"><i>//</i>evidence</span><span class="ry-pill"><i>//</i>research</span><span class="ry-pill"><i>//</i>integrated care</span></div>
-          </div>
-        </article>
-
-        <article class="ry-phase ry-phase--core" id="phase-5">
-          <div class="ry-phase-rail">
-            <span class="ry-phase-badge">5</span>
-          </div>
-          <div class="ry-phase-card">
-            <span class="ry-phase-label">Critical Lens</span>
-            <h3 class="ry-phase-title"><span class="ry-phase-name">A Critical Lens</span><span class="ry-phase-tag">Seeing where systems fail</span></h3>
-            <p class="ry-phase-sub">An honest examination of common recovery models, myths, and gaps so you can stop blaming yourself when they do not work.</p>
-            <p class="ry-phase-why"><strong>Why this matters:</strong> If you don’t understand the limits of standard approaches, it’s easy to think you’re the problem when they fail. This section gives you discernment without cynicism.</p>
-            <ul class="ry-page-list">
-            <li>
-              <a class="ry-page-link" href="why-traditional-treatment-falls-short">Why Traditional Treatment Falls Short</a><a class="ry-pdf-pill" href="assets/website-pdfs/Why-Traditional-Treatment-Falls-Short.pdf" aria-label="Download Why Traditional Treatment Falls Short as PDF">PDF</a>
-              <span class="ry-page-desc">The critical gap between stabilization and trauma healing.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="problem-with-aa">Limits of the AA Model</a><a class="ry-pdf-pill" href="assets/website-pdfs/Limits-Of-The-AA-Model.pdf" aria-label="Download Limits of the AA Model as PDF">PDF</a>
-              <span class="ry-page-desc">Where 12-step support helps and where it may be harmful or incomplete for trauma survivors.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="misdiagnosed">When Trauma Is Misdiagnosed</a><a class="ry-pdf-pill" href="assets/website-pdfs/When-Trauma-Is-Misdiagnosed.pdf" aria-label="Download When Trauma Is Misdiagnosed as PDF">PDF</a>
-              <span class="ry-page-desc">How trauma symptoms can be labelled as anxiety, depression, ADHD, or personality disorders.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="disease-of-addiction">The “Disease of Addiction” Debate</a><a class="ry-pdf-pill" href="assets/website-pdfs/The-Disease-Of-Addiction-Debate.pdf" aria-label="Download The “Disease of Addiction” Debate as PDF">PDF</a>
-              <span class="ry-page-desc">What the disease model gets right and what it can miss when trauma is involved.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a><a class="ry-pdf-pill" href="assets/website-pdfs/DSM-vs-ICD.pdf" aria-label="Download DSM vs ICD (Diagnosis Explained) as PDF">PDF</a>
-              <span class="ry-page-desc">Why diagnostic systems differ and where C-PTSD fits.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="better-model-of-care">What Better Care Requires</a>
-              <span class="ry-page-desc">Twelve elements often missing from systems that claim to provide trauma-informed recovery.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="trauma-avoidant">When Trauma Is Avoided</a><a class="ry-pdf-pill" href="assets/website-pdfs/When-Trauma-Is-Avoided.pdf" aria-label="Download When Trauma Is Avoided as PDF">PDF</a>
-              <span class="ry-page-desc">How programs can claim to be trauma-informed while avoiding direct trauma work.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="compassionate-care">Compassionate Care: A Critique</a>
-              <span class="ry-page-desc">Where good intentions in policy and practice still fall short of what survivors need.</span>
-            </li>
-            </ul>
-            <div class="ry-pill-row"><span class="ry-pill"><i>//</i>discernment</span><span class="ry-pill"><i>//</i>systems</span><span class="ry-pill"><i>//</i>better care</span></div>
-          </div>
-        </article>
-
-        <article class="ry-phase ry-phase--build" id="phase-6">
-          <div class="ry-phase-rail">
-            <span class="ry-phase-badge">6</span>
-          </div>
-          <div class="ry-phase-card">
-            <span class="ry-phase-label">Healing</span>
-            <h3 class="ry-phase-title"><span class="ry-phase-name">Therapeutic Models</span><span class="ry-phase-tag">What actually helps</span></h3>
-            <p class="ry-phase-sub">Structured approaches that target thinking, emotion regulation, trauma patterns, and identity repair.</p>
-            <p class="ry-phase-why"><strong>Why this matters:</strong> Insight alone rarely changes behaviour. Progress usually requires structured methods that retrain thinking, regulate the nervous system, and challenge long-held survival patterns. This section explains what different therapies do and when they may be useful.</p>
-            <ul class="ry-page-list">
-            <li>
-              <a class="ry-page-link" href="cbt">CBT</a><a class="ry-pdf-pill" href="assets/website-pdfs/CBT.pdf" aria-label="Download CBT as PDF">PDF</a>
-              <span class="ry-page-desc">Understanding the link between thoughts, emotions, and behaviour, and learning to interrupt distorted thinking patterns.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="dbt">DBT</a><a class="ry-pdf-pill" href="assets/website-pdfs/DBT.pdf" aria-label="Download DBT as PDF">PDF</a>
-              <span class="ry-page-desc">Distress tolerance, emotion regulation, and learning to sit with urges without escaping into old coping strategies.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="life-traps">Life Traps (Schema Therapy)</a><a class="ry-pdf-pill" href="assets/website-pdfs/Life-Traps.pdf" aria-label="Download Life Traps (Schema Therapy) as PDF">PDF</a>
-              <span class="ry-page-desc">Core beliefs formed in childhood that can silently run adult behaviour, and how to challenge them.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="healing-trauma">Healing Trauma (Post-Traumatic Growth)</a><a class="ry-pdf-pill" href="assets/website-pdfs/Post-Traumatic-Growth.pdf" aria-label="Download Healing Trauma (Post-Traumatic Growth) as PDF">PDF</a>
-              <span class="ry-page-desc">Healing as integration rather than erasure, and what growth can mean over time.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="types-of-therapy">Therapy Types</a><a class="ry-pdf-pill" href="assets/website-pdfs/Which-Therapy-Does-What.pdf" aria-label="Download Therapy Types as PDF">PDF</a>
-              <span class="ry-page-desc">A guide to common trauma-focused and behavioural therapies, what they target, and how they differ.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="role-of-therapy">The Role of Therapy</a><a class="ry-pdf-pill" href="assets/website-pdfs/The-Role-Of-Therapy.pdf" aria-label="Download The Role of Therapy as PDF">PDF</a>
-              <span class="ry-page-desc">What therapy is for, what it can and cannot do, and why commitment matters alongside modality.</span>
-            </li>
-            </ul>
-            <div class="ry-pill-row"><span class="ry-pill"><i>//</i>structure</span><span class="ry-pill"><i>//</i>skill building</span><span class="ry-pill"><i>//</i>integration</span></div>
-          </div>
-        </article>
-
-        <article class="ry-phase ry-phase--build" id="phase-7">
-          <div class="ry-phase-rail">
-            <span class="ry-phase-badge">7</span>
-          </div>
-          <div class="ry-phase-card">
-            <span class="ry-phase-label">Healing</span>
-            <h3 class="ry-phase-title"><span class="ry-phase-name">Practical Tools &amp; Skills</span><span class="ry-phase-tag">What to do in real time</span></h3>
-            <p class="ry-phase-sub">Concrete exercises and skills to use when patterns activate, not just ideas about them.</p>
-            <p class="ry-phase-why"><strong>Why this matters:</strong> Understanding trauma is powerful, but when anxiety spikes or urges hit, you need tools. This section focuses on practical, repeatable skills that build regulation, clarity, and healthier relational choices over time.</p>
-            <ul class="ry-page-list">
-            <li>
-              <a class="ry-page-link" href="chart-your-life">Chart Your Life</a>
-              <span class="ry-page-desc">Map your personal timeline to identify patterns, turning points, and root causes that shaped your coping.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="distorted-thinking">Distorted Thinking</a>
-              <span class="ry-page-desc">How trauma warps perception, threat detection, and self-story, and how to catch it in action.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="regulation-tools">Regulation Tools</a>
-              <span class="ry-page-desc">Nervous-system skills to use when emotions spike or overwhelm takes over.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="reality-test">Reality Testing</a>
-              <span class="ry-page-desc">A structured way to challenge catastrophic thinking and reduce fear-based certainty.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="relationships">Relationships in Recovery</a>
-              <span class="ry-page-desc">Boundaries, relapse dynamics, intimacy, and choosing stability over intensity.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="connection">Connection</a>
-              <span class="ry-page-desc">Why safe connection changes outcomes and how to recognize relationships that support regulation rather than chaos.</span>
-            </li>
-            </ul>
-            <div class="ry-pill-row"><span class="ry-pill"><i>//</i>regulation</span><span class="ry-pill"><i>//</i>clarity</span><span class="ry-pill"><i>//</i>behaviour change</span></div>
-          </div>
-        </article>
-
-        <article class="ry-phase ry-phase--build" id="phase-8">
-          <div class="ry-phase-rail">
-            <span class="ry-phase-badge">8</span>
-          </div>
-          <div class="ry-phase-card">
-            <span class="ry-phase-label">Healing</span>
-            <h3 class="ry-phase-title"><span class="ry-phase-name">Identity &amp; Growth</span><span class="ry-phase-tag">Who you are becoming</span></h3>
-            <p class="ry-phase-sub">Moving beyond symptom management toward values, meaning, and self-definition.</p>
-            <p class="ry-phase-why"><strong>Why this matters:</strong> Recovery isn’t just about stopping destructive behaviour. It’s about rebuilding identity. If trauma shaped who you became in order to survive, this section is about consciously choosing who you want to become now.</p>
-            <ul class="ry-page-list">
-            <li>
-              <a class="ry-page-link" href="identity-values-and-beliefs">Identity, Values &amp; Beliefs</a>
-              <span class="ry-page-desc">Separate inherited beliefs from chosen values and begin rebuilding identity from the inside out.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="spirituality">Spirituality</a>
-              <span class="ry-page-desc">Meaning-making without preaching, including purpose, grounding, and an internal compass that does not depend on chaos or approval.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="the-resilience-lie">The Resilience Lie</a>
-              <span class="ry-page-desc">When “just be resilient” becomes disguised blame, and why growth requires support, context, and integration rather than pressure.</span>
-            </li>
-            </ul>
-            <div class="ry-pill-row"><span class="ry-pill"><i>//</i>identity</span><span class="ry-pill"><i>//</i>values</span><span class="ry-pill"><i>//</i>meaning</span></div>
-          </div>
-        </article>
-
-        <article class="ry-phase ry-phase--orient" id="phase-9">
-          <div class="ry-phase-rail">
-            <span class="ry-phase-badge">9</span>
-          </div>
-          <div class="ry-phase-card">
-            <span class="ry-phase-label">Resources</span>
-            <h3 class="ry-phase-title"><span class="ry-phase-name">Resources</span><span class="ry-phase-tag">Support, next steps, and the bigger framework</span></h3>
-            <p class="ry-phase-sub">When you’re ready to go further: pathways, tools, and a model that connects the whole site into one system.</p>
-            <p class="ry-phase-why"><strong>Why this is last:</strong> Once you have context, language, and tools, the next step is support. This section collects external resources and explains the larger Recover-You framework so you can translate insight into a plan.</p>
-            <ul class="ry-page-list">
-            <li>
-              <a class="ry-page-link" href="resources">Resources</a>
-              <span class="ry-page-desc">Curated programs, tools, books, videos, and Alberta-relevant pathways for trauma, addiction, and recovery support.</span>
-            </li>
-            <li>
-              <a class="ry-page-link" href="tfr-model">Trauma-Focused Recovery Model (TFR Model)</a>
-              <span class="ry-page-desc">The framework tying the site together, including stabilization, trauma healing, nervous-system repair, and long-term recovery.</span>
-            </li>
-            </ul>
-            <div class="ry-pill-row"><span class="ry-pill"><i>//</i>resources</span><span class="ry-pill"><i>//</i>pathways</span><span class="ry-pill"><i>//</i>framework</span></div>
-          </div>
-        </article>
-
-        <article class="ry-phase ry-phase--orient" id="phase-10">
-          <div class="ry-phase-rail">
-            <span class="ry-phase-badge">10</span>
-          </div>
-          <div class="ry-phase-card">
-            <span class="ry-phase-label">Contact</span>
-            <h3 class="ry-phase-title"><span class="ry-phase-name">Contact</span><span class="ry-phase-tag">Reach out, share, or challenge</span></h3>
-            <p class="ry-phase-sub">Feedback, lived experience, resource suggestions, and professional dialogue are all welcome.</p>
-            <p class="ry-phase-why"><strong>Why this exists:</strong> Recover-You is built from lived experience and self-directed study, not by a large institution or funded organization. It is a one-person project evolving in real time. If you are a survivor, loved one, clinician, or someone navigating the system, your insight matters. Thoughtful feedback, corrections, additional resources, and constructive disagreement are welcome.</p>
-            <ul class="ry-page-list">
-            <li>
-              <a class="ry-page-link" href="contact">Contact</a>
-              <span class="ry-page-desc">Reach out with feedback, questions, resource recommendations, or professional insight. I may not respond instantly, but I do read what is sent.</span>
-            </li>
-            </ul>
-            <div class="ry-pill-row"><span class="ry-pill"><i>//</i>dialogue</span><span class="ry-pill"><i>//</i>collaboration</span><span class="ry-pill"><i>//</i>evolving project</span></div>
-          </div>
-        </article>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
 
         <!-- ============================= -->
         <!-- CRISIS TICKER -->
@@ -866,153 +802,59 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
+    // Search the page locally. Keep the reader’s original open phases when clearing.
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
+      const search = document.querySelector('.sh-search');
+      const input = search.querySelector('input');
+      const clear = search.querySelector('button');
+      const status = search.querySelector('[role="status"]');
+      const normalize = text => text.toLowerCase().replace(/[-’']/g, '');
+      const phases = Array.from(document.querySelectorAll('#sh-map details'), panel => ({
+        panel,
+        title: normalize(panel.querySelector('summary strong').textContent),
+        pages: Array.from(panel.querySelectorAll('li'), item => ({
+          item, text: normalize(item.textContent)
+        }))
+      }));
+      let filtering = false;
+      function filter() {
+        const query = normalize(input.value.trim());
+        const terms = query.split(/\s+/);
+        let count = 0;
+        for (const phase of phases) {
+          const { panel, pages, title } = phase;
+          if (!filtering && query) phase.wasOpen = panel.open;
+          let matches = 0;
+          for (const { item, text } of pages) {
+            item.hidden = !terms.every(term => title.includes(term) || text.includes(term));
+            if (!item.hidden) matches++;
+          }
+          panel.hidden = !matches;
+          if (query) panel.open = !!matches;
+          else if (filtering) panel.open = phase.wasOpen;
+          count += matches;
         }
+        filtering = !!query;
+        clear.hidden = !input.value;
+        status.textContent = !query ? '' : count ? count + (count === 1 ? ' page found' : ' pages found')
+          : 'No pages found. Try a shorter term or clear the search to see all ten phases.';
+        if (window.ScrollTrigger) window.ScrollTrigger.refresh();
       }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+      search.hidden = false;
+      input.addEventListener('input', filter);
+      clear.addEventListener('click', function () {
+        input.value = '';
+        filter();
+        input.focus();
       });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
+      // The shared print handler opens every phase. Include filtered rows as well.
+      window.addEventListener('beforeprint', function () {
+        if (filtering) document.querySelectorAll('#sh-map [hidden]').forEach(el => { el.hidden = false; });
+      });
+      window.addEventListener('afterprint', function () { if (filtering) filter(); });
+      if (input.value) filter();
     })();
   </script>
 

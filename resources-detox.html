@@ -16,21 +16,21 @@
   <title>Detox &amp; Withdrawal Management Resources in Alberta | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
   <meta name="description" content="A survivor-informed guide to medical and social detox, withdrawal safety, intake realities, and short-stay stabilization services across Alberta.">
   <meta name="keywords" content="detox Alberta, withdrawal management Alberta, medical detox Calgary, detox Edmonton, addiction stabilization, Alberta detox centres">
 
   <meta property="og:title" content="Detox &amp; Stabilization Resources Across Alberta">
   <meta property="og:description" content="Understand withdrawal safety, prepare for intake, and find medical and social detox services across Alberta.">
-  <meta property="og:image" content="images/webp/resource-hero-bg-1.webp">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/resource-hero-bg-1.webp">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://recover-you.ca/resources-detox">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Alberta Detox &amp; Withdrawal Resources | Recover-You">
   <meta name="twitter:description" content="A survivor-informed guide to navigating detox and withdrawal management safely across Alberta.">
-  <meta name="twitter:image" content="images/webp/resource-hero-bg-1.webp">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/resource-hero-bg-1.webp">
 
   <link rel="canonical" href="https://recover-you.ca/resources-detox">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,10 +59,172 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Resources page layer -->
-  <link href="assets/css/ry-resources.css" rel="stylesheet">
-  <!-- Detox directory page layer -->
-  <link href="assets/css/ry-detox.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .detox .print-only,.detox .transfer-print { display:none }
+    @media screen {
+      .detox { --gold:#f4ca88; --muted:#c3c4ca; --accent:#ff686a; --line:#333539 }
+      .detox [hidden] { display:none!important }
+      .detox [tabindex="-1"]:focus { outline:none }
+      .detox .v3-hero { isolation:isolate; position:relative; min-height:0; padding:clamp(110px,8.8vw,132px) 0 32px; background:#0f1013; overflow:hidden }
+      .detox .v3-hero .ry-page-hero__bg { position:absolute; inset:0; width:100%; height:100%; background-size:cover; background-position:center 14%; opacity:.42; z-index:-2 }
+      .detox .land { position:absolute; z-index:-1; height:122%; right:calc(50% - min(46%,620px)); top:-8%; mask-image:linear-gradient(90deg,transparent,#000 37%,#000 92%,transparent) }
+      .detox .v3-hero .v3-kicker { margin-bottom:8px; color:var(--gold) }
+      .detox .v3-kicker a { font:inherit; color:inherit }
+      .detox h1 { font-size:clamp(64px,6.5vw,103px); text-shadow:0 2px 14px black; margin-bottom:12px }
+      .detox .inpage { display:flex; align-items:center; gap:0 26px; flex-wrap:wrap }
+      .detox .inpage a,.detox .zone-head a { min-height:44px; display:inline-flex; align-items:center; text-decoration:none }
+      .detox .inpage a:first-child,.detox .zone-head a { color:var(--gold) }
+      .detox .inpage a:hover,.detox .zone-head a:hover { text-decoration:underline }
+      .detox .urgent { background:#241415; border-block:1px solid #693236 }
+      .detox .urgent .v3-wrap { display:flex; gap:23px; align-items:center; padding-block:18px }
+      .detox .urgent .v3-wrap>a { border-radius:6px; padding:10px 22px; background:#ba1721; border:1px solid #e03840; white-space:nowrap; text-decoration:none; font-size:18px }
+      .detox .urgent .v3-wrap>a:hover { background:#d4252f; color:white }
+      .detox .urgent p { font-size:17px; line-height:1.52; max-width:865px; color:#e7d8d9 }
+      .detox .urgent p a,.detox .reading p a { font-size:inherit }
+      .detox #directory { padding:48px 0 82px; scroll-margin-top:50px }
+      .detox .tools,.detox .zone-head,.detox .filters,.detox .location,.detox .search,.detox .contact { display:flex; gap:14px; align-items:center; justify-content:space-between }
+      .detox .tools h2,.detox .zone h2 { margin:0; font-size:clamp(28px,2.5vw,38px); line-height:1.2 }
+      .detox .search { width:min(43%,405px); padding:0 12px 0 16px; border-radius:7px; border:1px solid #6c6f75; background:#17181c; color:#bbbfc8 }
+      .detox .search:focus-within { outline:2px solid var(--gold); outline-offset:3px }
+      .detox .search input { flex:1; min-width:0; width:100%; height:48px; padding:0; margin:0; background:none; border:none; outline:none; box-shadow:none; color:white; font:400 17px/1.3 Lato,Arial,sans-serif; letter-spacing:0; text-transform:none }
+      .detox .search input::placeholder { color:#c6c8cc; opacity:1 }
+      .detox .search input::-webkit-search-cancel-button { display:none }
+      .detox .regions { display:grid; grid-template-columns:repeat(6,1fr); gap:10px; margin-block:24px 8px }
+      .detox .regions a { display:flex; align-items:center; justify-content:center; padding:10px 7px; border:1px solid #494a4e; background:#1d1e22; border-radius:7px; min-height:52px; text-decoration:none; gap:12px; font-size:17px }
+      .detox .regions span { color:var(--gold); font-size:15px }
+      .detox button:not([data-v3-print]) { background:none; border:0; padding:0; color:var(--gold); font:700 16px/1.4 Lato,Arial,sans-serif; min-height:44px }
+      .detox .filters { justify-content:flex-start; color:var(--muted); font-size:16px; flex-wrap:wrap; gap:0 20px }
+      .detox #youth { display:inline-flex; gap:10px; align-items:center; color:white }
+      .detox #youth::before { content:""; border-radius:4px; width:19px; height:19px; border:1px solid #aaa; font-size:15px; line-height:17px }
+      .detox #youth[aria-pressed="true"]::before { content:"✓"; background:var(--gold); color:#141414; border-color:var(--gold) }
+      .detox [data-v3-print] { margin-left:auto; background:none; border:0; font-size:15px; color:var(--muted); min-height:44px }
+      .detox .advice { margin-top:22px; padding:4px 0 4px 22px; border-left:3px solid var(--accent); max-width:95ch }
+      .detox .advice p { font-size:17px; margin:0 0 10px }
+      .detox .advice a { color:var(--gold); text-decoration:none }
+      .detox.filtered .advice { padding-block:0; margin-top:12px }
+      .detox.filtered .advice p:first-child,.detox.filtered .advice p strong { display:none }
+      .detox.filtered .advice p { margin:0; font-size:16px }
+      .detox.filtered .zone { padding-top:24px }
+      .detox.filtered .zone:target { scroll-margin-top:70px }
+      .detox .zone { padding-top:66px; scroll-margin-top:38px }
+      .detox .zone-head { margin-bottom:18px; gap:12px }
+      .detox .zone-head a { flex:none }
+      .detox .places { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px }
+      .detox .place { display:flex; flex-direction:column; padding:26px 28px; border:1px solid #383a41; border-radius:10px; background:linear-gradient(135deg,#1c1e22,#131418); min-width:0 }
+      .detox .place:only-child,.detox .place:nth-child(odd):last-child { grid-column:1/-1 }
+      .detox .location { margin-bottom:16px; font:900 14px/1.45 Lato,Arial,sans-serif; color:var(--gold); letter-spacing:.055em; text-transform:uppercase }
+      .detox .location b { flex:none; color:#d1e6dc; background:#1d332e; border:1px solid #375a4e; font:700 14px/1.4 Lato,Arial,sans-serif; border-radius:4px; text-transform:none; letter-spacing:0; padding:3px 9px }
+      .detox .youth b { background:#1d2c46; border-color:#41557b; color:#c2d8ff }
+      .detox .social b { background:#3a2b19; border-color:#74512a; color:#ffda9b }
+      .detox .place h3 { font-size:clamp(21px,1.7vw,25px); margin:0 0 5px; scroll-margin-top:100px }
+      .detox .place p { font-size:17px; line-height:1.48; max-width:85ch; margin-bottom:10px }
+      .detox .place .address,.detox .place .note { color:var(--muted); font-size:16px; margin-bottom:20px }
+      .detox .place .entry { color:white; font-weight:700 }
+      .detox .contact { border-top:1px solid var(--line); padding-top:17px; margin-top:auto; justify-content:flex-start; flex-wrap:wrap; gap:3px 18px }
+      .detox .contact a { display:inline-flex; align-items:center; min-height:44px; gap:10px }
+      .detox .dial { padding:7px 16px; text-decoration:none; background:#b91822; color:white; border-radius:5px; font-size:17px; font-weight:900 }
+      .detox .dial:hover { background:#d62730; color:white }
+      .detox .regions a:hover { background:#292a30; color:white; border-color:var(--gold) }
+      .detox #why { padding-top:0 }
+      .detox .reading .v3-wrap { max-width:800px }
+      .detox .reading .lead-in { color:white; font-size:clamp(21px,1.9vw,25px); line-height:1.48 }
+      .detox #detox-accordion { counter-reset:tip; margin-top:42px }
+      .detox #detox-accordion section { padding:36px 0 36px 64px; border-top:1px solid #ffffff2b; position:relative; counter-increment:tip; scroll-margin-top:65px }
+      .detox #detox-accordion section::before { content:counter(tip,decimal-leading-zero); color:var(--gold); position:absolute; left:0; top:34px; font:400 33px/1.2 "Bebas Neue",sans-serif }
+      .detox #detox-accordion h3 { font-size:clamp(23px,2.3vw,30px); margin-bottom:18px }
+      .detox #detox-accordion section:last-child { padding-bottom:0 }
+      .detox .reading li { margin-bottom:6px; color:#f6dfbd }
+      .detox .reading li::marker { color:var(--gold) }
+      .detox .closing { display:grid; grid-template-columns:1fr 1.08fr; gap:6% }
+      .detox .closing h2 { font-size:clamp(30px,3.2vw,46px); line-height:1.2 }
+      .detox .closing .v3-punch { color:var(--gold); margin:0 }
+      .detox #sources { padding-bottom:60px }
+      .detox #where-next h2 a { font:inherit; text-decoration:none }
+    }
+    @media screen and (max-width:1200px) {
+      .detox .regions { grid-template-columns:repeat(3,1fr) }
+      .detox .place { padding:22px }
+      .detox .land { right:-6% }
+    }
+    @media screen and (max-width:880px) {
+      .detox .places,.detox .closing { display:block }
+      .detox .place+.place { margin-top:12px }
+      .detox .land { right:-15%; opacity:.65 }
+      .detox .tools { display:block }
+      .detox .search { width:100%; margin-top:18px }
+    }
+    @media screen and (max-width:690px) {
+      .detox .v3-hero { padding:85px 0 14px }
+      .detox .land { height:91%; top:4%; right:calc(14% - 41vw); opacity:.78; width:100vw }
+      .detox h1 { font-size:clamp(44px,10.5vw,65px); max-width:75%; margin-bottom:8px }
+      .detox .inpage { gap:0 16px }
+      .detox .inpage a { font-size:15px }
+      .detox .urgent .v3-wrap { gap:14px; align-items:flex-start }
+      .detox .urgent .v3-wrap>a { padding:9px 13px; font-size:16px }
+      .detox .urgent p,.detox .advice p { font-size:16px }
+      .detox .regions { grid-template-columns:repeat(2,1fr); gap:8px; margin-top:14px }
+      .detox .regions a { font-size:16px; gap:7px; min-height:45px }
+      .detox .filters { gap:0 12px; font-size:15px }
+      .detox #directory { padding:33px 0 56px }
+      .detox .advice { padding-left:15px; margin-top:15px }
+      .detox .zone { padding-top:45px }
+      .detox .zone-head { margin-bottom:10px }
+      .detox .zone-head h2 { font-size:25px }
+      .detox .place { padding:20px 18px 16px }
+      .detox .location { gap:8px; letter-spacing:.025em; margin-bottom:12px }
+      .detox .contact { gap:3px 12px; padding-top:14px }
+      .detox .contact a { font-size:15px }
+      .detox .dial { padding-inline:10px; font-size:16px }
+      .detox .reading p,.detox .reading li { font-size:17px }
+      .detox #detox-accordion section { padding:28px 0 }
+      .detox #detox-accordion section::before { top:27px; font-size:26px }
+      .detox #detox-accordion h3 { padding-left:38px }
+      .detox [data-v3-print] { margin-left:0 }
+    }
+    @media screen and (max-width:375px) {
+      .detox .regions a { font-size:14px; gap:5px }
+      .detox .inpage { gap:0 12px }
+      .detox .inpage a { font-size:14px }
+      .detox .zone-head h2 { font-size:22px }
+      .detox .tools h2 { font-size:24px }
+      .detox .place { padding-inline:14px }
+      .detox .search { padding-inline:10px; gap:8px }
+      .detox .contact .dial { justify-content:center; width:100% }
+    }
+    @media print {
+      @page { margin:.6in .65in .7in }
+      .detox .v3-kicker,.detox .zone-head a,.detox .contact a:not(.dial),.detox .dial svg,.detox #why,.detox .closing,.detox #sources,.detox #where-next { display:none!important }
+      .detox .zone[hidden],.detox .place[hidden] { display:block!important }
+      .detox .v3-hero { padding:0 }
+      .detox h1 { font:bold 23pt/1 Arial,sans-serif; margin-bottom:8pt }
+      .detox p,.detox strong,.detox a,.detox .location { font:10.5pt/1.25 Arial,sans-serif; margin:0 }
+      .detox strong,.detox a { font-weight:bold }
+      .detox .urgent { border-block:1px solid #aaa; padding:6pt 0 }
+      .detox .urgent>a,.detox .urgent p,.detox .contact,.detox h3 { display:inline }
+      .detox .urgent p { margin-left:5pt }
+      .detox .advice { margin:6pt 0 }
+      .detox .zone h2 { font:bold 15pt/1.1 Arial,sans-serif; margin:8pt 0 4pt }
+      .detox .place { position:relative; break-inside:avoid; padding:5pt 0; border-top:1px solid #ccc }
+      .detox .location { margin-bottom:2pt }
+      .detox .location b { margin-left:10pt }
+      .detox .contact { position:absolute; top:4pt; right:0 }
+      .detox .contact a { font-size:12pt; text-decoration:none }
+      .detox h3 { font:bold 11pt/1.2 Arial,sans-serif; margin:0 }
+      .detox .address { display:inline; font-size:10pt }
+      .detox .address::before { content:" · " }
+      .detox .note { display:none }
+      .detox .transfer-print { display:inline }
+      .detox :is(#calgary,#edmonton) .place { padding-block:2.5pt }
+      .detox :is(#calgary,#edmonton) .contact { top:2.5pt }
+      .detox :is(#calgary,#edmonton) .entry { margin-top:1pt; line-height:1.18 }
+      .detox .entry { margin-top:2pt }
+      .detox #central,.detox #north { break-before:page }
+      .detox .print-only { display:block; margin:14pt 0 0; padding-top:7pt; border-top:1px solid #888 }
+      .detox .print-only p { margin-top:5pt; line-height:1.32 }
+      .detox .print-only h3 { font-size:12pt }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -77,6 +239,14 @@
     "isPartOf": { "@type": "WebSite", "name": "Recover-You", "url": "https://recover-you.ca" }
   }
   </script>
+  <noscript>
+    <style>
+      .sk__master-curtain, #main-nav, .sk__mobile-menu-bar, .sk__back-to-top-wrap { display:none!important }
+      html, body, #primary, #smooth-wrapper, #smooth-content { opacity:1!important; visibility:visible!important; position:static!important; height:auto!important; overflow:visible!important }
+      body { overflow-x:hidden!important }
+      .detox .v3-hero { padding-top:42px }
+    </style>
+  </noscript>
 </head>
 
 <body class="sk__article-page dark-shade-1-bg ry-article-page ry-resources-page ry-detox-page">
@@ -187,7 +357,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -255,723 +424,371 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-  <section class="ry-page-hero ry-detox-hero" id="page-hero">
-    <div class="ry-page-hero__bg" style="background-image:url('images/webp/resource-hero-bg-1.webp');"></div>
-    <div class="ry-page-hero__scrim"></div>
-    <div class="container ry-page-hero__inner">
-      <div class="row"><div class="col-12 col-lg-10">
-        <span class="ry-hero-eyebrow">Immediate Stability</span>
-        <h1 class="ry-page-hero__title">Detox &amp; Stabilization Resources</h1>
-        <p class="ry-page-hero__sub">Withdrawal safety, intake realities, and short-stay services across Alberta</p>
-      </div></div>
-    </div>
-    <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-  </section>
-  <section class="wow animate__fadeIn" id="why">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <h5 class="alt-font text-extra-dark-gray"><span class="text-deep-pink">//</span> Understanding Detox &amp; Withdrawal Management</h5>
-          <p class="text-medium line-height-28 sm-line-height-26">Detox is typically 5 to 14 days of medically supervised stabilization while substances clear your system. <strong>It is not treatment. It is the doorway into treatment.</strong> The on-ramp, not the highway. Without it, getting into recovery can feel like trying to merge onto a freeway on a tricycle.</p>
-          <p class="text-medium line-height-28 sm-line-height-26">The goals are straightforward:</p>
-          <ul class="p-0 list-style-2 margin-20px-bottom alt-font">
-            <li>Keep you physically safe during withdrawal</li>
-            <li>Manage symptoms with medical oversight</li>
-            <li>Stabilize sleep, nutrition, and your nervous system</li>
-            <li>Get you to treatment with a clear head and a stable baseline</li>
-          </ul>
-          <div class="ry-detox-safety" role="note" aria-label="Withdrawal safety warning">
-            <span class="ry-detox-safety__icon" aria-hidden="true">!</span>
+        <article class="v3 detox" aria-labelledby="article-title">
+          <header class="v3-hero" id="page-hero">
+            <div class="ry-page-hero__bg v3-screen" style="background-image:url('images/webp/resource-hero-bg-1.webp')"></div>
+            <svg class="land v3-screen" aria-hidden="true" viewBox="0 0 700 400" fill="none">
+          <defs><path id="ring" vector-effect="non-scaling-stroke" d="M-84 11C-75-14-80-47-35-56S5-82 45-59 112-42 91-4 66 10 50 49 3 80-24 50-99 62-84 11Z"/></defs>
+          <g transform="translate(423 234) rotate(-26)" stroke="#e4bc83" stroke-width=".95">
+            <use href="#ring" transform="rotate(0.0) scale(0.360)" opacity="0.520"/>
+            <use href="#ring" transform="rotate(1.8) scale(0.482)" opacity="0.509"/>
+            <use href="#ring" transform="rotate(3.6) scale(0.604)" opacity="0.498"/>
+            <use href="#ring" transform="rotate(5.4) scale(0.726)" opacity="0.487"/>
+            <use href="#ring" transform="rotate(7.2) scale(0.848)" opacity="0.476"/>
+            <use href="#ring" transform="rotate(9.0) scale(0.970)" opacity="0.465"/>
+            <use href="#ring" transform="rotate(10.8) scale(1.092)" opacity="0.454"/>
+            <use href="#ring" transform="rotate(12.6) scale(1.214)" opacity="0.443"/>
+            <use href="#ring" transform="rotate(14.4) scale(1.336)" opacity="0.432"/>
+            <use href="#ring" transform="rotate(16.2) scale(1.458)" opacity="0.421"/>
+            <use href="#ring" transform="rotate(18.0) scale(1.580)" opacity="0.410"/>
+            <use href="#ring" transform="rotate(19.8) scale(1.702)" opacity="0.399"/>
+            <use href="#ring" transform="rotate(21.6) scale(1.824)" opacity="0.388"/>
+            <use href="#ring" transform="rotate(23.400000000000002) scale(1.946)" opacity="0.377"/>
+            <use href="#ring" transform="rotate(25.2) scale(2.068)" opacity="0.366"/>
+            <use href="#ring" transform="rotate(27.0) scale(2.190)" opacity="0.355"/>
+            <use href="#ring" transform="rotate(28.8) scale(2.312)" opacity="0.344"/>
+            <use href="#ring" transform="rotate(30.6) scale(2.434)" opacity="0.333"/>
+            <use href="#ring" transform="rotate(32.4) scale(2.556)" opacity="0.322"/>
+            <use href="#ring" transform="rotate(34.2) scale(2.678)" opacity="0.311"/>
+            <use href="#ring" transform="rotate(36.0) scale(2.800)" opacity="0.300"/>
+            <use href="#ring" transform="rotate(37.800000000000004) scale(2.922)" opacity="0.289"/>
+            <use href="#ring" transform="rotate(39.6) scale(3.044)" opacity="0.278"/>
+            <use href="#ring" transform="rotate(41.4) scale(3.166)" opacity="0.267"/>
+            <use href="#ring" transform="rotate(43.2) scale(3.288)" opacity="0.256"/>
+            <use href="#ring" transform="rotate(45.0) scale(3.410)" opacity="0.245"/>
+            <use href="#ring" transform="rotate(46.800000000000004) scale(3.532)" opacity="0.234"/>
+            <use href="#ring" transform="rotate(48.6) scale(3.654)" opacity="0.223"/>
+            <use href="#ring" transform="rotate(50.4) scale(3.776)" opacity="0.212"/>
+            <use href="#ring" transform="rotate(52.2) scale(3.898)" opacity="0.201"/>
+            <use href="#ring" transform="rotate(54.0) scale(4.020)" opacity="0.190"/>
+            <use href="#ring" transform="rotate(55.800000000000004) scale(4.142)" opacity="0.179"/>
+            <use href="#ring" transform="rotate(57.6) scale(4.264)" opacity="0.168"/>
+            <use href="#ring" transform="rotate(59.4) scale(4.386)" opacity="0.157"/>
+            <use href="#ring" transform="rotate(61.2) scale(4.508)" opacity="0.146"/>
+            <use href="#ring" transform="rotate(63.0) scale(4.630)" opacity="0.135"/>
+          </g>
+          <g transform="translate(423 234)">
+            <ellipse rx="18" ry="6" stroke="#ffc28f" fill="#e14437" opacity=".7"/>
+            <path d="M0 -6Q-32 -42 -32 -61A32 32 0 1 1 32 -61Q32 -42 0 -6Z" fill="#db252c" stroke="#ff7275" stroke-width="1.5"/>
+            <circle cy="-61" r="12" fill="#ffeed1"/>
+          </g>
+        </svg>
+            <div class="v3-wrap">
+              <div class="v3-kicker"><a href="resources" data-url="recover-you.ca/resources">Resources Hub</a> &nbsp; / &nbsp; Alberta</div>
+              <h1 id="article-title">Detox <em>&amp; Stabilization</em></h1>
+              <nav class="inpage v3-screen" aria-label="On this page">
+                <a href="#directory">Find a centre ↓</a>
+                <a href="#why">What I wish I’d known ↓</a>
+                <a href="#opioids">Opioid support ↓</a>
+              </nav>
+            </div>
+          </header>
+          <aside class="urgent" aria-label="Withdrawal safety">
+            <div class="v3-wrap">
+              <a href="tel:911">Call 911</a>
+              <p><strong>Seizure, hallucinations, severe confusion or immediate danger?</strong> Don’t wait for a detox bed. For non-emergency advice in Alberta, call <a href="tel:811">Health Link at 811</a>.</p>
+            </div>
+          </aside>
+          <section class="v3-wrap" id="directory" aria-labelledby="directory-title">
+            <div class="v3-screen">
+              <div class="tools">
+                <h2 id="directory-title">Find a detox program</h2>
+                <div class="search" role="search" hidden>
+                  <label class="visually-hidden" for="query">Search by city or centre</label>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+                  <input type="search" id="query" placeholder="Search by city or centre" spellcheck="false" maxlength="100" autocomplete="off" aria-controls="centres">
+                  <button id="clear" hidden>Clear</button>
+                </div>
+              </div>
+              <nav class="regions" aria-label="Jump to a region">
+                <a href="#calgary">Calgary <span>4</span></a>
+        <a href="#edmonton">Edmonton <span>3</span></a>
+        <a href="#central">Central <span>1</span></a>
+        <a href="#southern">South <span>3</span></a>
+        <a href="#east-south">East &amp; southeast <span>2</span></a>
+        <a href="#north">North <span>5</span></a>
+              </nav>
+              <div class="filters" hidden>
+                <button aria-pressed="false" id="youth" aria-controls="centres">Youth programs only</button>
+                <span role="status" aria-atomic="true" id="status"></span>
+                <button type="button" data-v3-print hidden>Print all 18 programs</button>
+              </div>
+            </div>
+            <div class="advice">
+              <p><strong>Call ahead. If it’s a walk-in, show up early.</strong> I’ve watched people wait hours, complete a full intake and still get turned away. Ask what time to be there, whether you can book a bed and what to do if they’re full.</p>
+              <p><strong>Tell them what you’ve been using, how much, when you last used and how withdrawal has gone for you before.</strong> If you depend on alcohol or benzodiazepines, get medical advice before cutting back or stopping. Sudden withdrawal can be dangerous.</p>
+              <a class="v3-screen" href="#detox-Three">What I’d ask before making the drive →</a>
+            </div>
+            <div id="centres"><section class="zone" id="calgary" aria-labelledby="title-calgary">
+         <div class="zone-head"><h2 id="title-calgary">Calgary</h2><a href="#directory">All regions ↑</a></div>
+         <div class="places"><section class="place medical" aria-labelledby="centre-0" data-tags="">
+          <div class="location"><span>Calgary</span><b>Medical support</b></div>
+          <h3 id="centre-0">Renfrew Recovery Centre</h3>
+          <p class="address">1611 Remington Road NE</p>
+          <p class="entry">Morning triage is 7–7:15 a.m. Press 1 for instructions, 2 to leave a message about a pre-booked bed or 3 to ask about limited late-day admissions.</p>
+          <p class="note">Usually 5–8 days. Bring your regular medications. If you can’t make the morning window, call before you head over.</p>
+          <div class="contact"><a class="dial" href="tel:+14032973337" aria-label="Call Renfrew Recovery Centre at 403-297-3337"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>403-297-3337</a><a href="https://www.albertahealthservices.ca/services/renfrewrecoverycentre.aspx" aria-label="Program details for Renfrew Recovery Centre">Program details</a><a href="https://www.albertahealthservices.ca/assets/programs/ps-rrc-client-brochure.pdf">Brochure</a></div>
+        </section>
+        <section class="place medical" aria-labelledby="centre-2" data-tags="">
+          <div class="location"><span>Calgary</span><b>Medical support</b></div>
+          <h3 id="centre-2">Alpha House</h3>
+          <p class="address">203 15 Avenue SE</p>
+          <p class="entry">Call extension 2 about bed space or walk in and ask for a detox assessment.</p>
+          <p class="note">Ask about opioid medication, housing support and recovery beds if you’re waiting for treatment.</p>
+          <div class="contact"><a class="dial" href="tel:+14032347388" aria-label="Call Alpha House at 403-234-7388"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>403-234-7388</a><a href="https://alphahousecalgary.com/how-we-help/detox-program/" aria-label="Program details for Alpha House">Program details</a></div>
+        </section>
+        <section class="place medical" aria-labelledby="centre-4" data-tags="">
+          <div class="location"><span>Calgary</span><b>Medical support</b></div>
+          <h3 id="centre-4">Calgary Drop-In Centre</h3>
+          <p class="address">1 Dermot Baldwin Way SE</p>
+          <p class="entry">Daily triage is at 7 a.m. in the main lobby. First visit? Aim for 6:30 to register. Withdrawal Management requires substance use within the past 72 hours. If that window’s passed, call and ask about other options.<span class="transfer-print"> For Recovery Transition, the sending facility must arrange door-to-door transport.</span></p>
+          <p class="note">If you have a treatment date or you’re on at least two waitlists, ask about Recovery Transition. You may be able to stay in the same building for up to three months after detox. If you’re transferring in, the facility sending you has to provide door-to-door transportation. Sort that out before you leave.</p>
+          <div class="contact"><a class="dial" href="tel:+14036998236" aria-label="Call Calgary Drop-In Centre at 403-699-8236"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>403-699-8236</a><a href="https://calgarydropin.ca/recovery-oriented-system-of-care/" aria-label="Program details for Calgary Drop-In Centre">Program details</a></div>
+        </section>
+        <section class="place youth" aria-labelledby="centre-5" data-tags="">
+          <div class="location"><span>Calgary</span><b>Youth · 12–18</b></div>
+          <h3 id="centre-5">Youth Services Centre</h3>
+          <p class="address">1005 17 Street NW</p>
+          <p class="entry">Call about the Recovery, Stabilization &amp; Detox program. Staff can explain how to arrange a screening with the young person and their family.</p>
+          <p class="note">Admission follows assessment and referral. Ask what support is available while you wait.</p>
+          <div class="contact"><a class="dial" href="tel:+14032974664" aria-label="Call Youth Services Centre at 403-297-4664"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>403-297-4664</a><a href="https://www.albertahealthservices.ca/findhealth/Service.aspx?serviceAtFacilityId=1093630" aria-label="Program details for Youth Services Centre">Program details</a></div>
+        </section></div>
+ 
+        </section>
+        <section class="zone" id="edmonton" aria-labelledby="title-edmonton">
+         <div class="zone-head"><h2 id="title-edmonton">Edmonton</h2><a href="#directory">All regions ↑</a></div>
+         <div class="places"><section class="place medical" aria-labelledby="centre-6" data-tags="">
+          <div class="location"><span>Edmonton</span><b>Medical support</b></div>
+          <h3 id="centre-6">Addiction Recovery Centre (ARC)</h3>
+          <p class="address">Alberta Hospital, Building 12, 17480 Fort Road NW</p>
+          <p class="entry">Walk-in triage is 10–11 a.m. The adult program accepts people aged 17 and up.</p>
+          <p class="note">Ask which entrance to use. This is the hospital campus on Fort Road.</p>
+          <div class="contact"><a class="dial" href="tel:+17803425900" aria-label="Call Addiction Recovery Centre (ARC) at 780-342-5900"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>780-342-5900</a><a href="https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1071286&amp;serviceAtFacilityID=1132502" aria-label="Program details for Addiction Recovery Centre (ARC)">Program details</a></div>
+        </section>
+        <section class="place medical" aria-labelledby="centre-7" data-tags="west">
+          <div class="location"><span>Edmonton</span><b>Medical support</b></div>
+          <h3 id="centre-7">George Spady Society</h3>
+          <p class="address">Aurora Centre, 15625 Stony Plain Road NW</p>
+          <p class="entry">Daily triage is 8:30–9:30 a.m. at the southwest door. Coming from out of town? Call extension 1 about a remote referral.</p>
+          <p class="note">Go to the Aurora Centre in the west end. Ask about starting opioid medication and about post-detox recovery beds.</p>
+          <div class="contact"><a class="dial" href="tel:+17804248335" aria-label="Call George Spady Society at 780-424-8335"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>780-424-8335</a><a href="https://www.gspady.org/medical-detox" aria-label="Program details for George Spady Society">Program details</a></div>
+        </section>
+        <section class="place youth" aria-labelledby="centre-8" data-tags="">
+          <div class="location"><span>Edmonton</span><b>Youth · 12–18</b></div>
+          <h3 id="centre-8">Youth Stabilization Program</h3>
+          <p class="address">Alberta Hospital, Unit 82A, 17480 Fort Road NW</p>
+          <p class="entry">Call about a referral from an outpatient addiction counsellor.</p>
+          <p class="note">Voluntary 10-day program for substance use or mental health concerns. Ask about family involvement and follow-up.</p>
+          <div class="contact"><a class="dial" href="tel:+17803425779" aria-label="Call Youth Stabilization Program at 780-342-5779"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>780-342-5779</a><a href="https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1060363&amp;serviceAtFacilityID=1134505" aria-label="Program details for Youth Stabilization Program">Program details</a></div>
+        </section></div>
+ 
+        </section>
+        <section class="zone" id="central" aria-labelledby="title-central">
+         <div class="zone-head"><h2 id="title-central">Central Alberta</h2><a href="#directory">All regions ↑</a></div>
+         <div class="places"><section class="place medical" aria-labelledby="centre-9" data-tags="central alberta">
+          <div class="location"><span>Red Deer</span><b>Medical support</b></div>
+          <h3 id="centre-9">Safe Harbour Society</h3>
+          <p class="address">5246 53 Avenue</p>
+          <p class="entry">Call the 24-hour line before you travel. Public listings give different intake hours. Ask when to arrive and where to line up.</p>
+          <p class="note">For adults 18+. Ask the case manager for help with treatment applications, housing and a plan for discharge.</p>
+          <div class="contact"><a class="dial" href="tel:+14033470181" aria-label="Call Safe Harbour Society at 403-347-0181"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>403-347-0181</a><a href="https://www.albertahealthservices.ca/findhealth/service.aspx?Id=1060415&amp;facilityid=1002697" aria-label="Program details for Safe Harbour Society">Program details</a></div>
+        </section></div>
+ 
+        </section>
+        <section class="zone" id="southern" aria-labelledby="title-southern">
+         <div class="zone-head"><h2 id="title-southern">Southern Alberta</h2><a href="#directory">All regions ↑</a></div>
+         <div class="places"><section class="place medical" aria-labelledby="centre-10" data-tags="">
+          <div class="location"><span>Fort Macleod</span><b>Medical support</b></div>
+          <h3 id="centre-10">Foothills Detox Centre</h3>
+          <p class="address">810 18 Street</p>
+          <p class="entry">The person looking for a bed needs to call for a phone interview. Staff arrange an admission date as space opens up.</p>
+          <p class="note">Usually 7–10 days for adults. A useful option if you need to plan a ride in advance.</p>
+          <div class="contact"><a class="dial" href="tel:+14035534466" aria-label="Call Foothills Detox Centre at 403-553-4466"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>403-553-4466</a><a href="https://www.foothillscentre.ca/" aria-label="Program details for Foothills Detox Centre">Program details</a></div>
+        </section>
+        <section class="place medical" aria-labelledby="centre-11" data-tags="">
+          <div class="location"><span>Lethbridge</span><b>Medical support</b></div>
+          <h3 id="centre-11">Lethbridge Recovery Centre</h3>
+          <p class="address">Chinook Regional Hospital, 960 19 Street S</p>
+          <p class="entry">Call to register or ask for the referral form. Wait for staff to confirm admission by phone before travelling.</p>
+          <p class="note">Adult program. Ask about continuing care and residential treatment when you register.</p>
+          <div class="contact"><a class="dial" href="tel:+14033886243" aria-label="Call Lethbridge Recovery Centre at 403-388-6243"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>403-388-6243</a><a href="https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1071055&amp;serviceAtFacilityID=1120128" aria-label="Program details for Lethbridge Recovery Centre">Program details</a></div>
+        </section>
+        <section class="place medical" aria-labelledby="centre-12" data-tags="akoka piikani">
+          <div class="location"><span>Brocket · Piikani Nation</span><b>Medical support</b></div>
+          <h3 id="centre-12">Akoka’tssini Medical Detox</h3>
+          <p class="address">Mental Wellness office, 1885 15 Avenue</p>
+          <p class="entry">Call Akoka’tssini Mental Wellness for the medical detox application. Confirm eligibility and where to go if you’re accepted.</p>
+          <p class="note">Aakom-Kiyii Health Services serves Piikani people and their families. Ask directly about off-reserve and non-member referrals.</p>
+          <div class="contact"><a class="dial" href="tel:+14039653919" aria-label="Call Akoka’tssini Medical Detox at 403-965-3919"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>403-965-3919</a><a href="https://aakomkiyiihealthservices.com/mental-wellness/" aria-label="Program details for Akoka’tssini Medical Detox">Program details</a></div>
+        </section></div>
+ 
+        </section>
+        <section class="zone" id="east-south" aria-labelledby="title-east-south">
+         <div class="zone-head"><h2 id="title-east-south">East &amp; southeast Alberta</h2><a href="#directory">All regions ↑</a></div>
+         <div class="places"><section class="place medical" aria-labelledby="centre-13" data-tags="">
+          <div class="location"><span>Medicine Hat</span><b>Medical support</b></div>
+          <h3 id="centre-13">Medicine Hat Recovery Centre</h3>
+          <p class="address">370 Kipling Street SE</p>
+          <p class="entry">Call to register or ask about a referral. Staff confirm admission by phone.</p>
+          <p class="note">Adult program. Ask what to bring and how to connect with ongoing care.</p>
+          <div class="contact"><a class="dial" href="tel:+14035299021" aria-label="Call Medicine Hat Recovery Centre at 403-529-9021"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>403-529-9021</a><a href="https://www.albertahealthservices.ca/findhealth/Service.aspx?serviceAtFacilityId=1110507" aria-label="Program details for Medicine Hat Recovery Centre">Program details</a></div>
+        </section>
+        <section class="place medical" aria-labelledby="centre-14" data-tags="">
+          <div class="location"><span>Blackfoot · near Lloydminster</span><b>Medical support</b></div>
+          <h3 id="centre-14">Thorpe Recovery Centre</h3>
+          <p class="address">21060 Tranquility Way</p>
+          <p class="entry">Medically supported detox typically lasts up to 14 days. Intakes run Monday to Friday, excluding public holidays. Call admissions about funding and a date.</p>
+          <p class="note">Ask about any private fees before you commit. If you also want residential treatment, ask about both applications.</p>
+          <div class="contact"><a class="dial" href="tel:+18778758890" aria-label="Call Thorpe Recovery Centre at 1-877-875-8890"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>1-877-875-8890</a><a href="https://thorperecoverycentre.org/medically-supported-detox/" aria-label="Program details for Thorpe Recovery Centre">Program details</a><a href="https://thorperecoverycentre.org/application-form/">Apply</a></div>
+        </section></div>
+         <aside class="print-only">
+          <h3>Before you make the drive</h3>
+          <p>Ask when to arrive, which door to use, what medications and ID to bring, what’s covered and whether you can book a bed. If you don’t have your health card, tell them when you call.</p>
+          <p>I’ve watched people complete a full intake and still get turned away. If you can, have someone on standby to pick you up and a safe place to regroup. Ask where else you can go today. Don’t wait if you need emergency care.</p>
+        </aside>
+        </section>
+        <section class="zone" id="north" aria-labelledby="title-north">
+         <div class="zone-head"><h2 id="title-north">Northern Alberta</h2><a href="#directory">All regions ↑</a></div>
+         <div class="places"><section class="place social" aria-labelledby="centre-16" data-tags="">
+          <div class="location"><span>Fort McMurray</span><b>Non-medical</b></div>
+          <h3 id="centre-16">Pastew Place</h3>
+          <p class="address">505 Sakitawaw Trail South</p>
+          <p class="entry">Call first to discuss whether supervised withdrawal with client care aides is appropriate for you.</p>
+          <p class="note">Staff monitor clients and can arrange hospital care. Ask about the day program and support while you wait for treatment.</p>
+          <div class="contact"><a class="dial" href="tel:+17807912525" aria-label="Call Pastew Place at 780-791-2525"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>780-791-2525</a><a href="https://pastewplace.ca/detox-program/" aria-label="Program details for Pastew Place">Program details</a></div>
+        </section>
+        <section class="place medical" aria-labelledby="centre-17" data-tags="">
+          <div class="location"><span>Grande Prairie</span><b>Medical support</b></div>
+          <h3 id="centre-17">Northern Addictions Centre</h3>
+          <p class="address">11333 106 Street</p>
+          <p class="entry">Call the detox line to arrange an intake time. Walk-ins are assessed as space allows. You can refer yourself.</p>
+          <p class="note">Ask about the separate residential treatment application if you’d like to stay for treatment.</p>
+          <div class="contact"><a class="dial" href="tel:+17805386303" aria-label="Call Northern Addictions Centre at 780-538-6303"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>780-538-6303</a><a href="https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1082765&amp;serviceAtFacilityID=1130096" aria-label="Program details for Northern Addictions Centre">Program details</a></div>
+        </section>
+        <section class="place social" aria-labelledby="centre-18" data-tags="mitaa">
+          <div class="location"><span>High Prairie</span><b>Non-medical</b></div>
+          <h3 id="centre-18">M.I.T.A.A. Detox Centre</h3>
+          <p class="address">5409 47 Street</p>
+          <p class="entry">Call the Métis Indian Town Alcohol Association about room, meals and supervision during withdrawal.</p>
+          <p class="note">This program is for people who can safely withdraw without medical care. If you’re unsure, get medical advice first.</p>
+          <div class="contact"><a class="dial" href="tel:+17805233372" aria-label="Call M.I.T.A.A. Detox Centre at 780-523-3372"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>780-523-3372</a><a href="https://www.albertahealthservices.ca/findhealth/service.aspx?Id=1060537&amp;facilityId=1025152" aria-label="Program details for M.I.T.A.A. Detox Centre">Program details</a></div>
+        </section>
+        <section class="place medical" aria-labelledby="centre-19" data-tags="rural">
+          <div class="location"><span>Swan Hills</span><b>Medical support</b></div>
+          <h3 id="centre-19">Swan Hills Detoxification Centre</h3>
+          <p class="address">Swan Hills Health Centre, 29 Freeman Drive</p>
+          <p class="entry">Ask for the detox nurse. The nurse gathers your information and a physician determines whether the program fits your needs.</p>
+          <p class="note">For Alberta residents 18 and older. Confirm there’s a bed before making the drive.</p>
+          <div class="contact"><a class="dial" href="tel:+17803337000" aria-label="Call Swan Hills Detoxification Centre at 780-333-7000"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>780-333-7000</a><a href="https://www.albertahealthservices.ca/findhealth/Service.aspx?serviceAtFacilityId=1129597" aria-label="Program details for Swan Hills Detoxification Centre">Program details</a></div>
+        </section>
+        <section class="place youth" aria-labelledby="centre-20" data-tags="">
+          <div class="location"><span>Grande Prairie</span><b>Youth · 12–18</b></div>
+          <h3 id="centre-20">Youth Detoxification &amp; Stabilization</h3>
+          <p class="address">Nordic Court, 10014 99 Street</p>
+          <p class="entry">Call to arrange a referral through an addiction counsellor. Confirm where the young person should go for admission.</p>
+          <p class="note">A 14-day social program for ages 12–18. Ask about family support and planning for the return home.</p>
+          <div class="contact"><a class="dial" href="tel:+17805385162" aria-label="Call Youth Detoxification &amp; Stabilization at 780-538-5162"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h5l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v5C11 22 2 13 3 3Z"/></svg>780-538-5162</a><a href="https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1060366&amp;serviceAtFacilityID=1115674" aria-label="Program details for Youth Detoxification &amp; Stabilization">Program details</a></div>
+        </section></div>
+         <aside class="print-only">
+          <h3>If treatment is a week out</h3>
+          <p>If you don’t trust your environment, or yourself, to stay sober until your intake date, say that. Ask about a recovery bed or a direct transfer. It’s not guaranteed, but if you’re on thin ice, it’s absolutely worth the conversation.</p>
+          <p>Ask the treatment centre about their substance-free requirements, testing and prescribed medications. Get a follow-up name, number and date before you leave detox.</p>
+          <p><strong>Opioids</strong> · Tolerance can drop and your previous amount can cause a fatal overdose. Ask about take-home naloxone. Call Alberta’s Virtual Opioid Dependency Program at <strong>1-844-383-7688</strong> daily from 8 a.m. to 8 p.m. to ask about same-day medication.</p>
+          <p>Reviewed December 2026 · Confirm details directly · recover-you.ca/resources-detox</p>
+        </aside>
+        </section></div>
+          </section>
+          <section id="why" class="v3-band reading">
+            <div class="v3-section v3-wrap">
+              <div class="v3-kicker">From my own time in detox</div>
+              <h2>What I wish I’d known</h2>
+              <p class="lead-in">Trying to get into treatment while you’re still using can feel like trying to merge onto a freeway on a tricycle.</p>
+              <p>Detox gives you somewhere to get through withdrawal, get some sleep, eat and start thinking straight. Some centres have nurses and doctors. Social detox offers a place to stay and people to check on you. If there’s any question about whether you can withdraw safely without medical care, get assessed first.</p>
+              <p>I wish I’d known this earlier. <strong>Detox isn’t just a holding tank. It’s where you can start building your next move with someone actually in your corner.</strong></p>
+              <div id="detox-accordion">
+                <section id="detox-Three">
+                  <h3>Before you make the drive</h3>
+                  <p>For a lot of walk-ins, showing up early means somewhere between 7 and 9 in the morning. Call first. If they take people day by day, call each morning and check on beds. If you can book a spot, ask how.</p>
+                  <ul>
+                    <li>“Can I come in today? What time do you start assessing people, and which door do I go to?”</li>
+                    <li>“Do I need a referral? What ID and medications should I bring?”</li>
+                    <li>“How long do people usually stay? If you can’t take me, where else can I go today?”</li>
+                  </ul>
+                  <p>Detox staff see people in crisis. You don’t have to be at your best to make that call. Be straight with them about how you’re doing. If you’re too sick for their unit, you may need the hospital first.</p>
+                </section>
+                <section id="detox-One">
+                  <h3>The reality most people aren’t told</h3>
+                  <p>Getting approved for treatment and actually getting admitted can be two different things. You can wait weeks for a bed, travel across the province and still have your admission delayed or denied when you get there.</p>
+                  <p>A requirement I ran into often was <strong>five to seven days substance-free</strong>. That varied by program. Some required detox first. Some tested for drugs and alcohol on arrival, with a urine screen, a breathalyzer or a separate urine test for alcohol.</p>
+                  <p>Ask the treatment centre exactly what they require, how they handle prescribed medications and what happens if you test positive. Get those answers before you leave home. Don’t try to meet an admission date by going through dangerous withdrawal on your own.</p>
+                </section>
+                <section id="detox-Four">
+                  <h3>Does detox cost money?</h3>
+                  <p>Publicly funded beds are often free to the person using them. Private centres may charge, and some have funded beds too. Ask what’s covered, including medications, and whether you need insurance or proof of eligibility.</p>
+                  <p>Bring your Alberta health card if you have it. If you only have the number, take that. If you have neither, tell them when you call and ask what other ID they’ll accept. <strong>Don’t let a missing card stop you from getting emergency help.</strong></p>
+                </section>
+                <section id="detox-Two">
+                  <h3>When the hospital comes first</h3>
+                  <p>If you’ve had seizures or severe complications during withdrawal before, tell a clinician right away. If you’re medically fragile, get assessed before trying to manage withdrawal. You can be stabilized in hospital and then work out a transfer to detox.</p>
+                  <p><strong>Severe shaking, a seizure, hallucinations, severe confusion, trouble breathing or an immediate risk of hurting yourself or someone else? Call <a href="tel:911">911</a>.</strong> Don’t wait for morning intake.</p>
+                </section>
+                <section id="opioids">
+                  <h3>On opioid withdrawal</h3>
+                  <p>I’ve watched more people than I can count go through withdrawal so severe it looked like their nervous system was tearing itself apart from the inside. It’s a level of physical suffering most people will never understand.</p>
+                  <p>Which is why this matters. Some centres can start opioid agonist treatment (OAT), including medications like Suboxone or methadone. <strong>Ask what they can start on day one.</strong> For some people, knowing there’s help for the withdrawal is the difference between walking through those doors and not going at all.</p>
+                  <p>Even if you don’t have a bed, you can call Alberta’s <a href="https://www.recoveryalberta.ca/page14106.aspx">Virtual Opioid Dependency Program</a> at <a href="tel:+18443837688">1-844-383-7688</a> any day from 8 a.m. to 8 p.m. and ask about starting medication the same day.</p>
+                  <p>After time away from opioids, your tolerance can drop. The amount you used before can cause a fatal overdose. Ask about take-home naloxone and follow-up care before you leave.</p>
+                </section>
+                <section>
+                  <h3>Use the time you’re in there</h3>
+                  <p>Ask for a social worker or case coordinator. Ask if they can check bed availability, forward your assessment and help you arrange a direct transfer. Find out how long stabilization might take and what needs to happen before treatment will admit you.</p>
+                  <p>If your intake is a week out and you don’t trust your environment, or yourself, to stay sober in the meantime, say that. Ask if you can stay until your intake date or move into a recovery bed. It’s not guaranteed, but it does happen. <strong>If you’re on thin ice, it’s absolutely worth the conversation.</strong></p>
+                  <p>Try to leave with an intake date. If you can’t, get a name, a number and a time to follow up. Figure out where you’re sleeping that night. That gap between detox and treatment can be brutal.</p>
+                </section>
+                <section>
+                  <h3>How you show up matters</h3>
+                  <p>You don’t have to be perfect. Detox is hard, and everyone there knows it. Staff are managing medical risk, limited beds and people in crisis. You don’t need to pretend everything’s fine, but honesty and basic respect go a long way.</p>
+                  <p>With other clients, things can get tense. Let the small stuff go when you can. You’ve got enough going on without making a hard situation harder than it needs to be.</p>
+                </section>
+                <section>
+                  <h3>If they turn you away</h3>
+                  <p>Almost every time I’ve been through detox, I’ve seen people turned away. Sometimes they don’t even explain why, which makes it worse. It can feel like the floor dropping out from under you. I know. It’s infuriating and demoralizing and it happens anyway.</p>
+                  <p>If you can, have someone on standby to pick you up and a safe place to regroup. Ask the staff what they recommend for today. Call another centre. If it’s safe to wait, ask when to try again. If it isn’t, get medical help now.</p>
+                  <p><strong>Detox shouldn’t be a numbers game, but it is. Keep going.</strong></p>
+                </section>
+              </div>
+            </div>
+          </section>
+          <section class="v3-wrap v3-section closing">
+            <h2>“I’m not as bad as these people. I don’t need to be here.”</h2>
             <div>
-              <strong>Some withdrawal can become a medical emergency.</strong>
-              <p>Seizures, delirium, hallucinations, severe confusion, suicidal thoughts, or dangerous alcohol or benzodiazepine withdrawal need emergency care. Call 911 or go to the nearest emergency department.</p>
+              <p>If you catch yourself doing that in detox, be careful. Denial can sound an awful lot like clarity when you’re looking for a reason to leave.</p>
+              <p>You were screened. You were admitted. You’re allowed to be there. <strong>Comparison is the thief of clarity.</strong></p>
+              <p>And if you’ve been there before? Every time you walk through those doors, you’re interrupting the trajectory.</p>
+              <p class="v3-punch">And those interruptions? They’re the first real signs of momentum.</p>
             </div>
-          </div>
-          <div class="panel-group accordion-event accordion-style3 margin-30px-top" data-active-icon="fa-angle-up" data-inactive-icon="fa-angle-down" id="detox-accordion">
-            <!-- ITEM 1 -->
-            <div class="panel panel-default">
-              <div class="panel-heading">
-                <a class="accordion-toggle" data-bs-toggle="collapse" href="#detox-One" aria-expanded="false" aria-controls="detox-One">
-                <div class="panel-title">
-                  <span class="ry-detox-toggle-icon" aria-hidden="true"><span></span></span> <span class="text-white-2 sm-w-80 d-inline-block">The Reality Most People Aren't Told</span> <i class="icon-angle-down text-white"></i>
-                </div></a>
-              </div>
-              <div class="panel-collapse collapse" id="detox-One">
-                <div class="panel-body">
-                  <strong>Detox centres are designed for people in crisis.</strong> You don’t need to arrive fully sober, but you do need to be medically stable enough for intake. If you’re unsure, call ahead or go to the hospital first.<br>
-                  <br>
-                  <strong>Treatment centres are different.</strong><br>
-                  <br>
-                  Many Alberta treatment programs require you to be <strong>already sober</strong> before intake, or to have completed detox beforehand. On arrival, you’ll typically complete:
-                  <ul class="margin-15px-top margin-15px-bottom">
-                    <li>A standard urine drug screen (tests for most substances, but <strong>not alcohol</strong>)</li>
-                    <li>An alcohol-specific test, either a breathalyzer or a urine test (often EtG, which can detect alcohol use for up to roughly 72 hours)</li>
-                  </ul>If you test positive for substances that shouldn't be in your system, some programs may delay or deny admission, even if:
-                  <ul class="margin-15px-top margin-15px-bottom">
-                    <li>You were already approved</li>
-                    <li>You waited weeks for a bed</li>
-                    <li>You traveled across the province to get there</li>
-                  </ul><strong>A requirement I encountered often:</strong> roughly 5 to 7 days substance-free. This varies by program, so always confirm ahead of time.<br>
-                  <br>
-                  <strong>Tip:</strong> Call each morning to check bed availability. Most detox units fill fast and spots open daily, although some do allow you to apply and book your space and I have listed them below.<br>
-                  <br>
-                  <strong class="text-deep-pink">Here's what most people aren't aware of:</strong> detox can actively help open the door to treatment. Most units have social workers or case coordinators whose job is to help you plan your next steps. They often partner directly with treatment programs, checking bed availability, forwarding your assessments, and in many cases arranging a direct transfer so you move from one door to the next without a gap in support.<br>
-                  <br>
-                  I wish I'd known this earlier. Detox isn't just a holding tank. It's where you can start building your next move with someone actually in your corner.<br>
-                  <br>
-                  <strong>This is why detox matters: it's the safe bridge between active use and treatment-ready.</strong>
-                </div>
-              </div>
-            </div><!-- ITEM 2 -->
-            <div class="panel panel-default">
-              <div class="panel-heading">
-                <a class="accordion-toggle" data-bs-toggle="collapse" href="#detox-Two" aria-expanded="false" aria-controls="detox-Two">
-                <div class="panel-title">
-                  <span class="ry-detox-toggle-icon" aria-hidden="true"><span></span></span> <span class="text-white-2 sm-w-80 d-inline-block">When Hospital Becomes Necessary</span> <i class="icon-angle-down text-white"></i>
-                </div></a>
-              </div>
-              <div class="panel-collapse collapse" id="detox-Two">
-                <div class="panel-body">
-                  Some withdrawal situations are <strong>medical emergencies</strong> requiring hospital intervention:
-                  <ul class="margin-15px-top margin-15px-bottom">
-                    <li>Severe alcohol withdrawal (seizures, delirium tremens)</li>
-                    <li>High benzodiazepine dependence</li>
-                    <li>History of complications during previous withdrawals</li>
-                    <li>Severe shaking, confusion, or hallucinations</li>
-                    <li>Suicidality or dangerous behavior</li>
-                  </ul><strong class="text-deep-pink">If you're experiencing severe shaking or confusion, or have a history of seizures during withdrawal, go directly to emergency. Don't wait for detox. This is a medical emergency.</strong><br>
-                  <br>
-                  Hospitals can hold someone temporarily when there's clear medical or safety risk. This isn't failure. It's appropriate triage. ER stabilization followed by detox is a legitimate and common pathway.<br>
-                  <br>
-                  <p class="text-medium"><strong>On opioid withdrawal:</strong> I've watched more people than I can count go through withdrawal so severe it looked like their nervous system was tearing itself apart from the inside. It's not an exaggeration. It's a level of physical suffering most people will never understand.</p>
-                  <p class="text-medium">Which is why this matters. <strong>Some Alberta detox centres can initiate Opioid Agonist Treatment (OAT), including Suboxone or methadone.</strong> You may not have to endure days of withdrawal sickness before help arrives. For many people, knowing this is the difference between walking through those doors and not going at all.</p>
-                  <p class="text-medium"><strong>ARC</strong> in Edmonton has published information about Suboxone initiation, and several other Alberta programs provide access to OAT. Services differ by site, so <strong>call ahead</strong> and ask what can be started on day one.</p>
-                </div>
-              </div>
-            </div><!-- ITEM 3 -->
-            <div class="panel panel-default">
-              <div class="panel-heading">
-                <a class="accordion-toggle" data-bs-toggle="collapse" href="#detox-Three" aria-expanded="false" aria-controls="detox-Three">
-                <div class="panel-title">
-                  <span class="ry-detox-toggle-icon" aria-hidden="true"><span></span></span> <span class="text-white-2 sm-w-80 d-inline-block">How to Navigate Detox Successfully</span> <i class="icon-angle-down text-white"></i>
-                </div></a>
-              </div>
-              <div class="panel-collapse collapse" id="detox-Three">
-                <div class="panel-body">
-                  <strong>1. Call ahead to confirm intake times and show up early, usually between 7 and 9 a.m.</strong> Beds fill fast. Early arrival matters.<br>
-                  <br>
-                  <strong>2. Detox expects people in crisis, not people at their best.</strong> If you're severely intoxicated or in dangerous withdrawal, call ahead or go to hospital first. They'll redirect you safely.<br>
-                  <br>
-                  <strong>3. Ask about your timeline.</strong> How long will stabilization take? What needs to clear before you can transfer to treatment?<br>
-                  <br>
-                  <strong>4. Use detox as a bridge if treatment is a week out.</strong> If your intake is coming up and you don't trust your environment, or yourself, to stay sober in the meantime, some centres may be able to hold you until your intake date. It’s not guaranteed, but it does happen. Call ahead and ask. If you're on thin ice, it’s absolutely worth the conversation.<br>
-                  <br>
-                  <strong>5. If medically fragile, go to hospital first.</strong> Let them stabilize you, then transfer to detox.<br>
-                  <br>
-                  <strong>6. Try to secure your treatment intake before leaving detox.</strong> The gap between detox and treatment is the highest-risk window for relapse. Ideally, you don’t leave without a date, but that’s not always possible. Beds fill and waitlists happen. This is where self-advocacy matters. The people who push, ask, and follow up tend to get through the door faster.<br>
-                  <br>
-                  <strong>7. How you show up matters with staff and with other clients.</strong> You don’t have to be perfect. Detox is hard, and everyone there knows it. But staying respectful and not adding extra friction can make a real difference in how things go for you. Staff are managing medical risk, limited beds, and people in crisis. They’re also good at reading people. You don’t need to pretend everything’s fine, but honesty and basic respect go a long way. With other clients, things can get tense. Let the small stuff go when you can, and keep your focus on why you’re there. Less conflict around you usually means a smoother stay. It’s not about being fake. It’s about not making a hard situation harder than it needs to be.<br>
-                  <br>
-                  <strong>8. Rejection happens, and it's brutal.</strong> Almost every time I've been through detox, I've seen people turned away, sometimes after waiting hours and completing a full intake. They triage on medical need and bed availability, and sometimes the reason isn't explained, which makes it worse. It can feel like the floor dropping out from under you. I know. It's infuriating and demoralizing and it happens anyway. If possible, have a backup plan: someone to pick you up, a safe place to regroup, a friend on standby. If you get turned away, try again the next day or call another centre. Beds open daily. Detox shouldn't be a numbers game, but it is. <strong>Keep going. Persistence is what gets people through the door.</strong>
-                </div>
-              </div>
-            </div><!-- ITEM 4 -->
-            <div class="panel panel-default">
-              <div class="panel-heading">
-                <a class="accordion-toggle" data-bs-toggle="collapse" href="#detox-Four" aria-expanded="false" aria-controls="detox-Four">
-                <div class="panel-title">
-                  <span class="ry-detox-toggle-icon" aria-hidden="true"><span></span></span> <span class="text-white-2 sm-w-80 d-inline-block">Does Detox Cost Money?</span> <i class="icon-angle-down text-white"></i>
-                </div></a>
-              </div>
-              <div class="panel-collapse collapse" id="detox-Four">
-                <div class="panel-body">
-                  <p class="text-medium"><strong>Short answer: public detox is generally free.</strong> AHS-operated medical detox units and many contracted community programs are publicly funded. Some private or nonprofit pathways have their own coverage rules or private-pay options, so confirm when you call.</p>
-                  <p class="text-medium"><strong>At publicly funded programs, coverage generally includes:</strong></p>
-                  <ul>
-                    <li>No admission fees</li>
-                    <li>No cost for nursing care or withdrawal medications</li>
-                    <li>No insurance required</li>
-                    <li>No financial screening</li>
-                  </ul>
-                  <p class="text-medium"><strong>Health Care Card:</strong> Most detox centres will ask for your Alberta Health Care number at intake.</p>
-                  <ul>
-                    <li><strong>Bring your card if you have it.</strong></li>
-                    <li>If you don't have the card, <strong>the number alone is enough</strong> for most intakes.</li>
-                    <li>If you don't have the number, <strong>call ahead and tell them.</strong> They may still admit you but will need to verify identity another way.</li>
-                    <li>In emergencies involving dangerous withdrawal or hospital transfer, <strong>lack of a card is not a barrier to care.</strong></li>
-                  </ul>
-                  <p></p>
-                  <p class="text-medium">A <strong>private treatment centre that operates its own medical detox</strong> may charge a fee. Some facilities also offer provincial funding for eligible clients alongside private-pay admission.</p>
-                  <p class="text-medium"><strong>If you're ever unsure, ask when you call.</strong> Staff can tell you whether the program is publicly funded, what ID you need, whether your health care number is required, and whether any cost applies.</p>
-                  <p class="text-medium">Bottom line: <strong>cost should never stop you from asking for help.</strong> Bring your health care number if you have it. Call ahead if you don't.</p>
-                </div>
-              </div>
+          </section>
+          <section class="v3-wrap" id="sources">
+            <details>
+              <summary>Sources &amp; review notes</summary>
+              <p>Reviewed December 2026. Each listing links to the provider or a public service directory. This isn’t a live bed count. Call to confirm intake, cost, eligibility and medical support before travelling. For Red Deer, <a href="https://ab.211.ca/record/1110048/">211 Alberta</a> and the provincial listing give different hours.</p>
+              <p>For medical guidance, see <a href="https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=ut3141">MyHealth Alberta on alcohol withdrawal</a> and Health Canada on <a href="https://www.canada.ca/en/health-canada/services/substance-use/controlled-illegal-drugs/benzodiazepines.html">benzodiazepines</a> and <a href="https://www.canada.ca/en/health-canada/services/opioids/opioids-use-disorder-treatment.html">opioid treatment and tolerance</a>.</p>
+              <p>This is my experience and a place to start. A clinician can help you decide what level of care is safe for you. If a listing has changed, please <a href="contact" data-url="recover-you.ca/contact">send me a correction</a>.</p>
+            </details>
+          </section>
+          <section id="where-next" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Planning your next step</div>
+              <h2><a href="resources-treatment-centres" data-url="recover-you.ca/resources-treatment-centres">Treatment centres in Alberta →</a></h2>
+              <div class="v3-actions"><a href="when-sobriety-feels-worse" data-url="recover-you.ca/when-sobriety-feels-worse">When Sobriety Feels Worse</a><a href="connection" data-url="recover-you.ca/connection">Connection</a><a href="start-here" data-url="recover-you.ca/start-here">Start Here</a><a href="resources" data-url="recover-you.ca/resources">Resources Hub</a><a href="#directory">Back to detox programs ↑</a></div>
             </div>
-          </div><!-- END ACCORDION -->
-          <p class="text-medium line-height-28 sm-line-height-26 margin-30px-top">For moderate to severe addiction, detox is often the first real step. It can feel intense. You'll be surrounded by people from all walks of life, each at a different point in their own journey.</p>
-          <p class="text-medium line-height-28 sm-line-height-26"><strong>If you find yourself thinking, "I'm not as bad as these people. I don't need to be here," that isn't clarity. That's denial, and it's the addiction talking, not you.</strong></p>
-          <p class="text-medium line-height-28 sm-line-height-26">If you were screened and admitted, <em>you are exactly where you need to be.</em> Comparison is the thief of clarity. Your journey is yours.</p>
-          <p class="text-medium line-height-28 sm-line-height-26">Detox isn't failure. It's movement. Most people who eventually find lasting stability pass through detox more than once before everything clicks. Every time you walk through those doors, you're interrupting the trajectory.</p>
-          <p class="text-medium line-height-28 sm-line-height-26"><strong>And those interruptions? They're the first real signs of momentum.</strong></p>
-          <p class="text-medium line-height-28 sm-line-height-26 margin-30px-top"><strong>Below you'll find detox and withdrawal management resources across Alberta, organized by region.</strong></p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="wow animate__fadeIn bg-light-gray ry-detox-directory">
-    <div class="container">
-      <!-- Title Block -->
-      <div class="row mb-5 justify-content-center">
-        <div class="col-12 col-lg-7 text-center margin-100px-bottom sm-margin-40px-bottom">
-          <div class="position-relative overflow-hidden w-100 bg-white box-shadow-large border-radius-6">
-            <div class="col text-center d-flex align-items-center last-paragraph-no-margin wow animate__fadeInRight p-0">
-              <div class="padding-fifteen-all md-padding-50px-all sm-padding-30px-all w-100">
-                <h3 class="text-extra-dark-gray alt-font letter-spacing-minus-3 mb-0">Detox &amp; Withdrawal Management <strong class="text-deep-pink">Resources in Alberta</strong></h3>
-                <p class="text-medium margin-15px-top mb-0">Short-stay, medically supported withdrawal services to help you bridge from active use to treatment.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div><!-- Intro Block -->
-      <div class="row mb-5 justify-content-center ry-detox-list-intro">
-        <div class="col-12 col-lg-10">
-          <div class="bg-white padding-40px-all sm-padding-30px-all last-paragraph-no-margin box-shadow-large border-radius-6">
-            <h5 class="alt-font text-extra-dark-gray"><strong>How to Use This List</strong></h5>
-            <p class="text-medium">These are short-stay <strong>detox and withdrawal management</strong> programs across Alberta. Most stays are 5 to 14 days and are focused on medical stabilization, not long-term treatment. Where a program is social detox rather than full medical detox, that distinction is noted. It matters if you have a complex withdrawal history. Many of these centres can also help you connect directly to treatment programs, social workers, or follow-up care.</p>
-            <p class="text-medium">The information here is based on <strong>publicly available sources</strong>. If certain details appear on one centre but not another, they were not clearly available at the time of review. That does not necessarily mean the service isn’t offered. Some listings, particularly AHS-operated facilities, may appear lighter in detail. This reflects what is publicly provided, not the quality or scope of care.</p>
-            <p class="text-medium">Not all programs operate on a strict <strong>first-come, first-served</strong> basis. Some allow you to <strong>call ahead and book an intake</strong>, which can significantly reduce the stress and uncertainty of showing up without a confirmed spot. Always ask what options are available when you call.</p>
-            <p class="text-medium">This list is organized by region. <strong>Always call ahead</strong> to confirm intake times, bed availability, and current admission requirements. If you’re experiencing seizures, delirium, hallucinations, extreme confusion, suicidality, or other severe withdrawal symptoms, go to <strong>emergency</strong> first.</p>
-            <p class="text-medium">The goal here is simple. <strong>Help you make informed decisions, not rushed ones.</strong></p>
-            <p class="ry-detox-reviewed"><strong>Service details reviewed August 2026.</strong> Intake rules, program capacity, and bed availability can change. Confirm directly before travelling.</p>
-          </div>
-        </div>
-      </div>
-      <div class="row mb-5 justify-content-center ry-detox-zone-nav">
-        <div class="col-12 col-lg-10">
-          <div class="bg-white padding-25px-all sm-padding-20px-all box-shadow-large border-radius-6">
-            <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-center margin-15px-bottom">
-              <h5 class="alt-font text-extra-dark-gray margin-0"><strong>Jump to a Zone</strong></h5>
-            </div>
-            <div class="zone-jump">
-              <a class="zone-pill" href="#calgary">Calgary</a> <a class="zone-pill" href="#edmonton">Edmonton</a> <a class="zone-pill" href="#central">Central</a> <a class="zone-pill" href="#southern">South</a> <a class="zone-pill" href="#east-south">Southeast</a> <a class="zone-pill" href="#north">North</a>
-            </div>
-          </div>
-        </div>
-      </div><!-- CALGARY REGION -->
-      <div class="row mb-4 justify-content-center ry-detox-region" id="calgary">
-        <div class="col-12 col-lg-10">
-          <div class="bg-white padding-40px-all sm-padding-30px-all last-paragraph-no-margin box-shadow-large border-radius-6">
-            <h5 class="alt-font text-extra-dark-gray"><strong>Calgary Region</strong></h5>
-            <p class="section-label"><strong>Adult Detox</strong></p>
-            <ul class="list-style-1 ps-3">
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Renfrew Recovery Centre</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Calgary</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical Detox (24/7 nursing, locked unit)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                1611 Remington Road NE, Calgary, AB T2E 5K6</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Call ahead recommended; admissions typically <strong>7:00–8:00 AM daily</strong></p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Alcohol, benzodiazepine, opioid, or medically complex withdrawal</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Typically <strong>5–8 days</strong></p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:4032973337"><i class="icon-phone margin-5px-right"></i> Call (24h)</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.albertahealthservices.ca/services/renfrewrecoverycentre.aspx" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a> <!-- Brochure -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.albertahealthservices.ca/assets/programs/ps-rrc-client-brochure.pdf" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Brochure</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Tobacco-free site (nicotine replacement available).</p>
-              </li>
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Alpha House Detox</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Calgary</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medically Supported Withdrawal</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                203 15 Ave SE, Calgary, AB T2G 1G4</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Call ahead or <strong>walk in for assessment</strong></p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Mild to moderate withdrawal, or individuals needing flexible / lower-barrier access</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Typically <strong>5–7 days</strong></p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:4032347388"><i class="icon-phone margin-5px-right"></i> Call (Ext. 2)</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://alphahousecalgary.com/how-we-help/detox-program/" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a> <!-- Brochure -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://alphahousecalgary.com/alpha-house-society-brochure-2025/" rel="noopener" target="_blank"><i class="icon-file-text margin-5px-right"></i> Brochure</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Includes <strong>42 detox beds</strong> with access to opioid replacement therapy and connections to continuing care.</p>
-              </li>
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Calgary Drop-In Centre – Withdrawal Management</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Calgary</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical + Social Withdrawal Management</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                1 Dermot Baldwin Way SE, Calgary, AB T2G 0P8</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Walk-in triage <strong>7:00 AM daily</strong> (arrive by 6:30 AM if first time); <strong>no referral required</strong>. Or call ahead.</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Mild to moderate withdrawal, or individuals needing <strong>medical support with access to housing and social services</strong></p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Typically <strong>5–10 days</strong></p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>After Detox:</strong><br>
-                Clients may be able to move into the on-site <strong>Recovery Transition Program</strong> for up to 3 months. It is a pre-treatment bridge that can keep you stable and supported while you wait for a treatment bed. It is <strong>not a full residential treatment centre</strong>, but you stay in the same building.</p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:4036998236"><i class="icon-phone margin-5px-right"></i> Call</a> <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://calgarydropin.ca/recovery-oriented-system-of-care/" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">24/7 nursing support with physician access. Program includes counselling, opioid replacement therapy (OAT), and connections to housing and ongoing care services.</p>
-              </li>
-            </ul>
-            <p class="section-label"><strong>Youth Detox (12–18)</strong></p>
-            <ul class="list-style-1 ps-3">
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Recovery, Stabilization &amp; Detox (RSD) – Youth Services Centre</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Calgary</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Youth Detox + Stabilization (Medical + Psychosocial)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                1005 17 Street NW, Calgary, AB T2N 2E5</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Coordinated through AHS Youth Addiction &amp; Mental Health Services (call ahead recommended)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Youth (12–18) requiring short-term withdrawal support with <strong>mental health stabilization and transition planning</strong></p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Up to <strong>~14 days</strong></p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:4032974664"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.albertahealthservices.ca/findhealth/Service.aspx?serviceAtFacilityId=1093630" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Short-term program combining withdrawal management with counselling, family involvement, and planning for ongoing treatment.</p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div><!-- EDMONTON REGION -->
-      <div class="row mb-4 justify-content-center ry-detox-region" id="edmonton">
-        <div class="col-12 col-lg-10">
-          <div class="bg-light-gray padding-40px-all sm-padding-30px-all last-paragraph-no-margin box-shadow-large border-radius-6">
-            <h5 class="alt-font text-extra-dark-gray"><strong>Edmonton Region</strong></h5>
-            <p class="section-label"><strong>Adult Detox</strong></p>
-            <ul class="list-style-1 ps-3">
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Addiction Recovery Centre (ARC)</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Edmonton</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical Detox (hospital-based)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                Building 12, Alberta Hospital Edmonton<br>
-                17480 Fort Road NW, Edmonton, AB T5Y 6A8</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Call ahead or attend <strong>walk-in triage (10:00–11:00 AM daily)</strong></p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Moderate to severe withdrawal, including <strong>medically complex or co-occurring mental health needs</strong></p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Short-term (varies; not clearly specified by AHS)</p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:7803425900"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1071286&amp;serviceAtFacilityID=1132502" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Hospital-based withdrawal management with 24/7 nursing support and physician involvement.</p>
-              </li>
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> George Spady Society – Aurora Centre</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Edmonton (West)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical Detox + Post-Detox Stabilization</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                15625 Stony Plain Road NW, Edmonton, AB T5P 3Z3</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Walk-in triage <strong>8:30–9:30 AM daily (southwest entrance)</strong><br>
-                Call ahead for intake or remote referral options</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Mild to moderate withdrawal with need for <strong>ongoing stabilization or transition support</strong></p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Detox typically short-term; <strong>additional stay available through post-detox recovery beds</strong></p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:7804248335"><i class="icon-phone margin-5px-right"></i> Call (Ext. 1)</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.gspady.org/medical-detox" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">41 medically supported detox beds and 19 post-detox recovery beds. Located at the Aurora Centre (not the downtown George Spady shelter).</p>
-              </li>
-            </ul>
-            <p class="section-label"><strong>Youth Detox (12–18)</strong></p>
-            <ul class="list-style-1 ps-3">
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Edmonton Youth Stabilization Program</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Edmonton (Alberta Hospital Campus)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Youth Detox + Stabilization (Medical + Psychosocial)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                Unit 82A, Alberta Hospital Edmonton<br>
-                17480 Fort Road NW, Edmonton, AB T5Y 6A8</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Coordinated through AHS Youth Addiction &amp; Mental Health Services (call ahead recommended)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Youth (12–18) with <strong>substance use and co-occurring mental health concerns</strong> requiring short-term stabilization</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Approximately <strong>10 days</strong></p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:7803425779"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1060363&amp;serviceAtFacilityID=1134505" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Short-term program combining withdrawal support, assessment, and treatment planning, with family involvement where appropriate.</p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div><!-- CENTRAL ALBERTA -->
-      <div class="row mb-4 justify-content-center ry-detox-region" id="central">
-        <div class="col-12 col-lg-10">
-          <div class="bg-white padding-40px-all sm-padding-30px-all last-paragraph-no-margin box-shadow-large border-radius-6">
-            <h5 class="alt-font text-extra-dark-gray"><strong>Central Alberta</strong></h5>
-            <p class="section-label"><strong>Adult Detox</strong></p>
-            <ul class="list-style-1 ps-3">
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Safe Harbour Society – Medically Supported Detox</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Red Deer</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical Detox (24/7 support)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                5246 53 Ave, Red Deer, AB T4N 5K2</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Attend in person at <strong>8:30 AM daily</strong> for intake (self-referral accepted)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Adults (18+) requiring <strong>medically supported withdrawal</strong> with access to ongoing recovery and housing supports</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Typically <strong>5–7 days</strong></p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:4033470181"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://safeharboursociety.org/medically-supported-detox/" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Free, voluntary program with nursing, physician, and case management support. Referrals accepted from individuals, family, and community providers.</p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div><!-- SOUTHERN ALBERTA -->
-      <div class="row mb-4 justify-content-center ry-detox-region" id="southern">
-        <div class="col-12 col-lg-10">
-          <div class="bg-light-gray padding-40px-all sm-padding-30px-all last-paragraph-no-margin box-shadow-large border-radius-6">
-            <h5 class="alt-font text-extra-dark-gray"><strong>Southern Alberta</strong></h5>
-            <p class="section-label"><strong>Adult Detox</strong></p>
-            <ul class="list-style-1 ps-3">
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Foothills Detox Centre</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Fort Macleod (Southern Alberta)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical Detox (structured residential)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                810 18 Street, Fort Macleod, AB T0L 0Z0</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                <strong>Call for screening</strong>; admission is scheduled after approval (not first-come, first-served)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Adults (18+) seeking <strong>planned admission</strong> to detox without daily intake competition</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Generally <strong>7–10 days</strong></p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:4035534466"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.foothillscentre.ca/" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Admission requires a phone interview. Program includes structured daily participation and group sessions during stay.</p>
-              </li>
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Lethbridge Recovery Centre – Detox</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Lethbridge</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical Detox (hospital-based)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                960 19 Street S, Lethbridge, AB T1J 1W5</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Call ahead or referral required; admission coordinated through AHS</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Adults (18+) requiring <strong>medically supported withdrawal</strong></p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Short-term (not clearly specified by AHS)</p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:4033886243"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1071055&amp;serviceAtFacilityID=1120128" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">24/7 service providing withdrawal management with connection to bed-based treatment and ongoing care through AHS.</p>
-              </li>
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Akoka’tssini Medical Detox</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Brocket / Piikani Nation</p>
+          </section>
+        </article>
 
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical Detox</p>
-
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                1885 15 Avenue, Brocket, AB</p>
-
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                A medical detox application is required. Call Mental Wellness to confirm admission criteria and bed availability.</p>
-
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Piikani members and families requiring <strong>medically supported withdrawal</strong>, especially those seeking culturally grounded and community-connected recovery support</p>
-
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Eligibility Note:</strong><br>
-                Public information suggests the service is <strong>Piikani-focused</strong>, with Aakom-Kiyii Health Services describing its broader health services as serving the <strong>Piikani people and their families</strong>. Confirm directly whether the detox accepts non-Piikani, non-Indigenous, or off-reserve referrals.</p>
-
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Short-term detox stay <span class="opacity-7">(not clearly specified publicly)</span></p>
-
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                  <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:4039653919"><i class="icon-phone margin-5px-right"></i> Call Mental Wellness</a>
-                  <!-- Website -->
-                  <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://aakomkiyiihealthservices.com/" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Operated through Aakom-Kiyii Health Services and Akoka’tssini Mental Wellness for Piikani members and their families. Confirm eligibility and intake requirements directly.</p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div><!-- EASTERN / SOUTHEASTERN ALBERTA -->
-      <div class="row mb-4 justify-content-center ry-detox-region" id="east-south">
-        <div class="col-12 col-lg-10">
-          <div class="bg-white padding-40px-all sm-padding-30px-all last-paragraph-no-margin box-shadow-large border-radius-6">
-            <h5 class="alt-font text-extra-dark-gray"><strong>Eastern &amp; Southeastern Alberta</strong></h5>
-            <ul class="list-style-1 ps-3">
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Medicine Hat Recovery Centre – Detox</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Medicine Hat</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical Detox (hospital-based)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                370 Kipling Street SE, Medicine Hat, AB T1A 1Y6</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Call ahead or referral required; admission coordinated through AHS</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Adults (18+) requiring <strong>medically supported withdrawal</strong></p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Short-term (not clearly specified by AHS)</p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:4035299021"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.albertahealthservices.ca/findhealth/Service.aspx?serviceAtFacilityId=1110507" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">24/7 withdrawal management service with connection to bed-based treatment and ongoing care through AHS.</p>
-              </li>
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Thorpe Recovery Centre – Medically Supported Detox</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Blackfoot (near Lloydminster)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical Detox + Residential Treatment (integrated)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                21060 Tranquility Way, Blackfoot, AB T0B 0L0</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                <strong>Application required</strong>; admissions scheduled Monday–Friday (8:30 AM – 4:30 PM)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Individuals seeking <strong>detox with direct transition into residential treatment</strong></p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Detox is typically <strong>up to 14 days</strong>, with an option to apply for a separate <strong>56-day residential program</strong></p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:18778758890"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://thorperecoverycentre.org/medically-supported-detox/" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a> <!-- Apply -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="https://thorperecoverycentre.org/application-form/" rel="noopener" target="_blank"><i class="icon-pencil-square-o margin-5px-right"></i> Apply</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Provincial funding may be available for qualifying Alberta and Saskatchewan clients. Private-pay options are also available. Confirm coverage during intake.</p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div><!-- NORTHERN ALBERTA -->
-      <div class="row mb-5 justify-content-center ry-detox-region" id="north">
-        <div class="col-12 col-lg-10">
-          <div class="bg-light-gray padding-40px-all sm-padding-30px-all last-paragraph-no-margin box-shadow-large border-radius-6">
-            <h5 class="alt-font text-extra-dark-gray"><strong>Northern Alberta</strong></h5>
-            <p class="section-label"><strong>Adult Detox</strong></p>
-            <ul class="list-style-1 ps-3">
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Pastew Place Detox Centre</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Fort McMurray</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Social Detox / Supervised Withdrawal Support</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                505 Sakitawaw Trail South, Fort McMurray, AB</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Open <strong>24/7</strong>; call ahead recommended</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Individuals needing a <strong>supervised, non-medical withdrawal setting</strong> with support connecting to day programming, treatment, and community services</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Not clearly specified</p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:7807912525"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://pastewplace.ca/detox-program/" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Pastew Place describes ongoing assessment and monitoring by Client Care Aides during withdrawal. If medical needs arise, staff coordinate with paramedics and hospital transfer as needed.</p>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8"><strong>Important access note:</strong><br>
-                This is <strong>not a medical detox unit</strong>. Individuals with severe alcohol or benzodiazepine withdrawal risk, seizure history, hallucinations, or other complex medical concerns should confirm whether this is the right level of care before attending.</p>
-              </li>
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Northern Addictions Centre (Grande Prairie)</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Grande Prairie</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical Detox + Short-Term Residential Treatment (AHS)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                11333 106 Street, Grande Prairie, AB T8V 6T7</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Call ahead recommended; <strong>walk-in and scheduled admissions</strong> based on bed availability</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Individuals needing <strong>medical detox with 24-hour nursing support</strong> and access to next-step residential treatment within the same facility</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Short-term. Duration is based on clinical need. Residential treatment is a separate service and requires an application.</p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:7805386303"><i class="icon-phone margin-5px-right"></i> Call Detox</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1082765&amp;serviceAtFacilityID=1130096" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Provides <strong>24/7 medically supported detox</strong> with nursing staff and physician oversight, including assessment, stabilization, and referral to further services.</p>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Residential treatment requires a <strong>completed application and medical clearance</strong>. Entry is not automatically immediate from detox.</p>
-              </li>
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> M.I.T.A.A. Detox Centre</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                High Prairie</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Social Detox / Supervised Withdrawal Support</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                5409 47 Street, High Prairie, AB T0G 1E0</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Open <strong>24/7</strong>; call ahead recommended</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Individuals able to safely withdraw in a <strong>non-medical setting</strong> who need a supervised environment with room and board</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Short-term (not clearly specified)</p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:7805233372"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1060537&amp;serviceAtFacilityID=1094031" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Provides room, board, and supervision for individuals who are intoxicated or in withdrawal. Clients must be physically and mentally able to manage withdrawal without medical support.</p>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8"><strong>Important access note:</strong><br>
-                This is <strong>not a medical detox unit</strong>. Individuals with a history of severe alcohol or benzodiazepine withdrawal, seizures, or other medical risks should confirm appropriate level of care before attending.</p>
-              </li>
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Swan Hills Detoxification Centre</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Swan Hills</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Medical Detox (hospital-based, limited capacity)</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                Swan Hills Health Centre, 29 Freeman Drive, Swan Hills, AB T0G 2C0</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Call the detox nurse. Admission requires physician approval and depends on bed availability.</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Individuals in <strong>rural or remote areas</strong> needing medically supervised withdrawal with local access</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Short-term (not clearly specified)</p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:7803337000"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.albertahealthservices.ca/findhealth/Service.aspx?serviceAtFacilityId=1129597" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">A small, medically supervised service for Alberta adults. Capacity is limited, so call before travelling.</p>
-              </li>
-            </ul>
-            <p class="section-label"><strong>Youth Detox (12–18)</strong></p>
-            <ul class="list-style-1 ps-3">
-              <li class="margin-25px-bottom alt-font">
-                <strong class="text-large text-extra-dark-gray"><span class="text-deep-pink">//</span> Youth Detoxification &amp; Stabilization – Grande Prairie</strong>
-                <p class="text-medium text-extra-dark-gray"><br>
-                Grande Prairie</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Type:</strong> Youth Residential Detox &amp; Stabilization</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Address:</strong><br>
-                10014 99 Street, Grande Prairie, AB T8V 3N4</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Access:</strong><br>
-                Coordinated through AHS; referral or intake call required</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Best for:</strong><br>
-                Youth (12–18) requiring <strong>short-term stabilization</strong> for substance use and/or mental health concerns</p>
-                <p class="text-medium margin-10px-top margin-10px-bottom"><strong>Length of Stay:</strong><br>
-                Approximately <strong>14 days</strong></p>
-                <div class="margin-15px-top d-flex flex-wrap gap-10">
-                  <!-- Call -->
-                   <a class="btn btn-small btn-deep-pink font-weight-600" href="tel:7805385162"><i class="icon-phone margin-5px-right"></i> Call</a> <!-- Website -->
-                   <a class="btn btn-small btn-transparent-deep-pink font-weight-600" href="https://www.albertahealthservices.ca/findhealth/Service.aspx?id=1060366&amp;serviceAtFacilityID=1115674" rel="noopener" target="_blank"><i class="icon-globe margin-5px-right"></i> Website</a>
-                </div>
-                <p class="text-small text-medium-gray margin-10px-top alt-font opacity-8">Structured residential program combining withdrawal support, counselling, and assessment, with focus on transition planning, family involvement, and connection to ongoing care.</p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="ry-detox-sources" id="sources">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-12 col-lg-10">
-          <span class="ry-section-eyebrow"><i>//</i> Sources + Review Notes</span>
-          <div class="ry-detox-sources__panel">
-            <p>Each listing links to the official AHS directory page or the provider's current program page used to verify the details above. Public information is not always complete, and intake practices can change faster than a website.</p>
-            <ul>
-              <li><strong>Reviewed:</strong> August 2026</li>
-              <li><strong>Always confirm:</strong> intake time, bed availability, eligibility, cost, and the level of medical support before travelling</li>
-              <li><strong>Emergency care:</strong> call 911 or go to the nearest emergency department for severe or dangerous withdrawal</li>
-            </ul>
-            <p class="ry-detox-sources__note">This directory is practical guidance, not a substitute for medical assessment. If a provider gives you information that differs from this page, follow the provider's current instructions and please consider sending the correction through the contact page.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section id="where-next">
-    <div class="container sk__py-l">
-      <div class="row justify-content-center text-center">
-        <div class="col-12 col-lg-9">
-          <h2 class="ry-band-title">Where to Next?</h2>
-          <p class="ry-lede">Detox creates the opening. The next step is understanding what may surface and choosing support for the work that follows.</p>
-        </div>
-      </div>
-      <div class="row justify-content-center">
-        <div class="col-12 col-lg-11">
-          <div class="ry-next-grid">
-            <a class="ry-next-card ry-next-card--up" href="when-sobriety-feels-worse">
-              <span class="ry-next-card__label">Up Next</span>
-              <div class="ry-next-card__title">When Sobriety Feels Worse</div>
-              <p>Why early sobriety can feel destabilizing, and what may be happening beneath the surface.</p>
-              <span class="ry-next-card__arrow">Read &rarr;</span>
-            </a>
-            <a class="ry-next-card" href="connection">
-              <span class="ry-next-card__label">Rebuild</span>
-              <div class="ry-next-card__title">Connection</div>
-              <p>Why safe connection matters in recovery and how it helps regulate what isolation cannot.</p>
-              <span class="ry-next-card__arrow">Read &rarr;</span>
-            </a>
-            <a class="ry-next-card" href="start-here">
-              <span class="ry-next-card__label">Orient</span>
-              <div class="ry-next-card__title">Start Here</div>
-              <p>A clear route through the core ideas, especially if the site feels like too much at once.</p>
-              <span class="ry-next-card__arrow">Read &rarr;</span>
-            </a>
-            <a class="ry-next-card" href="resources">
-              <span class="ry-next-card__label">Return</span>
-              <div class="ry-next-card__title">All Recovery Resources</div>
-              <p>Step back to the full resource map and choose the need that is most urgent now.</p>
-              <span class="ry-next-card__arrow">View the resource hub &rarr;</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>        <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
+        <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
-            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
-            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
           </div></div>
         </section>
 
@@ -1001,7 +818,7 @@
                 <a href="sitemap">Site Map</a>
               </div>
               <div class="col-lg-4 mb-3 mb-lg-0 text-center">
-                <span class="ry-footer-copy">&copy; 2025 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
+                <span class="ry-footer-copy">&copy; 2025–2026 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
               </div>
               <div class="col-lg-4 text-lg-end">
                 <span class="ry-footer-copy">Calgary, Alberta</span>
@@ -1027,9 +844,10 @@
         <button type="button" class="privacy-modal__close" aria-label="Close privacy policy" data-close-policy="">&times;</button>
       </div>
       <div class="privacy-modal__body">
-        <p><strong>Last updated:</strong> March 2026</p>
+        <p><strong>Last updated:</strong> December 2026</p>
         <p>If you reach out through the contact form, I'll collect your name, email, and message &mdash; nothing more. That information is used only to get back to you. It's not shared, sold, or used for anything else.</p>
-        <p>This site uses two analytics tools to help me understand how people find and use it. Google Analytics is only active if you choose to allow analytics cookies. Netlify Web Analytics runs quietly in the background using general server data &mdash; no cookies, no individual tracking.</p>
+        <p>I use Fathom Analytics to see how people find and use this site. Fathom runs without analytics cookies. My hosting provider, Netlify, may also compile traffic statistics from server logs through Netlify Web Analytics.</p>
+        <p>Google Analytics loads with analytics cookies turned off by default. If you decline, Google can still receive measurements without those cookies. If you accept, Google can also use analytics cookies.</p>
         <p>A few third-party services help keep the site running &mdash; things like hosting and the contact form. Some of these are based outside Canada, so your information may be processed there. I've chosen providers I trust, but I want you to know.</p>
         <p>Please don't share anything urgent or crisis-related through the contact form &mdash; it's not monitored in real time. If you're in immediate distress, please reach out to a crisis line or emergency services.</p>
         <p>Questions about this policy, or want to see or correct something I have about you? You can reach me through the contact page &mdash; I'm happy to help.</p>
@@ -1041,7 +859,7 @@
   <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent banner" aria-live="polite">
     <div class="cookie-banner-inner">
       <p class="cookie-banner-text">
-        <strong>Optional analytics:</strong> I use optional analytics to understand how people use the site, where pages lose people, and what needs improvement. You can decline and still use the site normally. If you decline, I may ask again later in case your preferences change.
+        <strong>Analytics cookies</strong> · Can Google Analytics use cookies to help me understand how people use this site? You can decline and still use the site normally. Cookieless analytics can still run either way. I may ask again later.
       </p>
       <div class="cookie-banner-actions">
         <button id="cookie-decline" class="cookie-btn cookie-btn-decline" type="button">Decline</button>
@@ -1067,160 +885,81 @@
 
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
-
-  <!-- Subtle visual atmosphere used behind the opening section -->
-  <script src="assets/js/ry-ash.js"></script>
-
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.getElementById('page-hero');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+    (() => {
+      const root = document.querySelector('.detox');
+      const input = root.querySelector('#query');
+      const youth = root.querySelector('#youth');
+      const status = root.querySelector('#status');
+      const clear = root.querySelector('#clear');
+      const zones = [...root.querySelectorAll('.zone')];
+      const normalize = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’'.]/g,'')
+        .replace(/\bft\b/g,'fort').replace(/\bgrande?\s+praire\b/g,'grande prairie')
+        .replace(/\bcenter\b/g,'centre').replace(/[^a-z0-9]+/g,' ').trim();
+      const items = [...root.querySelectorAll('.place')].map(el => {
+        const region = el.closest('.zone').querySelector('h2').textContent;
+        const text = ['.location span','.location b','h3','.address'].map(s => el.querySelector(s).textContent).join(' ');
+        return {el, label:normalize(region+' '+text+' '+el.dataset.tags)};
       });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
+      function filter() {
+        const onlyYouth = youth.getAttribute('aria-pressed') === 'true';
+        const query = normalize(input.value).split(' ').filter(w => !/^(detox|centre|centres|in|ab|alberta|programs?|services?)$/.test(w));
+        let count = 0;
+        for (const {el,label} of items) {
+          el.hidden = (onlyYouth && !el.classList.contains('youth')) || !query.every(t => label.includes(t));
+          if (!el.hidden) count++;
         }
+        zones.forEach(zone => zone.hidden = !zone.querySelector('.place:not([hidden])'));
+        clear.hidden = !input.value && !onlyYouth;
+        root.classList.toggle('filtered',!clear.hidden);
+        status.textContent = count ? count + (count === 1 ? ' program' : ' programs') :
+          'No matches. Try another city or clear the filters.';
+        if (window.ScrollTrigger) window.ScrollTrigger.refresh();
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
+      function reset() {
+        input.value = '';
+        youth.setAttribute('aria-pressed','false');
+        filter();
+      }
+      input.addEventListener('input',filter);
+      input.addEventListener('keydown',e => {
+        if (e.key === 'Escape') { e.preventDefault(); reset(); }
+        if (e.key === 'Enter' && !e.isComposing) {
+          e.preventDefault();
+          const first = root.querySelector('.place:not([hidden]) h3');
+          if (first) { first.tabIndex=-1; first.focus(); }
+        }
+      });
+      clear.addEventListener('click',() => { reset(); input.focus(); });
+      youth.addEventListener('click',() => {
+        youth.setAttribute('aria-pressed',String(youth.getAttribute('aria-pressed') !== 'true'));
+        filter();
+      });
+      root.addEventListener('click',e => {
+        const jump = e.target.closest('a[href^="#"]');
+        if (!jump || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        const target = document.getElementById(jump.hash.slice(1));
+        if (!target) return;
+        if (!clear.hidden && (jump.hash === '#directory' || jump.closest('.regions'))) reset();
+        // Use native fragment navigation after filters change the directory height.
+        // This also keeps region links in browser history and honours scroll margins.
+        target.tabIndex = -1;
+        e.stopPropagation();
+      },true);
+      root.querySelector('.search').hidden=false;
+      root.querySelector('.filters').hidden=false;
+      window.addEventListener('pageshow',() => {
+        if (zones.some(z => location.hash === '#'+z.id)) reset();
+        else filter();
+      });
+      window.addEventListener('hashchange',() => {
+        const target = zones.find(z => location.hash === '#'+z.id);
+        if (target && target.hidden) { reset(); target.scrollIntoView(); }
+      });
+      filter();
     })();
   </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
-
   <script>
     /* Privacy policy modal */
     (function () {

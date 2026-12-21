@@ -16,21 +16,21 @@
   <title>Prominent Voices in Trauma &amp; Addiction | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
   <meta name="description" content="Fourteen clinicians, researchers, and thinkers whose work helped shape Recover-You across trauma, addiction, attachment, neuroscience, and recovery.">
   <meta name="keywords" content="trauma experts, addiction researchers, trauma clinicians, neuroscience and recovery, prominent trauma voices, Recover-You influences">
 
   <meta property="og:title" content="Prominent Voices in Trauma &amp; Addiction">
   <meta property="og:description" content="The clinicians, researchers, and thinkers whose work helped connect trauma, addiction, attachment, neuroscience, and recovery.">
-  <meta property="og:image" content="images/webp/resource-hero-bg-2.webp">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/resource-hero-bg-2.webp">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://recover-you.ca/resources-prominent-voices">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Prominent Voices in Trauma &amp; Addiction | Recover-You">
   <meta name="twitter:description" content="Fourteen influential voices across trauma, addiction, attachment, neuroscience, and recovery.">
-  <meta name="twitter:image" content="images/webp/resource-hero-bg-2.webp">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/resource-hero-bg-2.webp">
 
   <link rel="canonical" href="https://recover-you.ca/resources-prominent-voices">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,10 +59,121 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Resources page layer -->
-  <link href="assets/css/ry-resources.css" rel="stylesheet">
-  <!-- Prominent voices page layer -->
-  <link href="assets/css/ry-prominent-voices.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .voices .mic { display:block; width:100%; height:auto }
+    .voices .profile { display:grid; grid-template-columns:32% 1fr; gap:7% }
+    .voices .background { grid-column:1; grid-row:1 }
+    .voices .story { grid-column:2; grid-row:1 }
+    .voices .profile > div { min-width:0 }
+    @media screen {
+    .voices { --accent:#ff6669; --gold:#f3c48c; --line:#3c3a3b }
+    .voices [id] { scroll-margin-top:96px }
+    .voices [tabindex="-1"]:focus { outline:none }
+    .voices .v3-hero { isolation:isolate; position:relative; overflow:hidden; min-height:0; background:#100f11; padding:clamp(115px,8vw,150px) 0 clamp(40px,4vw,76px) }
+    .voices .ry-page-hero__bg { position:absolute; inset:0; width:100%; height:100%; background-size:cover; background-position:center; opacity:.36; z-index:-1 }
+    .voices .cover { display:grid; grid-template-columns:43% 57%; align-items:center }
+    .voices .v3-hero .v3-kicker,.voices .v3-deck em { color:var(--gold) }
+    .voices .v3-kicker a { font:inherit; color:inherit }
+    .voices h1 { font-size:clamp(62px,7.8vw,107px); margin-bottom:20px }
+    .voices .v3-deck { font-size:clamp(18px,1.75vw,25px) }
+    .voices .v3-links { margin-top:25px }
+    .voices .sweep { stroke-dasharray:6 394; stroke-linecap:round; animation:voice-wave 9s linear infinite }
+    @keyframes voice-wave { to { stroke-dashoffset:-400 } }
+    @media (prefers-reduced-motion:reduce) { .voices .sweep { display:none } }
+    .voices #why,.voices .v3-section { padding-block:clamp(56px,5.5vw,85px) }
+    .voices .v3-grid { --v3-columns: .86fr 1.14fr }
+    .voices #why h2,.voices #sources h2 { font-size:clamp(32px,3vw,46px); line-height:1.15 }
+    .voices h2 { margin:0; text-wrap:pretty }
+    .voices #voices p { max-width:680px; margin:16px 0 38px }
+    .voices .context { --tone:#ffa09a }
+    .voices .wiring { --tone:var(--gold) }
+    .voices .change { --tone:#92d8ca }
+    .voices .directory { display:grid; gap:5%; grid-template-columns:repeat(3,1fr) }
+    .voices .lane { position:relative; min-width:0; border-top:2px solid var(--tone); padding-top:27px }
+    .voices .trace { width:60px; height:auto; color:var(--tone); position:absolute; top:19px; right:0 }
+    .voices .lane .v3-kicker,.voices .grouphead .v3-kicker { color:var(--tone); margin-bottom:13px }
+    .voices .lane h3 { font-size:clamp(17px,1.65vw,23px); margin-bottom:21px }
+    .voices .lane a { padding:13px 24px 13px 0; border-top:1px solid var(--line); position:relative; display:block; text-decoration:none }
+    .voices .lane a::after { content:"↓"; position:absolute; right:2px; top:50%; transform:translateY(-50%); font-size:19px; color:var(--tone) }
+    .voices .lane a strong { display:block; font:600 clamp(16px,1.45vw,19px)/1.45 Poppins,Arial,sans-serif; letter-spacing:-.025em }
+    .voices .lane a span,.voices .who span { display:block; font:400 16px/1.45 Lato,Arial,sans-serif; color:#cac6c4 }
+    .voices .lane a:hover strong,.voices summary:hover .who strong,.voices details[open] .who strong { color:var(--tone) }
+    .voices .grouphead { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:32px }
+    .voices .grouphead a { align-self:end; text-decoration-color:var(--tone) }
+    .voices .grouphead h2 { font-size:clamp(31px,3.2vw,45px) }
+    .voices summary { display:grid; grid-template-columns:39% 1fr 42px; gap:0; padding:25px 0; color:white }
+    .voices summary::after { display:grid; place-content:center; border-radius:50%; color:var(--tone); border:1px solid #ffffff52; font-size:24px; width:41px; height:41px }
+    .voices summary:hover::after,.voices details[open] summary::after { border-color:var(--tone); color:#111; background:var(--tone) }
+    .voices .who { padding-right:14px }
+    .voices .who strong { display:block; font:600 clamp(20px,1.86vw,26px)/1.24 Poppins,Arial,sans-serif; margin-bottom:5px; letter-spacing:-.03em }
+    .voices .lead-in { font:600 clamp(17px,1.48vw,20px)/1.38 Poppins,Arial,sans-serif; letter-spacing:-.015em; color:#f2eeeb; padding-right:8%; text-wrap:pretty }
+    .voices details[open] { padding-bottom:40px }
+    .voices .profile { padding-top:3px }
+    .voices .background { align-self:start; background:#ffffff08; padding:22px; border-top:2px solid var(--tone) }
+    .voices .background h3 { font:900 16px/1.45 Lato,Arial,sans-serif; margin:0 0 10px; letter-spacing:0 }
+    .voices .background p,.voices .background li { font-size:16px; line-height:1.52 }
+    .voices .background ol { padding-left:19px; margin-bottom:16px }
+    .voices .background li { list-style:decimal; margin-bottom:4px }
+    .voices .book { border-top:1px solid var(--line); padding-top:18px; margin-top:18px }
+    .voices .book .v3-kicker { font-size:11px; letter-spacing:.11em; color:var(--tone); margin-bottom:6px }
+    .voices .book + p { margin-top:18px }
+    .voices .book em { font-weight:700; color:white }
+    .voices .story p { font-size:18px; color:#dedcda }
+    .voices .story a,.voices .background a { text-decoration-color:var(--tone) }
+    .voices .profile a:hover { color:var(--tone) }
+    .voices p a { font-size:inherit }
+    .voices .qualification { padding:0 0 0 21px; border-left:2px solid var(--tone); margin:26px 0 }
+    .voices .qualification p { font-size:17px }
+    @media (max-width:900px) {
+     .voices .cover { grid-template-columns:48% 52% }
+     .voices .v3-hero .v3-kicker span { margin-left:6px; padding-left:9px }
+     .voices .v3-links { gap:16px }
+     .voices .directory { gap:3% }
+     .voices .lane h3 { min-height:2.6em }
+     .voices .background { padding:16px }
+     .voices .trace { width:44px }
+     .voices .profile { gap:5%; grid-template-columns:34% 1fr }
+    }
+    @media (max-width:740px) {
+     .voices .v3-hero { padding:76px 0 33px }
+     .voices .cover { grid-template-columns:1fr; text-align:center }
+     .voices .mic { grid-row:1; max-width:390px; margin:0 auto 12px }
+     .voices .v3-links { justify-content:center; gap:12px; max-width:375px; margin:20px auto 0 }
+     .voices h1 { font-size:clamp(63px,14.5vw,86px); line-height:.91; margin-bottom:14px }
+     .voices .v3-deck { font-size:clamp(17px,4.6vw,22px) }
+     .voices .directory,.voices .profile { display:block }
+     .voices .lane + .lane { margin-top:38px }
+     .voices .lane h3 { min-height:0; font-size:22px; margin-bottom:16px }
+     .voices .lane a { padding-block:10px }
+     .voices .lane a strong { font-size:17px }
+     .voices .trace { width:62px }
+     .voices .grouphead { margin-bottom:20px }
+     .voices summary { grid-template-columns:1fr 36px; gap:12px; padding-block:20px }
+     .voices .who { padding:0 }
+     .voices summary::after { grid-area:1/2; width:35px; height:35px }
+     .voices .lead-in { grid-column:1/-1; font-size:16px; padding-right:0; color:#e7e4e2 }
+     .voices .story p { font-size:17px }
+     .voices .background { margin-top:26px; padding:20px }
+     .voices .background p { max-width:none }
+     .voices .v3-section,.voices #why { padding-block:46px }
+    }
+    @media (max-width:370px) {
+     .voices .v3-hero .v3-kicker { letter-spacing:.05em; font-size:10px }
+     .voices .v3-hero .v3-kicker span { padding-left:5px; margin-left:3px }
+    }
+    }
+    @media print {
+     .voices .mic,.voices .grouphead a,.voices #voices,.voices #where-next,.voices .ry-page-hero__bg { display:none!important }
+     .voices .profile { display:block }
+     .voices .who span,.voices .lead-in { display:block }
+     .voices .who strong { font-size:15pt }
+     .voices .story { margin-bottom:6pt }
+     .voices .background h3 { font-size:11pt }
+     .voices .story a[href]::after,.voices .background a[href]::after { content:none }
+     .voices summary,.voices .grouphead { break-after:avoid }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -77,6 +188,14 @@
     "isPartOf": { "@type": "WebSite", "name": "Recover-You", "url": "https://recover-you.ca" }
   }
   </script>
+  <noscript>
+    <style>
+      .sk__master-curtain, #main-nav, .sk__mobile-menu-bar, .sk__back-to-top-wrap { display:none!important }
+      html, body, #primary, #smooth-wrapper, #smooth-content { opacity:1!important; visibility:visible!important; position:static!important; height:auto!important; overflow:visible!important }
+      body { overflow-x:hidden!important }
+      .voices .v3-hero { padding-top:42px }
+    </style>
+  </noscript>
 </head>
 
 <body class="sk__article-page dark-shade-1-bg ry-article-page ry-resources-page ry-voices-page">
@@ -187,7 +306,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -254,1283 +372,364 @@
     <!-- /.sk__menu -->
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero ry-voices-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image: url('images/webp/resource-hero-bg-2.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-10">
-              <span class="ry-hero-eyebrow">Ideas That Shaped Recover-You</span>
-              <h1 class="ry-page-hero__title">Prominent Voices in Trauma &amp; Addiction</h1>
-              <p class="ry-page-hero__sub">The clinicians, researchers, and thinkers who helped connect trauma, addiction, attachment, neuroscience, and recovery</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
-
-        <section class="ry-voices-intro" id="why">
-          <div class="container"><div class="row justify-content-center"><div class="col-12 col-lg-10">
-            <span class="ry-section-eyebrow"><i>//</i> Foundational Voices in Trauma &amp; Addiction</span>
-            <h2>This is not <em>the</em> list. It is <em>my</em> list.</h2>
-            <div class="ry-voices-intro__copy">
-              <p>Over the years, I've pulled together a collection of thinkers: clinicians, researchers, neuroscientists, and therapists, each working mostly within their own field. Some are household names. Some aren't. They don't share a single discipline or a unified theory. What they <em>do</em> share is that each of them handed me a piece of something I didn't have before.</p>
-              <p>On their own, they're experts in trauma, addiction, neuroscience, attachment, or the biology of stress. But it's in the <strong>synthesis</strong>, where the psychology crashes into the science, that something more complete starts to take shape. Not just an understanding of my addiction, and not just an understanding of my trauma, but a picture that goes deeper than the wreckage on the surface. Down through behaviour, through nervous system, through attachment history. Down, if you follow it far enough, to the cellular level.</p>
-              <p>That through line, the one connecting what happened to me, what it did to my body, and how I learned to survive it, only became visible when I stopped reading these people in isolation and started letting their ideas talk to each other.</p>
-              <blockquote>That's what this page is. Not a curriculum. Not a credentials list. A map of the thinkers who helped me understand human suffering, and find a path through it, at every level it operates.</blockquote>
-              <p>If you think someone belongs here, reach out. You might just see them added.</p>
+        <article class="v3 voices" aria-labelledby="page-heading">
+          <header class="v3-hero" id="page-hero">
+            <div class="ry-page-hero__bg" style="background-image:url('images/webp/resource-hero-bg-2.webp')"></div>
+            <div class="v3-wrap cover">
+              <div>
+                <div class="v3-kicker"><a href="resources" data-url="recover-you.ca/resources">Resources Hub</a> <span>Trauma &amp; addiction</span></div>
+                <h1 id="page-heading">Prominent<br><em>Voices</em></h1>
+                <p class="v3-deck">This is not <em>the</em> list. It is <em>my</em> list.</p>
+                <div class="v3-links"><a href="#voices">All 14 voices ↓</a><a href="#why">Why these 14? <span>↓</span></a></div>
+              </div>
+              <svg class="mic" viewBox="0 0 690 435" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+         <linearGradient id="metal"><stop stop-color="#342722"/><stop offset=".08" stop-color="#9c8571"/><stop offset=".17" stop-color="#f8e6c9"/><stop offset=".35" stop-color="#a69580"/><stop offset=".51" stop-color="#fff5e0"/><stop offset=".71" stop-color="#ceb190"/><stop offset=".88" stop-color="#463732"/><stop offset="1" stop-color="#9d7966"/></linearGradient>
+         <linearGradient id="bar"><stop stop-color="#675749"/><stop offset=".18" stop-color="#fff6d9"/><stop offset=".56" stop-color="#c6ac8d"/><stop offset="1" stop-color="#635244"/></linearGradient>
+         <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".36"/><stop offset=".25" stop-opacity="0"/><stop offset=".64" stop-opacity=".25"/><stop offset="1" stop-opacity=".68"/></linearGradient>
+         <linearGradient id="ends"><stop/><stop offset=".13" stop-color="white"/><stop offset=".89" stop-color="white"/><stop offset="1"/></linearGradient>
+         <mask id="signal"><rect width="690" height="435" fill="url(#ends)"/></mask>
+         <radialGradient id="light"><stop stop-color="#a10c10" stop-opacity=".63"/><stop offset="1" stop-color="#c81513" stop-opacity="0"/></radialGradient>
+         <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#151213"/><circle cx="2" cy="2" r="1" fill="#7d6255"/></pattern>
+         <clipPath id="capsule"><rect x="-91" y="54" width="182" height="222" rx="67"/></clipPath>
+        </defs>
+        <ellipse cx="348" cy="215" rx="293" ry="215" fill="url(#light)"/>
+        <g mask="url(#signal)"><circle cx="562" cy="218" r="2" fill="#feedc2" opacity="0.3"/><circle cx="50" cy="224" r="1.6" fill="#feedc2" opacity="0.7"/><circle cx="249" cy="110" r="1" fill="#eea052" opacity="0.3"/><circle cx="540" cy="193" r="2" fill="#f45040" opacity="0.2"/><circle cx="153" cy="247" r="2" fill="#eea052" opacity="0.7"/><circle cx="329" cy="57" r="2" fill="#f45040" opacity="0.3"/><circle cx="63" cy="295" r="1" fill="#f45040" opacity="0.2"/><circle cx="26" cy="304" r="1" fill="#f45040" opacity="0.2"/><circle cx="298" cy="298" r="1" fill="#f45040" opacity="0.6"/><circle cx="268" cy="285" r="0.7" fill="#eea052" opacity="0.6"/><circle cx="353" cy="355" r="0.7" fill="#eea052" opacity="0.7"/><circle cx="51" cy="340" r="1" fill="#f45040" opacity="0.2"/><circle cx="45" cy="206" r="0.7" fill="#eea052" opacity="0.2"/><circle cx="250" cy="352" r="2" fill="#feedc2" opacity="0.6"/><circle cx="581" cy="197" r="1.6" fill="#feedc2" opacity="0.4"/><circle cx="95" cy="263" r="1" fill="#eea052" opacity="0.8"/><circle cx="295" cy="238" r="1" fill="#f45040" opacity="0.2"/><circle cx="162" cy="215" r="1.6" fill="#eea052" opacity="0.7"/><circle cx="442" cy="282" r="2" fill="#eea052" opacity="0.7"/><circle cx="382" cy="246" r="1.6" fill="#feedc2" opacity="0.3"/><circle cx="286" cy="195" r="1.6" fill="#feedc2" opacity="0.4"/><circle cx="152" cy="233" r="0.7" fill="#feedc2" opacity="0.7"/><circle cx="141" cy="40" r="1" fill="#f45040" opacity="0.2"/><circle cx="542" cy="170" r="1" fill="#f45040" opacity="0.6"/><circle cx="290" cy="285" r="0.7" fill="#f45040" opacity="0.5"/><circle cx="322" cy="325" r="1" fill="#f45040" opacity="0.8"/><circle cx="118" cy="360" r="1.6" fill="#feedc2" opacity="0.6"/><circle cx="186" cy="122" r="2" fill="#eea052" opacity="0.4"/><circle cx="86" cy="370" r="2" fill="#feedc2" opacity="0.8"/><circle cx="447" cy="373" r="1.6" fill="#f45040" opacity="0.6"/><circle cx="117" cy="362" r="0.7" fill="#f45040" opacity="0.2"/><circle cx="541" cy="258" r="0.7" fill="#f45040" opacity="0.4"/><circle cx="599" cy="150" r="1.6" fill="#feedc2" opacity="0.7"/><circle cx="130" cy="127" r="2" fill="#feedc2" opacity="0.5"/><circle cx="160" cy="142" r="1" fill="#f45040" opacity="0.6"/><circle cx="447" cy="300" r="2" fill="#eea052" opacity="0.7"/><circle cx="70" cy="70" r="1" fill="#eea052" opacity="0.2"/><circle cx="144" cy="213" r="2" fill="#eea052" opacity="0.5"/><circle cx="400" cy="54" r="2" fill="#eea052" opacity="0.7"/><circle cx="349" cy="352" r="0.7" fill="#feedc2" opacity="0.3"/><circle cx="253" cy="278" r="1.6" fill="#eea052" opacity="0.4"/><circle cx="280" cy="90" r="1" fill="#feedc2" opacity="0.5"/><circle cx="617" cy="309" r="1" fill="#feedc2" opacity="0.5"/><circle cx="256" cy="72" r="2" fill="#eea052" opacity="0.3"/><circle cx="431" cy="178" r="1" fill="#eea052" opacity="0.2"/><circle cx="329" cy="245" r="2" fill="#eea052" opacity="0.5"/><circle cx="48" cy="170" r="1.6" fill="#f45040" opacity="0.5"/><circle cx="24" cy="219" r="2" fill="#feedc2" opacity="0.7"/><circle cx="314" cy="89" r="2" fill="#eea052" opacity="0.5"/><circle cx="572" cy="139" r="1" fill="#eea052" opacity="0.6"/><circle cx="316" cy="310" r="1" fill="#f45040" opacity="0.8"/><circle cx="626" cy="254" r="0.7" fill="#feedc2" opacity="0.3"/><circle cx="544" cy="187" r="0.7" fill="#feedc2" opacity="0.7"/><circle cx="328" cy="209" r="1.6" fill="#f45040" opacity="0.8"/><circle cx="335" cy="204" r="1.6" fill="#feedc2" opacity="0.5"/><circle cx="67" cy="268" r="2" fill="#eea052" opacity="0.3"/><circle cx="89" cy="341" r="1" fill="#eea052" opacity="0.7"/><circle cx="344" cy="41" r="1.6" fill="#eea052" opacity="0.6"/><circle cx="168" cy="66" r="2" fill="#eea052" opacity="0.5"/><circle cx="559" cy="62" r="0.7" fill="#feedc2" opacity="0.5"/><circle cx="269" cy="65" r="2" fill="#f45040" opacity="0.3"/><circle cx="483" cy="239" r="0.7" fill="#feedc2" opacity="0.5"/><circle cx="432" cy="349" r="1" fill="#eea052" opacity="0.6"/><circle cx="167" cy="59" r="1.6" fill="#eea052" opacity="0.5"/><circle cx="36" cy="367" r="0.7" fill="#f45040" opacity="0.2"/><circle cx="435" cy="284" r="1" fill="#f45040" opacity="0.5"/><circle cx="306" cy="364" r="0.7" fill="#eea052" opacity="0.6"/><circle cx="39" cy="205" r="0.7" fill="#f45040" opacity="0.2"/><circle cx="607" cy="113" r="1.6" fill="#feedc2" opacity="0.3"/><circle cx="86" cy="235" r="1.6" fill="#f45040" opacity="0.4"/><circle cx="33" cy="264" r="1" fill="#feedc2" opacity="0.5"/><circle cx="77" cy="94" r="0.7" fill="#feedc2" opacity="0.6"/><circle cx="158" cy="219" r="0.7" fill="#eea052" opacity="0.6"/><circle cx="135" cy="276" r="2" fill="#feedc2" opacity="0.4"/><circle cx="306" cy="163" r="2" fill="#eea052" opacity="0.3"/><circle cx="222" cy="251" r="1.6" fill="#f45040" opacity="0.4"/><circle cx="62" cy="108" r="1" fill="#feedc2" opacity="0.8"/><circle cx="132" cy="98" r="2" fill="#f45040" opacity="0.5"/><circle cx="493" cy="235" r="1.6" fill="#feedc2" opacity="0.5"/><circle cx="222" cy="120" r="1.6" fill="#feedc2" opacity="0.6"/><circle cx="32" cy="255" r="1.6" fill="#eea052" opacity="0.3"/><circle cx="461" cy="181" r="1" fill="#feedc2" opacity="0.7"/><circle cx="135" cy="292" r="1.6" fill="#eea052" opacity="0.5"/><circle cx="575" cy="138" r="1" fill="#feedc2" opacity="0.7"/><circle cx="630" cy="222" r="1.6" fill="#feedc2" opacity="0.8"/><circle cx="140" cy="146" r="0.7" fill="#f45040" opacity="0.8"/><circle cx="116" cy="254" r="1" fill="#f45040" opacity="0.4"/><circle cx="53" cy="232" r="1.6" fill="#f45040" opacity="0.5"/><circle cx="188" cy="188" r="0.7" fill="#f45040" opacity="0.3"/><circle cx="473" cy="205" r="2" fill="#eea052" opacity="0.3"/><circle cx="375" cy="202" r="1" fill="#eea052" opacity="0.8"/><circle cx="232" cy="288" r="1" fill="#f45040" opacity="0.5"/><circle cx="221" cy="53" r="2" fill="#feedc2" opacity="0.6"/><circle cx="212" cy="332" r="2" fill="#f45040" opacity="0.7"/><circle cx="396" cy="90" r="1" fill="#eea052" opacity="0.5"/><circle cx="26" cy="330" r="2" fill="#feedc2" opacity="0.6"/><circle cx="129" cy="79" r="1" fill="#f45040" opacity="0.3"/><circle cx="219" cy="324" r="0.7" fill="#f45040" opacity="0.6"/><circle cx="173" cy="155" r="1.6" fill="#f45040" opacity="0.2"/><circle cx="119" cy="240" r="1.6" fill="#f45040" opacity="0.6"/><circle cx="501" cy="145" r="1.6" fill="#f45040" opacity="0.2"/><circle cx="578" cy="277" r="1" fill="#feedc2" opacity="0.6"/><circle cx="225" cy="128" r="1.6" fill="#eea052" opacity="0.3"/><circle cx="150" cy="141" r="1" fill="#eea052" opacity="0.6"/><circle cx="24" cy="351" r="1.6" fill="#feedc2" opacity="0.2"/><circle cx="252" cy="49" r="2" fill="#feedc2" opacity="0.7"/><circle cx="621" cy="236" r="1.6" fill="#f45040" opacity="0.4"/><circle cx="547" cy="98" r="2" fill="#f45040" opacity="0.4"/><circle cx="246" cy="358" r="0.7" fill="#eea052" opacity="0.3"/><circle cx="195" cy="248" r="2" fill="#feedc2" opacity="0.4"/><circle cx="491" cy="344" r="1" fill="#f45040" opacity="0.4"/><circle cx="235" cy="273" r="1" fill="#feedc2" opacity="0.2"/><circle cx="52" cy="50" r="2" fill="#f45040" opacity="0.4"/><circle cx="358" cy="126" r="1.6" fill="#eea052" opacity="0.5"/><circle cx="467" cy="113" r="0.7" fill="#eea052" opacity="0.7"/><circle cx="220" cy="369" r="0.7" fill="#feedc2" opacity="0.6"/><circle cx="168" cy="371" r="0.7" fill="#f45040" opacity="0.6"/><circle cx="116" cy="122" r="2" fill="#f45040" opacity="0.5"/><circle cx="143" cy="300" r="0.7" fill="#eea052" opacity="0.8"/><circle cx="61" cy="211" r="1" fill="#eea052" opacity="0.3"/><circle cx="345" cy="344" r="2" fill="#f45040" opacity="0.4"/><circle cx="214" cy="333" r="1" fill="#f45040" opacity="0.4"/><circle cx="347" cy="278" r="1" fill="#feedc2" opacity="0.6"/><circle cx="404" cy="358" r="1.6" fill="#feedc2" opacity="0.8"/><circle cx="235" cy="112" r="2" fill="#feedc2" opacity="0.5"/><circle cx="305" cy="259" r="1" fill="#feedc2" opacity="0.8"/><circle cx="294" cy="40" r="2" fill="#eea052" opacity="0.5"/><circle cx="32" cy="75" r="1" fill="#feedc2" opacity="0.6"/><circle cx="193" cy="128" r="2" fill="#feedc2" opacity="0.2"/><circle cx="522" cy="52" r="1" fill="#eea052" opacity="0.2"/><circle cx="103" cy="290" r="1" fill="#f45040" opacity="0.4"/><circle cx="297" cy="284" r="0.7" fill="#feedc2" opacity="0.8"/><circle cx="574" cy="362" r="0.7" fill="#f45040" opacity="0.2"/><circle cx="351" cy="203" r="1.6" fill="#f45040" opacity="0.7"/><circle cx="171" cy="35" r="2" fill="#eea052" opacity="0.4"/><circle cx="281" cy="334" r="1" fill="#feedc2" opacity="0.5"/><circle cx="273" cy="116" r="1" fill="#f45040" opacity="0.4"/><circle cx="619" cy="165" r="0.7" fill="#eea052" opacity="0.8"/><circle cx="304" cy="137" r="0.7" fill="#f45040" opacity="0.3"/><circle cx="383" cy="131" r="1" fill="#feedc2" opacity="0.7"/><circle cx="96" cy="160" r="0.7" fill="#f45040" opacity="0.5"/><circle cx="602" cy="201" r="0.7" fill="#eea052" opacity="0.4"/><circle cx="222" cy="207" r="1" fill="#f45040" opacity="0.5"/><circle cx="461" cy="41" r="1.6" fill="#eea052" opacity="0.8"/><circle cx="582" cy="46" r="1" fill="#f45040" opacity="0.3"/><circle cx="118" cy="172" r="1" fill="#f45040" opacity="0.5"/><circle cx="627" cy="80" r="0.7" fill="#feedc2" opacity="0.3"/><circle cx="477" cy="229" r="2" fill="#f45040" opacity="0.2"/><circle cx="254" cy="273" r="1.6" fill="#feedc2" opacity="0.2"/><circle cx="413" cy="353" r="1.6" fill="#f45040" opacity="0.3"/><circle cx="324" cy="155" r="1.6" fill="#eea052" opacity="0.8"/><circle cx="595" cy="112" r="1.6" fill="#f45040" opacity="0.7"/><path d="M0 210 C64 210 86 125.0 145 210 S238 340.0 323 204 S442 70.0 510 210 S595 290.0 690 210" stroke="#e6b575" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 108.0 145 210 S238 366.0 323 204 S442 42.0 510 210 S595 306.0 690 210" stroke="#e6b575" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 91.0 145 210 S238 392.0 323 204 S442 14.0 510 210 S595 322.0 690 210" stroke="#e6b575" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 74.0 145 210 S238 418.0 323 204 S442 -14.0 510 210 S595 338.0 690 210" stroke="#e6b575" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 57.0 145 210 S238 444.0 323 204 S442 -42.0 510 210 S595 354.0 690 210" stroke="#e6b575" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 40.0 145 210 S238 470.0 323 204 S442 -70.0 510 210 S595 370.0 690 210" stroke="#e6b575" stroke-width="2.5" opacity="0.95"/><path class="sweep" d="M0 210 C64 210 86 40.0 145 210 S238 470.0 323 204 S442 -70.0 510 210 S595 370.0 690 210" stroke="#fff6d2" stroke-width="3" pathLength="400" style="animation-delay:-0s"/><path d="M0 210 C64 210 86 268.6 145 210 S238 120.3 323 204 S442 306.6 510 210 S595 154.8 690 210" stroke="#fff3d9" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 280.4 145 210 S238 102.4 323 204 S442 325.9 510 210 S595 143.8 690 210" stroke="#fff3d9" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 292.1 145 210 S238 84.4 323 204 S442 345.2 510 210 S595 132.7 690 210" stroke="#fff3d9" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 303.8 145 210 S238 66.5 323 204 S442 364.6 510 210 S595 121.7 690 210" stroke="#fff3d9" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 315.6 145 210 S238 48.5 323 204 S442 383.9 510 210 S595 110.6 690 210" stroke="#fff3d9" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 327.3 145 210 S238 30.6 323 204 S442 403.2 510 210 S595 99.6 690 210" stroke="#fff3d9" stroke-width="2.5" opacity="0.95"/><path class="sweep" d="M0 210 C64 210 86 327.3 145 210 S238 30.6 323 204 S442 403.2 510 210 S595 99.6 690 210" stroke="#fff6d2" stroke-width="3" pathLength="400" style="animation-delay:-3s"/><path d="M0 210 C64 210 86 130.1 145 210 S238 332.2 323 204 S442 78.4 510 210 S595 285.2 690 210" stroke="#ff4141" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 114.1 145 210 S238 356.6 323 204 S442 52.1 510 210 S595 300.2 690 210" stroke="#ff4141" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 98.1 145 210 S238 381.1 323 204 S442 25.8 510 210 S595 315.3 690 210" stroke="#ff4141" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 82.2 145 210 S238 405.5 323 204 S442 -0.6 510 210 S595 330.3 690 210" stroke="#ff4141" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 66.2 145 210 S238 430.0 323 204 S442 -26.9 510 210 S595 345.4 690 210" stroke="#ff4141" stroke-width="1" opacity="0.28"/><path d="M0 210 C64 210 86 50.2 145 210 S238 454.4 323 204 S442 -53.2 510 210 S595 360.4 690 210" stroke="#ff4141" stroke-width="2.5" opacity="0.95"/><path class="sweep" d="M0 210 C64 210 86 50.2 145 210 S238 454.4 323 204 S442 -53.2 510 210 S595 360.4 690 210" stroke="#fff6d2" stroke-width="3" pathLength="400" style="animation-delay:-6s"/></g>
+        <g transform="translate(351 0)">
+         <path d="M-17 339H17V398H-17Z" fill="url(#metal)"/>
+         <rect x="-25" y="341" width="50" height="32" rx="7" fill="url(#metal)" stroke="#231818" stroke-width="3"/>
+         <path d="M-24 358h48m-48 5h48m-48 5h48" stroke="#482f24" stroke-width="2"/>
+         <ellipse cy="409" rx="110" ry="13" fill="#060508"/>
+         <path d="M-94 405Q-94 390 -26 387L-19 379H19L26 387Q94 390 94 405Q75 416 0 416T-94 405Z" fill="url(#metal)" stroke="#392620" stroke-width="2"/>
+         <path d="M-94 402Q0 420 94 402V409Q0 430 -94 409Z" fill="#181518" stroke="#785549"/>
+         <path d="M-123 178V252Q-123 334 0 334T123 252V178" stroke="#170e0c" stroke-width="27"/>
+         <path d="M-123 178V252Q-123 334 0 334T123 252V178" stroke="url(#metal)" stroke-width="20"/>
+         <path d="M-129 180V254Q-129 341 0 341T129 254V180" stroke="#efd4ac" stroke-width="2"/>
+         <rect x="-143" y="169" width="286" height="37" rx="9" fill="url(#metal)" stroke="#160e0d" stroke-width="4"/>
+         <g transform="rotate(-12 0 184)">
+         <rect x="-103" y="38" width="206" height="252" rx="80" fill="url(#metal)" stroke="#151314" stroke-width="5"/>
+         <rect x="-95" y="48" width="190" height="233" rx="72" fill="url(#mesh)" stroke="#483631" stroke-width="3"/>
+         <g clip-path="url(#capsule)"><rect x="-87" y="52" width="13" height="226" rx="6" fill="url(#bar)"/><rect x="-66" y="52" width="13" height="226" rx="6" fill="url(#bar)"/><rect x="-45" y="52" width="13" height="226" rx="6" fill="url(#bar)"/><rect x="-24" y="52" width="13" height="226" rx="6" fill="url(#bar)"/><rect x="-3" y="52" width="13" height="226" rx="6" fill="url(#bar)"/><rect x="18" y="52" width="13" height="226" rx="6" fill="url(#bar)"/><rect x="39" y="52" width="13" height="226" rx="6" fill="url(#bar)"/><rect x="60" y="52" width="13" height="226" rx="6" fill="url(#bar)"/><rect x="81" y="52" width="13" height="226" rx="6" fill="url(#bar)"/></g>
+         <rect x="-101" y="40" width="202" height="248" rx="78" fill="url(#shade)"/>
+         <rect x="-105" y="133" width="210" height="54" rx="6" fill="url(#metal)" stroke="#2b1c17" stroke-width="4"/>
+         <rect x="-105" y="142" width="210" height="35" rx="5" fill="#281719"/>
+         <rect x="-103" y="146" width="206" height="27" rx="3" fill="#941218"/>
+         <path d="M-102 148H102M-103 136H104" stroke="#ffe2b7" stroke-width="2"/>
+         <circle cy="160" r="37" fill="url(#metal)" stroke="#30231a" stroke-width="4"/>
+         <circle cy="160" r="29" fill="#151214" stroke="#332423" stroke-width="3"/>
+         <path d="M-16 172L-3 148M0 172L13 148" stroke="#ff4546" stroke-width="7"/>
+         </g>
+        </g></svg>
             </div>
-
-            <div class="ry-voices-map" aria-label="Three connected lenses used across the profiles">
-              <div class="ry-voices-map__intro">
-                <span>Three lenses. One map.</span>
-                <h3>The ideas become more useful when they are allowed to connect.</h3>
-                <p>These are not rigid categories. They show the main question each voice helped answer.</p>
-              </div>
-              <div class="ry-voices-map__grid">
-                <a class="ry-voices-lens ry-voices-lens--context" href="#voices">
-                  <span class="ry-voices-lens__number">01</span>
-                  <span class="ry-voices-lens__label">Context / The Wound</span>
-                  <strong>What happened?</strong>
-                  <p>Complex trauma, attachment, adversity, power, shame, and the social conditions surrounding suffering.</p>
-                </a>
-                <a class="ry-voices-lens ry-voices-lens--neuro" href="#voices">
-                  <span class="ry-voices-lens__number">02</span>
-                  <span class="ry-voices-lens__label">Wiring / The System</span>
-                  <strong>What did it change?</strong>
-                  <p>Development, stress biology, autonomic states, reward, emotion, and the nervous system beneath behaviour.</p>
-                </a>
-                <a class="ry-voices-lens ry-voices-lens--healing" href="#voices">
-                  <span class="ry-voices-lens__number">03</span>
-                  <span class="ry-voices-lens__label">Change / The Work</span>
-                  <strong>What helps now?</strong>
-                  <p>Safety, regulation, processing, parts work, skills, connection, and the gradual work of integration.</p>
-                </a>
-              </div>
+          </header>
+          <section id="why" class="v3-wrap v3-section v3-grid">
+            <div>
+              <div class="v3-kicker">What shaped Recover-You</div>
+              <h2>Where the psychology crashes into the science.</h2>
             </div>
-          </div></div></div>
-        </section>
-        <section class="ry-voices-directory" id="voices">
-          <div class="container">
-            <div class="ry-voices-directory__head">
-              <span class="ry-section-eyebrow"><i>//</i> The People Behind the Ideas</span>
-              <h2>Fourteen voices. One connected view of recovery.</h2>
-              <p>Open any profile for the ideas, the book that mattered most, and the specific way that work shaped Recover-You.</p>
+            <div>
+              <p>Over the years, I’ve pulled together a collection of clinicians, researchers, neuroscientists and therapists. Some are household names. Some aren’t. They don’t share a single discipline or a unified theory. What they <em>do</em> share is that each of them handed me a piece of something I didn’t have before.</p>
+              <p>It was only when I stopped reading these people in isolation and started letting their ideas talk to each other that I could see the through line connecting <strong>what happened to me, what it did to my body and how I learned to survive it.</strong></p>
+              <p>That took me a lot deeper than the wreckage on the surface. Down through behaviour, through my nervous system, through my attachment history. Down, if you follow it far enough, to the cellular level.</p>
             </div>
-
-              <!-- 1. Judith Herman -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-context">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Judith Herman, M.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Psychiatrist &nbsp;•&nbsp; Complex Trauma &nbsp;•&nbsp; CPTSD
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Pioneer of Complex PTSD and the three-stage model of trauma recovery, centering trauma as both a psychological and social injury.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-herman" role="button" aria-expanded="false" aria-controls="profile-herman">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-herman">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Judith Herman is one of the most influential trauma thinkers of the last century. Her work established <em>Complex PTSD</em> as a distinct phenomenon and reframed trauma as both a psychological and <em>social</em> wound, one that requires safety, remembrance, mourning, and reconnection.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Introduced and defined Complex PTSD (CPTSD)<br>
-                          • Championed the three-stage model of trauma recovery<br>
-                          • Framed trauma as a disruption of relationships, power, and community
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Tri-Phasic Model of Trauma Recovery:</strong><br>
-                          Originally introduced by French psychologist Pierre Janet in the late 19th century and later formalized by Herman into the framework most clinicians use today. The three stages are sequential by design. Each one builds the conditions the next requires.<br>
-                          • Stage One: <strong>Safety &amp; Stabilization</strong><br>
-                          • Stage Two: <strong>Remembrance &amp; Mourning</strong><br>
-                          • Stage Three: <strong>Reconnection &amp; Integration</strong>
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Complex PTSD &nbsp;•&nbsp; Safety → Remembrance → Reconnection &nbsp;•&nbsp; Trauma as social/political injury
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <a href="https://www.goodreads.com/book/show/60568509-trauma-and-recovery" target="_blank" rel="noopener noreferrer"><em>Trauma and Recovery</em> (1992)</a>
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Websites:</strong><br>
-                          <a href="https://www.outofthestorm.website/" target="_blank" rel="noopener noreferrer"><em>outofthestorm.website</em></a>: a great resource for information on complex trauma. Includes a forum for trauma survivors to share in their journey to healing.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How her work influenced Recover-You:</strong><br>
-                          Herman's three-stage model was the first framework that made my entire history coherent. Not just intellectually. It connected somewhere deeper than that.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          It also forced me to name something I had been unwilling to say directly. Alberta's public mental health system had kept me cycling through an endless Stage One loop (stabilize, clear, redirect, repeat) without any real pathway into the work that comes after. That wasn't just a gap in service. It was a system confusing management with healing.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          When Herman expanded trauma beyond classical PTSD to include self-perception, relational wounding, and chronic disconnection, my scattered diagnoses stopped feeling like separate problems. They became part of one coherent picture, and that shift, from a list of disorders to the long shadow of complex trauma, became the foundation for everything on this site.
-                        </p>
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- Pete Walker -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-context">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Pete Walker, M.A., LMFT
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Psychotherapist &nbsp;•&nbsp; Complex Trauma &nbsp;•&nbsp; Inner Critic &amp; Attachment Repair
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Gave language, structure, and validation to Complex PTSD, translating lived trauma experience into
-                      practical tools for recovery.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-walker" role="button" aria-expanded="false" aria-controls="profile-walker">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-walker">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Walker helped crystallize Complex PTSD as a coherent framework long before
-                          it was widely acknowledged. His work bridges clinical insight, attachment theory, and the internal
-                          world of trauma survivors in a way that feels both validating and actionable.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Popularized and clarified Complex PTSD for survivors and clinicians<br>
-                          • Identified the Four Trauma Responses (Fight, Flight, Freeze, Fawn)<br>
-                          • Developed practical tools for shrinking the inner critic and managing emotional flashbacks
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Emotional flashbacks &nbsp;•&nbsp; Inner critic work &nbsp;•&nbsp; Attachment trauma &nbsp;•&nbsp;
-                          Developmental neglect &nbsp;•&nbsp; Reparenting
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>Complex PTSD: From Surviving to Thriving</em> (2013)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How his work influenced Recover-You:</strong><br>
-                          Walker's work was the first time I felt unmistakably <em>seen</em>. Not diagnosed. Not categorized.
-                          Seen. He didn't just describe trauma symptoms. He named the internal experience of living inside
-                          them. Emotional flashbacks, inner critic attacks, chronic shame, relational fear. These weren't vague personal failures anymore. They were predictable outcomes of developmental trauma, and
-                          he wrote about them like someone who had been there.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          His framing answered a question I'd been carrying for years without knowing it. Why didn't sobriety fix it? The reactions, the urges, the self-loathing. Those weren't character defects
-                          that would lift once the substance was gone. They were trauma responses running on autopilot,
-                          outside conscious awareness, doing the only job they knew how to do.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          Walker wrote as both clinician and survivor, and that combination changes everything. It strips out the clinical distance and replaces it with something more useful. Recognition. His work gives
-                          survivors a map. Not just of what broke, but of how healing can realistically happen,
-                          one internal correction at a time.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- 2. Nadine Burke Harris -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-context">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Nadine Burke Harris, M.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Pediatrician &nbsp;•&nbsp; Toxic Stress &nbsp;•&nbsp; ACEs
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      The public face of ACEs and toxic stress, she translated adversity science into
-                      everyday language for parents, clinicians, and policymakers.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-harris" role="button" aria-expanded="false" aria-controls="profile-harris">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-harris">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Nadine Burke Harris brought the ACE Study into the
-                          public eye and reframed trauma as biology, public health, and lifespan medicine,
-                          not just psychology.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Publicized ACE science globally<br>
-                          • Linked childhood adversity to lifelong health outcomes<br>
-                          • Led California's statewide trauma-informed initiative<br>
-                          • Founded the Center for Youth Wellness
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Toxic stress &nbsp;•&nbsp; ACEs → chronic illness &nbsp;•&nbsp; Prevention and early intervention
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>The Deepest Well</em> (2018)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How her work influenced Recover-You:</strong><br>
-                          I first encountered Burke Harris through her TED Talk, and I remember feeling stunned. The video was a decade old, the ACE research it referenced was nearly thirty years old, and yet no one had ever explained any of this to me.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          Her explanation of toxic stress finally gave shape to something I'd been living my entire life. It helped me understand why my nervous system always felt like it was running on fumes and alarms. And more importantly, that these weren't random symptoms or personal failures. They were the predictable outcomes of toxic stress acting on a developing brain and body.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>A note on the research:</strong> The ACE Study is foundational, but it's worth knowing it has also attracted real methodological criticism, particularly around sampling limitations, the additive scoring model, and how far causal claims can be drawn from correlational data. Burke Harris applies that research ambitiously, and some researchers argue the public health framing outruns the evidence in places. None of that erases the core insight that early adversity has measurable, lasting biological consequences. But it's a reason to hold the specifics with some care rather than treating ACE scores as straightforward predictors of fate.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          What stayed with me most wasn't just the science. It was that she did something with it.
-                          She screened children, changed systems, pushed policy. She understood that explaining
-                          adversity isn't enough if you're not also working to interrupt it. That drive to turn
-                          knowledge into action is something Recover-You tries to carry forward, even if the scale
-                          is very different.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- 3. Gabor Maté -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-healing">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Gabor Maté, M.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Physician &nbsp;•&nbsp; Trauma &amp; Addiction &nbsp;•&nbsp; Attachment
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Reframed addiction as an adaptation to pain and disconnection, linking early trauma
-                      to adult self-defeating patterns.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-mate" role="button" aria-expanded="false" aria-controls="profile-mate">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-mate">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Gabor Maté integrates childhood trauma, attachment
-                          injuries, emotional repression, and chronic illness into a single coherent picture
-                          of why we suffer and how we cope.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Popularized the connection between trauma and addiction<br>
-                          • Developed Compassionate Inquiry as a therapeutic method<br>
-                          • Helped de-stigmatize addiction worldwide
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          "Why the pain, not why the addiction?" &nbsp;•&nbsp; Hungry Ghost archetype &nbsp;•&nbsp;
-                          Trauma as disconnection
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>In the Realm of Hungry Ghosts</em> (2008)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How his work influenced Recover-You:</strong><br>
-                          In Calgary's treatment world, Gabor Maté is everywhere. Books, videos, lectures, groups.
-                          But when I first encountered his work, I dismissed a lot of it. He talked about the
-                          connection between trauma and addiction with conviction, but without the scientific "dot-to-dot" I was
-                          looking for. So I set it aside. That was a mistake I'm still a little embarrassed by.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          Coming back to his work later, with more clarity and lived experience behind me, was
-                          humbling. He had been saying for years what I only recently discovered for myself, that addiction is an adaptation to pain, disconnection, and unmet emotional needs. Hearing
-                          him now, I can't find the distance.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>A note on where his work sits scientifically:</strong> Maté is a synthesizer and a clinician, not a researcher, and that distinction matters. His explanatory framework (trauma as the root of addiction, emotional repression as a driver of chronic illness) is compelling and resonant for a lot of people, but some of his causal claims extend beyond what the research currently supports. He draws connections across disciplines that more cautious voices would hedge. That doesn't settle the question in his favor, but it does mean his work is better understood as a persuasive clinical lens than as settled empirical fact. Read him for the questions he raises. Check the evidence separately.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          The system is still largely rooted in the disease model and 12-step-only approaches despite
-                          his decades of advocacy. That tells you something about how resistant institutions are
-                          to paradigm shifts, even in the face of clear evidence. If anything, it makes the case for
-                          more voices, not fewer.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          His work matters here because it proves the connection between trauma and addiction isn't a fringe
-                          interpretation. It's a lived reality for a huge number of people, and it deserves to be
-                          treated as such. His voice gave me the courage to trust what I already knew.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- 4. Bessel van der Kolk -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-neuro">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Bessel van der Kolk, M.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Psychiatrist &nbsp;•&nbsp; Trauma Neuroscience &nbsp;•&nbsp; Somatic Therapies
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Demonstrated how trauma reshapes brain circuits, memory, and bodily perception, pushing
-                      the field toward body-based and experiential healing.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-vanderkolk" role="button" aria-expanded="false" aria-controls="profile-vanderkolk">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-vanderkolk">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Van der Kolk's research established trauma as a
-                          neurobiological condition, validating what survivors already knew: it lives in the
-                          body, not just in memory.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Helped establish PTSD research in modern psychiatry<br>
-                          • Advocated for somatic, movement, and experiential therapies<br>
-                          • Showed how trauma alters brain networks and perception
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Body and brain integration &nbsp;•&nbsp; Interoception &nbsp;•&nbsp; Traumatic memory storage &nbsp;•&nbsp;
-                          Somatic healing
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>The Body Keeps the Score</em> (2014)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How his work influenced Recover-You:</strong><br>
-                          With van der Kolk, it was the science that pulled me in first. His explanations of how
-                          trauma reshapes brain circuits, perception, memory, and the nervous system gave me the
-                          concrete, biological grounding I had been missing. I internalized more of his work than
-                          I expected because it finally matched what my body had been trying to tell me for years.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          What really deepened my respect for him came later, when I learned about the diagnostic
-                          criteria he and his team submitted to the DSM for Developmental Trauma Disorder. They
-                          presented decades of data, clinical outcomes, and survivor realities, yet the proposal
-                          was rejected. That rejection said more about the limitations of our diagnostic systems
-                          than it did about the science itself. Seeing someone of his stature take on that system and still get shut down mirrored something I had experienced firsthand, falling through the cracks of a model that wasn't built to understand people like me.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          His work is foundational here because it demonstrates what survivors have always known. Trauma lives in the body, and ignoring that reality, whether in research, diagnosis, or treatment, has real consequences.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- 5. Peter Levine -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-healing">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Peter Levine, Ph.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Psychologist &nbsp;•&nbsp; Somatic Experiencing &nbsp;•&nbsp; Freeze Response
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Developed Somatic Experiencing by studying how animals recover from threat, emphasizing
-                      completion of unfinished survival responses in the body.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-levine" role="button" aria-expanded="false" aria-controls="profile-levine">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-levine">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Levine's work explains how trauma becomes "stuck" in
-                          the nervous system and how carefully dosed exposure to sensation can release it
-                          without overwhelming the person.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Introduced somatic trauma healing into mainstream practice<br>
-                          • Clarified freeze and immobility states<br>
-                          • Developed stepwise models for safe physiological discharge
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Pendulation &nbsp;•&nbsp; Titration &nbsp;•&nbsp; Completion of defensive responses &nbsp;•&nbsp; Somatic memory
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>Waking the Tiger</em> (1997)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How his work influenced Recover-You:</strong><br>
-                          Honestly, somatic work wasn't a major part of my personal healing. My route was
-                          more cognitive. Understanding the neuroscience first, then building skills from there.
-                          But that's exactly why Levine belongs on this list.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          His work explains something that a lot of talk-based approaches can't fully account for. Why insight isn't always enough. Why you can understand your trauma completely and still
-                          feel it in your chest, your gut, your shoulders. The body keeps the unfinished business
-                          of threat responses that never got to complete, and Levine mapped that process more
-                          clearly than almost anyone.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          Many people find their most significant breakthroughs through body-based work, and
-                          Recover-You would be incomplete without reflecting that. Not every healing path runs
-                          through the same door. Levine built one that a lot of people desperately needed.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- 6. Stephen Porges -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-neuro">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Stephen Porges, Ph.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Neuroscientist &nbsp;•&nbsp; Polyvagal Theory &nbsp;•&nbsp; Autonomic States
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Mapped how different autonomic states (safety, fight/flight, shutdown) shape perception,
-                      behaviour, and the capacity for connection.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-porges" role="button" aria-expanded="false" aria-controls="profile-porges">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-porges">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Stephen Porges' Polyvagal Theory offers a roadmap for
-                          understanding why safety is the prerequisite for all healing and why the body
-                          reacts the way it does under stress.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Developed Polyvagal Theory<br>
-                          • Introduced the concept of neuroception<br>
-                          • Linked autonomic states to social engagement and withdrawal
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Ventral vagal safety &nbsp;•&nbsp; Sympathetic mobilization &nbsp;•&nbsp; Dorsal vagal shutdown &nbsp;•&nbsp; Neuroception
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>The Pocket Guide to the Polyvagal Theory</em> (2017)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How his work influenced Recover-You:</strong><br>
-                          Porges' Polyvagal Theory helped me finally understand something that had shaped my entire
-                          life without me realizing it. For as long as I can remember, my body lived on alert.
-                          Busy public places weren't just overwhelming, they felt like a threat. I didn't just hear
-                          the room; I heard every individual conversation at once because my nervous system was
-                          convinced I had to be ready for something. I never knew what, only that I couldn't let
-                          my guard down.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          About a year into real recovery work, I went to a movie theatre and something shifted.
-                          Instead of parsing every voice in the crowd for danger, I heard the soft, indistinct
-                          roar of the room as a whole. My system wasn't scanning anymore. It was the first time
-                          in decades that a crowded space just felt like noise, and I recognized the feeling from
-                          somewhere much earlier in my life, before everything got loud. That moment, small as it
-                          sounds, is why Polyvagal Theory sits at the core of the regulation tools on this site.
-                          It showed me what Porges had been saying all along. When the nervous system finally feels safe, the world becomes quieter, more coherent. The noise organizes, and so do you.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>A note on the current debate:</strong><br>
-                          Polyvagal Theory has attracted significant scientific criticism, and I think it's worth
-                          being upfront about that rather than pretending the conversation isn't happening.
-                          In 2025, a paper published in <em>Clinical Neuropsychiatry</em> brought together
-                          39 international experts who collectively concluded that the theory's core premises
-                          were not supported by current neurophysiological evidence. That's a serious challenge,
-                          and it shouldn't be hand-waved away.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          Porges responded, arguing the critique attacked a reconstructed version of his theory
-                          rather than what he actually claims. The debate is ongoing, and the science is genuinely
-                          unsettled in places.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          My position: I'm not prepared to discard the framework wholesale, and I don't think the
-                          clinical experience of thousands of practitioners and survivors supports doing so either.
-                          People benefit from it, and that matters. But it also means the theory needs to be held
-                          more loosely than it often is in popular wellness spaces, where it sometimes gets presented
-                          as settled fact. If the critique sharpens it, good. That's how science is supposed to work.
-                          Ideas that survive scrutiny come out stronger. Ideas that don't should eventually be
-                          replaced. I think Polyvagal Theory still has real explanatory value. It just may need
-                          to earn a more precise version of itself.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- 7. Paul Conti -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-context">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Paul Conti, M.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Psychiatrist &nbsp;•&nbsp; Trauma-Informed Psychiatry &nbsp;•&nbsp; Personality Adaptation
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Brings a modern, integrated lens to trauma psychiatry, showing how trauma organizes
-                      personality, coping, and identity, and how it can be reorganized.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-conti" role="button" aria-expanded="false" aria-controls="profile-conti">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-conti">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Paul Conti integrates trauma, systems thinking, and
-                          psychiatry to explain how wounds shape character and how healing can reorient a
-                          person's life trajectory.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Developed a trauma-informed psychiatric model<br>
-                          • Reframed personality patterns as adaptive, not defective<br>
-                          • Advocates for systemic and societal trauma awareness
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Trauma as an organizing principle &nbsp;•&nbsp; Personality adaptation &nbsp;•&nbsp; Healthy identity reconstruction
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>Trauma: The Invisible Epidemic</em> (2021)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How his work influenced Recover-You:</strong><br>
-                          I came to Conti after already going deep on van der Kolk, Maté, and Burke Harris, and
-                          what struck me immediately was the confidence of his framing. He didn't hedge. He spoke
-                          about the prevalence of complex trauma in modern society with a clarity that made
-                          everything I'd been learning feel less like a theory and more like an established fact.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          What he added was the psychiatric architecture, trauma as an organizing force that doesn't just wound you but actively shapes personality, coping patterns, and character structure. That bridged a gap between the personal experiences I'd been sitting with
-                          and the clinical picture those experiences belonged to. It made the connection between trauma and addiction
-                          link feel not just valid, but inevitable.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          He's here because he makes the case plainly. What I lived through, and what so many others live through, isn't random and it isn't a moral failing. It's the predictable
-                          outcome of unaddressed trauma acting on a person over time. That's the argument
-                          Recover-You is built on.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- 8. Bruce Perry -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-neuro">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Bruce Perry, M.D., Ph.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Psychiatrist &amp; Neuroscientist &nbsp;•&nbsp; Developmental Trauma
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Explains how early adversity shapes sequential brain development and why regulation and
-                      relationship must come before reasoning.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-perry" role="button" aria-expanded="false" aria-controls="profile-perry">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-perry">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Bruce Perry's Neurosequential Model shows how the brain
-                          develops from the bottom up, and how trauma disrupts that sequence, especially in
-                          childhood.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Developed the Neurosequential Model of Therapeutics<br>
-                          • Explained how chaotic or neglectful environments shape the child brain<br>
-                          • Brought developmental trauma science into schools, care systems, and homes
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Regulate → Relate → Reason &nbsp;•&nbsp; Developmental windows &nbsp;•&nbsp; Relational buffering
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>What Happened to You?</em> (2021, with Oprah Winfrey)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How his work influenced Recover-You:</strong><br>
-                          Perry's work gave me something specific I hadn't found elsewhere, a developmental timeline that made sense of when things went wrong, not just that they did. His
-                          Neurosequential Model clarified that trauma experienced in early childhood doesn't
-                          just create emotional wounds. It becomes part of the foundational architecture of
-                          the brain, shaping how we regulate, connect, and interpret threat long before we
-                          have words for any of it.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          That framing made the "blueprint" analogy click. It explained why some patterns feel
-                          hardwired, why certain struggles persist even with insight, and why healing requires
-                          more than willpower. It requires rebuilding systems that never had the chance to form
-                          safely in the first place. It also helped me understand why developmental trauma is
-                          its own category of impact, distinct from trauma that happens to an already-formed
-                          person.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          Any time I talk about the critical window, early adversity, relational buffering, or
-                          how childhood stress shapes adult outcomes on this site, I'm drawing from Perry's work.
-                          He provided the framework that finally made sense of my own early experiences,
-                          and the long shadow they cast.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- 9. Daniel J. Siegel -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-neuro">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Daniel J. Siegel, M.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Psychiatrist &nbsp;•&nbsp; Interpersonal Neurobiology &nbsp;•&nbsp; Integration
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Blends neuroscience, attachment theory, and psychology into a unified model of how minds
-                      develop and how emotional regulation is built (or disrupted).
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-siegel" role="button" aria-expanded="false" aria-controls="profile-siegel">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-siegel">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Siegel's work on Interpersonal Neurobiology connects
-                          early attachment experiences with how the brain wires for integration and emotional
-                          regulation across the lifespan.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Founded the field of Interpersonal Neurobiology<br>
-                          • Popularized the neuroscience behind the "window of tolerance"<br>
-                          • Linked attachment patterns to brain integration and mental health
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Integration &nbsp;•&nbsp; Mindsight &nbsp;•&nbsp; River of Integration (Chaos ↔ Rigidity) &nbsp;•&nbsp;
-                          Neurobiology of the window of tolerance
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>The Developing Mind</em> (1999)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How his work influenced Recover-You:</strong><br>
-                          Siegel's work gave me a framework for something I had carried my entire life without language for it, the impact of early misattunement. His explanation of how a child's
-                          brain develops through connection, co-regulation, and emotional resonance helped me
-                          see that my struggles in adult relationships weren't personal defects. They were
-                          adaptations to an environment that couldn't meet my early emotional needs.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          His model made it clear that when consistent, attuned caregiving is absent, the brain
-                          wires itself around uncertainty, hypervigilance, and emotional self-reliance. That
-                          early blueprint becomes the template for every relationship that follows. The "window
-                          of tolerance" reframed my dysregulation not as a personality flaw but as the
-                          predictable outcome of a nervous system that never learned safety through relationship.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          Siegel's contribution is foundational to Recover-You because it bridges biology,
-                          psychology, and relationship. He showed me that healing isn't just about managing
-                          symptoms. It's about repairing the early wiring that shaped how I relate to myself
-                          and others.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- 10. Richard Schwartz -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-healing">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Richard Schwartz, Ph.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Family Therapist &nbsp;•&nbsp; Internal Family Systems (IFS)
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Created Internal Family Systems, a non-pathologizing model that sees symptoms as
-                      protective "parts" and healing as the work of Self-led integration.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-schwartz" role="button" aria-expanded="false" aria-controls="profile-schwartz">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-schwartz">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Schwartz's IFS model reframes inner conflict as an
-                          ecosystem of protectors and exiles, with a core Self that can lead with curiosity
-                          and compassion.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Created Internal Family Systems (IFS)<br>
-                          • Reframed symptoms as protective strategies, not defects<br>
-                          • Offered a structured, deeply compassionate trauma therapy model
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Managers &nbsp;•&nbsp; Firefighters &nbsp;•&nbsp; Exiles &nbsp;•&nbsp; Self-energy &nbsp;•&nbsp; Unburdening &nbsp;•&nbsp; "No bad parts"
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>No Bad Parts</em> (2021)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How his work influenced Recover-You:</strong><br>
-                          IFS clicked for me in an unexpected way. It felt like the internal map that schema therapy describes from the outside. Where schemas name the patterns, IFS names the parts doing
-                          the work: the protectors holding the line, the exiles carrying the original wound, the
-                          firefighters scrambling to put out fires by any means necessary. It gave language to the
-                          internal conflicts that developmental trauma creates in a way that actually made them
-                          feel workable, not permanent.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          What I keep coming back to is how non-pathologizing the model is. Rather than treating
-                          symptoms as defects, IFS sees them as the best strategies a younger version of you
-                          had available. That perspective aligns with everything I've come to understand about
-                          trauma, adaptation, and self-preservation, and it removes a layer of shame that a lot
-                          of diagnostic frameworks inadvertently pile on.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          Schwartz belongs here because his work gets at something the other frameworks sometimes miss — the interior logic of why we do what we do. Not just the label, not just the
-                          history, but the part of you that made a decision once and is still faithfully carrying
-                          it out. That clarity is essential for change that actually sticks.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- 11. Marsha Linehan -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-healing">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Marsha Linehan, Ph.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Psychologist &nbsp;•&nbsp; DBT &nbsp;•&nbsp; Emotion Dysregulation
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Created Dialectical Behavior Therapy (DBT), a structured approach to surviving
-                      overwhelming emotions and building a life worth living.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-linehan" role="button" aria-expanded="false" aria-controls="profile-linehan">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-linehan">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Linehan developed DBT for people with extreme emotional
-                          dysregulation and self-destructive behaviours, blending mindfulness, behavioural
-                          science, and radical acceptance.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Created Dialectical Behavior Therapy (DBT)<br>
-                          • Integrated mindfulness into Western clinical practice<br>
-                          • Transformed treatment for suicidality and impulse-driven behaviour
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Wise Mind &nbsp;•&nbsp; Radical acceptance &nbsp;•&nbsp; Distress tolerance &nbsp;•&nbsp; Opposite action
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>Cognitive-Behavioral Treatment of Borderline Personality Disorder</em> (1993)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How her work influenced Recover-You:</strong><br>
-                          Marsha Linehan's DBT framework has become the backbone of how I navigate my inner world.
-                          If there's a "Captain DBT," it's her. The one who took emotional chaos and turned it
-                          into a set of skills that can actually be used in the real world.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          DBT sits at the center of my reality testing: pausing before reacting, noticing when
-                          I'm drifting toward extremes, and trying to pull myself back toward the Wise Mind,
-                          or what I often call the <span class="text-deep-pink">"painful middle."</span> It's that space where emotion and logic
-                          collide, where neither feels comfortable, but where actual clarity lives if you can
-                          tolerate being there long enough.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          Linehan's work gave me practical ways to challenge impulsive thoughts, ride out urges,
-                          and choose behaviors aligned with the life I'm trying to build instead of the one I was
-                          trying to escape. These skills didn't just help me cope. They helped me regain a sense
-                          of agency over my own reactions.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          Much of the structure on Recover-You, especially around reality testing, emotional
-                          navigation, and moment-to-moment decision support, is built on DBT principles.
-                          Linehan's work shaped not just my recovery, but the way I help others understand their
-                          own internal storms.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-              <!-- 12. Anna Lembke -->
-              <div class="row justify-content-center margin-40px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-neuro">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Anna Lembke, M.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Psychiatrist &nbsp;•&nbsp; Addiction Neuroscience &nbsp;•&nbsp; Dopamine
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Explains how modern life overstimulates the brain's reward system, creating cycles of
-                      compulsive behaviour and emotional imbalance.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-lembke" role="button" aria-expanded="false" aria-controls="profile-lembke">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-lembke">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Anna Lembke is a leading voice in modern addiction
-                          medicine, showing how the balance between pleasure and pain in the brain is disrupted by chronic
-                          overuse of substances and behaviours.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Mapped dopamine's balance between pleasure and pain in everyday life<br>
-                          • Explained neuroadaptation in addiction<br>
-                          • Brought addiction neuroscience to a mainstream audience
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Pleasure and pain seesaw &nbsp;•&nbsp; Dopamine downregulation &nbsp;•&nbsp; Compulsive behaviour cycles
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>Dopamine Nation</em> (2021)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How her work influenced Recover-You:</strong><br>
-                          Lembke's work finally helped me understand what was happening inside my brain in
-                          early sobriety. I always thought dopamine was about pleasure, but she reframed it as a <em>salience signal</em> — the system that tells the brain, "This matters. Pay attention. Come back." Once I understood that, the chaos of my early recovery made sense in a way
-                          it never had before.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          Addiction had turned my salience system upside down. Things that were destroying me felt
-                          magnetically important, while the things that actually mattered (health, stability,
-                          connection) barely registered. Her explanation of the balance between pleasure and pain and the dopamine deficit state captured exactly what those first months sober felt like. Everything flat, everything heavy, everything painfully neutral. Nothing felt rewarding
-                          because my system had been pushed so far out of equilibrium.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          Understanding dopamine as a salience signal also explained why compulsive behaviours
-                          continued long after the substance was gone. It wasn't about craving pleasure; it was
-                          about a brain that had been trained to mislabel certain cues as high-value. Her work gave
-                          me a biological explanation for something I had been experiencing for years without words.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          Lembke's influence shows up anywhere on this site where I talk about urges, reward
-                          recalibration, or why the "painful middle" of early sobriety feels so unbearable. She
-                          helped me understand that healing isn't just emotional or psychological. It's also a
-                          process of re-teaching the brain what truly matters.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-
-              </div>
- 
-
-              <!-- Lisa Feldman Barrett -->
-              <div class="row justify-content-center margin-60px-bottom">
-                <div class="col-lg-8 col-md-10">
-                  <div class="bg-white box-shadow-large border-radius-6 padding-40px-all h-100 position-relative ry-profile-card ry-border-neuro">
-
-                    <h5 class="alt-font text-extra-dark-gray margin-10px-bottom">
-                      <span class="text-deep-pink">//</span> Lisa Feldman Barrett, Ph.D.
-                    </h5>
-
-                    <p class="text-extra-small text-uppercase letter-spacing-1 text-medium-gray margin-10px-bottom">
-                      Neuroscientist &nbsp;•&nbsp; Emotion Theory &nbsp;•&nbsp; Predictive Brain
-                    </p>
-
-                    <p class="text-small text-dark-gray margin-20px-bottom">
-                      Reframed emotions as constructed experiences, challenging the idea that feelings are hardwired,
-                      universal reactions.
-                    </p>
-
-                    <a class="btn btn-very-small btn-transparent-dark-gray text-extra-small text-uppercase collapse-toggle" data-bs-toggle="collapse" href="#profile-barrett" role="button" aria-expanded="false" aria-controls="profile-barrett">
-                      View Full Profile
-                      <span class="toggle-icon">
-                        <i class="fas fa-chevron-down"></i>
-                      </span>
-                    </a>
-
-                    <div class="collapse margin-30px-top" id="profile-barrett">
-                      <div class="ry-profile-card-divider padding-25px-top">
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Overview:</strong> Barrett's work overturned long-standing assumptions about emotion.
-                          Rather than being automatic, built-in reactions, emotions are constructed by the brain based on
-                          prediction, past experience, bodily signals, and context.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Major Contributions:</strong><br>
-                          • Developed the Theory of Constructed Emotion<br>
-                          • Challenged the universality of facial expressions and emotion circuits<br>
-                          • Integrated neuroscience, physiology, and predictive processing into emotion science
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Signature Concepts:</strong><br>
-                          Predictive brain &nbsp;•&nbsp; Constructed emotion &nbsp;•&nbsp; Interoception &nbsp;•&nbsp;
-                          Affect vs. emotion &nbsp;•&nbsp; Concept learning
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>Most Influential Book:</strong><br>
-                          <em>How Emotions Are Made</em> (2017)
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          <strong>How her work influenced Recover-You:</strong><br>
-                          Barrett's work helped dismantle a belief I had carried most of my life, that emotions are things that happen <em>to</em> us. Understanding that the brain is constantly predicting,
-                          not just reacting, reframed emotional overwhelm as a learned pattern rather than an
-                          unchangeable feature of who I am.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          That shift was especially clarifying in the context of trauma and addiction. If emotions
-                          are constructed from past experience, then a trauma-shaped nervous system will naturally
-                          predict danger, shame, or threat, even in neutral situations. The focus moves from
-                          suppression to recalibration. From "why do I keep feeling this way" to "what is my
-                          brain using to build this feeling, and can that change."
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-15px-bottom">
-                          Her work also validated why cognitive insight alone often isn't enough. Changing emotional
-                          experience requires changing inputs: bodily regulation, context, language, and meaning.
-                          Not just willpower or positive thinking.
-                        </p>
-
-                        <p class="text-small text-dark-gray margin-0">
-                          Barrett's contribution is foundational here because it explains <em>how</em> emotions are
-                          built, which opens the door to intentionally reshaping them. That's a critical bridge
-                          between neuroscience, trauma recovery, and sustainable behavior change.
-                        </p>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-
-
-            </div>
-
-            
           </section>
-                    <section class="ry-voices-sources" id="sources">
-          <div class="container"><div class="row justify-content-center"><div class="col-12 col-lg-10">
-            <span class="ry-section-eyebrow"><i>//</i> Sources + Review Notes</span>
-            <div class="ry-voices-sources__panel">
-              <h2>Influence is not the same as wholesale endorsement.</h2>
-              <p>These profiles explain who shaped the thinking behind Recover-You. They do not mean every claim, theory, or clinical interpretation carries the same level of evidence. The cautions inside the profiles are intentional, especially where a public framework extends beyond what research can firmly establish.</p>
-              <div class="ry-voices-sources__groups">
-                <div><span>Context</span><p><a href="https://news.harvard.edu/gazette/story/2014/09/three-decades-of-treating-trauma/" target="_blank" rel="noopener noreferrer">Judith Herman</a>, <a href="https://www.pete-walker.com/" target="_blank" rel="noopener noreferrer">Pete Walker</a>, <a href="https://www.nadineburkeharris.com/about" target="_blank" rel="noopener noreferrer">Nadine Burke Harris</a>, and <a href="https://drpaulconti.com/" target="_blank" rel="noopener noreferrer">Paul Conti</a></p></div>
-                <div><span>Wiring</span><p><a href="https://www.besselvanderkolk.com/about/biography" target="_blank" rel="noopener noreferrer">Bessel van der Kolk</a>, <a href="https://www.polyvagalinstitute.org/about-stephen" target="_blank" rel="noopener noreferrer">Stephen Porges</a>, <a href="https://www.bdperry.com/about" target="_blank" rel="noopener noreferrer">Bruce Perry</a>, <a href="https://drdansiegel.com/biography/" target="_blank" rel="noopener noreferrer">Daniel Siegel</a>, <a href="https://profiles.stanford.edu/anna-lembke" target="_blank" rel="noopener noreferrer">Anna Lembke</a>, and <a href="https://lisafeldmanbarrett.com/about/" target="_blank" rel="noopener noreferrer">Lisa Feldman Barrett</a></p></div>
-                <div><span>Change</span><p><a href="https://drgabormate.com/about/" target="_blank" rel="noopener noreferrer">Gabor Mat&eacute;</a>, <a href="https://www.somaticexperiencing.com/about-peter" target="_blank" rel="noopener noreferrer">Peter Levine</a>, <a href="https://ifs-institute.com/about-us/richard-c-schwartz-phd" target="_blank" rel="noopener noreferrer">Richard Schwartz</a>, and <a href="https://behavioraltech.org/trainers/marsha-linehan-phd-abpp/" target="_blank" rel="noopener noreferrer">Marsha Linehan</a></p></div>
-              </div>
-              <p class="ry-voices-sources__note">Primary biographies and official work pages were reviewed in August 2026. Book links are provided for context and convenience. This page is educational and does not replace individualized medical or mental health care.</p>
+          <section id="voices" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Fourteen voices</div>
+              <h2>Where do you want to start?</h2>
+              <p>There’s a lot of overlap here. I’ve grouped people by the question they helped me answer. Pick a name to read what stuck with me.</p>
+              <nav class="directory" aria-label="Profiles by question">
+                <div class="lane context"><svg viewBox="0 0 82 40" class="trace" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"><path d="M3 18.5v3 M8 16v8 M13 12.5v15 M18 16.5v7 M23 18v4 M28 13.5v13 M33 7.5v25 M38 2.5v35 M43 9v22 M48 16v8 M53 17.5v5 M58 15.5v9 M63 11.5v17 M68 14v12 M73 17v6 M78 18.5v3"/></svg><div class="v3-kicker">01 &nbsp; / &nbsp; Context</div><h3>What happened?</h3>
+        <a href="#profile-herman"><strong>Judith Herman</strong><span>Complex PTSD</span></a>
+        <a href="#profile-walker"><strong>Pete Walker</strong><span>Emotional flashbacks</span></a>
+        <a href="#profile-harris"><strong>Nadine Burke Harris</strong><span>ACEs & toxic stress</span></a>
+        <a href="#profile-conti"><strong>Paul Conti</strong><span>Trauma & personality</span></a>
+        </div>
+        <div class="lane wiring"><svg viewBox="0 0 82 40" class="trace" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"><path d="M3 18.5v3 M8 15v10 M13 17.5v5 M18 14.5v11 M23 11v18 M28 7v26 M33 13v14 M38 7v26 M43 2v36 M48 9v22 M53 14v12 M58 17v6 M63 14v12 M68 11v18 M73 15.5v9 M78 18v4"/></svg><div class="v3-kicker">02 &nbsp; / &nbsp; Wiring</div><h3>What did it change?</h3>
+        <a href="#profile-vanderkolk"><strong>Bessel van der Kolk</strong><span>Trauma & the body</span></a>
+        <a href="#profile-porges"><strong>Stephen Porges</strong><span>Polyvagal Theory</span></a>
+        <a href="#profile-perry"><strong>Bruce Perry</strong><span>Developmental trauma</span></a>
+        <a href="#profile-siegel"><strong>Daniel J. Siegel</strong><span>Attachment & regulation</span></a>
+        <a href="#profile-lembke"><strong>Anna Lembke</strong><span>Addiction & reward</span></a>
+        <a href="#profile-barrett"><strong>Lisa Feldman Barrett</strong><span>Emotion & prediction</span></a>
+        </div>
+        <div class="lane change"><svg viewBox="0 0 82 40" class="trace" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"><path d="M3 18.5v3 M8 16.5v7 M13 14v12 M18 8v24 M23 12v16 M28 16v8 M33 17v6 M38 13.5v13 M43 9v22 M48 2v36 M53 7.5v25 M58 13v14 M63 16v8 M68 13v14 M73 17v6 M78 18.5v3"/></svg><div class="v3-kicker">03 &nbsp; / &nbsp; Change</div><h3>What helps now?</h3>
+        <a href="#profile-mate"><strong>Gabor Maté</strong><span>Trauma & addiction</span></a>
+        <a href="#profile-levine"><strong>Peter Levine</strong><span>Somatic Experiencing</span></a>
+        <a href="#profile-schwartz"><strong>Richard Schwartz</strong><span>Internal Family Systems</span></a>
+        <a href="#profile-linehan"><strong>Marsha Linehan</strong><span>DBT & reality testing</span></a>
+        </div>
+
+              </nav>
             </div>
-          </div></div></div>
-        </section>
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center text-center"><div class="col-12 col-lg-9">
-              <h2 class="ry-band-title">Where to Next?</h2>
-              <p class="ry-lede">A name can open a door. The next step is following the idea into the part of recovery you are trying to understand.</p>
-            </div></div>
-            <div class="row justify-content-center"><div class="col-12 col-lg-11"><div class="ry-next-grid">
-              <a class="ry-next-card ry-next-card--up" href="resources-books-tools"><span class="ry-next-card__label">Go Deeper</span><div class="ry-next-card__title">Books, Journals &amp; Tools</div><p>Explore the books and practical resources behind many of the ideas on this page.</p><span class="ry-next-card__arrow">Open the reading library &rarr;</span></a>
-              <a class="ry-next-card" href="types-of-therapy"><span class="ry-next-card__label">Compare Methods</span><div class="ry-next-card__title">Types of Therapy</div><p>See how major trauma therapies differ in method, focus, pacing, and fit.</p><span class="ry-next-card__arrow">Compare the approaches &rarr;</span></a>
-              <a class="ry-next-card" href="better-model-of-care"><span class="ry-next-card__label">Connect the System</span><div class="ry-next-card__title">What Better Care Requires</div><p>Follow the science and lived experience into a more complete model of care.</p><span class="ry-next-card__arrow">Read the care model &rarr;</span></a>
-              <a class="ry-next-card" href="resources"><span class="ry-next-card__label">Return</span><div class="ry-next-card__title">All Recovery Resources</div><p>Return to the resource map and choose the need in front of you.</p><span class="ry-next-card__arrow">View the resource hub &rarr;</span></a>
-            </div></div></div>
+          </section>
+          <section class="profiles context" aria-labelledby="context">
+          <div class="v3-wrap v3-section">
+            <div class="grouphead"><div><div class="v3-kicker">01 &nbsp; / &nbsp; Context</div><h2 id="context">What happened?</h2></div><a href="#voices">All 14 voices ↑</a></div>
+            <details id="profile-herman">
+              <summary><span class="who"><strong>Judith Herman</strong><span>Complex PTSD</span></span><span class="lead-in">Stabilize, clear, redirect, repeat.</span></summary>
+              <div class="profile">
+                <div class="story"><p>Herman’s three-stage model was the first framework that made my entire history coherent. Not just intellectually. It connected somewhere deeper than that.</p>
+        <p>It also forced me to name something I had been unwilling to say directly. Alberta’s public mental health system had kept me cycling through an endless Stage One loop (stabilize, clear, redirect, repeat) without any real pathway into the work that comes after. That wasn’t just a gap in service. It was a system confusing management with healing.</p>
+        <p>When I read what Herman had to say about self-perception, relationships and chronic disconnection, my scattered diagnoses stopped feeling like separate problems. They became part of one coherent picture. That shift, from a list of disorders to the long shadow of complex trauma, became the foundation for everything on this site.</p>
+        <a href="better-model-of-care" data-url="recover-you.ca/better-model-of-care">What Better Care Requires →</a></div>
+                <div class="background">
+                  <h3>Psychiatrist · M.D.</h3>
+                  <p>Herman describes three stages of recovery that people can revisit. She also asks what happens to power, relationships and community in the aftermath of trauma.</p><ol><li>Safety and stabilization</li><li>Remembrance and mourning</li><li>Reconnection and integration</li></ol>
+                  <p><a href="https://news.harvard.edu/gazette/story/2014/09/three-decades-of-treating-trauma/" target="_blank" rel="noopener noreferrer">About Judith Herman ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><a href="https://www.goodreads.com/book/show/60568509-trauma-and-recovery" target="_blank" rel="noopener noreferrer"><em>Trauma and Recovery</em> (1992)</a></p></div>
+                  <p><a href="https://www.outofthestorm.website/">Out of the Storm</a> is a great resource for complex trauma. There’s a forum where survivors can share what healing has looked like for them.</p>
+                </div>
+              </div>
+            </details>
+            <details id="profile-walker">
+              <summary><span class="who"><strong>Pete Walker</strong><span>Emotional flashbacks</span></span><span class="lead-in">Why didn’t sobriety fix it?</span></summary>
+              <div class="profile">
+                <div class="story"><p>Walker’s work was the first time I felt unmistakably <em>seen</em>. Not diagnosed. Not categorized. Seen. He didn’t just describe trauma symptoms. He named the internal experience of living inside them. Emotional flashbacks, inner critic attacks, chronic shame, relational fear. These weren’t vague personal failures anymore. They were responses to developmental trauma, and he wrote about them like someone who had been there.</p>
+        <p>His framing answered a question I’d been carrying for years without knowing it. <strong>Why didn’t sobriety fix it?</strong> The reactions, the urges, the self-loathing. Those weren’t character defects that would lift once the substance was gone. They were trauma responses running on autopilot, outside conscious awareness, doing the only job they knew how to do.</p>
+        <p>Walker wrote as both clinician and survivor, and that combination changes everything. It strips out the clinical distance and replaces it with something more useful. Recognition. His work gives survivors a map. Not just of what broke, but of how healing can realistically happen, one internal correction at a time.</p>
+        <a href="four-trauma-responses" data-url="recover-you.ca/four-trauma-responses">Four Trauma Responses →</a></div>
+                <div class="background">
+                  <h3>Psychotherapist · M.A., LMFT</h3>
+                  <p>Walker writes as a psychotherapist and a survivor. He describes fight, flight, freeze and fawn, and offers practical ways to manage emotional flashbacks and quiet the inner critic.</p>
+                  <p><a href="https://www.pete-walker.com/" target="_blank" rel="noopener noreferrer">About Pete Walker ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>Complex PTSD: From Surviving to Thriving</em> (2013)</p></div>
+          
+                </div>
+              </div>
+            </details>
+            <details id="profile-harris">
+              <summary><span class="who"><strong>Nadine Burke Harris</strong><span>ACEs & toxic stress</span></span><span class="lead-in">Running on fumes and alarms.</span></summary>
+              <div class="profile">
+                <div class="story"><p>I first encountered Burke Harris through her TED Talk, and I remember feeling stunned. The video was a decade old, the ACE research it referenced was nearly thirty years old, and yet no one had ever explained any of this to me.</p>
+        <p>Her explanation of toxic stress finally gave shape to something I’d been living my entire life. It helped me understand why my nervous system always felt like it was running on fumes and alarms.</p>
+        <p>What stayed with me most wasn’t just the science. It was that she did something with it. She screened children, changed systems, pushed policy. She understood that explaining adversity isn’t enough if you’re not also working to interrupt it. That drive to turn knowledge into action is something Recover-You tries to carry forward, even if the scale is very different.</p>
+        <div class="qualification"><p>I put a lot of weight on the ACE research. I’d be very careful about putting that weight on somebody’s <em>score</em>. Who got studied matters. Counting categories tells you very little about severity, duration or who showed up for that kid. An association across thousands of people <a href="https://pubmed.ncbi.nlm.nih.gov/33492366/">can’t tell me how one person’s life will turn out</a>.</p></div>
+        <a href="aces-high" data-url="recover-you.ca/aces-high">ACEs & Risk →</a></div>
+                <div class="background">
+                  <h3>Pediatrician · M.D.</h3>
+                  <p>Burke Harris brought the research on adverse childhood experiences (ACEs) to a wider audience and took it into paediatric practice and public policy in California.</p>
+                  <p><a href="https://www.nadineburkeharris.com/about" target="_blank" rel="noopener noreferrer">About Nadine Burke Harris ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>The Deepest Well</em> (2018)</p></div>
+          
+                </div>
+              </div>
+            </details>
+            <details id="profile-conti">
+              <summary><span class="who"><strong>Paul Conti</strong><span>Trauma & personality</span></span><span class="lead-in">How much of what I called my personality was how I’d learned to cope?</span></summary>
+              <div class="profile">
+                <div class="story"><p>I came to Conti after already going deep on van der Kolk, Maté, and Burke Harris, and what struck me immediately was the confidence of his framing. He didn’t hedge.</p>
+        <p>What he added for me was the psychiatric piece. How much of what I’d written off as my personality was actually the way I’d learned to cope? And what happens when you’ve been coping that way for so long you can’t tell the difference?</p>
+        <p>He’s here because he makes the case plainly. What I lived through wasn’t random and it wasn’t a moral failing. Once I could see how much of my life had organized itself around unaddressed trauma, the connection to my addiction was hard to miss.</p>
+        <a href="shame-grief-false-self" data-url="recover-you.ca/shame-grief-false-self">Shame & the False Self →</a></div>
+                <div class="background">
+                  <h3>Psychiatrist · M.D.</h3>
+                  <p>Conti writes about the ways trauma can shape personality, coping and the way a person sees themselves over time.</p>
+                  <p><a href="https://drpaulconti.com/" target="_blank" rel="noopener noreferrer">About Paul Conti ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>Trauma: The Invisible Epidemic</em> (2021)</p></div>
+          
+                </div>
+              </div>
+            </details>
           </div>
         </section>
+        <section class="profiles wiring v3-band" aria-labelledby="wiring">
+          <div class="v3-wrap v3-section">
+            <div class="grouphead"><div><div class="v3-kicker">02 &nbsp; / &nbsp; Wiring</div><h2 id="wiring">What did it change?</h2></div><a href="#voices">All 14 voices ↑</a></div>
+            <details id="profile-vanderkolk">
+              <summary><span class="who"><strong>Bessel van der Kolk</strong><span>Trauma & the body</span></span><span class="lead-in">What my body had been trying to tell me for years.</span></summary>
+              <div class="profile">
+                <div class="story"><p>With van der Kolk, it was the science that pulled me in first. His explanations of how trauma reshapes brain circuits, perception, memory, and the nervous system gave me the concrete, biological grounding I had been missing. I internalized more of his work than I expected because it finally matched what my body had been trying to tell me for years.</p>
+        <p>What really deepened my respect for him came later, when I learned that he and his colleagues had proposed Developmental Trauma Disorder for the DSM-5. It didn’t get in.</p>
+        <p>To me, that rejection said more about the limitations of our diagnostic systems than it did about the science itself. Seeing someone of his stature take on that system and still get shut down mirrored something I’d experienced firsthand. I’d fallen through the cracks of a model that wasn’t built to understand people like me.</p>
+        <a href="dsm-explained" data-url="recover-you.ca/dsm-explained">DSM vs. ICD →</a></div>
+                <div class="background">
+                  <h3>Psychiatrist · M.D.</h3>
+                  <p>Van der Kolk explores how trauma can affect memory, perception and the way we experience what’s happening inside our bodies. His work also looks at movement and body-based therapies.</p>
+                  <p><a href="https://www.besselvanderkolk.com/about/biography" target="_blank" rel="noopener noreferrer">About Bessel van der Kolk ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>The Body Keeps the Score</em> (2014)</p></div>
+          
+                </div>
+              </div>
+            </details>
+            <details id="profile-porges">
+              <summary><span class="who"><strong>Stephen Porges</strong><span>Polyvagal Theory</span></span><span class="lead-in">The first time in decades a crowded space just felt like noise.</span></summary>
+              <div class="profile">
+                <div class="story"><p>Porges’ Polyvagal Theory helped me finally understand something that had shaped my entire life without me realizing it. For as long as I can remember, my body lived on alert. Busy public places weren’t just overwhelming. They felt like a threat. I didn’t just hear the room. I heard every individual conversation at once because my nervous system was convinced I had to be ready for something. I never knew what, only that I couldn’t let my guard down.</p>
+        <p>About a year into real recovery work, I went to a movie theatre and something shifted. Instead of parsing every voice in the crowd for danger, I heard the soft, indistinct roar of the room as a whole. My system wasn’t scanning anymore. It was the first time in decades that a crowded space just felt like noise, and I recognized the feeling from somewhere much earlier in my life, before everything got loud.</p>
+        <p>That moment, small as it sounds, is why Polyvagal Theory sits at the core of the regulation tools on this site. The noise organizes, and so do you.</p>
+        <div class="qualification"><p>I want to be upfront about the science here. In February 2026, <a href="https://pubmed.ncbi.nlm.nih.gov/41768017/">Grossman and colleagues</a> challenged several of the theory’s central claims about how the vagus nerve works and evolved. <a href="https://pubmed.ncbi.nlm.nih.gov/41768026/">Porges responded</a> that they’d misrepresented what he was arguing.</p><p>I know what changed for me in that theatre. I can’t tell you which branch of my vagus nerve did what. I’m not prepared to discard the framework wholesale, but I think it needs to be held more loosely than it often is. If the critique sharpens it, good. That’s how science is supposed to work. Ideas that survive scrutiny come out stronger. Ideas that don’t should eventually be replaced.</p></div>
+        <a href="regulation-tools" data-url="recover-you.ca/regulation-tools">Regulation Tools →</a></div>
+                <div class="background">
+                  <h3>Neuroscientist · Ph.D.</h3>
+                  <p>Porges calls our unconscious detection of safety and threat “neuroception.” In his model, changes in our autonomic state help explain why we reach out, mobilize or shut down.</p>
+                  <p><a href="https://www.polyvagalinstitute.org/about-stephen" target="_blank" rel="noopener noreferrer">About Stephen Porges ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>The Pocket Guide to the Polyvagal Theory</em> (2017)</p></div>
+          
+                </div>
+              </div>
+            </details>
+            <details id="profile-perry">
+              <summary><span class="who"><strong>Bruce Perry</strong><span>Developmental trauma</span></span><span class="lead-in">It mattered when things went wrong.</span></summary>
+              <div class="profile">
+                <div class="story"><p>Perry’s work gave me something specific I hadn’t found elsewhere, a developmental timeline that made sense of <em>when</em> things went wrong, not just that they did.</p>
+        <p>There’s a difference between something happening to you after you’ve learned how to regulate and connect, and something happening to you while you’re still learning how to do either. That’s what made the “blueprint” analogy click for me. It explained why some patterns felt hardwired, and why they persisted even with insight.</p>
+        <p>Any time I talk about the critical window, early adversity, relational buffering, or how childhood stress shapes adult outcomes on this site, I’m drawing from Perry’s work. He provided the framework that finally made sense of my own early experiences, and the long shadow they cast.</p>
+        <a href="critical-window" data-url="recover-you.ca/critical-window">Critical Windows →</a></div>
+                <div class="background">
+                  <h3>Psychiatrist &amp; Neuroscientist · M.D., Ph.D.</h3>
+                  <p>Perry’s Neurosequential Model looks at experiences in the context of a developing brain. His shorthand for helping a distressed child is “Regulate, relate, reason.”</p>
+                  <p><a href="https://www.bdperry.com/about" target="_blank" rel="noopener noreferrer">About Bruce Perry ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>What Happened to You?</em> (2021, with Oprah Winfrey)</p></div>
+          
+                </div>
+              </div>
+            </details>
+            <details id="profile-siegel">
+              <summary><span class="who"><strong>Daniel J. Siegel</strong><span>Attachment & regulation</span></span><span class="lead-in">How do you learn to feel safe with somebody?</span></summary>
+              <div class="profile">
+                <div class="story"><p>Siegel’s work gave me a framework for something I had carried my entire life without language for. The impact of early misattunement. His explanation of how a child’s brain develops through connection, co-regulation, and emotional resonance helped me see that my struggles in adult relationships weren’t personal defects. They were adaptations to an environment that couldn’t meet my early emotional needs.</p>
+        <p>I got very good at emotional self-reliance. It took me a lot longer to understand what that had to do with hypervigilance, or how much uncertainty I was carrying into relationships.</p>
+        <p>His “window of tolerance” gave me a way to recognize when I was too wound up or too shut down to stay present with somebody. It also raised a fairly important question for me. How do you learn to feel safe in a relationship if you’ve had very little practice feeling safe in one?</p>
+        <a href="attachment" data-url="recover-you.ca/attachment">Attachment Styles →</a></div>
+                <div class="background">
+                  <h3>Psychiatrist · M.D.</h3>
+                  <p>Siegel draws on neuroscience and attachment theory in his work on interpersonal neurobiology. His “window of tolerance” describes the range of arousal in which we can still take in and respond to what’s happening.</p>
+                  <p><a href="https://drdansiegel.com/biography/" target="_blank" rel="noopener noreferrer">About Daniel J. Siegel ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>The Developing Mind</em> (1999)</p></div>
+          
+                </div>
+              </div>
+            </details>
+            <details id="profile-lembke">
+              <summary><span class="who"><strong>Anna Lembke</strong><span>Addiction & reward</span></span><span class="lead-in">Everything flat, everything heavy, everything painfully neutral.</span></summary>
+              <div class="profile">
+                <div class="story"><p>Lembke’s work finally helped me understand what was happening in early sobriety. I always thought dopamine was about pleasure. What I’d missed was its role in learning what’s worth going after. “This matters. Pay attention. Come back.”</p>
+        <p>Things that were destroying me felt magnetically important, while the things that actually mattered (health, stability, connection) barely registered. Her explanation of the balance between pleasure and pain captured exactly what those first months sober felt like. <strong>Everything flat, everything heavy, everything painfully neutral.</strong></p>
+        <p>It also helped explain why the compulsive behaviours continued long after the substance was gone. My brain had learned to give certain cues priority. In early sobriety I was having to re-teach it what actually mattered.</p>
+        <a href="when-sobriety-feels-worse" data-url="recover-you.ca/when-sobriety-feels-worse">When Sobriety Feels Worse →</a></div>
+                <div class="background">
+                  <h3>Psychiatrist · M.D.</h3>
+                  <p>Lembke uses a seesaw to illustrate the relationship between pleasure and pain. It’s a useful way to think about how we adapt to repeated rewards.</p>
+                  <p><a href="https://profiles.stanford.edu/anna-lembke" target="_blank" rel="noopener noreferrer">About Anna Lembke ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>Dopamine Nation</em> (2021)</p></div>
+          
+                </div>
+              </div>
+            </details>
+            <details id="profile-barrett">
+              <summary><span class="who"><strong>Lisa Feldman Barrett</strong><span>Emotion & prediction</span></span><span class="lead-in">What is my brain using to build this feeling?</span></summary>
+              <div class="profile">
+                <div class="story"><p>Barrett’s work helped dismantle a belief I had carried most of my life. That emotions are things that happen <em>to</em> us.</p>
+        <p>What caught my attention was prediction. If my brain is using past experience to make sense of what’s happening right now, just how much of the danger I’m feeling belongs to <em>right now</em>?</p>
+        <p>I went from “Why do I keep feeling this way?” to “What is my brain using to build this feeling, and can that change?”</p>
+        <p>Her work also validated why cognitive insight alone often isn’t enough. What’s happening in my body matters. So does the room I’m in, who’s in it with me and what I’ve learned to expect from them.</p>
+        <a href="distorted-thinking" data-url="recover-you.ca/distorted-thinking">Your Mental Crystal Ball →</a></div>
+                <div class="background">
+                  <h3>Neuroscientist · Ph.D.</h3>
+                  <p>Barrett’s theory of constructed emotion proposes that the brain uses past experience, bodily signals and context to predict and make sense of what we feel.</p>
+                  <p><a href="https://lisafeldmanbarrett.com/about/" target="_blank" rel="noopener noreferrer">About Lisa Feldman Barrett ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>How Emotions Are Made</em> (2017)</p></div>
+          
+                </div>
+              </div>
+            </details>
+          </div>
+        </section>
+        <section class="profiles change" aria-labelledby="change">
+          <div class="v3-wrap v3-section">
+            <div class="grouphead"><div><div class="v3-kicker">03 &nbsp; / &nbsp; Change</div><h2 id="change">What helps now?</h2></div><a href="#voices">All 14 voices ↑</a></div>
+            <details id="profile-mate">
+              <summary><span class="who"><strong>Gabor Maté</strong><span>Trauma & addiction</span></span><span class="lead-in">I dismissed a lot of it. I’m still a little embarrassed by that.</span></summary>
+              <div class="profile">
+                <div class="story"><p>In Calgary’s treatment world, Gabor Maté is everywhere. Books, videos, lectures, groups. But when I first encountered his work, I dismissed a lot of it. He talked about the connection between trauma and addiction with conviction, but without the scientific “dot-to-dot” I was looking for. So I set it aside. That was a mistake I’m still a little embarrassed by.</p>
+        <p>Coming back to his work later, with more clarity and lived experience behind me, was humbling. He’d been saying for years what I’d only recently discovered for myself. My addiction was an adaptation to pain, disconnection and unmet emotional needs.</p>
+        <p>What I still can’t get my head around is how often I encountered Maté in treatment and how much of the actual treatment still revolved around the disease model and the 12 steps. We could sit through the video. Where was the follow-through on the trauma?</p>
+        <p>His voice gave me the courage to trust what I already knew.</p>
+        <div class="qualification"><p>I can say that about <em>my</em> addiction. I can’t say it about everybody’s. Some of the connections Maté draws, particularly between emotional repression and chronic illness, go further than I’m comfortable taking the evidence. <strong>Read him for the questions he raises. Check the evidence separately.</strong></p></div>
+        <a href="trauma-addiction-evidence" data-url="recover-you.ca/trauma-addiction-evidence">Treating Trauma & Addiction Together →</a></div>
+                <div class="background">
+                  <h3>Physician · M.D.</h3>
+                  <p>Maté asks about the pain a person is trying to relieve. His writing and his approach, Compassionate Inquiry, explore the connections between attachment, disconnection and how we cope.</p>
+                  <p><a href="https://drgabormate.com/about/" target="_blank" rel="noopener noreferrer">About Gabor Maté ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>In the Realm of Hungry Ghosts</em> (2008)</p></div>
+          
+                </div>
+              </div>
+            </details>
+            <details id="profile-levine">
+              <summary><span class="who"><strong>Peter Levine</strong><span>Somatic Experiencing</span></span><span class="lead-in">Honestly, somatic work wasn’t a major part of my personal healing.</span></summary>
+              <div class="profile">
+                <div class="story"><p>Honestly, somatic work wasn’t a major part of my personal healing. My route was more cognitive. Understanding the neuroscience first, then building skills from there. But that’s exactly why Levine belongs on this list.</p>
+        <p>Why isn’t insight always enough? Why can you understand your trauma and still feel it in your chest, your gut, your shoulders?</p>
+        <p>Levine talks about defensive responses we never got to complete. What I appreciate is the attention he pays to how much a person can tolerate at any one time. Recover-You would be pretty incomplete if the only route I gave any airtime to was the one I took.</p>
+        <div class="qualification"><p>I’d treat “unfinished” responses as Levine’s way of making sense of the experience. The <a href="https://pubmed.ncbi.nlm.nih.gov/34290845/">research on Somatic Experiencing</a> is still developing.</p></div>
+        <a href="types-of-therapy" data-url="recover-you.ca/types-of-therapy">Which Therapy Fits? →</a></div>
+                <div class="background">
+                  <h3>Psychologist · Ph.D.</h3>
+                  <p>Levine developed Somatic Experiencing. Two ideas he uses are titration, approaching a difficult sensation a little at a time, and pendulation, moving between discomfort and a greater sense of ease.</p>
+                  <p><a href="https://www.somaticexperiencing.com/about-peter" target="_blank" rel="noopener noreferrer">About Peter Levine ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>Waking the Tiger</em> (1997)</p></div>
+          
+                </div>
+              </div>
+            </details>
+            <details id="profile-schwartz">
+              <summary><span class="who"><strong>Richard Schwartz</strong><span>Internal Family Systems</span></span><span class="lead-in">The part of you that made a decision once and is still faithfully carrying it out.</span></summary>
+              <div class="profile">
+                <div class="story"><p>IFS clicked for me in an unexpected way. It felt like the internal map that schema therapy describes from the outside. Where schemas name the patterns, IFS names the parts doing the work. The protectors holding the line, the exiles carrying the original wound, the firefighters scrambling to put out fires by any means necessary. It gave language to the internal conflicts that developmental trauma creates in a way that actually made them feel workable, not permanent.</p>
+        <p>What I keep coming back to is how non-pathologizing the model is. Rather than treating symptoms as defects, IFS sees them as the best strategies a younger version of you had available. That perspective aligns with everything I’ve come to understand about trauma, adaptation, and self-preservation, and it removes a layer of shame that a lot of diagnostic frameworks inadvertently pile on.</p>
+        <p>Schwartz belongs here because his work gets at something the other frameworks sometimes miss — the interior logic of why we do what we do. Not just the label, not just the history, but the part of you that made a decision once and is still faithfully carrying it out. That clarity is essential for change that actually sticks.</p>
+        <a href="life-traps" data-url="recover-you.ca/life-traps">Life Traps →</a></div>
+                <div class="background">
+                  <h3>Family Therapist · Ph.D.</h3>
+                  <p>Schwartz’s Internal Family Systems (IFS) model describes protective parts, including managers and firefighters, and wounded parts he calls exiles. He calls the capacity to lead with compassion and curiosity the Self.</p>
+                  <p><a href="https://ifs-institute.com/about-us/richard-c-schwartz-phd" target="_blank" rel="noopener noreferrer">About Richard Schwartz ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>No Bad Parts</em> (2021)</p></div>
+          
+                </div>
+              </div>
+            </details>
+            <details id="profile-linehan">
+              <summary><span class="who"><strong>Marsha Linehan</strong><span>DBT & reality testing</span></span><span class="lead-in">Captain DBT and the “painful middle.”</span></summary>
+              <div class="profile">
+                <div class="story"><p>Marsha Linehan’s DBT framework has become the backbone of how I navigate my inner world. If there’s a “Captain DBT,” it’s her. The one who took emotional chaos and turned it into a set of skills that can actually be used in the real world.</p>
+        <p>DBT sits at the centre of my reality testing. Pausing before reacting, noticing when I’m drifting toward extremes, and trying to pull myself back toward the Wise Mind, or what I often call the <strong>“painful middle.”</strong> It’s that space where emotion and logic collide, where neither feels comfortable, but where actual clarity lives if you can tolerate being there long enough.</p>
+        <p>Linehan’s work gave me practical ways to challenge impulsive thoughts, ride out urges, and choose behaviours aligned with the life I’m trying to build instead of the one I was trying to escape. These skills didn’t just help me cope. They helped me regain a sense of agency over my own reactions.</p>
+        <a href="reality-test" data-url="recover-you.ca/reality-test">Reality Testing →</a></div>
+                <div class="background">
+                  <h3>Psychologist · Ph.D.</h3>
+                  <p>Linehan developed Dialectical Behavior Therapy (DBT). Wise Mind, radical acceptance, distress tolerance and opposite action are some of the concepts and skills she brought together.</p>
+                  <p><a href="https://behavioraltech.org/trainers/marsha-linehan-phd-abpp/" target="_blank" rel="noopener noreferrer">About Marsha Linehan ↗</a></p>
+                  <div class="book"><div class="v3-kicker">The book that stuck with me</div><p><em>Cognitive-Behavioral Treatment of Borderline Personality Disorder</em> (1993)</p></div>
+                  <p><a href="dbt" data-url="recover-you.ca/dbt">More on DBT →</a></p>
+                </div>
+              </div>
+            </details>
+          </div>
+        </section>
+
+          <section id="sources" class="v3-band">
+            <div class="v3-grid v3-wrap v3-section">
+              <div><div class="v3-kicker">A word on sources</div><h2>Influence is not the same as wholesale endorsement.</h2></div>
+              <div>
+                <p>I can tell you exactly what changed for me in <a href="#profile-porges">that movie theatre</a>. That doesn’t settle the science behind Polyvagal Theory. Both of those things matter to me.</p>
+                <p>I’ve included the book that stayed with me and a link to each person’s work or background. Where I have reservations, I’ve left them in. These are my experiences and reading suggestions. For advice about your own care, talk to a qualified professional who knows your history.</p>
+                <p>If you think someone belongs here, <a href="contact" data-url="recover-you.ca/contact">reach out</a>. You might just see them added.</p>
+              </div>
+            </div>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Where to next?</div>
+            <h2>Follow the idea.</h2>
+            <div class="v3-actions"><a href="resources-books-tools" data-url="recover-you.ca/resources-books-tools">Books, Journals &amp; Tools</a><a href="types-of-therapy" data-url="recover-you.ca/types-of-therapy">Which Therapy Fits?</a><a href="better-model-of-care" data-url="recover-you.ca/better-model-of-care">What Better Care Requires</a><a href="resources" data-url="recover-you.ca/resources">Resources Hub</a><a href="#page-hero" class="v3-top">Back to top ↑</a></div>
+          </section>
+        </article>
+
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
-            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
-            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
           </div></div>
         </section>
 
@@ -1560,7 +759,7 @@
                 <a href="sitemap">Site Map</a>
               </div>
               <div class="col-lg-4 mb-3 mb-lg-0 text-center">
-                <span class="ry-footer-copy">&copy; 2025 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
+                <span class="ry-footer-copy">&copy; 2025–2026 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
               </div>
               <div class="col-lg-4 text-lg-end">
                 <span class="ry-footer-copy">Calgary, Alberta</span>
@@ -1586,9 +785,10 @@
         <button type="button" class="privacy-modal__close" aria-label="Close privacy policy" data-close-policy="">&times;</button>
       </div>
       <div class="privacy-modal__body">
-        <p><strong>Last updated:</strong> March 2026</p>
+        <p><strong>Last updated:</strong> December 2026</p>
         <p>If you reach out through the contact form, I'll collect your name, email, and message &mdash; nothing more. That information is used only to get back to you. It's not shared, sold, or used for anything else.</p>
-        <p>This site uses two analytics tools to help me understand how people find and use it. Google Analytics is only active if you choose to allow analytics cookies. Netlify Web Analytics runs quietly in the background using general server data &mdash; no cookies, no individual tracking.</p>
+        <p>I use Fathom Analytics to see how people find and use this site. Fathom runs without analytics cookies. My hosting provider, Netlify, may also compile traffic statistics from server logs through Netlify Web Analytics.</p>
+        <p>Google Analytics loads with analytics cookies turned off by default. If you decline, Google can still receive measurements without those cookies. If you accept, Google can also use analytics cookies.</p>
         <p>A few third-party services help keep the site running &mdash; things like hosting and the contact form. Some of these are based outside Canada, so your information may be processed there. I've chosen providers I trust, but I want you to know.</p>
         <p>Please don't share anything urgent or crisis-related through the contact form &mdash; it's not monitored in real time. If you're in immediate distress, please reach out to a crisis line or emergency services.</p>
         <p>Questions about this policy, or want to see or correct something I have about you? You can reach me through the contact page &mdash; I'm happy to help.</p>
@@ -1600,7 +800,7 @@
   <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent banner" aria-live="polite">
     <div class="cookie-banner-inner">
       <p class="cookie-banner-text">
-        <strong>Optional analytics:</strong> I use optional analytics to understand how people use the site, where pages lose people, and what needs improvement. You can decline and still use the site normally. If you decline, I may ask again later in case your preferences change.
+        <strong>Analytics cookies</strong> · Can Google Analytics use cookies to help me understand how people use this site? You can decline and still use the site normally. Cookieless analytics can still run either way. I may ask again later.
       </p>
       <div class="cookie-banner-actions">
         <button id="cookie-decline" class="cookie-btn cookie-btn-decline" type="button">Decline</button>
@@ -1621,190 +821,43 @@
   <!-- Main Theme JS -->
   <script src="assets/js/theme.js"></script>
 
-  <!-- Keep the smooth-scroll document height in sync with expandable profiles -->
-  <script>
-    (function () {
-      const directory = document.getElementById('voices');
-      if (!directory) return;
-
-      let refreshTimer = null;
-      function refreshPageHeight() {
-        window.clearTimeout(refreshTimer);
-        refreshTimer = window.setTimeout(function () {
-          window.requestAnimationFrame(function () {
-            if (window.ScrollTrigger && typeof window.ScrollTrigger.refresh === 'function') {
-              window.ScrollTrigger.refresh(true);
-            }
-            window.dispatchEvent(new Event('resize'));
-          });
-        }, 80);
-      }
-
-      directory.addEventListener('shown.bs.collapse', refreshPageHeight);
-      directory.addEventListener('hidden.bs.collapse', refreshPageHeight);
-      window.addEventListener('load', refreshPageHeight);
-    })();
-  </script>
-
   <!-- Local file:// preview only; no-op on a real server -->
   <script src="assets/js/ry-local-preview.js"></script>
 
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
-
-  <!-- Subtle visual atmosphere used behind the opening section -->
-  <script src="assets/js/ry-ash.js"></script>
-
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.getElementById('page-hero');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
+      const root = document.querySelector('.voices');
+      function profile(hash) {
+        if (!hash.startsWith('#profile-')) return;
+        const panel = document.getElementById(hash.slice(1));
+        if (panel && root.contains(panel) && panel.tagName === 'DETAILS') {
+          panel.open = true;
+          return panel;
         }
       }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed: typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
+      root.addEventListener('click', function (event) {
+        if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+        const link = event.target.closest('a[href^="#"]');
+        if (!link) return;
+        const target = document.getElementById(link.hash.slice(1));
+        if (!target || !root.contains(target)) return;
+        // Let native fragment navigation honour the menu offset instead of the theme's smooth scroll.
+        event.stopPropagation();
+        target.tabIndex = -1;
+        profile(link.hash);
+      }, true);
+      function follow() {
+        const target = profile(location.hash) || document.getElementById(location.hash.slice(1));
+        if (target && root.contains(target)) requestAnimationFrame(() => target.scrollIntoView({behavior:'instant'}));
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
+      window.addEventListener('hashchange', follow);
+      window.addEventListener('pageshow', event => { if (!event.persisted) follow(); });
+      follow();
     })();
   </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip: draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
-
   <script>
     /* Privacy policy modal */
     (function () {

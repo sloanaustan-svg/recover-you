@@ -13,24 +13,24 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>Neuroplasticity: The Biology of Rewiring the Trauma Brain | Recover-You</title>
+  <title>Neuroplasticity: How Learning Shapes Recovery | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="How the brain rewires after trauma and addiction: synaptic pruning, long-term potentiation, the extinction burst, and why recovery often feels worse before it feels better.">
+  <meta name="description" content="Austan Sloan on neuroplasticity and recovery. Try a backwards bicycle, explore why familiar responses return and plan one thing to practise before a difficult day.">
   <meta name="keywords" content="neuroplasticity, rewiring the brain, extinction burst, inhibitory relearning, synaptic pruning, long-term potentiation, addiction recovery brain, trauma brain change">
 
   <meta property="og:title" content="Neuroplasticity">
-  <meta property="og:description" content="The same brain that learned to survive can learn something new. Not hope as a feeling. Hope as a biological fact.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:description" content="Austan Sloan on neuroplasticity and recovery. Try a backwards bicycle, explore why familiar responses return and plan one thing to practise before a difficult day.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/neuroplasticity-hero.webp">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/neuroplasticity">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Neuroplasticity | Recover-You">
-  <meta name="twitter:description" content="Neuroplasticity is neither the hero nor the villain. It's just the mechanism.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:description" content="Austan Sloan on neuroplasticity and recovery. Try a backwards bicycle, explore why familiar responses return and plan one thing to practise before a difficult day.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/neuroplasticity-hero.webp">
 
   <link rel="canonical" href="https://recover-you.ca/neuroplasticity">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -62,6 +62,107 @@
   <!-- Neuroplasticity page layer (the burst curve, mechanisms, gym, books) -->
   <link href="assets/css/ry-neuro.css" rel="stylesheet">
   <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .np .v3-hero { background: #09090a; overflow: hidden; position: relative; --v3-title-size: min(6.4vw,105px); --v3-mobile-title: 11.6vw; --v3-mobile-space: 61vw; }
+    .np .ry-page-hero__bg { left: 40%; transform: none; background-position: 50% 40%; }
+    .np .v3-hero::before { content:""; position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(90deg,#09090a 40%,#09090ade 47%,transparent 66%),linear-gradient(0deg,#09090a,transparent 25%,transparent 78%,#0008); }
+    .np .v3-hero .v3-wrap { position:relative; z-index:2; }
+    .np .v3-deck { max-width: min(470px,46%); }
+    .np .ry-hero-particles-toggle { font-size:13px; min-height:40px; }
+    .np section[id] { scroll-margin-top:30px; }
+    .np .v3-media { gap: 5%; --v3-columns: 1.2fr .8fr; }
+    .np #what-is-it .v3-media, .np #new-is-new .v3-media, .np #reading { --v3-columns:.8fr 1.2fr; }
+    .np .v3-quote, .np .v3-quote + p, .np details p { max-width: 820px; }
+    .np p a { font-size: inherit; }
+    .np [data-ry-zoom] { position:relative; }
+    .np .np-diagram > div { background:#f2f0ec; padding:20px; border-radius:6px; }
+    .np .ry-zoom-btn { background:#101012eb; color:white; }
+    .np #reading img { max-width:350px; background:#f2f0ec; border-radius:50%; padding:20px; }
+    .np #friend-and-foe, .np .np-tools, .np .np-burst, .np .np-films { margin-top:42px; }
+    .np .np-tools { margin-bottom:28px; }
+    .np .np-tools h3 { margin-bottom:16px; }
+    .np .v3-actions > span { font-size:15px; color:#c5c6c9; }
+    .np #final-word { background-size:cover; background-position:center 48%; }
+    .np #final-word h2 { max-width:740px; }
+    .np #where-next h2 a { font:inherit; text-decoration:none; }
+    .np #where-next h2 span { color:var(--accent); }
+    .np .np-films { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5%; }
+    .np .np-films .v3-video { overflow:hidden; border-radius:4px; margin-bottom:20px; }
+    .np .np-films .v3-video img { object-fit:cover; }
+    .np .np-films .v3-video span { background:#ba141a; }
+    .np .np-films .v3-video:hover span { background:#e02830; }
+    .np .np-films h3 { margin-bottom:12px; } .np .np-films h3 a { font:inherit; }
+    .np .ry-burst { max-width:820px; margin:22px 0; padding:14px; }
+    .np .ry-burst text { font:600 22px Arial,sans-serif; letter-spacing:0; fill:#ececf1; }
+    .np .ry-burst__caption { color:#ccc; font:16px/1.5 Lato,Arial,sans-serif; }
+    .np #steering:not([hidden]) { display:grid; grid-template-columns:1.16fr 1fr; align-items:center; border:1px solid #36444c; border-radius:8px; background:#10171c; overflow:hidden; }
+    .np .np-view { background:radial-gradient(ellipse,#213543,transparent 74%),repeating-linear-gradient(90deg,#ffffff08 0 1px,transparent 1px 24px),repeating-linear-gradient(#ffffff08 0 1px,transparent 1px 24px),#0b1217; align-self:stretch; display:grid; place-items:center; }
+    .np .np-view svg { display:block; width:100%; max-width:550px; }
+    .np #bars, .np #tyre { transform-origin:230px 200px; }
+    .np #bars { transform:rotate(var(--hand,0deg)); }
+    .np #tyre { transform:rotate(var(--front,0deg)); }
+    @media (prefers-reduced-motion:no-preference) {
+      .np #bars, .np #tyre { transition:transform .18s ease-out; }
+    }
+    .np .np-controls { padding:clamp(24px,3vw,46px); }
+    .np .np-controls h3 { font-size:clamp(21px,2vw,28px); }
+    .np .np-controls p { font-size:17px; line-height:1.5; }
+    .np .np-controls label, .np #wheel { display:block; font:700 17px/1.45 Lato,Arial,sans-serif; }
+    .np #wheel { color:#ffbc63; margin-top:21px; }
+    .np .np-controls label { color:#87e5eb; margin:20px 0 0; }
+    .np #turn { width:100%; height:38px; accent-color:#62d9df; cursor:pointer; }
+    .np .modes, .np .np-turns { display:flex; gap:7px; }
+    .np .np-controls button { flex:1; border-radius:4px; background:#1b2931; border:1px solid #50606d; color:white; padding:10px 4px; font:700 16px/1.25 Lato,Arial,sans-serif; min-height:46px; }
+    .np .np-controls button:hover { border-color:#88e2e8; }
+    .np .np-controls button[aria-pressed=true] { background:#8be1e4; border-color:#8be1e4; color:#0c2225; }
+    @media screen and (max-width:1000px) {
+      .np .v3-links { gap:12px 18px; }
+      .np .v3-hero { padding-bottom:92px; }
+    }
+    @media screen and (max-width:800px) {
+      .np .v3-media { gap:28px; }
+      .np .v3-media figure { max-width:370px; margin-inline:auto; }
+      .np #what-is-it figure, .np #reading figure { order:2; }
+      .np #steering:not([hidden]), .np .np-films { grid-template-columns:1fr; }
+      .np .np-view svg { max-width:340px; }
+      .np .np-films { gap:34px; }
+      .np .np-controls { padding:20px; }
+      .np .np-controls p { font-size:16px; }
+      .np .np-controls button { font-size:14px; }
+      .np .ry-burst { padding:6px; }
+      .np .ry-burst__caption { text-align:left; }
+    }
+    @media screen and (max-width:600px) {
+      .np .v3-hero { padding-bottom:26px; }
+      .np .ry-page-hero__bg { inset:22px 0 auto; aspect-ratio:1.5; width:100%; }
+      .np .v3-hero::before { background:linear-gradient(180deg,#09090a 0,transparent 26vw,transparent 43vw,#09090a 69vw); }
+      .np .ry-hero-particles-toggle { top:65px; right:10px; bottom:auto; font-size:11px; padding:6px 8px; min-height:36px; }
+      .np .v3-deck { max-width:none; }
+      .np .v3-links { gap:10px; }
+      .np #steering { margin-inline:-2%; }
+      .np .ry-burst text { font-size:26px; }
+      .np #wheel { font-size:16px; }
+    }
+    @media print {
+      .np .ry-hero-particles-toggle, .np .ry-page-hero__bg, .np .v3-hero::before, .np #steering,
+      .np .ry-zoom-btn, .np #where-next, .np .ry-burst { display:none !important; }
+      .np .v3-hero { overflow:visible; position:static; }
+      .np .v3-section, .np #why, .np .v3-hero, .np .v3-media { padding:7pt 0 !important; }
+      .np .v3-deck, .np .v3-quote { max-width:none; }
+      .np .v3-lead, .np .v3-punch, .np .v3-quote, .np .ry-burst__caption { font:11pt/1.4 Arial,sans-serif; }
+      .np .v3-kicker, .np h2, .np h3 { break-after:avoid; margin-bottom:5pt; }
+      .np .np-films { display:block; }
+      .np .np-films > div, .np #new-is-new, .np #final-word { break-inside:avoid; }
+      .np .ry-burst { box-shadow:none; padding:0; border:0; }
+      .np .np-burst, .np .np-tools, .np #friend-and-foe, .np .np-films, .np .v3-aside, .np .ry-burst, .np .v3-quote { margin:8pt 0; }
+      .np .v3-aside { padding:8pt; }
+      .np p, .np details p { margin-bottom:6pt; }
+      .np summary { padding:5pt 0; }
+      .np details[open] { padding-bottom:6pt; }
+      .np a { text-decoration-color:#666; text-underline-offset:2px; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -69,7 +170,8 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Neuroplasticity",
-    "description": "How the brain rewires after trauma and addiction, why recovery often intensifies before it eases, and what conditions make change possible.",
+    "description": "Austan Sloan on neuroplasticity and recovery. Try a backwards bicycle, explore why familiar responses return and plan one thing to practise before a difficult day.",
+    "image": "https://recover-you.ca/images/webp/neuroplasticity-hero.webp",
     "url": "https://recover-you.ca/neuroplasticity",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -186,7 +288,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -254,612 +355,330 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero" data-hero-particles="neural">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/neuroplasticity-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Brain &amp; Body</span>
-              <h1 class="ry-page-hero__title">Neuroplasticity</h1>
-              <p class="ry-page-hero__sub">Your Brain&rsquo;s Incredible Capacity for Change</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-          <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
-        </section>
+        <article class="v3 np" aria-labelledby="article-title">
+          <header class="v3-hero" id="page-hero" data-hero-particles="neural" tabindex="-1">
+            <div class="ry-page-hero__bg" style="background-image:url('images/webp/neuroplasticity-hero.webp')" aria-hidden="true"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Brain &amp; body <span>5 min read</span></div>
+              <h1 id="article-title">Neuro<em>plasticity</em></h1>
+              <p class="v3-deck">I was certain I was past the point of recovery.</p>
+              <p class="v3-intro">Then I started to understand how the brain changes. One of the best demonstrations I’ve ever seen involves a bicycle.</p>
+              <nav class="v3-links" aria-label="On this page">
+                <a href="#why">My story ↓</a>
+                <a href="#bicycle">Try the bike</a>
+                <a href="#two-brains">What to practise</a>
+                <a href="#sources">Research ↓</a>
+              </nav>
+            </div>
+            <button class="ry-hero-particles-toggle" type="button" hidden>Pause animation</button>
+          </header>
+          <section id="why" class="v3-wrap v3-section v3-grid v3-media">
+            <div>
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; What I believed</div>
+              <h2>The shame felt like evidence.</h2>
+              <p>For a long time, I was certain that years of addiction had done something permanent. Something you can’t think or will your way out of.</p>
+              <p>The shame made it worse. It didn’t feel like a belief. It felt like evidence.</p>
+              <p>What I eventually understood is that the brain doesn’t stop being capable of adaptation just because you’ve been through hell.</p>
+              <p class="v3-punch">Once that clicked for me, recovery stopped feeling like a war against permanent damage.</p>
+              <p>It started feeling like something I could actually participate in. Actively shaping the brain I was going to have to live with.</p>
+            </div>
+            <figure class="ry-reveal" data-reveal="up">
+              <img src="images/webp/friend-and-foe.webp" alt="Two halves of an illustrated brain, one lit by blue connections and the other in red shadow." width="1024" height="1024" loading="lazy">
+            </figure>
+          </section>
 
-        <!-- ==================== THE SCIENCE OF HOPE ==================== -->
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">15 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/Neuroplasticity.pdf" download="Neuroplasticity-Recover-You.pdf" data-fathom-event="download-pdf-neuroplasticity" aria-label="Download the full Neuroplasticity page as a printable PDF, 7 pages, 341 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>7 pages</span><span>341 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The <strong>Science of Hope</strong> and <strong>Sustainable Recovery</strong></h2>
-<p>Ever feel like your own brain is working against you? Like something in you keeps firing the
-                            old patterns — cravings, reactions, survival responses you've tried a hundred times to
-                            outgrow? That's not weakness. That's not character. That's wiring.
-</p><blockquote class="ry-pullquote">
-<p>
-                                But wiring can change. The same brain that learned to survive can learn something new.
-                                That's not a metaphor. That's neuroplasticity.
-                            </p>
-</blockquote>
-<p>
-                            For a long time, I was certain I was past the point of recovery. That years of addiction had
-                            done something permanent — something you can't think or will your way out of. The shame made
-                            it worse. It didn't feel like a belief. It felt like evidence.
-                        </p>
-<p>
-                            What I eventually understood is that change was never about erasing what happened. It's about
-                            recognizing that the brain doesn't stop being capable of adaptation just because you've been
-                            through hell. It adapts through repetition, attention, and experience — whether you're
-                            directing it or not. The question is whether you start directing it.
-                        </p>
-<p>
-                            That's where neuroplasticity stops being a concept and starts being useful. It's the actual
-                            mechanism behind sustainable recovery — the brain reorganizing, strengthening new pathways,
-                            letting old ones weaken over time (<em>Doidge, 2007</em>). Not hope as a feeling. Hope as
-                            a biological fact.
-                        </p>
-<p>
-                            Once that clicked for me, recovery stopped feeling like a war against permanent damage.
-                            It started feeling like something I could actually participate in — actively shaping
-                            the brain I was going to have to live with.
-                        </p>
+          <section id="what-is-it" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <figure class="np-diagram">
+                <div data-ry-zoom="images/neuroplasticity-cycle.png" data-ry-zoom-alt="Two drawings showing different patterns of connections in a brain." data-ry-zoom-label="Enlarge diagram">
+                  <img src="images/neuroplasticity-cycle.png" width="625" height="725" alt="Pink and blue lines illustrate two ways connections can be organised." loading="lazy">
                 </div>
+                <figcaption>The colours are an illustration. You can’t read a person’s recovery from a picture like this.</figcaption>
+              </figure>
+              <div>
+                <div class="v3-kicker">The science of change</div>
+                <h2>What is neuroplasticity?</h2>
+                <p>It’s the brain’s ability to change how it’s organised and how it works in response to experience. Adults still have that ability. Connections between nerve cells can strengthen or weaken, and the way groups of cells work together can change.</p>
+                <div id="friend-and-foe">
+                  <h3>Friend and foe</h3>
+                  <p>Imagine someone who spent years drinking to quiet the anxiety that hit after work. Eventually, just walking out of the building can bring on the urge. The brain has learned to anticipate relief.</p>
+                  <p>That capacity to learn is still there when the same person starts doing something different after work.</p>
+                </div>
+                <details>
+                  <summary>What actually changes at a connection?</summary>
+                  <p>A synapse is a point where one nerve cell communicates with another. Certain patterns of activity can make that communication more effective for a sustained period. Researchers call this <strong>long-term potentiation</strong>.</p>
+                  <p>Some connections also disappear, particularly during development. That’s <strong>synaptic pruning</strong>. Skipping a behaviour for a few weeks doesn’t mean you’ve pruned away the memory of it.</p>
+                </details>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== WHAT IS NEUROPLASTICITY ==================== -->
-        <section id="what-is-it">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center">
-              <div class="col-12 col-lg-5 margin-30px-bottom">
-                <figure class="ry-figure" style="margin:0;">
-                  <img src="images/neuroplasticity-cycle.png" alt="Two brain diagrams: the upper brain shows scattered, disconnected pink links; the lower brain shows a connected cyan network, with arrows circling between them" width="625" height="725" loading="lazy" decoding="async">
-                  <figcaption>Old pathways in pink, new ones in cyan. The loop runs both ways &mdash; which is the whole point.</figcaption>
+          <section id="bicycle" class="v3-wrap v3-section">
+            <div class="v3-kicker">The backwards bicycle</div>
+            <h2>You know the rule. Can you do it?</h2>
+            <p class="v3-lead">Destin Sandlin of <a href="https://www.youtube.com/@smartereveryday">Smarter Every Day</a> tried riding a bicycle with the steering reversed. Turn the handlebars left and the front wheel points right. Took you about three seconds to understand that. It took him months to ride the damn thing.</p>
+            <div id="steering" hidden>
+              <div class="np-view">
+                <svg viewBox="0 0 460 360" aria-hidden="true" focusable="false">
+                  <defs>
+                    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+                      <stop stop-color="#fff"/><stop offset=".48" stop-color="#bac4cd"/><stop offset="1" stop-color="#526069"/>
+                    </linearGradient>
+                    <pattern id="tread" width="14" height="12" patternUnits="userSpaceOnUse">
+                      <path d="M0 1L7 6L14 1" stroke="#565e61" stroke-width="2" fill="none"/>
+                    </pattern>
+                  </defs>
+                  <g fill="none" stroke="#596878" stroke-width="1">
+                    <circle cx="230" cy="200" r="130" stroke-dasharray="2 7"/>
+                    <path d="M230 25V344M122 71L230 200L338 71" stroke-dasharray="5 6"/>
+                  </g>
+                  <g fill="#c9d1d9" font-size="14" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold">
+                    <text x="108" y="58">LEFT</text><text x="352" y="58">RIGHT</text>
+                  </g>
+                  <g id="tyre">
+                    <rect x="215" y="79" width="30" height="239" rx="15" fill="#0a0c0f" stroke="#74808b" stroke-width="3"/>
+                    <rect x="223" y="84" width="14" height="230" rx="7" fill="url(#tread)"/>
+                    <path d="M230 25l-17 25h11v39h12V50h11Z" fill="#ffbc63"/>
+                    <path d="M210 170v58m40-58v58" stroke="#ffa532" stroke-width="7" stroke-linecap="round"/>
+                  </g>
+                  <g id="bars">
+                    <g fill="none" stroke-linecap="round">
+                      <path d="M55 221h64l29-21h164l29 21h64" stroke="#08090c" stroke-width="23"/>
+                      <path d="M55 221h64l29-21h164l29 21h64" stroke="url(#metal)" stroke-width="15"/>
+                      <path d="M52 221h62m232 0h62" stroke="#60d4e1" stroke-width="28"/>
+                      <path d="M55 221h56m238 0h56" stroke="#1b5260" stroke-width="24" stroke-dasharray="1 5" stroke-linecap="butt"/>
+                      <path d="M127 214l-16-26-43 4m265 22 16-26 43 4" stroke="#87959f" stroke-width="8"/>
+                    </g>
+                    <circle cx="230" cy="200" r="21" fill="#18232b" stroke="#84919c" stroke-width="4"/>
+                    <path d="M230 187l-10 18 10-3 10 3Z" fill="#65e5eb"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="np-controls">
+                <h3>Point the wheel to the right.</h3>
+                <p>Turn the handlebars. Switch to Backwards and watch the gold arrow. Can you point it right again?</p>
+                <div class="modes" role="group" aria-label="Steering type">
+                  <button type="button" aria-pressed="true">Standard</button>
+                  <button type="button" aria-pressed="false">Backwards</button>
+                </div>
+                <label for="turn">Handlebars</label>
+                <input id="turn" type="range" min="-40" max="40" value="0" step="5">
+                <div class="np-turns">
+                  <button type="button" data-angle="-40">← Left</button>
+                  <button type="button" data-angle="0">Centre</button>
+                  <button type="button" data-angle="40">Right →</button>
+                </div>
+                <output for="turn" id="wheel" aria-live="polite">Wheel straight ahead</output>
+              </div>
+            </div>
+            <p class="v3-quote v3-callout">How many times have you known exactly what you were going to do differently, right up until the moment you had to do it?</p>
+            <p>Knowing the rule and being able to use it under pressure are different skills. A steering diagram leaves out balance, speed and the possibility of landing on your ass. A recovery plan on paper leaves out quite a bit, too.</p>
+            <div class="np-films" id="science-of-change">
+              <div>
+                <a href="https://www.youtube.com/watch?v=MFzDaBzBlL0" class="v3-video" style="background:center / cover url('images/webp/addiction-vs-recovery-path.webp')" aria-label="Watch The Backwards Brain Bicycle on YouTube">
+                  <img src="https://img.youtube.com/vi/MFzDaBzBlL0/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" referrerpolicy="no-referrer">
+                  <span aria-hidden="true">▶</span>
+                </a>
+                <div class="v3-kicker">Destin Sandlin &nbsp; / &nbsp; Smarter Every Day</div>
+                <h3><a href="https://www.youtube.com/watch?v=MFzDaBzBlL0">The Backwards Brain Bicycle ↗</a></h3>
+                <p>Watch what happens when Destin gets back on a regular bike. His experience is a demonstration of a motor skill. It can’t put a deadline on your recovery.</p>
+              </div>
+              <div>
+                <a href="https://www.youtube.com/watch?v=LNHBMFCzznE" class="v3-video" style="background:center / cover url('images/webp/neuroplasticity-hero.webp')" aria-label="Watch After watching this, your brain will not be the same on YouTube">
+                  <img src="https://img.youtube.com/vi/LNHBMFCzznE/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" referrerpolicy="no-referrer">
+                  <span aria-hidden="true">▶</span>
+                </a>
+                <div class="v3-kicker">Dr. Lara Boyd &nbsp; / &nbsp; TEDxVancouver</div>
+                <h3><a href="https://www.youtube.com/watch?v=LNHBMFCzznE">After watching this, your brain will not be the same ↗</a></h3>
+                <p>I came across this talk while trying to understand what was actually happening in the brain during change. For me, this helped connect the dots.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="two-brains" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">After work &nbsp; / &nbsp; An example</div>
+              <h2>Go back to that office door.</h2>
+              <div class="v3-grid v3-media">
+                <div>
+                  <p>The plan is to call someone if the urge to drink hits. Sounds pretty straightforward.</p>
+                  <p>Now it’s Friday. You’re halfway across the parking lot. You’re exhausted, you’ve just had a miserable conversation with your boss and you’re trying to figure out who the hell you’d call.</p>
+                  <p class="v3-punch">That’s a lot of decisions to leave until Friday.</p>
+                  <p>What if you asked someone on Wednesday, “Can I call you when I get off work Friday?” What if you made the call once on a decent day, just to get past the awkward first thirty seconds?</p>
+                  <p>Maybe they don’t pick up. Who’s the second call? Is there somewhere you could go where you won’t be on your own?</p>
+                </div>
+                <figure class="ry-reveal" data-reveal="up">
+                  <img src="images/webp/addiction-vs-recovery-path.webp" width="1024" height="1024" alt="Two people follow paths through very different terrain." loading="lazy">
                 </figure>
               </div>
-              <div class="col-12 col-lg-6 offset-lg-1">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> The Mechanism of Change</span>
-                  <h2 class="ry-eyebrow-h">What Is <strong>Neuroplasticity</strong>?</h2>
-<p>Think of your brain not as a fixed, rigid structure, but as a dynamic, ever-evolving landscape. Every thought you think, every action you take, every new experience you have, subtly reshapes the connections within it.
-</p><p>Neuroplasticity refers to your brain’s ability to reorganize itself by forming new neural connections throughout life. For much of the 20th century, the brain was believed to be largely fixed after early childhood. It’s only in recent decades that research has revealed how adaptable the brain really is, especially in response to experience and focused effort.</p>
-<p>While your brain’s capacity for change is lifelong, it tends to become more effortful as we age. Like a trail that grows overgrown without use, rebuilding certain neural routes later in life requires more patience, repetition, and intention (<em>Kolb &amp; Gibb, 2014</em>). That’s where the old saying <em>“you can’t teach an old dog new tricks”</em> gets it half right: it’s harder, but far from impossible.</p>
-<p>In simpler terms: your brain can literally rewire itself.</p>
-                </div>
+              <div class="np-tools">
+                <h3>Five things you can practise on a decent day</h3>
+                <details><summary>Mindfulness and meditation</summary><p>Notice one thing you can hear in the room. When your attention wanders, bring it back once. If turning inward feels uncomfortable, keep your eyes open and focus on something outside you.</p></details>
+                <details><summary>Cognitive behavioural therapy (CBT)</summary><p>Write down the thought “I’ll just be bothering them.” What do you actually know about that? What did they say when you asked? <a href="cbt">Explore CBT →</a></p></details>
+                <details><summary>Dialectical behaviour therapy (DBT)</summary><p>Practise a specific request. “Have you got five minutes? I could use some company on the walk home.” <a href="dbt">Explore DBT →</a></p></details>
+                <details><summary>Journaling and reflection</summary><p>After you try the plan, jot down what happened, where you got stuck and one thing that would make the next attempt easier.</p></details>
+                <details><summary>Supportive routines</summary><p>Pair an ordinary event, like packing up your desk, with a reminder to check in. Agree on a backup with someone you trust.</p></details>
+              </div>
+              <p>These are examples. A clinician can help you choose support for <a href="resources-treatment-centres">substance use</a> or <a href="resources-trauma-therapy">trauma</a> that fits your situation.</p>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/Neuroplasticity.pdf" download="Neuroplasticity-Recover-You.pdf" data-fathom-event="download-pdf-neuroplasticity">Download the guide &amp; practice worksheet ↓</a>
+                <span>5-page PDF · Worksheet on page 4</span>
               </div>
             </div>
+          </section>
 
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-mech">
-                  <div class="ry-mech__item ry-mech__item--weakens">
-                    <span class="ry-mech__dir">What goes unused</span>
-                    <h3 class="ry-mech__name">Synaptic Pruning</h3>
-                    <p class="ry-mech__body">Connections that aren&rsquo;t used get weaker and may be eliminated, like trimming old branches so new ones can grow.</p>
-                  </div>
-                  <div class="ry-mech__item ry-mech__item--strengthens">
-                    <span class="ry-mech__dir">What gets repeated</span>
-                    <h3 class="ry-mech__name">Long-Term Potentiation</h3>
-                    <span class="ry-mech__abbr">LTP</span>
-                    <p class="ry-mech__body">Connections that are used frequently get stronger and more efficient, like well-traveled paths becoming smooth trails.</p>
-                  </div>
-                </div>
-                <div class="ry-prose">
-<p><strong>This is a fundamental principle of neuroscience, not just theory.</strong> And it means the brain conditioned by years of addiction can, with consistent effort, build new pathways for sobriety, resilience, and well-being.
-</p>
-                </div>
+          <section id="harder-first" class="v3-wrap v3-section">
+            <div class="v3-grid v3-media">
+              <div>
+                <div class="v3-kicker">Old learning</div>
+                <h2>Then Friday comes around again.</h2>
+                <p>You make the call a few times. It helps. Then one night you leave work through a different door, walk past a familiar place and the urge hits you like it’s the first week all over again.</p>
+                <p>It’s easy to read that as evidence you’re back at square one. But new learning can sit alongside the old. A change in surroundings can bring an old response back.</p>
+                <p><strong>The urge came back. You still know who to call.</strong></p>
               </div>
+              <figure class="ry-reveal" data-reveal="up">
+                <img src="images/webp/recovering-brain.webp" alt="A red and blue split-brain illustration." width="1536" height="1024" loading="lazy">
+                <figcaption>One brain can hold both patterns. There’s no clean dividing line between an “addiction brain” and a “recovering brain.”</figcaption>
+              </figure>
             </div>
-          </div>
-        </section>
-
-        <!-- ==================== BOYD: THE SCIENCE OF CHANGE ==================== -->
-        <section id="science-of-change">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center">
-              <div class="col-12 col-lg-6 margin-30px-bottom">
-                <p class="ry-video-lead">Dr. Lara Boyd &ndash; A clear, practical explanation of neuroplasticity</p>
-                <a class="ry-video-card" href="https://www.youtube.com/watch?v=LNHBMFCzznE" rel="noopener" target="_blank" aria-label="Watch Dr. Lara Boyd's TEDx talk on neuroplasticity on YouTube">
-                  <img src="https://img.youtube.com/vi/LNHBMFCzznE/hqdefault.jpg" alt="Dr. Lara Boyd - TEDx Vancouver talk on neuroplasticity" loading="lazy" width="480" height="360">
-                  <span class="ry-video-card__play" aria-hidden="true"></span>
-                  <span class="ry-video-card__bar">Watch on YouTube</span>
-                </a>
-                <p class="ry-video-caption"><em>This is one of the clearest explanations of <strong>neuroplasticity</strong> I&rsquo;ve come across. It breaks down how the brain actually changes &mdash; and why repetition, effort, and attention matter.</em></p>
-              </div>
-              <div class="col-12 col-lg-6">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> The Science of Change</span>
-                  <h2 class="ry-eyebrow-h">Why this concept matters for <strong>recovery</strong></h2>
-<p>I came across this <strong>TEDx talk by Dr. Lara Boyd</strong> while trying to better understand
-                            what was actually happening in the brain during change. It stood out because it’s simple,
-                            direct, and grounded in real science.
-</p><p>
-                            She explains <em>neuroplasticity</em> — the brain’s ability to change its structure and function
-                            based on what we repeatedly do. Not as a motivational idea, but as a biological process.
-                            That distinction matters.
-                        </p>
-<p>
-                            For me, this helped connect the dots. It explained why certain patterns felt automatic,
-                            why change takes repetition, and why effort alone can feel inconsistent without the right conditions.
-                            It gave context to something I had been experiencing without fully understanding.
-                        </p>
-<blockquote class="ry-pullquote">
-<p>
-                                Change isn’t random. It follows patterns. And once you understand those patterns,
-                                the process becomes a lot less confusing.
-                            </p>
-</blockquote>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== FRIEND AND FOE ==================== -->
-        <section class="ry-split" id="friend-and-foe">
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Neuroplasticity: <strong>Friend</strong> and <strong>Foe</strong></h2>
-<p>It’s tempting to think of neuroplasticity as automatically positive — the miracle of change. But at its core, it isn’t good or bad. It just is.
-</p><p>The brain’s ability to rewire works in both directions. Every time you repeat a behaviour, thought, or coping strategy, you strengthen the pathways that support it — whether that’s playing piano, bracing for trauma, or reaching for a drink.</p>
-<p>That's why avoiding discomfort reinforces avoidance, while gradually and safely staying with it — even for a few seconds longer each time — can help the brain learn that the discomfort is survivable.</p>
-<p>This is the tough pill to swallow about neuroplasticity: without it, addiction itself wouldn’t be possible. The same mechanism that let you learn to walk or ride a bike is the same one that let substances and survival responses take root so deeply they became automatic.</p>
-<p><strong>However... using that same logic, <u>the very force that made addiction possible is the one that makes recovery possible.</u></strong> If the brain can wire for survival, it can also <strong>rewire</strong> for growth. If it can learn pain, it can also learn healing.</p>
-<blockquote class="ry-pullquote">
-<p>Neuroplasticity is neither the hero nor the villain, <strong>it’s just the mechanism.</strong></p>
-</blockquote>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/friend-and-foe.webp');"></div>
-        </section>
-
-        <!-- ==================== THE EXTINCTION BURST ==================== -->
-        <section id="harder-first">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The <strong>Science of Hope</strong> &mdash; and Why Recovery Often Feels Harder Before It Gets Easier</h2>
-                <div class="ry-prose">
-<p>Ever feel like your own brain is working against you? Like a traitor in your head — firing cravings, reflexes,
-                  emotional surges, or survival responses you thought you’d already dealt with? That experience isn’t weakness.
-                  It isn’t a lack of motivation. It’s learned wiring doing exactly what it was trained to do.
-</p><blockquote class="ry-pullquote">
-<p>
-                    The uncomfortable truth — and the hopeful one — is this:
-                    the brain doesn’t erase old learning. It learns to override it.
-                  </p>
-</blockquote>
-<p>
-                  One of the most important (and least explained) aspects of neuroplasticity in recovery is something called
-                  <strong>inhibitory relearning</strong>, sometimes referred to as <strong>extinction</strong>.
-                  This is the process by which the brain learns that a once-reliable coping strategy — like drinking, using,
-                  shutting down, or escaping — is no longer necessary for survival.
-                </p>
-<p>
-                  Here’s the part that trips up a lot of people in early recovery: when you stop reinforcing an old pattern, the brain doesn’t relax.
-                  It often reacts by turning the volume <em>up</em>. Cravings can intensify. Emotional pressure can spike.
-                  Thoughts become louder, more urgent, more convincing.
-                </p>
-<p>
-                  This doesn’t mean recovery is failing.
-                  It means your brain is testing whether the old rule still applies.
-                  Sometimes, when an old coping loop stops being reinforced, urges or distress can temporarily intensify before newer learning becomes more reliable — a pattern observed in behavioural research, though it doesn't unfold the same way for everyone.
-                </p>
-                </div>
-
-                <figure class="ry-burst">
-              <svg class="ry-burst__chart" viewBox="0 0 780 320" role="img" aria-label="Schematic curve of craving or distress over time. It holds steady while the old coping pattern is still being used, spikes sharply upward when that pattern stops, then falls away in smaller and smaller waves, settling below the level it started at.">
+            <details class="np-burst">
+              <summary>Does it have to get worse before it gets better?</summary>
+              <p>No. Imagine a vending machine that always dispenses your coffee. One morning you press the button and nothing happens. You might jab it five more times. You might just walk away.</p>
+              <figure class="ry-burst"><svg class="ry-burst__chart" viewBox="0 0 780 320" role="img" aria-label="In this invented example, button presses briefly increase when the coffee machine stops working, then decrease.">
                 <defs>
                   <linearGradient id="ryBurstFade" x1="0" y1="0" x2="0" y2="1">
                     <stop offset="0%" stop-color="#ff2f6e" stop-opacity="0.30"/>
                     <stop offset="100%" stop-color="#ff2f6e" stop-opacity="0"/>
                   </linearGradient>
                 </defs>
-                <line class="ry-burst__grid" x1="74.0" y1="138.9" x2="718.0" y2="138.9" stroke-dasharray="2 6"/>
-                <text class="ry-burst__axlabel" x="718.0" y="130.9" text-anchor="end">Where it started</text>
+                <line class="ry-burst__grid" x1="74.0" y1="138.9" x2="718.0" y2="138.9" stroke-dasharray="3 6"/>
+                
                 <path class="ry-burst__fill" d="M 254.3 136.7 L 257.4 122.4 L 260.5 110.0 L 263.6 99.5 L 266.7 90.5 L 269.8 83.0 L 272.9 76.8 L 276.0 71.8 L 279.0 67.8 L 282.1 64.7 L 285.2 62.4 L 288.3 60.8 L 291.4 59.9 L 294.5 59.5 L 297.6 59.7 L 300.7 60.2 L 303.8 61.2 L 306.9 62.4 L 310.0 64.0 L 313.1 65.8 L 316.1 67.7 L 319.2 69.9 L 322.3 72.2 L 325.4 74.6 L 328.5 77.1 L 331.6 79.7 L 334.7 82.3 L 337.8 84.9 L 340.9 87.6 L 344.0 90.3 L 347.1 92.9 L 350.1 95.6 L 353.2 98.2 L 356.3 100.8 L 359.4 100.3 L 362.5 98.7 L 365.6 97.6 L 368.7 97.0 L 371.8 96.8 L 374.9 96.9 L 378.0 97.3 L 381.1 98.0 L 384.2 98.9 L 387.2 100.0 L 390.3 101.3 L 393.4 102.7 L 396.5 104.3 L 399.6 105.9 L 402.7 107.6 L 405.8 109.4 L 408.9 111.3 L 412.0 113.1 L 415.1 115.0 L 418.2 116.9 L 421.2 118.8 L 424.3 120.7 L 427.4 122.6 L 430.5 124.5 L 433.6 126.3 L 436.7 128.2 L 439.8 130.0 L 442.9 131.7 L 446.0 133.4 L 449.1 135.1 L 452.2 136.8 L 455.2 138.4 L 458.3 139.9 L 461.4 140.7 L 464.5 140.2 L 467.6 139.9 L 470.7 139.8 L 473.8 139.8 L 476.9 140.1 L 480.0 140.4 L 483.1 140.9 L 486.2 141.4 L 489.3 142.1 L 492.3 142.8 L 495.4 143.6 L 498.5 144.4 L 501.6 145.3 L 504.7 146.2 L 507.8 147.1 L 510.9 148.1 L 514.0 149.1 L 517.1 150.0 L 520.2 151.0 L 523.3 152.0 L 526.3 152.9 L 529.4 153.9 L 532.5 154.8 L 535.6 155.7 L 538.7 156.7 L 541.8 157.6 L 544.9 158.4 L 548.0 159.3 L 551.1 160.1 L 554.2 161.0 L 557.3 161.8 L 560.3 162.6 L 563.4 163.3 L 566.5 164.0 L 569.6 164.8 L 572.7 165.5 L 575.8 166.1 L 578.9 166.8 L 582.0 167.4 L 585.1 168.0 L 588.2 168.6 L 591.3 169.2 L 594.4 169.7 L 597.4 170.3 L 600.5 170.8 L 603.6 171.3 L 606.7 171.8 L 609.8 172.2 L 612.9 172.7 L 616.0 173.1 L 619.1 173.5 L 622.2 173.9 L 625.3 174.3 L 628.4 174.7 L 631.4 175.1 L 634.5 175.4 L 637.6 175.7 L 640.7 176.1 L 643.8 176.4 L 646.9 176.7 L 650.0 177.0 L 653.1 177.2 L 656.2 177.5 L 659.3 177.8 L 662.4 178.0 L 665.4 178.3 L 668.5 178.5 L 671.6 178.7 L 674.7 179.0 L 677.8 179.2 L 680.9 179.4 L 684.0 179.6 L 687.1 179.8 L 690.2 179.9 L 693.3 180.1 L 696.4 180.3 L 699.5 180.5 L 702.5 180.6 L 705.6 180.8 L 708.7 180.9 L 711.8 181.1 L 714.9 181.2 L 718.0 181.4 L 718.0 250.0 L 254.3 250.0 Z"/>
                 <line class="ry-burst__axis" x1="74.0" y1="250.0" x2="718.0" y2="250.0"/>
                 <line class="ry-burst__stop" x1="254.3" y1="36.0" x2="254.3" y2="250.0"/>
                 <path class="ry-burst__line ry-burst__line--before" d="M 74.0 136.7 L 77.0 136.2 L 80.0 135.8 L 83.0 135.3 L 86.0 135.0 L 89.0 134.6 L 92.0 134.4 L 95.0 134.3 L 98.0 134.2 L 101.0 134.3 L 104.1 134.4 L 107.1 134.6 L 110.1 134.9 L 113.1 135.3 L 116.1 135.7 L 119.1 136.2 L 122.1 136.7 L 125.1 137.2 L 128.1 137.6 L 131.1 138.1 L 134.1 138.4 L 137.1 138.7 L 140.1 139.0 L 143.1 139.1 L 146.1 139.2 L 149.1 139.1 L 152.1 139.0 L 155.1 138.8 L 158.1 138.5 L 161.2 138.1 L 164.2 137.7 L 167.2 137.2 L 170.2 136.7 L 173.2 136.2 L 176.2 135.8 L 179.2 135.4 L 182.2 135.0 L 185.2 134.7 L 188.2 134.4 L 191.2 134.3 L 194.2 134.2 L 197.2 134.3 L 200.2 134.4 L 203.2 134.6 L 206.2 134.9 L 209.2 135.3 L 212.2 135.7 L 215.3 136.2 L 218.3 136.7 L 221.3 137.1 L 224.3 137.6 L 227.3 138.0 L 230.3 138.4 L 233.3 138.7 L 236.3 139.0 L 239.3 139.1 L 242.3 139.2 L 245.3 139.1 L 248.3 139.0 L 251.3 138.8 L 254.3 136.7"/>
                 <path class="ry-burst__line" d="M 254.3 136.7 L 257.4 122.4 L 260.5 110.0 L 263.6 99.5 L 266.7 90.5 L 269.8 83.0 L 272.9 76.8 L 276.0 71.8 L 279.0 67.8 L 282.1 64.7 L 285.2 62.4 L 288.3 60.8 L 291.4 59.9 L 294.5 59.5 L 297.6 59.7 L 300.7 60.2 L 303.8 61.2 L 306.9 62.4 L 310.0 64.0 L 313.1 65.8 L 316.1 67.7 L 319.2 69.9 L 322.3 72.2 L 325.4 74.6 L 328.5 77.1 L 331.6 79.7 L 334.7 82.3 L 337.8 84.9 L 340.9 87.6 L 344.0 90.3 L 347.1 92.9 L 350.1 95.6 L 353.2 98.2 L 356.3 100.8 L 359.4 100.3 L 362.5 98.7 L 365.6 97.6 L 368.7 97.0 L 371.8 96.8 L 374.9 96.9 L 378.0 97.3 L 381.1 98.0 L 384.2 98.9 L 387.2 100.0 L 390.3 101.3 L 393.4 102.7 L 396.5 104.3 L 399.6 105.9 L 402.7 107.6 L 405.8 109.4 L 408.9 111.3 L 412.0 113.1 L 415.1 115.0 L 418.2 116.9 L 421.2 118.8 L 424.3 120.7 L 427.4 122.6 L 430.5 124.5 L 433.6 126.3 L 436.7 128.2 L 439.8 130.0 L 442.9 131.7 L 446.0 133.4 L 449.1 135.1 L 452.2 136.8 L 455.2 138.4 L 458.3 139.9 L 461.4 140.7 L 464.5 140.2 L 467.6 139.9 L 470.7 139.8 L 473.8 139.8 L 476.9 140.1 L 480.0 140.4 L 483.1 140.9 L 486.2 141.4 L 489.3 142.1 L 492.3 142.8 L 495.4 143.6 L 498.5 144.4 L 501.6 145.3 L 504.7 146.2 L 507.8 147.1 L 510.9 148.1 L 514.0 149.1 L 517.1 150.0 L 520.2 151.0 L 523.3 152.0 L 526.3 152.9 L 529.4 153.9 L 532.5 154.8 L 535.6 155.7 L 538.7 156.7 L 541.8 157.6 L 544.9 158.4 L 548.0 159.3 L 551.1 160.1 L 554.2 161.0 L 557.3 161.8 L 560.3 162.6 L 563.4 163.3 L 566.5 164.0 L 569.6 164.8 L 572.7 165.5 L 575.8 166.1 L 578.9 166.8 L 582.0 167.4 L 585.1 168.0 L 588.2 168.6 L 591.3 169.2 L 594.4 169.7 L 597.4 170.3 L 600.5 170.8 L 603.6 171.3 L 606.7 171.8 L 609.8 172.2 L 612.9 172.7 L 616.0 173.1 L 619.1 173.5 L 622.2 173.9 L 625.3 174.3 L 628.4 174.7 L 631.4 175.1 L 634.5 175.4 L 637.6 175.7 L 640.7 176.1 L 643.8 176.4 L 646.9 176.7 L 650.0 177.0 L 653.1 177.2 L 656.2 177.5 L 659.3 177.8 L 662.4 178.0 L 665.4 178.3 L 668.5 178.5 L 671.6 178.7 L 674.7 179.0 L 677.8 179.2 L 680.9 179.4 L 684.0 179.6 L 687.1 179.8 L 690.2 179.9 L 693.3 180.1 L 696.4 180.3 L 699.5 180.5 L 702.5 180.6 L 705.6 180.8 L 708.7 180.9 L 711.8 181.1 L 714.9 181.2 L 718.0 181.4"/>
-                <text class="ry-burst__tick" x="164.2" y="104.9" text-anchor="middle">Baseline</text>
-                <text class="ry-burst__sub" x="164.2" y="120.9" text-anchor="middle">The old pattern still working</text>
+                
+                
                 <circle class="ry-burst__dot" cx="254.3" cy="136.7" r="4"/>
-                <text class="ry-burst__tick" x="246.3" y="274" text-anchor="end">You stop</text>
-                <text class="ry-burst__sub" x="246.3" y="290" text-anchor="end">Reinforcement ends</text>
+                
+                
                 <circle class="ry-burst__dot" cx="299.4" cy="59.9" r="4"/>
                 <line class="ry-burst__grid" x1="299.4" y1="67.9" x2="299.4" y2="250.0"/>
-                <text class="ry-burst__tick" x="307.4" y="274" text-anchor="start">The burst</text>
-                <text class="ry-burst__sub" x="307.4" y="290" text-anchor="start">It gets louder, not quieter</text>
+                
+                
                 <circle class="ry-burst__dot" cx="640.7" cy="176.1" r="4"/>
                 <line class="ry-burst__grid" x1="640.7" y1="184.1" x2="640.7" y2="250.0"/>
-                <text class="ry-burst__tick" x="640.7" y="274" text-anchor="middle">New learning</text>
-                <text class="ry-burst__sub" x="640.7" y="290" text-anchor="middle">The pause gets longer</text>
+                
+                
                 <polygon class="ry-burst__arrow" points="79.0,18.0 75.0,26.0 83.0,26.0"/>
-                <text class="ry-burst__axlabel" x="91.0" y="27.0" text-anchor="start">Craving / distress</text>
+                
                 <polygon class="ry-burst__arrow" points="718.0,310 710.0,306 710.0,314"/>
-                <text class="ry-burst__axlabel" x="703.0" y="314" text-anchor="end">Time</text>
-              </svg>
-                  <figcaption class="ry-burst__caption">Craving or distress over time once an old coping pattern stops being reinforced. The shape is schematic, not measured &mdash; it illustrates the pattern described above rather than plotting anyone&rsquo;s data.</figcaption>
-                </figure>
+                
+              <text x="91" y="33">Presses per minute</text>
+                  <text x="155" y="111" text-anchor="middle">Usual rate</text>
+                  <text x="355" y="70">Brief increase</text>
+                  <text x="254" y="288" text-anchor="middle">No coffee</text>
+                  <text x="696" y="305" text-anchor="end">Time</text>
+                </svg><figcaption class="ry-burst__caption">One possible response to a broken machine. The curve is illustrative. It doesn’t show measured data or predict the course of a craving.</figcaption></figure>
+              <p>That brief increase in a behaviour when it stops producing a familiar result is called an <strong>extinction burst</strong>. It doesn’t always happen. Counting button presses is very different from measuring someone’s distress.</p>
+              <p>Feeling worse can have many causes. A spike in anxiety or cravings doesn’t tell you that healing is underway or that relief is just around the corner.</p>
+              <a href="when-sobriety-feels-worse">When Sobriety Feels Worse →</a>
+            </details>
+            <aside class="v3-aside">
+              <h3>You don’t have to white-knuckle a crisis.</h3>
+              <p>If things are getting worse, reach out to someone you trust or your care team. If you might be in withdrawal, <a href="resources-detox">get medical advice</a>. Opioid tolerance can fall after a break, making a return to use especially dangerous. For a suspected overdose or immediate danger, call <strong>911</strong> in Canada.</p>
+              <a href="https://www.canada.ca/en/health-canada/services/opioids/overdose.html">Health Canada on recognising and responding to an overdose ↗</a>
+            </aside>
+          </section>
 
-                <div class="ry-prose">
-<p>The spike isn’t proof you’re getting worse — it’s often the nervous system running a “final check”
-                    before it accepts that the old escape route isn’t required.
-</p><p>
-                    In other words: <strong>it is common for things to feel worse before they feel better</strong>.
-                    Not because you're doing something wrong, but because your nervous system is learning — slowly and
-                    imperfectly — that discomfort can be endured without escape.
-                  </p>
-                  <div class="ry-note">
-                    <span class="ry-note__label">Intensity is normal. Danger is different.</span>
-<p><strong>A note:</strong> This is not a reason to white-knuckle a crisis alone. If distress is escalating to a point that feels unsafe — not just uncomfortable — that's a signal to reach out to a support person, therapist, or crisis line, not to wait it out. Intensity is normal. Danger is different.
-                  </p>
-                  </div>
-<p>This isn’t about mastering coping skills or distracting yourself from pain.
-                    It’s about staying present long enough for your brain to register a new truth:
-                    that the moment passes on its own.
-</p><p>
-                    Each time you sit with the urge, the fear, or the impulse without acting on it,
-                    you provide your nervous system with evidence.
-                    Not that it feels good — but that it is survivable.
-                  </p>
-<p>
-                    This is why recovery is rarely a clean upward line. Progress is context-dependent.
-                    You might feel steady in one situation and completely undone in another.
-                    That doesn’t erase growth — it reveals which environments, emotions, or stress states
-                    haven’t been retrained yet.
-                  </p>
-<p>Neuroplasticity doesn’t promise a permanent cure or the complete disappearance of urges.
-                  What it offers is something more realistic — and more powerful:
-                  <strong>over time, the pause gets longer, the urges lose authority, and choice re-enters the picture</strong>.
-</p><p>
-                  Once you understand this, recovery stops feeling like a personal failure every time it’s uncomfortable.
-                  It becomes a biological process — one where patience, repetition, and support are not signs of weakness,
-                  but the very conditions the brain requires to change.
-                </p>
+          <section id="new-is-new" class="v3-band">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <figure>
+                <div data-ry-zoom="images/webp/new-is-new.webp" data-ry-zoom-alt="A figure walks towards a treatment centre. Ah shit, here we go again." data-ry-zoom-label="View full image">
+                  <img src="images/webp/new-is-new.webp" alt="A figure walking towards a treatment centre. Ah shit, here we go again." width="500" height="500" loading="lazy">
                 </div>
+                <figcaption>Modified image based on a scene from <cite>Grand Theft Auto: San Andreas</cite> (Rockstar Games / Take-Two Interactive, 2004). Used for commentary. No affiliation or endorsement. All rights remain with the respective copyright holders.</figcaption>
+              </figure>
+              <div>
+                <div class="v3-kicker">Starting again</div>
+                <h2>New is new.</h2>
+                <p>Whenever we’re trying something unfamiliar, whether it’s riding a backward bike or walking back into treatment for the <strong>eleventeenth time</strong>, new is new.</p>
+                <p>Maybe you’ve been through those doors before. Have you ever walked in and told someone on the first day what you were too ashamed to tell them the last time?</p>
+                <p class="v3-punch">Same building. Same doors. First time you’ve said it out loud.</p>
+                <p>Progress that looks slow from the inside can still be real.</p>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== ADDICTION BRAIN vs RECOVERING BRAIN ==================== -->
-        <section id="two-brains">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center">
-              <div class="col-12 col-lg-6">
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The <strong>Addiction Brain</strong> vs. The <strong>Recovering Brain</strong></h2>
-<p>Addiction carves deep, efficient pathways in the brain, reinforcing cravings,
-                          compulsive behaviours, and distorted thinking.
-</p>
-                  <ul class="ry-health-list">
-                    <li><strong>Reward Pathways:</strong> Addiction hijacks the brain&rsquo;s natural reward system, tying substances to intense pleasure or relief.</li>
-                    <li><strong>Prefrontal Cortex Impairment:</strong> Areas responsible for decision-making, impulse control, and emotional regulation show altered structure and function &mdash; with reduced regulatory control often observed.</li>
-                    <li><strong>Stress &amp; Trauma Response:</strong> Addiction becomes a maladaptive coping mechanism, locking the brain into destructive loops.</li>
-                  </ul>
-<p>Take, for example, someone who turned to alcohol in adolescence to numb overwhelming anxiety.
-                          Over time, their brain linked drinking with relief, building a fast, well-worn pathway
-                          that triggered cravings anytime discomfort appeared.
-                          In recovery, they may struggle at first because the brain is still defaulting to those old loops.
-</p><p>
-                          But with therapy, support, and intentional effort, new associations form:
-                          reaching out to a sponsor, journaling through a craving, practicing breathing techniques.
-                          Slowly, the brain rewires, and the compulsive urge weakens.
-                        </p>
-<p>
-<strong>The good news?</strong>
-                          Over time, the very same mechanism that entrenched addiction can be used to build freedom.
-                        </p>
-                </div>
-              </div>
-              <div class="col-12 col-lg-6 margin-30px-bottom">
-                <figure class="ry-figure" style="margin:0;">
-                  <img src="images/webp/addiction-vs-recovery-path.webp" alt="Two figures on two paths: one struggling through cracked, barren ground, the other walking through tall green grass" width="1024" height="1024" loading="lazy" decoding="async">
-                </figure>
-              </div>
+          <section id="reading" class="v3-wrap v3-section v3-grid v3-media">
+            <figure><img src="images/brain-in-hands.png" alt="A hand holding a brain with one half bursting into colour." width="400" height="400" loading="lazy"></figure>
+            <div>
+              <div class="v3-kicker">Austan’s bookshelf</div>
+              <h2>What I wish I’d read in treatment</h2>
+              <p>These are the resources I wish someone had put in front of me years earlier. I needed my own experience to finally make sense.</p>
+              <details><summary>The Brain That Changes Itself</summary><p><strong>Norman Doidge</strong></p><p>The clearest introduction to neuroplasticity I’ve come across. It was the first time I understood that change was actually possible. The case stories are individual experiences.</p></details>
+              <details><summary>The Brain’s Way of Healing</summary><p><strong>Norman Doidge</strong></p><p>I wish I’d had this during treatment. It would have changed how I understood what I was even trying to do.</p></details>
+              <details><summary>Neurodharma</summary><p><strong>Rick Hanson</strong></p><p>Where it gets applied. Attention, emotional regulation, reinforcing states worth keeping. Less about insight, more about practice.</p></details>
+              <details><summary>How Emotions Are Made</summary><p><strong>Lisa Feldman Barrett</strong></p><p>This one was more like a reckoning. Barrett’s theory about how the brain constructs emotion helped me think about what I’d learned to expect.</p></details>
             </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11">
-                <figure class="ry-figure" style="margin:40px 0;">
-                  <img src="images/webp/recovering-brain.webp" alt="A brain split down the middle: one half burning red and cracked, the other half cool and blue with clear branching pathways" width="1536" height="1024" loading="lazy" decoding="async">
-                </figure>
-              </div>
+          </section>
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; further reading</div>
+              <h2>How much can we tell from a brain scan?</h2>
+              <details>
+                <summary>Can adults still change?</summary>
+                <p>Yes. Researchers studying adults learning to juggle found changes in MRI measures in areas involved in processing motion. The exercise gives us an example of adult learning. It can’t tell us how long recovery will take.</p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/18648501/">Learning to juggle and changes in grey matter ↗</a></p>
+                <p id="ref-kolb-gibb-2014"><a href="https://pubmed.ncbi.nlm.nih.gov/24457097/">Kolb &amp; Gibb on principles of plasticity ↗</a></p>
+                <p id="ref-gazerani-2025"><a href="https://pubmed.ncbi.nlm.nih.gov/40280532/">Gazerani’s 2025 review of neuroplasticity ↗</a></p>
+              </details>
+              <details>
+                <summary>What does “rewiring” mean?</summary>
+                <p id="ref-hebb-1949">Donald Hebb proposed a way for activity to strengthen connections in <cite>The Organization of Behavior</cite> (1949). Researchers have since studied many different ways that connections change. No single mechanism explains a whole recovery.</p>
+                <p id="ref-bliss-collingridge-1993"><a href="https://pubmed.ncbi.nlm.nih.gov/8421494/">Bliss &amp; Collingridge on long-term potentiation ↗</a></p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/34545240/">Synaptic pruning during development ↗</a></p>
+              </details>
+              <details>
+                <summary>Why can an old response return?</summary>
+                <p>When an expected result stops following a familiar cue or action, the learned response can decline. Researchers call that extinction. In many experiments the original learning remains available, and a change of context can bring the response back.</p>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/32970967/">Bouton and colleagues on extinction and context ↗</a></p>
+                <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8482780/">Why the estimated frequency of extinction bursts varies ↗</a></p>
+                <p id="ref-nida-2020"><a href="https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/preface">NIDA on learning, addiction and recovery ↗</a></p>
+              </details>
+              <details>
+                <summary>What about meditation, stress and support?</summary>
+                <p id="ref-lazar-2005">A <a href="https://pubmed.ncbi.nlm.nih.gov/16272874/">study of experienced meditators</a> found differences in cortical thickness between groups. A comparison like this can’t establish what caused them or whether meditation will help a particular reader.</p>
+                <p id="ref-garland-2014"><a href="https://doi.org/10.3389/fpsyt.2013.00173">Garland and colleagues on mindfulness and addiction ↗</a></p>
+                <p id="ref-mcewen-2007"><a href="https://pubmed.ncbi.nlm.nih.gov/17615391/">McEwen on stress and adaptation ↗</a></p>
+                <p id="ref-davidson-mcewen-2012"><a href="https://doi.org/10.1038/nn.3093">Davidson &amp; McEwen on social influences and plasticity ↗</a></p>
+              </details>
+              <details>
+                <summary>Books and videos from the original article</summary>
+                <p id="ref-doidge-2007">Norman Doidge, <cite>The Brain That Changes Itself</cite> (2007).</p>
+                <p id="ref-van-der-kolk">Bessel van der Kolk, <cite>The Body Keeps the Score</cite> (2014).</p>
+                <p id="ref-porges-2011">Stephen Porges, <cite>The Polyvagal Theory</cite> (2011). These books offer the authors’ interpretations. The research links above cover the specific mechanisms discussed here.</p>
+                <p id="ref-boyd-2015"><a href="https://www.youtube.com/watch?v=LNHBMFCzznE">Lara Boyd at TEDxVancouver ↗</a></p>
+                <p id="ref-sandlin-2015"><a href="https://www.youtube.com/watch?v=MFzDaBzBlL0">Destin Sandlin’s backwards bicycle ↗</a></p>
+              </details>
+              <div class="v3-actions v3-screen"><a href="#two-brains">Back to the practice plan ↑</a><button type="button" data-v3-print hidden>Print or save this article</button></div>
             </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> How Recovery Practices Leverage <strong>Neuroplasticity</strong></h2>
-<p>Every effective recovery tool — from therapy to mindfulness — is like mental gym equipment, each one strengthening specific neural “muscles.” Just as your body won’t grow stronger without repeated training, your brain requires intentional practice to reshape itself.
-</p>
-                </div>
-                <ul class="ry-gym">
-                    <li class="ry-gym__item">
-                      <span class="ry-gym__n" aria-hidden="true">01</span>
-                      <span class="ry-gym__name">Mindfulness &amp; Meditation</span>
-                      <p class="ry-gym__body">Strengthen focus, emotional regulation, and self-awareness while calming the nervous system.</p>
-                    </li>
-                    <li class="ry-gym__item">
-                      <span class="ry-gym__n" aria-hidden="true">02</span>
-                      <span class="ry-gym__name">Cognitive Behavioural Therapy (CBT)</span>
-                      <p class="ry-gym__body">Associated with changes in brain function over time by helping identify and reframe distorted thought patterns.</p>
-                    </li>
-                    <li class="ry-gym__item">
-                      <span class="ry-gym__n" aria-hidden="true">03</span>
-                      <span class="ry-gym__name">Dialectical Behaviour Therapy (DBT)</span>
-                      <p class="ry-gym__body">Associated with improved emotional regulation and distress tolerance &mdash; and measurable shifts in how the brain processes difficult states.</p>
-                    </li>
-                    <li class="ry-gym__item">
-                      <span class="ry-gym__n" aria-hidden="true">04</span>
-                      <span class="ry-gym__name">Journaling &amp; Reflection</span>
-                      <p class="ry-gym__body">Consolidate insights, reinforce conscious processing, and reduce reactivity.</p>
-                    </li>
-                    <li class="ry-gym__item">
-                      <span class="ry-gym__n" aria-hidden="true">05</span>
-                      <span class="ry-gym__name">Healthy Habits &amp; Routines</span>
-                      <p class="ry-gym__body">Repetition of small, supportive actions &mdash; attending meetings, exercising, connecting &mdash; builds durable new networks.</p>
-                    </li>
-                </ul>
-                <div class="ry-prose">
-<p>Trauma-focused therapies like EMDR have strong evidence for directly targeting these patterns. Other approaches such as somatic therapies may also support this process — your therapist can help find what fits.
-</p><p>Rewiring the brain doesn’t feel graceful. It’s awkward, repetitive, and often discouraging. You stumble, backtrack, and wonder if you’re getting anywhere at all.</p>
-<p><strong>One of the best demonstrations I’ve ever seen of what this process actually looks like has nothing to do with addiction, and everything to do with a bicycle.</strong></p>
-                </div>
-              </div>
+          </section>
+          <section id="final-word" style="background-image:linear-gradient(90deg,#070809fa,#070809af 56%,#07080930),url('images/webp/mountains.webp')">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">One last thought</div>
+              <h2>The same brain that learned to survive can learn something new.</h2>
+              <p>Every small, repeated act is a signal to your brain. <strong>This is who I’m becoming.</strong></p>
             </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE BACKWARDS BICYCLE ==================== -->
-        <section id="bicycle">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> A Real-World Example: <strong>Rewiring</strong> on a <strong>Bicycle</strong></h2>
-                <div class="ry-prose">
-<p>One of the most elegant and relatable demonstrations of neuroplasticity I’ve ever seen comes from Destin Sandlin of the YouTube channel <a href="https://www.youtube.com/@smartereveryday"><u>Smarter Every Day</u></a>. He set out to unlearn — and then relearn — how to ride a bicycle that had been modified so turning the handlebars left made the wheel go right, and vice versa.
-</p><p>It sounds simple, but it took him months of practice to retrain his brain, and then months more to switch back to a normal bike. <strong>That’s right, after mastering the “backwards bike,” he was no longer able to ride a regular one. He had to re-learn all over again.</strong></p>
-<p>What’s fascinating is that he later taught his young son to ride the same backward bike, and the boy mastered it in just a handful of tries.</p>
-<p>Some might argue, “Well, he’s young, and hasn’t been riding that long — it’s easier to change.” And sure, there’s truth in that. But it’s also an elegant example of neuroplasticity in motion, using one of the most universal human activities to show just how rapidly adaptable we are as children, and how deeply capable we remain of change as adults when exposed to new stimuli.</p>
-<p>It’s the same way emotional reflexes work — like snapping shut under stress or reaching for old coping tools. Those, too, can be retrained through repetition.</p>
-<p>Why include this odd experiment here? Because it proves how stubborn, yet flexible, the brain really is. Just like you weren’t born an addict or trauma survivor, you learned patterns over time. And just like Destin with his bike, you can unlearn what hurts you and relearn what heals you.</p>
-                </div>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8">
-                <p class="ry-video-lead">The Backwards Bicycle &ndash; Smarter Every Day</p>
-                <a class="ry-video-card" href="https://www.youtube.com/watch?v=MFzDaBzBlL0" rel="noopener" target="_blank" aria-label="Watch The Backwards Brain Bicycle by Smarter Every Day on YouTube">
-                  <img src="https://img.youtube.com/vi/MFzDaBzBlL0/hqdefault.jpg" alt="The Backwards Brain Bicycle - Smarter Every Day" loading="lazy" width="480" height="360">
-                  <span class="ry-video-card__play" aria-hidden="true"></span>
-                  <span class="ry-video-card__bar">Watch on YouTube</span>
-                </a>
-                <p class="ry-video-caption"><em>A brilliant demonstration of neuroplasticity in action &mdash; seeing how hard it is to unlearn something your brain wired long ago makes the concept unforgettable.</em></p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <blockquote class="ry-pullquote" style="margin-top:44px;">
-<p><strong>Note:</strong><br/> While it took Destin months to master the backward bike, keep in mind he only practiced for about five minutes a day — and he had no real need to do it beyond curiosity. He did it purely as an experiment.
-</p><p>For those of us standing at the intersection of necessity and the desire to change, things move differently. When survival, healing, or freedom are on the line, the brain engages more fully. Change isn’t instant, but it’s also not as far off as it might feel. When you’re deliberate and intentional, progress accelerates.</p>
-<p><strong>The timeline of transformation isn't fixed.</strong> It's shaped by many things — support, biology, circumstances, and yes, sustained effort over time. Progress that looks slow from the inside is often still progress.</p>
-                </blockquote>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== NEW IS NEW ==================== -->
-        <section class="ry-split ry-split--reverse" id="new-is-new">
-          <div class="ry-split__media" style="background-image:url('images/webp/new-is-new.webp');" data-ry-zoom="images/webp/new-is-new.webp" data-ry-zoom-alt="A figure walking toward a building marked Treatment Center, captioned: Ah shit, here we go again." data-ry-zoom-label="View full image"></div>
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The Bigger Lesson: <strong>New</strong> Is <strong>New</strong></h2>
-<p>Whenever we're trying something unfamiliar — whether it's riding a backward bike or walking back into treatment for the eleventeenth time — <strong>new is new.</strong>
-</p><p>The new experience isn't just happening on the outside. While we're fumbling, doubting, or starting over yet again, our brains are busy laying down new neural pathways, quietly wiring themselves to support the thing we're struggling to learn.</p>
-<p>Even relapse doesn't erase progress. It's a reminder that rewiring is still in motion. The path is still there — you just have to walk it again.</p>
-<p>And not unlike a level that seems impossible the first time — or the fifth — something eventually shifts. The pattern reveals itself. What once felt unsurvivable begins, slowly, to feel navigable. That's not willpower. That's your brain doing exactly what brains do when you give them enough attempts.</p>
-<p>Change isn't about instant mastery. It's about persistence — working with your brain, not against it, until something finally clicks and the unfamiliar begins to feel like ground.</p>
-<blockquote class="ry-pullquote">
-<p>That's not failure.<br/><strong>That's neuroplasticity in real time.</strong></p>
-</blockquote>
-            <hr class="ry-rule">
-<p>Modified image based on a scene from <em>Grand Theft Auto: San Andreas</em> (Rockstar Games / Take-Two Interactive, 2004), used here as visual commentary on recovery and behavioural patterns. Not affiliated with or endorsed by the original creators.
-</p><p class="opacity7">
-                  *Included for commentary and educational purposes only. All rights remain with the respective copyright holders.
-                </p>
-          </div>
-        </section>
-
-        <!-- ==================== UNDERSTANDING THE SYSTEM ==================== -->
-        <section id="reading">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center">
-              <div class="col-12 col-lg-5 margin-30px-bottom">
-                <!-- .ry-sheet is the site's answer to line art on a black page
-                     (same treatment as the HPA diagrams on toxic-stress). This
-                     PNG is transparent with black outlines, so on flat black
-                     half the drawing is simply not there. -->
-                <figure class="ry-figure" style="margin:0;">
-                  <div class="ry-sheet ry-sheet--plate">
-                    <img src="images/brain-in-hands.png" alt="An open hand holding a brain, one half drawn as plain grey folds and the other exploding into colour" width="400" height="400" loading="lazy" decoding="async">
-                  </div>
-                </figure>
-              </div>
-              <div class="col-12 col-lg-6 offset-lg-1">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> Understanding the System</span>
-                  <h2 class="ry-eyebrow-h">If You Want to Change the Brain, You Have to <strong>Understand It First</strong></h2>
-<p>Neuroplasticity isn't a buzzword. It's a real, measurable process — and most people in recovery
-                            are never shown how it actually works. They're told to change without being given any context
-                            for what change actually requires. So they push harder — and wonder why nothing sticks.
-</p><p>
-                            These are the resources I wish someone had put in front of me years earlier. Not to give me
-                            more information, but to make my own experience finally make sense: how patterns get wired in,
-                            what conditions make rewiring possible, and why willpower alone was never going to be enough.
-                        </p>
-                </div>
-              </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <ul class="ry-books">
-                    <li class="ry-books__item">
-                      <div>
-                        <h3 class="ry-books__title">The Brain That Changes Itself</h3>
-                        <span class="ry-books__author">Norman Doidge</span>
-                        <p class="ry-books__body">The clearest introduction to neuroplasticity I&rsquo;ve come across. Real case studies, not abstract theory. It shows how the brain rewires through focused attention and repetition &mdash; and it was the first time I understood that change was actually possible, not just something people say.</p>
-                      </div>
-                    </li>
-                    <li class="ry-books__item">
-                      <div>
-                        <h3 class="ry-books__title">The Brain&rsquo;s Way of Healing</h3>
-                        <span class="ry-books__author">Norman Doidge</span>
-                        <p class="ry-books__body">Goes further into the practical side &mdash; how environment, behaviour, and experience actively shape recovery. I wish I&rsquo;d had this during treatment. It would have changed how I understood what I was even trying to do.</p>
-                      </div>
-                    </li>
-                    <li class="ry-books__item">
-                      <div>
-                        <h3 class="ry-books__title">Neurodharma</h3>
-                        <span class="ry-books__author">Rick Hanson</span>
-                        <p class="ry-books__body">Where it gets applied. How to use what you now understand about the brain in daily life &mdash; attention, emotional regulation, reinforcing states worth keeping. Less about insight, more about practice.</p>
-                      </div>
-                    </li>
-                </ul>
-                <div class="ry-prose">
-<p>And then there's this one — which operates on a different level entirely:
-</p>
-                </div>
-                <ul class="ry-books">
-                    <li class="ry-books__item ry-books__item--apart">
-                      <div>
-                        <h3 class="ry-books__title">How Emotions Are Made</h3>
-                        <span class="ry-books__author">Lisa Feldman Barrett</span>
-                        <p class="ry-books__body">Not a how-to &mdash; more like a reckoning. Barrett shows how the brain constructs experience based on what it&rsquo;s learned to expect, which means your reactions aren&rsquo;t just happening to you &mdash; they&rsquo;re built. I needed to understand that before any of the other work started to land.</p>
-                      </div>
-                    </li>
-                </ul>
-                <div class="ry-prose">
-<p>This isn't about collecting more reading material. It's about getting the context I didn't have —
-                            so the work you're already trying to do finally has something solid to stand on.
-                        </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== FINAL WORD ==================== -->
-        <section class="ry-finalword" id="final-word">
-          <div class="ry-finalword__bg" style="background-image:url('images/webp/mountains.webp');"></div>
-          <div class="ry-finalword__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-9 col-xl-8">
-                <div class="ry-finalword__panel ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> Final Word</h2>
-<p><strong>Final Word:</strong></p>
-<p>
-                                Recovery isn’t just abstinence. It’s the daily act of sculpting your brain toward who you want to become. Neuroplasticity doesn’t care if it’s carving addiction or healing, it will reinforce whatever you repeat.
-                            </p>
-<p>
-                                The very mechanism that kept you stuck is also the one that will set you free.
-                            </p>
-<p><strong>Every small, repeated act is a signal to your brain: <em>this is who I’m becoming.</em></strong></p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="critical-window">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">The Critical Window</div>
-                    <p>Why early development shapes the nervous system in ways time alone can&rsquo;t undo.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="brain-on-fire">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Brain on Fire</div>
-                    <p>How trauma and addiction hijack the brain &mdash; and why willpower can&rsquo;t fix it.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="epigenetics">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Trauma&rsquo;s Biological Fingerprint</div>
-                    <p>Adversity rewires gene expression &mdash; and recovery can change it back.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="regulation-tools">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Calm Your Nervous System</div>
-                    <p>Practical tools for telling your body the danger has passed.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-doidge-2007">Doidge, N. (2007). <strong>The Brain That Changes Itself.</strong> Viking Press. Foundational text synthesizing decades of neuroplasticity research to demonstrate that the adult brain can reorganize after injury, learning, and therapy — directly countering the long-held view that the brain is largely fixed after childhood and challenging the hopelessness that long-term addiction or trauma is permanent brain damage. <a href="https://www.goodreads.com/book/show/570172.The_Brain_That_Changes_Itself" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-kolb-gibb-2014">Kolb, B., &amp; Gibb, R. (2014). <strong>Searching for the principles of brain plasticity and behavior.</strong> <em>Cortex, 58</em>, 251–260. Peer-reviewed review establishing the governing principles of neuroplasticity across the lifespan — documenting that while plasticity is greatest in early development, the capacity for structural and functional brain change persists into old age with sufficient effort and experience. <a href="https://pubmed.ncbi.nlm.nih.gov/24457097/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-gazerani-2025">Gazerani, P. (2025). <strong>The neuroplastic brain: current breakthroughs and emerging frontiers.</strong> <em>Brain Research, 1858</em>, 149643. Open-access review covering synaptic plasticity, structural remodeling, neurogenesis, and functional reorganization across the lifespan — including both adaptive and maladaptive plasticity processes and emerging strategies to harness neuroplasticity through pharmacological, lifestyle, and technology-based interventions. <a href="https://doi.org/10.1016/j.brainres.2025.149643" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-hebb-1949">Hebb, D. O. (1949). <strong>The Organization of Behavior: A Neuropsychological Theory.</strong> Wiley. The origin of "neurons that fire together wire together" — establishing the theoretical basis for experience-dependent plasticity and explaining why consistent practice, not insight alone, is what produces lasting neural change.</li>
-                  <li id="ref-bliss-collingridge-1993">Bliss, T. V., &amp; Collingridge, G. L. (1993). <strong>A synaptic model of memory: long-term potentiation in the hippocampus.</strong> <em>Nature, 361</em>(6407), 31–39. Landmark paper demonstrating long-term potentiation (LTP) as the cellular mechanism of memory and learning — showing that repeated stimulation of synapses strengthens them in measurable, lasting ways. Provides the direct neurobiological basis for the claim that consistent recovery practices physically build new neural pathways rather than merely changing thinking patterns. <a href="https://pubmed.ncbi.nlm.nih.gov/8421494/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-garland-2014">Garland, E. L., Froeliger, B., &amp; Howard, M. O. (2014). <strong>Mindfulness training targets neurocognitive mechanisms of addiction at the attention-appraisal-emotion interface.</strong> <em>Frontiers in Psychiatry, 4</em>, 173. Demonstrates that mindfulness-based interventions produce measurable neuroplastic changes in addiction-affected brains — improving prefrontal regulation and dampening amygdala reactivity — showing that the brain conditioned by years of addiction can, with consistent effort, build new pathways for sobriety and resilience. <a href="https://doi.org/10.3389/fpsyt.2013.00173" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-lazar-2005">Lazar, S. W., et al. (2005). <strong>Meditation experience is associated with increased cortical thickness.</strong> <em>NeuroReport, 16</em>(17), 1893–1897. Documented increased cortical thickness in experienced meditators compared to controls, particularly in regions governing attention and interoception — providing structural MRI evidence that sustained mental practice produces quantifiable changes in brain architecture, turning neuroplasticity from a theoretical principle into a measurable recovery tool. <a href="https://pubmed.ncbi.nlm.nih.gov/16272874/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-nida-2020">National Institute on Drug Abuse. (2020). <strong>Drugs, Brains, and Behavior: The Science of Addiction.</strong> NIH. Explains how addiction alters brain circuits related to reward, stress, and self-control — and how recovery leverages neuroplasticity to rebuild regulation over time. <a href="https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/preface" rel="noopener" target="_blank">Access NIDA Publication</a></li>
-                  <li id="ref-mcewen-2007">McEwen, B. S. (2007). <strong>Physiology and neurobiology of stress and adaptation: central role of the brain.</strong> <em>Physiological Reviews, 87</em>(3), 873–904. Explores how chronic stress alters brain plasticity — and critically, how the removal of that stress and the introduction of supportive conditions can reverse these patterns — providing the neurobiological grounding for why environment and relationship are not soft factors but active determinants of brain structure. <a href="https://pubmed.ncbi.nlm.nih.gov/17615391/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-davidson-mcewen-2012">Davidson, R. J., &amp; McEwen, B. S. (2012). <strong>Social influences on neuroplasticity: stress and interventions to promote well-being.</strong> <em>Nature Neuroscience, 15</em>(5), 689–695. Shows how relationships, stress regulation, and social connection directly influence neural remodeling and resilience — making the case that safe human connection is not a complement to neuroplasticity interventions but a mechanism of them. <a href="https://doi.org/10.1038/nn.3093" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-van-der-kolk">Van der Kolk, B. A. (2014). <strong>The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma.</strong> Viking Press. Discusses trauma's impact on neural pathways and how modalities including EMDR, somatic therapy, and movement facilitate genuine neurological reorganization — framing recovery not as willpower but as the deliberate creation of new experience in the nervous system. <a href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-porges-2011">Porges, S. W. (2011). <strong>The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-Regulation.</strong> Norton. Explains how the autonomic nervous system and relational safety are prerequisites for the kind of neural rewiring that makes recovery possible — establishing that a regulated nervous system is not the outcome of healing but the platform on which it occurs. <a href="https://www.goodreads.com/book/show/9939396-the-polyvagal-theory" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-boyd-2015">Boyd, L. A. (2015). <strong>After watching this, your brain will not be the same.</strong> TEDx Vancouver. Clear, accessible explanation of neuroplasticity, learning, and the biological basis of change — demonstrating that what we repeatedly do, think, and practice physically determines the structure of our brain. <a href="https://www.youtube.com/watch?v=LNHBMFCzznE" rel="noopener" target="_blank">Watch on YouTube</a></li>
-                  <li id="ref-sandlin-2015">Sandlin, D. (2015). <strong>The backwards brain bicycle.</strong> Smarter Every Day. A simple but powerful real-world illustration of how neuroplasticity works — demonstrating through one man's experience that unlearning and relearning require deliberate, sustained practice and that knowledge alone does not produce neural change. <a href="https://www.youtube.com/watch?v=MFzDaBzBlL0" rel="noopener" target="_blank">Watch on YouTube</a></li>
-                </ol>
-                <p class="ry-sources-note">These sources reflect the neuroscience, psychology, and lived-experience foundations of this page — showing how plasticity operates across trauma, recovery, and behavioral change. They are provided for educational context and are not intended as medical advice.</p>
-              </div>
-            </div>
-          </div>
-        </section>
+          </section>
+          <section id="where-next" class="v3-wrap v3-section">
+            <div class="v3-kicker">Up next</div>
+            <h2><a href="critical-window">The Critical Window <span aria-hidden="true">→</span></a></h2>
+            <div class="v3-actions"><a href="brain-on-fire">Brain on Fire</a><a href="epigenetics">Epigenetics</a><a href="regulation-tools">Regulation tools</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -965,152 +784,44 @@
   <script src="assets/js/ry-nav-fit.js"></script>
 
   <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      'use strict';
+      const bike = document.getElementById('steering');
+      const turn = document.getElementById('turn');
+      const modes = bike.querySelectorAll('.modes button');
+      let backwards = false;
+      function direction(angle) {
+        if (angle === 0) return 'straight ahead';
+        return Math.abs(angle) + '° ' + (angle > 0 ? 'right' : 'left');
       }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
+      function steer() {
+        const hand = turn.valueAsNumber;
+        const front = backwards ? -hand : hand;
+        bike.style.setProperty('--hand', hand + 'deg');
+        bike.style.setProperty('--front', front + 'deg');
+        turn.setAttribute('aria-valuetext', direction(hand));
+        document.getElementById('wheel').textContent = 'Wheel ' + direction(front);
       }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
+      modes.forEach((button, i) => button.addEventListener('click', function () {
+        backwards = i === 1;
+        modes.forEach((mode, j) => mode.setAttribute('aria-pressed', String(i === j)));
+        steer();
+      }));
+      turn.addEventListener('input', steer);
+      bike.querySelectorAll('[data-angle]').forEach(button => button.addEventListener('click', function () {
+        turn.value = button.dataset.angle;
+        steer();
+      }));
+      steer();
+      bike.hidden = false;
 
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+      // Keep a local illustration beneath each video link when offline.
+      document.querySelectorAll('.np-films img').forEach(function (img) {
+        img.addEventListener('error', () => img.hidden = true);
+        if (img.complete && !img.naturalWidth) img.hidden = true;
       });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
     })();
   </script>
 

@@ -13,24 +13,24 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>FAQ | Your Questions, Answered</title>
+  <title>FAQ | Your Questions, Answered | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
   <meta name="description" content="Honest answers about this site, the trauma-first approach, the TFR Model, the tools, and how to find real support in Alberta and beyond.">
   <meta name="keywords" content="Recover-You FAQ, TFR Model, trauma-informed vs trauma-focused, trauma-first recovery, Alberta addiction help, is this site anti-AA">
 
-  <meta property="og:title" content="FAQ | Your Questions, Answered">
+  <meta property="og:title" content="FAQ | Your Questions, Answered | Recover-You">
   <meta property="og:description" content="Who built this, why this approach, what the TFR Model is, and where to go if you need real support.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/faq-hero.webp">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://recover-you.ca/faq">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="FAQ | Recover-You">
   <meta name="twitter:description" content="The questions I'd want answered if I landed here for the first time.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/faq-hero.webp">
 
   <link rel="canonical" href="https://recover-you.ca/faq">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -44,7 +44,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Lato:wght@100;300;400;700;900&amp;family=Poppins:wght@200;300;400;600;700;800&amp;family=Syncopate:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Caveat:wght@700&amp;family=Lato:wght@100;300;400;700;900&amp;family=Poppins:wght@200;300;400;600;700;800&amp;family=Syncopate:wght@400;700&amp;display=swap" rel="stylesheet">
 
   <!-- Bootstrap -->
   <link href="assets/vendor/bootstrap/5.1.3/bootstrap.min.css" rel="stylesheet">
@@ -59,6 +59,162 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .questions [hidden] { display:none!important }
+    .questions .topics { display:flex; flex-wrap:wrap }
+    .questions .chapter .v3-grid { --v3-columns:.65fr 1.35fr }
+    @media screen {
+    .questions { --gold:#f8c488; --accent:#ff686d; --line:#38383c }
+    .questions [id],.questions summary { scroll-margin-top:92px }
+    .questions [tabindex="-1"]:focus { outline:none }
+    .questions .v3-hero { isolation:isolate; position:relative; padding:clamp(115px,8vw,148px) 0 clamp(44px,4vw,78px); min-height:0; background:#100f11 }
+    .questions .wall { position:absolute; inset:0 0 0 25%; opacity:.63; background-position:center 47%; background-size:cover; mask-image:linear-gradient(90deg,transparent,#000b 23%,black 65%,#000c) }
+    .questions .v3-hero::before { content:""; position:absolute; inset:0; z-index:1; background:linear-gradient(#0009,transparent 30%,transparent 77%,#09090a),linear-gradient(90deg,#0a0a0b 0%,#0a0a0bd9 32%,#13090355 63%,#0004) }
+    .questions .cover { display:grid; grid-template-columns:52% 48%; align-items:center; z-index:2; position:relative }
+    .questions .cover .v3-kicker { color:var(--gold); margin-bottom:16px }
+    .questions h1 { font-size:clamp(57px,7.35vw,97px); line-height:.93; margin-bottom:18px }
+    .questions .cover p { color:#f2f0ec; font-size:clamp(18px,1.48vw,21px); max-width:425px; line-height:1.48; margin-bottom:0 }
+    .questions .v3-links { margin-top:25px }
+    .questions .notes { position:relative; width:100%; aspect-ratio:1.34; max-height:418px }
+    .questions .notes a { position:absolute; display:flex; align-items:center; justify-content:space-between; gap:8px; width:74%; padding:3% 5.2% 2% 7.5%; min-height:26%; transform:rotate(var(--tilt)); color:#251e1b; font:700 clamp(22px,2.5vw,35px)/1.02 Caveat,"Segoe Print",cursive; letter-spacing:-.02em; text-decoration:none; background:repeating-linear-gradient(transparent 0 22px,#6939161a 22px 23px),linear-gradient(114deg,#dbc4a7,#fff0d4 22%,#f3e0bf 85%,#fdebcf); box-shadow:0 2px 1px #0006,0 11px 24px #0009,inset 0 1px #fffa; transition:transform .2s ease }
+    .questions .notes a::before { content:""; position:absolute; top:calc(50% - 8px); left:4%; width:clamp(11px,1.25vw,16px); aspect-ratio:1; border-radius:50%; background:radial-gradient(circle at 34% 26%,#ffdab9 2%,#ed4a45 19%,#ae171e 54%,#760c0e 76%); box-shadow:1px 2px 1px #260804cf,3px 6px 6px #31100a80 }
+    .questions .notes a::after { content:"↘"; font:700 .76em/1 Arial,sans-serif; color:#a1171d }
+    .questions .notes a:nth-child(1) { --tilt:-6deg; left:8%; top:6% }
+    .questions .notes a:nth-child(2) { --tilt:4deg; left:22%; top:35%; background:linear-gradient(120deg,#921c20,#c3282f 28%,#ac1c21); color:#fff3d9 }
+    .questions .notes a:nth-child(2)::before { background:radial-gradient(circle at 34% 26%,white 2%,#fff0c1 20%,#c59358 55%,#874822 75%) }
+    .questions .notes a:nth-child(2)::after { color:#ffdfa8 }
+    .questions .notes a:nth-child(3) { --tilt:-4deg; left:3%; top:63%; width:84%; padding-block:4%; font-size:clamp(20px,2.22vw,32px) }
+    .questions .notes a:hover,.questions .notes a:focus-visible { transform:translateY(-5px) rotate(-1deg); z-index:2 }
+    .questions #faq-intro { background:#09090a; border-bottom:1px solid #333338 }
+    .questions #faq-intro .v3-wrap { padding-block:30px 24px }
+    .questions .controls,.questions .settings,.questions .topics,.questions .topics a { display:flex; align-items:center }
+    .questions .controls { justify-content:space-between; gap:16px 28px; margin-bottom:24px }
+    .questions .settings { gap:8px 24px; flex-shrink:0 }
+    .questions .query { position:relative; flex:1; min-width:0; max-width:760px }
+    .questions .query svg { position:absolute; left:18px; top:18px; color:var(--gold); pointer-events:none }
+    .questions #faq-search { display:block; margin:0; background:#19191c; color:white; border:1px solid #69686c; border-radius:6px; width:100%; height:58px; padding:12px 50px 12px 54px; font:400 18px/1.5 Lato,Arial,sans-serif; appearance:none; box-shadow:none }
+    .questions #faq-search::placeholder { color:#c1bec0; opacity:1 }
+    .questions #faq-search:focus { border-color:var(--gold); outline:1px solid var(--gold); outline-offset:1px }
+    .questions #faq-search::-webkit-search-cancel-button { display:none }
+    .questions button { background:none; color:#fff; font:700 16px/1.4 Lato,Arial,sans-serif; border:0; border-bottom:1px solid var(--accent); cursor:pointer; padding:5px 0 }
+    .questions button:hover,.questions .topics a:hover { color:var(--gold) }
+    .questions #clear-search { position:absolute; padding:0; right:4px; top:4px; font:400 25px/1 Arial,sans-serif; border:0; height:50px; width:44px }
+    .questions #faq-count { color:#d7d3d3; font:400 16px/1.5 Lato,Arial,sans-serif; font-variant-numeric:tabular-nums }
+    .questions .topics { gap:6px 24px }
+    .questions .topics a { gap:7px; min-height:36px; text-decoration:none; line-height:1.25 }
+    .questions .topics a span { background:#27262a; color:var(--gold); display:inline-grid; place-content:center; border-radius:50%; font-size:13px; width:23px; height:23px }
+    .questions .chapter { padding-block:clamp(48px,4.8vw,75px) }
+    .questions .chapter-head .v3-kicker { margin-bottom:12px }
+    .questions .chapter-head .v3-kicker span { color:#bfbcbf }
+    .questions .chapter-head h2 { font-size:clamp(29px,2.65vw,38px); margin-bottom:24px; text-wrap:pretty }
+    .questions .chapter-head a { font-size:15px; color:#e3ddda }
+    .questions .chapter-head a:hover { color:var(--gold) }
+    .questions .entries { border-bottom:1px solid var(--line) }
+    .questions .entries details { margin:0; border-bottom:none }
+    .questions .entries summary { display:grid; grid-template-columns:30px 1fr 34px; gap:16px; padding:23px 0; letter-spacing:-.018em; font-size:clamp(17px,1.35vw,19px); line-height:1.45 }
+    .questions .entries summary::after { display:grid; place-content:center; font:400 24px/1 Arial,sans-serif; width:34px; height:34px; border-radius:50%; border:1px solid #ffffff45; color:var(--accent) }
+    .questions .entries .qno { font:700 15px/1.3 Lato,Arial,sans-serif; color:var(--accent); font-variant-numeric:tabular-nums; letter-spacing:.04em }
+    .questions .entries details[open] summary { color:var(--gold) }
+    .questions .entries summary:hover::after,.questions .entries details[open] summary::after { background:var(--accent); border-color:transparent; color:#0d0908 }
+    .questions .entries details[open] { padding-bottom:28px }
+    .questions .answer { margin:0 46px }
+    .questions .answer p,.questions .answer li { color:#dedbda; font-size:18px; line-height:1.63 }
+    .questions .answer a { font-size:inherit }
+    .questions .answer a[href^="tel:"],.questions .answer a[href^="sms:"] { white-space:nowrap; color:#ffbbb8 }
+    .questions .answer ul { padding-left:20px }
+    .questions .answer li { list-style:disc; padding-left:4px }
+    .questions .answer li::marker { color:var(--gold) }
+    .questions #empty { padding-block:42px }
+    .questions .closer { border-top:1px solid var(--line); margin-top:6px }
+    .questions .closer h2 { margin:0 }
+    @media (prefers-reduced-motion:reduce) {
+     .questions .notes a { transition:none }
+     .questions .notes a:hover,.questions .notes a:focus-visible { transform:rotate(var(--tilt)) }
+    }
+    @media (max-width:1200px) {
+     .questions .topics { gap:5px 16px }
+     .questions .topics a { font-size:15px }
+     .questions .chapter .v3-grid { --v3-columns:.56fr 1.44fr; gap:5% }
+    }
+    @media(max-width:1110px) {
+     .questions .topics { display:grid; grid-template-columns:repeat(4,1fr) }
+     .questions .topics a { justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--line) }
+     .questions .cover p { max-width:95% }
+     .questions .notes { aspect-ratio:1.15 }
+     .questions .notes a { padding-left:9% }
+     .questions .notes a:nth-child(3) { padding-left:9% }
+     .questions .entries summary { gap:10px }
+     .questions .answer { margin:0 24px 0 40px }
+     .questions .v3-links { gap:16px }
+    }
+    @media (max-width:800px) {
+     .questions .v3-hero { padding:108px 0 42px }
+     .questions .cover { grid-template-columns:51% 49% }
+     .questions h1 { font-size:7.15vw }
+     .questions .chapter .v3-grid { grid-template-columns:1fr; gap:24px }
+     .questions .chapter-head { display:grid; grid-template-columns:1fr auto; align-items:baseline; gap:0 12px }
+     .questions .chapter-head .v3-kicker { grid-column:1/-1 }
+     .questions .chapter-head h2 { margin:0 }
+     .questions .answer { margin-right:8px }
+     .questions .answer p,.questions .answer li { font-size:17px }
+     .questions .v3-links a { font-size:15px }
+     .questions .v3-links a:first-child { padding:0 14px }
+     .questions .topics { grid-template-columns:repeat(3,1fr) }
+     .questions .controls { gap:16px }
+     .questions .settings { gap:16px }
+     .questions #faq-search { font-size:16px }
+    }
+    @media (max-width:700px) {
+     .questions .cover { grid-template-columns:minmax(0,1fr) }
+     .questions .v3-hero { padding:96px 0 30px }
+     .questions .wall { inset:0; background-position:center 35%; opacity:.46 }
+     .questions .v3-hero::before { background:linear-gradient(180deg,#09090aea,transparent 90%,#09090a) }
+     .questions h1 { font-size:clamp(47px,13.1vw,75px); margin-bottom:14px }
+     .questions .cover .v3-kicker { margin-bottom:14px }
+     .questions .cover p { max-width:390px; font-size:17px }
+     .questions .v3-links { margin-top:19px; display:grid; grid-template-columns:1fr 1fr; gap:9px; max-width:378px }
+     .questions .v3-links a { font-size:clamp(13px,3.7vw,16px); padding-inline:5px; min-height:44px; justify-content:center; background:#242429; border-radius:4px; gap:5px }
+     .questions .v3-links a:first-child { padding-inline:6px; background:#cd171e }
+     .questions .notes { margin:30px auto 0; width:100%; max-width:430px; aspect-ratio:auto; height:clamp(160px,44vw,215px) }
+     .questions .notes a,.questions .notes a:nth-child(3) { min-height:31%; top:1%; left:2%; padding:8px 5% 8px 9%; width:74%; font-size:clamp(21px,5.9vw,27px); --tilt:-3deg }
+     .questions .notes a:nth-child(2) { top:33%; left:24%; --tilt:2.5deg }
+     .questions .notes a:nth-child(3) { top:66%; left:0; width:91%; font-size:clamp(19px,5.25vw,25px); --tilt:-2deg }
+     .questions .notes a::before { top:calc(50% - 5px) }
+     .questions .controls { display:block; margin-bottom:5px }
+     .questions .settings { margin-top:7px; justify-content:space-between }
+     .questions .topics { grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 16px }
+     .questions .topics a { min-height:44px; font-size:14px; line-height:1.35; gap:4px }
+     .questions .topics a span { flex-shrink:0; width:20px; height:20px; font-size:12px }
+     .questions #faq-intro .v3-wrap { padding:18px 0 24px }
+     .questions #faq-search { padding:12px 41px 12px 40px; height:52px }
+     .questions .query svg { left:12px; top:16px; width:18px; height:18px }
+     .questions #clear-search { width:36px; height:44px }
+     .questions .chapter { padding:38px 0 }
+     .questions .chapter-head h2 { font-size:clamp(24px,6.7vw,31px) }
+     .questions .chapter-head a { font-size:14px }
+     .questions .entries summary { grid-template-columns:21px 1fr 30px; padding:17px 0; gap:9px; font-size:16px }
+     .questions .entries summary::after { width:30px; height:30px; font-size:22px }
+     .questions .entries .qno { font-size:13px }
+     .questions .answer { margin:0 }
+     .questions .closer { gap:18px }
+    }
+    @media (max-width:385px) {
+     .questions .chapter-head a { font-size:13px }
+     .questions .topics a { font-size:13px }
+     .questions .entries summary { font-size:15px }
+     .questions .notes a:nth-child(3) { width:98% }
+    }
+    }
+    @media print {
+     .questions .notes,.questions .chapter-head a,.questions #faq-intro,.questions .closer { display:none!important }
+     .questions .chapter .v3-grid,.questions .entries { display:block }
+     .questions .chapter-head { break-after:avoid }
+     .questions .qno { margin-right:5pt }
+     .questions details { break-inside:avoid }
+     .questions .answer p,.questions .answer li { font-size:11pt; margin:0 0 6pt }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -71,7 +227,7 @@
       "name": "Who created this site, and why should I trust it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This site was built entirely by me — one person — out of the frustration of spending years cycling through publicly funded treatment that always ended the same way. I'm not asking for your trust, exactly. What I'm asking is that you read it and see if it makes sense. The research behind this site is well-established. The lived experience behind it is mine. Together, I've tried to build something that doesn't require you to take anyone's word for it — because the science, when presented clearly, tends to speak for itself."
+        "text": "This site was built entirely by me — one person — out of the frustration of spending years cycling through publicly funded treatment that always ended the same way. I’m not asking for your trust, exactly. What I’m asking is that you read it and see if it makes sense. The lived experience behind it is mine. Where I’m drawing on research, you can follow the references and see what the authors actually found. If you want to know a little more about the guy who put it all together, here’s my story."
       }
     },
     {
@@ -79,7 +235,7 @@
       "name": "Are you a licensed therapist or clinician?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Not even close. I'm a former heavy-duty mechanic who ended up behind a desk in oil and gas — not exactly the standard credentials for a recovery website. What I do hold is something you won't find on any licensing board: a doctorate in lived addiction experience and a PhD in the consequences of childhood trauma and neglect, earned the hard way over twenty-five years. The clinical research on this site is real, it's cited, and it's been decades in the making. I just happen to have read it from the inside."
+        "text": "No. Not even close. I’m a former heavy-duty mechanic who ended up behind a desk in oil and gas — not exactly the standard credentials for a recovery website. What I do hold is something you won’t find on any licensing board. A doctorate in lived addiction experience and a PhD in the consequences of childhood trauma and neglect, earned the hard way over twenty-five years. The clinical research on this site is real, it’s cited, and it’s been decades in the making. I just happen to have read it from the inside."
       }
     },
     {
@@ -87,7 +243,7 @@
       "name": "Is this site peer-reviewed or clinically endorsed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The research this site draws on is peer-reviewed — the site itself is not. It hasn't been vetted by a clinical body or endorsed by any organization. What it has been is built with care, sourced from established science, and written by someone who has lived every page of it. Take it seriously. Verify what resonates. Bring it to your clinician. But don't wait for an institution to validate what the science already supports."
+        "text": "No. I draw on peer-reviewed research, but nobody has peer-reviewed this website. It hasn’t been vetted by a clinical body or endorsed by any organization. What it has been is built with care, sourced from research and written by someone who’s lived it. Take it seriously. Verify what resonates. Bring it to your clinician."
       }
     },
     {
@@ -95,7 +251,7 @@
       "name": "Why is this called Recover-You instead of Recovery?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Because recovery implies returning to something. And for most of us, there's nothing worth returning to — the self that existed before addiction was already fractured, already surviving on borrowed time, already running a nervous system wired for threat rather than peace. Childhood trauma doesn't just wound you — it prevents you from forming in the first place. So the work isn't going back. It's going forward into something that may have never fully existed. Recover-You is about recovering who you actually are, not who you were performing."
+        "text": "Because recovery implies returning to something. And the guy I was before addiction was already fractured, already surviving on borrowed time, already wired for threat. When you spend your childhood figuring out who you need to be to get by, how much of a chance do you get to figure out who you actually are? That’s the you in Recover-You. For me, a lot of the work was getting to know the person underneath the one I’d been performing."
       }
     },
     {
@@ -103,7 +259,7 @@
       "name": "Is this site affiliated with any treatment centre, program, or organization?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. And I intend to keep it that way. The moment this site affiliates with a treatment centre, a program, or an organization, the message becomes entangled with someone else's agenda. I have no interest in that. This site exists for the person it's written for — the survivor — and that relationship doesn't survive the introduction of institutional interests. My only responsibility here is to you."
+        "text": "No. And I intend to keep it that way. The moment this site affiliates with a treatment centre, a program, or an organization, the message becomes entangled with someone else’s agenda. I have no interest in that. This site exists for the person it’s written for. The survivor. My only responsibility here is to you."
       }
     },
     {
@@ -111,15 +267,15 @@
       "name": "Is this site anti-AA or anti-12-step?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The site is critical of AA where it can clash with trauma recovery, especially around shame-heavy framing, moral inventory, and messages that can feel retraumatizing for some people. This is explored more directly in the problem with AA in trauma recovery . That is different from saying AA helps no one. Many people find real structure, community, and sobriety there. My argument is simpler: AA should not be treated as a universal fit, and when it fails trauma survivors, the failure is often blamed on them instead of the model's limits."
+        "text": "No. If AA is helping you, keep going. People find real structure, community and sobriety there. I have no interest in taking that away from anyone. I wrote the piece on AA for the person who’s been trying like hell to make it fit and keeps getting told the problem is them. I have concerns about how moral inventory and some of the messaging around character defects can land for someone already carrying a lifetime of shame. If we’re willing to question somebody’s honesty and willingness, we ought to be just as willing to question whether the model fits."
       }
     },
     {
       "@type": "Question",
-      "name": "Are you saying addiction isn't a disease?",
+      "name": "Are you saying addiction isn’t a disease?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "I'm not trying to settle the entire disease debate here. I'm pointing out that addiction is often presented far more cleanly than the evidence or lived reality supports. If trauma came first, addiction may be better understood as an adaptation, symptom, or downstream consequence — not the whole story by itself. The label matters less to me than whether it leads to better care, more agency, and a fuller understanding of what actually happened."
+        "text": "I’m not trying to settle the entire disease debate here. I’m pointing out that addiction is often presented far more cleanly than the evidence or lived reality supports. If trauma came first, addiction may be better understood as an adaptation, symptom, or downstream consequence — not the whole story by itself. The label matters less to me than whether it leads to better care, more agency, and a fuller understanding of what actually happened."
       }
     },
     {
@@ -127,15 +283,15 @@
       "name": "Does this site replace therapy or professional treatment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. This site is education, not treatment. It can help you understand patterns, ask better questions, and make better use of professional care, but it is not a substitute for therapy, detox, or crisis support. Think of it as a map, not the work itself. A good map can help you avoid dead ends, but you still need the right supports to do the actual healing."
+        "text": "No. This site is education, not treatment. It can help you understand patterns, ask better questions, and make better use of professional care, but it is not a substitute for therapy, detox, or crisis support. If something here helps you put words to what you’ve been struggling to explain, take that page to your next appointment. You can start there."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use this site if I'm currently in a program or working with a therapist?",
+      "name": "Can I use this site if I’m currently in a program or working with a therapist?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. If you're in a program or working with a therapist and it is helping, protect that. This site is meant to support good care, not compete with it. If something here challenges what you've been told, bring it into the room and talk it through. A solid clinician should be able to engage the ideas without getting defensive."
+        "text": "Yes. If you’re in a program or working with a therapist and it is helping, protect that. This site is meant to support good care, not compete with it. If something here challenges what you’ve been told, bring it into the room and talk it through. A solid clinician should be able to engage the ideas without getting defensive."
       }
     },
     {
@@ -148,10 +304,10 @@
     },
     {
       "@type": "Question",
-      "name": "What if I don't identify with the word \"trauma\"?",
+      "name": "What if I don’t identify with the word “trauma”?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That's common. Many people hear \"trauma\" and think only of obvious catastrophic events. But trauma can also come from what was chronic, relational, or missing — neglect, instability, humiliation, emotional absence, or growing up without safety. You do not need to force the label. Just stay curious. If the patterns described here feel uncomfortably familiar, the wording matters less than the reality it points to."
+        "text": "That’s common. Many people hear “trauma” and think only of obvious catastrophic events. But trauma can also come from what was chronic, relational, or missing — neglect, instability, humiliation, emotional absence, or growing up without safety. You do not need to force the label. Just stay curious. If the patterns described here feel uncomfortably familiar, the wording matters less than the reality it points to."
       }
     },
     {
@@ -159,15 +315,15 @@
       "name": "Is this site only for people with addiction, or does it apply to mental health struggles more broadly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Broader than you might think — and honestly, probably broader than most people are comfortable admitting. This site sits at the intersection of trauma and addiction, but the further I've gone down this road, the more I've come to believe that a lot of what gets labeled as anxiety, depression, or \"general life dissatisfaction\" is the same core wound wearing a different coat. I think about the people sitting in therapy week after week, slowly circling the same topics — never quite landing on the thing underneath. Or the ones who listed their symptoms, got a prescription, and whose entire ongoing care became a quick check-in and a dosage bump when things started slipping. No one ever actually talking about what started all of this. That slow drift — managing symptoms without ever touching the root — builds something. Shame, mostly. And a quiet loss of faith that anything is ever really going to change. If any of that sounds familiar, this site may have more for you than you'd expect. The labels matter less than the patterns."
+        "text": "Broader than you might think — and honestly, probably broader than most people are comfortable admitting. I’ve come to believe that, for some of us, what gets labelled anxiety, depression or “general life dissatisfaction” can be the same core wound wearing a different coat. I can’t tell you whether that’s true for you. I think about the people sitting in therapy week after week, slowly circling the same topics — never quite landing on the thing underneath. Or the ones who listed their symptoms, got a prescription, and whose entire ongoing care became a quick check-in and a dosage bump when things started slipping. No one ever actually talking about what started all of this. My issue is with the conversation that never happened. Medication helped me. That slow drift — managing symptoms without ever touching the root — can build something. Shame, mostly. And a quiet loss of faith that anything is ever really going to change. If any of that sounds familiar, this site may have more for you than you’d expect. The labels matter less than the patterns."
       }
     },
     {
       "@type": "Question",
-      "name": "Where should I start if I'm completely new to this?",
+      "name": "Where should I start if I’m completely new to this?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Start with the \"Why This Site Exists\" page — that gives you the lens. Then head to the \"Start Here\" page, which lays out the recommended reading order. The site is built progressively, and it's meant to be taken at your own pace. You don't need to read everything at once. One honest note: this is an education-first site. Its goal is to inform and validate — and for a lot of people, that's exactly what's been missing. But if you're in a hard place right now, it's worth knowing that some of this material may bring things closer to the surface before it helps settle them. If you're in crisis, please reach out to a support line first. Come back here when you have a bit of ground under you."
+        "text": "I’d start with Why This Site Exists. That’ll give you some idea of where I’m coming from. Then head to Start Here for the reading order. The site is built progressively, and it’s meant to be taken at your own pace. You don’t need to read everything at once. One honest word of caution. If you’re in a hard place right now, some of this material may bring things closer to the surface before it helps settle them. If you’re in crisis, reach out for support first. Come back here when you have a bit of ground under you."
       }
     },
     {
@@ -175,7 +331,7 @@
       "name": "The content is overwhelming — is there a shorter path through it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Probably not — if you're navigating addiction, trauma, or both, a lot of this may land closer to home than you expect. This site was built around one life — mine — and nearly every concept is illustrated through lived experience. We're all wired differently, but pain and suffering tend to follow similar paths. The \"Start Here\" page lays out a recommended order. Follow it, but pace yourself. Stop when you need to, and come back when you're ready."
+        "text": "Yes. Go to What brought you here? Pick the question that sounds most like you. Read that page. Leave the rest alone for now. If you’re overwhelmed right now, I’d skip the reading altogether and go straight to the tools you can try in under five minutes. This site was built around one life. Mine. If you’re navigating addiction, trauma or both, some of this may land a lot closer to home than you expect. Stop when you need to. Come back when you’re ready."
       }
     },
     {
@@ -183,23 +339,23 @@
       "name": "Some of this challenges things I was taught in treatment. Is that intentional?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. That is deliberate. When the research and the standard messaging in treatment diverge, I'm not going to pretend they match. That does not mean everything you were taught was useless. It means some models are incomplete. Friction is not always a sign something is wrong; sometimes it's a sign you are finally seeing the missing piece."
+        "text": "Yes. That is deliberate. When the research and the standard messaging in treatment diverge, I’m not going to pretend they match. That does not mean everything you were taught was useless. It means some models are incomplete. Friction is not always a sign something is wrong. Sometimes it’s a sign you are finally seeing the missing piece."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you mean when you say \"dry drunk\" or \"sobriety without healing\"?",
+      "name": "What do you mean when you say “dry drunk” or “sobriety without healing”?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It refers to staying abstinent while the underlying wounds, beliefs, nervous system patterns, and relationship problems remain largely untouched. For trauma survivors, sobriety can remove the substance while leaving the pain fully online. On the outside it may look like progress. On the inside it can feel raw, angry, empty, or unbearable. That is why abstinence matters, but cannot be the whole job."
+        "text": "What I’m talking about is getting sober while the underlying wounds, beliefs, nervous system patterns and relationship problems remain largely untouched. For trauma survivors, sobriety can remove the substance while leaving the pain fully online. On the outside it may look like progress. On the inside it can feel raw, angry, empty, or unbearable. That is why abstinence matters, but cannot be the whole job."
       }
     },
     {
       "@type": "Question",
-      "name": "What's the difference between trauma-informed and trauma-focused care?",
+      "name": "What’s the difference between trauma-informed and trauma-focused care?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Trauma-informed care means a provider or program understands trauma enough to avoid making things worse. It is a stance: more safety, more context, less blame. Trauma-focused care goes further. It actually helps you work on the trauma itself through structured therapies, processing, and deliberate repair. One helps create safer conditions; the other does the deeper treatment."
+        "text": "Trauma-informed describes how you’re treated. Does the program take trauma into account? Are safety, trust and choice built into the way people work with you? Trauma-focused describes what you’re working on. A trained clinician works directly with you on the effects of traumatic experiences. A program can do both. Before I’d take “trauma-informed” on a website as an answer, I’d ask, “If I need trauma therapy, who actually does that work with me? Is it available here? If it isn’t, how do I get there?” Compare trauma-focused treatments and supporting therapies."
       }
     },
     {
@@ -207,7 +363,7 @@
       "name": "What is the TFR Model and how is it different from other recovery models?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The TFR Model is my attempt to name a sequencing problem. Many addiction programs do stabilization reasonably well, but far fewer know what should come next for people whose substance use is rooted in trauma. The model argues that recovery should not end at abstinence and behaviour management. It should move from safety and structure into education, trauma treatment, nervous system work, and identity reconstruction. The difference is not just what care is offered, but when and how it is offered."
+        "text": "The Trauma-Focused Recovery Model is my attempt to name a sequencing problem. Treatment taught me how to manage my drinking long before I understood what I’d been trying to manage through it. The part I’ve given a place of its own is Stage 1.5, trauma literacy. What can trauma look like? How might it connect to my drinking? What help is available, and how do I get to it? You can learn that while you’re getting stable. You can work on rebuilding your life at the same time. You get a say in whether and when you want trauma therapy. Nobody should have to pass another course to get help."
       }
     },
     {
@@ -215,7 +371,7 @@
       "name": "Is the TFR Model evidence-based?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The TFR Model itself has not been formally validated as a standalone model. What supports it is the body of evidence behind the parts it integrates: staged trauma recovery, trauma-focused therapies, psychoeducation, nervous system regulation, and the broader literature on developmental trauma and addiction. In other words, the synthesis is new; the building blocks are not."
+        "text": "TFR hasn’t been tested or validated as a complete model. I call it evidence-informed for that reason. There’s research on trauma-focused therapies, psychoeducation, regulation and treating PTSD alongside substance use. That doesn’t establish that my particular way of putting those pieces together works, or that everybody needs them in the same order. You can read what I drew on and see the limits of the research for yourself."
       }
     },
     {
@@ -223,15 +379,15 @@
       "name": "Can treatment centres or clinicians use the TFR Model?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. It is meant to be used, challenged, adapted, and tested in real settings. The goal was never to keep it as a private concept on a website. If a clinician, program, or policymaker finds it useful, good. If it helps a team rethink sequencing and stops people from being stabilized but never actually treated, it has already done something worthwhile."
+        "text": "Yes. It is meant to be used, challenged, adapted, and tested in real settings. The goal was never to keep it as a private concept on a website. If a clinician, program, or policymaker finds it useful, good. If it helps a team rethink sequencing and stops people from being stabilized but never actually treated, it has already done something worthwhile. One place to start is the conversation before discharge. If the referral falls through, does the person walking out the door know who to call?"
       }
     },
     {
       "@type": "Question",
-      "name": "I took this to my counsellor and they hadn't heard of it — is that normal?",
+      "name": "I took this to my counsellor and they hadn’t heard of it — is that normal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. That is normal. The name and the specific framework are mine, so most clinicians will not have heard the label before. What matters is whether they recognize the ideas underneath it. The model is built from established trauma and recovery literature, not invented science. A good clinician does not need to know the name in advance to engage the substance of it."
+        "text": "Yes. The name and the specific framework are mine. I’d be more surprised if they had heard of it. What matters is whether they recognize the ideas underneath it. Take the part that made sense to you into the room. A good clinician doesn’t need to know the name in advance to have that conversation."
       }
     },
     {
@@ -239,15 +395,15 @@
       "name": "Are the worksheets meant to be used alone or with a therapist?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Both, depending on the tool and your current stability. Some of the material is appropriate for self-reflection. Some of it can stir up more than people expect and is better used alongside a therapist or trusted support. The safest rule is simple: if a worksheet is helping you organize and reflect, great. If it is flooding you, destabilizing you, or pulling up material you cannot contain, slow down and get support around it."
+        "text": "Both, depending on the tool and your current stability. Some of the material is appropriate for self-reflection. Some of it can stir up more than people expect and is better used alongside a therapist or trusted support. If a worksheet is helping you organize and reflect, great. If it’s flooding you, destabilizing you or pulling up material you can’t contain, put it down and get support around it."
       }
     },
     {
       "@type": "Question",
-      "name": "What's the difference between the Chart Your Life worksheet and the Survival-to-Security guide?",
+      "name": "What’s the difference between the Chart Your Life worksheet and the Survival-to-Security guide?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chart Your Life is a mapping tool. It helps you lay out events, symptoms, substance use, relationships, and major turning points so patterns become visible. Survival-to-Security is more intervention-focused. It is built to help you think through what safety, regulation, attachment injury, and longer-term healing may actually require. One is a map; the other is a more structured bridge."
+        "text": "Chart Your Life helps you lay out events, symptoms, substance use, relationships and major turning points so you can see where the patterns are. Download the worksheet (PDF). Survival to Security is for the “Okay, I can see the pattern. Now what?” part. It gets into safety, regulation, attachment injury and what it might actually take to change how you relate to people. Open the workbook (PDF)."
       }
     },
     {
@@ -255,7 +411,7 @@
       "name": "Is the Survival-to-Security guide safe to use on my own?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sometimes, yes — but not for everyone. It assumes a baseline level of safety, stability, and capacity for self-regulation. If you're in crisis, highly dissociated, freshly sober and overwhelmed, or easily pushed outside your window of tolerance, do not treat it like a solo deep-dive project. Use it slowly, and preferably with professional or relational support in the background."
+        "text": "Sometimes, yes. It assumes you’ve had some practice with grounding and settling yourself. If you’re in crisis, highly dissociated, freshly sober and overwhelmed, or easily pushed outside your window of tolerance, don’t treat it like a solo deep dive. Get support first. Go slowly, preferably with a therapist or someone you trust available to help."
       }
     },
     {
@@ -263,31 +419,31 @@
       "name": "Who is the TFR Whitepaper written for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Primarily clinicians, program leaders, and people working inside systems of care. It is written to make an institutional case, not just a personal one. That said, motivated survivors may still get value from it — especially if they want language to advocate for better sequencing, better trauma treatment, or better questions inside a program."
+        "text": "I had clinicians, program leaders and people working inside the system in mind when I wrote the TFR whitepaper (PDF). That said, if you’re sitting on the other side of the desk, it may give you language to ask for better trauma care or a clearer plan for what happens when treatment ends. The shorter version is here."
       }
     },
     {
       "@type": "Question",
-      "name": "I'm in crisis right now — what do I do?",
+      "name": "I’m in crisis right now — what do I do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If you are in Canada, call or text 988 for the Suicide Crisis Helpline, available any time, day or night. In Alberta, 211 can help connect you to local mental health and addiction supports, and the Edmonton Distress Line is 780-482-HELP (4357). In the United States, 988 also connects you to the Suicide & Crisis Lifeline, 24/7. This site is not the place to manage a live crisis — visit our Crisis Resources page for a full list of immediate supports."
+        "text": "If you’re in immediate danger or there’s a medical emergency in Canada or the U.S., call 911. In Canada, if you’re thinking about suicide or you’re worried about someone else, call 988 or text 988. The Suicide Crisis Helpline is available 24/7. In Alberta, 211 can help you find local mental health and addiction supports. The Edmonton Distress Line is 780-482-HELP (4357). In the United States, 988 connects you to the Suicide & Crisis Lifeline, 24/7. Please don’t wait for an email back from me. Find immediate support in Alberta."
       }
     },
     {
       "@type": "Question",
-      "name": "I'm in Alberta — where do I start if I need actual treatment?",
+      "name": "I’m in Alberta — where do I start if I need actual treatment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In Alberta, you have two solid starting points depending on where you are in the process. If you need to be routed into the public system — detox, outpatient, mental health intake, psychiatric assessment — the AHS / Recovery Alberta guide on this site walks you through the correct intake doors and what to say when you call. If you're ready to look at treatment centres directly, the Alberta Treatment Centres page lists around 30 options organized by location, modality, and demographic — with website links and direct application links where available. No need to wade through 211 to find what's already here. If things are urgent, use crisis services or emergency care rather than waiting for the perfect plan. The right first step is the one that gets you connected to real humans quickly."
+        "text": "The right first step is the one that gets you connected to real humans quickly. If you need help getting into the public system, start with the AHS / Recovery Alberta guide. It covers mental health intake, outpatient care and assessment, with what to say when you call. If you’re looking for detox and stabilization, I’ve given that its own page. If you’re looking at residential treatment, go straight to Alberta Treatment Centres. You can compare locations, who each program serves, what intake involves and how to apply. No need to wade through 211 to find what’s already here. I’d get more than one application going. And if things are urgent, use crisis services or emergency care instead of waiting for the perfect plan."
       }
     },
     {
       "@type": "Question",
-      "name": "What if I can't afford therapy?",
+      "name": "What if I can’t afford therapy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cost is a real barrier — and not a small one. In Alberta, access to trauma-informed or addiction-focused therapy is genuinely limited for people without benefits or the means to pay out of pocket. That frustration is valid, and it isn't a reflection of how hard you're trying. Some options do exist: AHS and Recovery Alberta provide publicly funded mental health services at no cost, sliding-scale spots can sometimes be found through private therapists willing to negotiate, and student clinics offer lower-cost sessions with supervised therapists-in-training. Community agencies through 211 are also worth exploring for subsidized supports. The Trauma Therapy & Mental Health Care guide on this site walks through how to find a trauma-trained therapist and what to look for — including how to have the cost conversation directly with a provider. Low-cost and accessible options in Alberta are hard to track down and change frequently. And even when you find one, a long waitlist is often the next wall. That's exactly why I'm working to consolidate as many options as possible in one place — so you're not starting from scratch every time. I'll continue sourcing and updating as reliable information becomes available. If you've found something that worked for you, feel free to pass it along ."
+        "text": "Cost is a real barrier — and not a small one. In Alberta, access to trauma-informed or addiction-focused therapy is genuinely limited for people without benefits or the means to pay out of pocket. That frustration is valid, and it isn’t a reflection of how hard you’re trying. Ask your local public intake service about publicly funded care, what’s covered and how long the wait is. Ask private therapists directly, “Do you have any sliding-scale spots? If they’re full, do you keep a cancellation list?” Check student clinics for lower-cost sessions with supervised therapists in training. Ask 211 Alberta about subsidized counselling through community agencies. The lower-cost options I’ve found in Alberta are in one place, along with how to have the cost and benefits conversation. These options are hard to track down and change frequently. Even when you find one, a long waitlist is often the next wall. I’ll keep updating the list as I find reliable information. If you’ve found something that worked for you, pass it along."
       }
     },
     {
@@ -295,23 +451,23 @@
       "name": "How do I find a trauma-informed therapist?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Start by asking direct questions before you book. Do not settle for vague marketing language. Ask what training they have in trauma processing modalities, whether they work with addiction and dissociation, how they think about stabilization before deeper work, and how they handle overwhelm, shutdown, or flooding in session. “Trauma-informed” can mean almost anything. You are looking for specific experience, not a comforting label. If you want a much deeper walkthrough, this site also has a dedicated resource page on finding a trauma therapist. That page goes beyond the basics and helps you vet clinicians more carefully — including the difference between trauma-informed and trauma-trained, what red flags to watch for, how to use a 15-minute consult properly, how to think about cost and benefits, and where to start your search in Alberta. This FAQ gives you the short answer. The resource page shows you how to screen for fit, competence, and safety before you hand someone your story."
+        "text": "Start by asking direct questions before you book. “Trauma-informed” can mean almost anything. Here’s how I’d use a 15-minute consult. “What training do you have in trauma processing?” “Do you work with addiction and dissociation?” “How do we decide when I’m stable enough to do the deeper work?” “If I shut down or get completely overwhelmed in a session, what do you do?” Listen for specifics. You’re trying to get a feel for fit, competence and safety before you hand someone your story. The therapist guide covers where to look in Alberta, trauma-informed versus trauma-trained, red flags, cost and benefits. You can also print the consult questions."
       }
     },
     {
       "@type": "Question",
-      "name": "I've tried everything. Is it actually possible to get better?",
+      "name": "I’ve tried everything. Is it actually possible to get better?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Recovery can still happen even after a long time, a lot of damage, and a lot of failed attempts. Brains change. Nervous systems change. People change. That does not mean progress is quick or clean. It means hopelessness is not the same thing as impossibility. Sometimes the problem is not that you are beyond help; it is that you were given the wrong kind of help, in the wrong order, for too long."
+        "text": "Yes. Recovery can still happen even after a long time, a lot of damage, and a lot of failed attempts. Brains change. Nervous systems change. People change. That doesn’t mean progress is quick or clean. It means hopelessness is not the same thing as impossibility. Sometimes the problem isn’t that you’re beyond help. It’s that you were given the wrong kind of help, in the wrong order, for too long."
       }
     },
     {
       "@type": "Question",
-      "name": "Why doesn't this site have a community forum or peer support?",
+      "name": "Why doesn’t this site have a community forum or peer support?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Because doing that well is harder than it looks. A peer space for trauma survivors and people in recovery can help, but it can also become unsafe, uncontained, or accidentally harmful fast if it is not properly built and moderated. Right now, I would rather do no forum than do a careless one. The site is still early, and I'm trying to build slowly enough that the quality does not collapse under the ambition."
+        "text": "Because doing that well is harder than it looks. A peer space for trauma survivors and people in recovery can help, but it can also become unsafe, uncontained, or accidentally harmful fast if it is not properly built and moderated. Right now, I would rather do no forum than do a careless one. The site is still early, and I’m trying to build slowly enough that the quality does not collapse under the ambition."
       }
     },
     {
@@ -319,7 +475,7 @@
       "name": "Can I contact you directly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The contact page is open, and I do read what comes in. I cannot promise immediate replies or ongoing personal support, and I am not a crisis resource. But thoughtful messages, feedback, corrections, and genuine outreach are welcome."
+        "text": "Yes. Write to me here. I do read what comes in. I cannot promise immediate replies or ongoing personal support, and I am not a crisis resource. But thoughtful messages, feedback, corrections, and genuine outreach are welcome."
       }
     },
     {
@@ -333,8 +489,15 @@
   ]
 }
   </script>
+  <noscript>
+    <style>
+      .sk__master-curtain, #main-nav, .sk__mobile-menu-bar, .sk__back-to-top-wrap, #open-privacy-policy, #cookie-banner { display:none!important }
+      html, body, #primary, #smooth-wrapper, #smooth-content { opacity:1!important; visibility:visible!important; position:static!important; height:auto!important; overflow:visible!important }
+      body { overflow-x:hidden!important }
+      .questions .v3-hero { padding-top:38px }
+    </style>
+  </noscript>
 </head>
-
 <body class="sk__article-page dark-shade-1-bg ry-article-page">
 
   <main id="primary" class="site-main">
@@ -443,7 +606,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -511,258 +673,333 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/faq-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Orientation</span>
-              <h1 class="ry-page-hero__title">Your Questions, Answered</h1>
-              <p class="ry-page-hero__sub">Honest answers about this site, the approach, the TFR Model, and how to find support.</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#faq-intro" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
-
-        <!-- ==================== ASH FIELD + INTRO + INDEX ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="faq-intro">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> <strong>FAQ</strong></h2>
-
-                  <p>This section grew out of the process of building these pages &mdash; reading them back, sitting with them, and noticing what a thoughtful reader might reasonably want to know: who built this, why this approach, what the TFR Model actually is, how the tools are meant to be used, and where to go if you need real support.</p>
-
-                  <blockquote class="ry-pullquote">
-                    <p>These are the questions I found myself anticipating &mdash; because they're the ones I'd want answered if I landed here for the first time.</p>
-                  </blockquote>
-                </div>
-
-                <span class="ry-section-eyebrow" style="margin-top:34px;"><i>//</i> Jump to a section</span>
-                <ul class="ry-jumpnav">
-                  <li><a href="#faq-about-the-site-its-author">About the Site & Its Author<span>5</span></a></li>
-                  <li><a href="#faq-about-the-approach">About the Approach<span>7</span></a></li>
-                  <li><a href="#faq-about-the-content">About the Content<span>5</span></a></li>
-                  <li><a href="#faq-about-the-tfr-model">About the TFR Model<span>4</span></a></li>
-                  <li><a href="#faq-about-the-tools-downloads">About the Tools & Downloads<span>4</span></a></li>
-                  <li><a href="#faq-about-getting-help">About Getting Help<span>5</span></a></li>
-                  <li><a href="#faq-about-the-site-s-limits">About the Site's Limits<span>3</span></a></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ========================== THE QUESTIONS ========================== -->
-        <section id="faq-master">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-faq-group">
-                  <h2 class="ry-faq-group__title" id="faq-about-the-site-its-author">About the Site & Its Author<span class="ry-faq-group__count">5 questions</span></h2>
-                  <div class="ry-faq">
-                    <details>
-                      <summary><span class="ry-faq__n">01</span><span class="ry-faq__q">Who created this site, and why should I trust it?</span></summary>
-                      <div class="ry-faq__body"><p>This site was built entirely by me — one person — out of the frustration of spending years cycling through publicly funded treatment that always ended the same way. I'm not asking for your trust, exactly. What I'm asking is that you read it and see if it makes sense. The research behind this site is well-established. The lived experience behind it is mine. Together, I've tried to build something that doesn't require you to take anyone's word for it — because the science, when presented clearly, tends to speak for itself.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">02</span><span class="ry-faq__q">Are you a licensed therapist or clinician?</span></summary>
-                      <div class="ry-faq__body"><p>No. Not even close. I'm a former heavy-duty mechanic who ended up behind a desk in oil and gas — not exactly the standard credentials for a recovery website. What I do hold is something you won't find on any licensing board: a doctorate in lived addiction experience and a PhD in the consequences of childhood trauma and neglect, earned the hard way over twenty-five years. The clinical research on this site is real, it's cited, and it's been decades in the making. I just happen to have read it from the inside.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">03</span><span class="ry-faq__q">Is this site peer-reviewed or clinically endorsed?</span></summary>
-                      <div class="ry-faq__body"><p>No. The research this site draws on is peer-reviewed — the site itself is not. It hasn't been vetted by a clinical body or endorsed by any organization. What it has been is built with care, sourced from established science, and written by someone who has lived every page of it. Take it seriously. Verify what resonates. Bring it to your clinician. But don't wait for an institution to validate what the science already supports.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">04</span><span class="ry-faq__q">Why is this called Recover-You instead of Recovery?</span></summary>
-                      <div class="ry-faq__body"><p>Because recovery implies returning to something. And for most of us, there's nothing worth returning to — the self that existed before addiction was already fractured, already surviving on borrowed time, already running a nervous system wired for threat rather than peace. Childhood trauma doesn't just wound you — it prevents you from forming in the first place. So the work isn't going back. It's going forward into something that may have never fully existed. Recover-You is about recovering who you actually are, not who you were performing.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">05</span><span class="ry-faq__q">Is this site affiliated with any treatment centre, program, or organization?</span></summary>
-                      <div class="ry-faq__body"><p>No. And I intend to keep it that way. The moment this site affiliates with a treatment centre, a program, or an organization, the message becomes entangled with someone else's agenda. I have no interest in that. This site exists for the person it's written for — the survivor — and that relationship doesn't survive the introduction of institutional interests. My only responsibility here is to you.</p></div>
-                    </details>
-                  </div>
-                </div>
-
-                <div class="ry-faq-group">
-                  <h2 class="ry-faq-group__title" id="faq-about-the-approach">About the Approach<span class="ry-faq-group__count">7 questions</span></h2>
-                  <div class="ry-faq">
-                    <details>
-                      <summary><span class="ry-faq__n">06</span><span class="ry-faq__q">Is this site anti-AA or anti-12-step?</span></summary>
-                      <div class="ry-faq__body"><p>No. The site is critical of AA where it can clash with trauma recovery, especially around shame-heavy framing, moral inventory, and messages that can feel retraumatizing for some people. This is explored more directly in the <a href="problem-with-aa"><span class="ry-hl">problem with AA in trauma recovery</span></a>.</p> <p>That is different from saying AA helps no one. Many people find real structure, community, and sobriety there. My argument is simpler: AA should not be treated as a universal fit, and when it fails trauma survivors, the failure is often blamed on them instead of the model's limits.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">07</span><span class="ry-faq__q">Are you saying addiction isn't a disease?</span></summary>
-                      <div class="ry-faq__body"><p>I'm not trying to settle the entire disease debate here. I'm pointing out that addiction is often presented far more cleanly than the evidence or lived reality supports.</p> <p>If trauma came first, addiction may be better understood as an adaptation, symptom, or downstream consequence — not the whole story by itself. The label matters less to me than whether it leads to better care, more agency, and a fuller understanding of what actually happened.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">08</span><span class="ry-faq__q">Does this site replace therapy or professional treatment?</span></summary>
-                      <div class="ry-faq__body"><p>No. This site is education, not treatment. It can help you understand patterns, ask better questions, and make better use of professional care, but it is not a substitute for therapy, detox, or crisis support.</p> <p>Think of it as a map, not the work itself. A good map can help you avoid dead ends, but you still need the right supports to do the actual healing.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">09</span><span class="ry-faq__q">Can I use this site if I'm currently in a program or working with a therapist?</span></summary>
-                      <div class="ry-faq__body"><p>Yes. If you're in a program or working with a therapist and it is helping, protect that. This site is meant to support good care, not compete with it.</p> <p>If something here challenges what you've been told, bring it into the room and talk it through. A solid clinician should be able to engage the ideas without getting defensive.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">10</span><span class="ry-faq__q">Do I need to have a trauma history for this to apply to me?</span></summary>
-                      <div class="ry-faq__body"><p>The site was written with trauma survivors in mind, especially people whose addiction sits on top of developmental injury, neglect, or chronic stress.</p> <p>That said, a lot of the material still applies more broadly. If nervous system dysregulation, shame, emotional overwhelm, or repeating patterns are part of your life, there may be something useful here even if you would not describe your past as traumatic.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">11</span><span class="ry-faq__q">What if I don't identify with the word "trauma"?</span></summary>
-                      <div class="ry-faq__body"><p>That's common. Many people hear "trauma" and think only of obvious catastrophic events. But trauma can also come from what was chronic, relational, or missing — neglect, instability, humiliation, emotional absence, or growing up without safety.</p> <p>You do not need to force the label. Just stay curious. If the patterns described here feel uncomfortably familiar, the wording matters less than the reality it points to.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">12</span><span class="ry-faq__q">Is this site only for people with addiction, or does it apply to mental health struggles more broadly?</span></summary>
-                      <div class="ry-faq__body"><p>Broader than you might think — and honestly, probably broader than most people are comfortable admitting.</p> <p>This site sits at the intersection of trauma and addiction, but the further I've gone down this road, the more I've come to believe that a lot of what gets labeled as anxiety, depression, or "general life dissatisfaction" is the same core wound wearing a different coat.</p> <p>I think about the people sitting in therapy week after week, slowly circling the same topics — never quite landing on the thing underneath. Or the ones who listed their symptoms, got a prescription, and whose entire ongoing care became a quick check-in and a dosage bump when things started slipping. No one ever actually <em>talking</em> about what started all of this.</p> <p>That slow drift — managing symptoms without ever touching the root — builds something. Shame, mostly. And a quiet loss of faith that anything is ever really going to change.</p> <p>If any of that sounds familiar, this site may have more for you than you'd expect. The labels matter less than the patterns.</p></div>
-                    </details>
-                  </div>
-                </div>
-
-                <div class="ry-faq-group">
-                  <h2 class="ry-faq-group__title" id="faq-about-the-content">About the Content<span class="ry-faq-group__count">5 questions</span></h2>
-                  <div class="ry-faq">
-                    <details>
-                      <summary><span class="ry-faq__n">13</span><span class="ry-faq__q">Where should I start if I'm completely new to this?</span></summary>
-                      <div class="ry-faq__body"><p>Start with the "Why This Site Exists" page — that gives you the lens. Then head to the "Start Here" page, which lays out the recommended reading order.</p> <p>The site is built progressively, and it's meant to be taken at your own pace. You don't need to read everything at once.</p> <p>One honest note: this is an education-first site. Its goal is to inform and validate — and for a lot of people, that's exactly what's been missing. But if you're in a hard place right now, it's worth knowing that some of this material may bring things closer to the surface before it helps settle them. If you're in crisis, please reach out to a support line first. Come back here when you have a bit of ground under you.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">14</span><span class="ry-faq__q">The content is overwhelming — is there a shorter path through it?</span></summary>
-                      <div class="ry-faq__body"><p>Probably not — if you're navigating addiction, trauma, or both, a lot of this may land closer to home than you expect.</p> <p>This site was built around one life — mine — and nearly every concept is illustrated through lived experience. We're all wired differently, but pain and suffering tend to follow similar paths.</p> <p>The "Start Here" page lays out a recommended order. Follow it, but pace yourself. Stop when you need to, and come back when you're ready.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">15</span><span class="ry-faq__q">Some of this challenges things I was taught in treatment. Is that intentional?</span></summary>
-                      <div class="ry-faq__body"><p>Yes. That is deliberate. When the research and the standard messaging in treatment diverge, I'm not going to pretend they match.</p> <p>That does not mean everything you were taught was useless. It means some models are incomplete. Friction is not always a sign something is wrong; sometimes it's a sign you are finally seeing the missing piece.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">16</span><span class="ry-faq__q">What do you mean when you say "dry drunk" or "sobriety without healing"?</span></summary>
-                      <div class="ry-faq__body"><p>It refers to staying abstinent while the underlying wounds, beliefs, nervous system patterns, and relationship problems remain largely untouched.</p> <p>For trauma survivors, sobriety can remove the substance while leaving the pain fully online. On the outside it may look like progress. On the inside it can feel raw, angry, empty, or unbearable. That is why abstinence matters, but cannot be the whole job.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">17</span><span class="ry-faq__q">What's the difference between trauma-informed and trauma-focused care?</span></summary>
-                      <div class="ry-faq__body"><p>Trauma-informed care means a provider or program understands trauma enough to avoid making things worse. It is a stance: more safety, more context, less blame.</p> <p>Trauma-focused care goes further. It actually helps you work on the trauma itself through structured therapies, processing, and deliberate repair. One helps create safer conditions; the other does the deeper treatment.</p></div>
-                    </details>
-                  </div>
-                </div>
-
-                <div class="ry-faq-group">
-                  <h2 class="ry-faq-group__title" id="faq-about-the-tfr-model">About the TFR Model<span class="ry-faq-group__count">4 questions</span></h2>
-                  <div class="ry-faq">
-                    <details>
-                      <summary><span class="ry-faq__n">18</span><span class="ry-faq__q">What is the TFR Model and how is it different from other recovery models?</span></summary>
-                      <div class="ry-faq__body"><p>The TFR Model is my attempt to name a sequencing problem. Many addiction programs do stabilization reasonably well, but far fewer know what should come next for people whose substance use is rooted in trauma.</p> <p>The model argues that recovery should not end at abstinence and behaviour management. It should move from safety and structure into education, trauma treatment, nervous system work, and identity reconstruction. The difference is not just what care is offered, but when and how it is offered.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">19</span><span class="ry-faq__q">Is the TFR Model evidence-based?</span></summary>
-                      <div class="ry-faq__body"><p>The TFR Model itself has not been formally validated as a standalone model.</p> <p>What supports it is the body of evidence behind the parts it integrates: staged trauma recovery, trauma-focused therapies, psychoeducation, nervous system regulation, and the broader literature on developmental trauma and addiction. In other words, the synthesis is new; the building blocks are not.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">20</span><span class="ry-faq__q">Can treatment centres or clinicians use the TFR Model?</span></summary>
-                      <div class="ry-faq__body"><p>Yes. It is meant to be used, challenged, adapted, and tested in real settings. The goal was never to keep it as a private concept on a website.</p> <p>If a clinician, program, or policymaker finds it useful, good. If it helps a team rethink sequencing and stops people from being stabilized but never actually treated, it has already done something worthwhile.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">21</span><span class="ry-faq__q">I took this to my counsellor and they hadn't heard of it — is that normal?</span></summary>
-                      <div class="ry-faq__body"><p>Yes. That is normal. The name and the specific framework are mine, so most clinicians will not have heard the label before.</p> <p>What matters is whether they recognize the ideas underneath it. The model is built from established trauma and recovery literature, not invented science. A good clinician does not need to know the name in advance to engage the substance of it.</p></div>
-                    </details>
-                  </div>
-                </div>
-
-                <div class="ry-faq-group">
-                  <h2 class="ry-faq-group__title" id="faq-about-the-tools-downloads">About the Tools & Downloads<span class="ry-faq-group__count">4 questions</span></h2>
-                  <div class="ry-faq">
-                    <details>
-                      <summary><span class="ry-faq__n">22</span><span class="ry-faq__q">Are the worksheets meant to be used alone or with a therapist?</span></summary>
-                      <div class="ry-faq__body"><p>Both, depending on the tool and your current stability. Some of the material is appropriate for self-reflection. Some of it can stir up more than people expect and is better used alongside a therapist or trusted support.</p> <p>The safest rule is simple: if a worksheet is helping you organize and reflect, great. If it is flooding you, destabilizing you, or pulling up material you cannot contain, slow down and get support around it.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">23</span><span class="ry-faq__q">What's the difference between the Chart Your Life worksheet and the Survival-to-Security guide?</span></summary>
-                      <div class="ry-faq__body"><p>Chart Your Life is a mapping tool. It helps you lay out events, symptoms, substance use, relationships, and major turning points so patterns become visible.</p> <p>Survival-to-Security is more intervention-focused. It is built to help you think through what safety, regulation, attachment injury, and longer-term healing may actually require. One is a map; the other is a more structured bridge.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">24</span><span class="ry-faq__q">Is the Survival-to-Security guide safe to use on my own?</span></summary>
-                      <div class="ry-faq__body"><p>Sometimes, yes — but not for everyone. It assumes a baseline level of safety, stability, and capacity for self-regulation.</p> <p>If you're in crisis, highly dissociated, freshly sober and overwhelmed, or easily pushed outside your window of tolerance, do not treat it like a solo deep-dive project. Use it slowly, and preferably with professional or relational support in the background.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">25</span><span class="ry-faq__q">Who is the TFR Whitepaper written for?</span></summary>
-                      <div class="ry-faq__body"><p>Primarily clinicians, program leaders, and people working inside systems of care. It is written to make an institutional case, not just a personal one.</p> <p>That said, motivated survivors may still get value from it — especially if they want language to advocate for better sequencing, better trauma treatment, or better questions inside a program.</p></div>
-                    </details>
-                  </div>
-                </div>
-
-                <div class="ry-faq-group">
-                  <h2 class="ry-faq-group__title" id="faq-about-getting-help">About Getting Help<span class="ry-faq-group__count">5 questions</span></h2>
-                  <div class="ry-faq">
-                    <details>
-                      <summary><span class="ry-faq__n">26</span><span class="ry-faq__q">I'm in crisis right now — what do I do?</span></summary>
-                      <div class="ry-faq__body"><p>If you are in Canada, call or text <strong>988</strong> for the Suicide Crisis Helpline, available any time, day or night. In Alberta, 211 can help connect you to local mental health and addiction supports, and the Edmonton Distress Line is 780-482-HELP (4357). In the United States, <strong>988</strong> also connects you to the Suicide &amp; Crisis Lifeline, 24/7. </p><p>This site is not the place to manage a live crisis — visit our <a href="resources-alberta-health#crisis"><span class="ry-hl">Crisis Resources page</span></a> for a full list of immediate supports.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">27</span><span class="ry-faq__q">I'm in Alberta — where do I start if I need actual treatment?</span></summary>
-                      <div class="ry-faq__body"><p>In Alberta, you have two solid starting points depending on where you are in the process. If you need to be routed into the public system — detox, outpatient, mental health intake, psychiatric assessment — the <a href="resources-alberta-health"><span class="ry-hl">AHS / Recovery Alberta guide</span></a> on this site walks you through the correct intake doors and what to say when you call.</p> <p>If you're ready to look at treatment centres directly, the <a href="resources-treatment-centres"><span class="ry-hl">Alberta Treatment Centres page</span></a> lists around 30 options organized by location, modality, and demographic — with website links and direct application links where available. No need to wade through 211 to find what's already here.</p> <p>If things are urgent, use crisis services or emergency care rather than waiting for the perfect plan. The right first step is the one that gets you connected to real humans quickly.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">28</span><span class="ry-faq__q">What if I can't afford therapy?</span></summary>
-                      <div class="ry-faq__body"><p>Cost is a real barrier — and not a small one. In Alberta, access to trauma-informed or addiction-focused therapy is genuinely limited for people without benefits or the means to pay out of pocket. That frustration is valid, and it isn't a reflection of how hard you're trying.</p> <p>Some options do exist: AHS and Recovery Alberta provide publicly funded mental health services at no cost, sliding-scale spots can sometimes be found through private therapists willing to negotiate, and student clinics offer lower-cost sessions with supervised therapists-in-training. Community agencies through 211 are also worth exploring for subsidized supports.</p> <p>The <a href="resources-trauma-therapy"><span class="ry-hl">Trauma Therapy &amp; Mental Health Care guide</span></a> on this site walks through how to find a trauma-trained therapist and what to look for — including how to have the cost conversation directly with a provider.</p> <p>Low-cost and accessible options in Alberta are hard to track down and change frequently. And even when you find one, a long waitlist is often the next wall. That's exactly why I'm working to consolidate as many options as possible in one place — so you're not starting from scratch every time. I'll continue sourcing and updating as reliable information becomes available. If you've found something that worked for you, feel free to <a href="contact"><span class="ry-hl">pass it along</span></a>.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">29</span><span class="ry-faq__q">How do I find a trauma-informed therapist?</span></summary>
-                      <div class="ry-faq__body"><p>Start by asking direct questions before you book. Do not settle for vague marketing language.</p> <p>Ask what training they have in trauma processing modalities, whether they work with addiction and dissociation, how they think about stabilization before deeper work, and how they handle overwhelm, shutdown, or flooding in session. “Trauma-informed” can mean almost anything. You are looking for specific experience, not a comforting label.</p> <p>If you want a much deeper walkthrough, this site also has a dedicated resource page on finding a trauma therapist. That page goes beyond the basics and helps you vet clinicians more carefully — including the difference between trauma-informed and trauma-trained, what red flags to watch for, how to use a 15-minute consult properly, how to think about cost and benefits, and where to start your search in Alberta.</p> <p>This FAQ gives you the short answer. The <a href="resources-trauma-therapy"><span class="ry-hl">resource page</span></a> shows you how to screen for fit, competence, and safety before you hand someone your story.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">30</span><span class="ry-faq__q">I've tried everything. Is it actually possible to get better?</span></summary>
-                      <div class="ry-faq__body"><p>Yes. Recovery can still happen even after a long time, a lot of damage, and a lot of failed attempts. Brains change. Nervous systems change. People change.</p> <p>That does not mean progress is quick or clean. It means hopelessness is not the same thing as impossibility. Sometimes the problem is not that you are beyond help; it is that you were given the wrong kind of help, in the wrong order, for too long.</p></div>
-                    </details>
-                  </div>
-                </div>
-
-                <div class="ry-faq-group">
-                  <h2 class="ry-faq-group__title" id="faq-about-the-site-s-limits">About the Site's Limits<span class="ry-faq-group__count">3 questions</span></h2>
-                  <div class="ry-faq">
-                    <details>
-                      <summary><span class="ry-faq__n">31</span><span class="ry-faq__q">Why doesn't this site have a community forum or peer support?</span></summary>
-                      <div class="ry-faq__body"><p>Because doing that well is harder than it looks. A peer space for trauma survivors and people in recovery can help, but it can also become unsafe, uncontained, or accidentally harmful fast if it is not properly built and moderated.</p> <p>Right now, I would rather do no forum than do a careless one. The site is still early, and I'm trying to build slowly enough that the quality does not collapse under the ambition.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">32</span><span class="ry-faq__q">Can I contact you directly?</span></summary>
-                      <div class="ry-faq__body"><p>Yes. The contact page is open, and I do read what comes in.</p> <p>I cannot promise immediate replies or ongoing personal support, and I am not a crisis resource. But thoughtful messages, feedback, corrections, and genuine outreach are welcome.</p></div>
-                    </details>
-                    <details>
-                      <summary><span class="ry-faq__n">33</span><span class="ry-faq__q">Will this site be updated as new research comes out?</span></summary>
-                      <div class="ry-faq__body"><p>Yes. The site is meant to evolve. As the research gets better, the pages should get better too.</p> <p>I also want pressure-testing from readers. If something is unclear, outdated, too absolute, or just weakly argued, it should be sharpened. That is how this becomes more useful over time.</p></div>
-                    </details>
-                  </div>
+        <article class="v3 questions" aria-labelledby="faq-heading">
+          <header class="v3-hero ry-ashfield" id="page-hero">
+            <div class="wall" style="background-image:url('images/webp/faq-bg.webp')"></div>
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <div class="v3-wrap cover">
+              <div>
+                <div class="v3-kicker">Recover-You <span>FAQ</span></div>
+                <h1 id="faq-heading">Your questions,<br><em>answered.</em></h1>
+                <p>These are the questions I’d want answered if I landed here for the first time.</p>
+                <div class="v3-links">
+                  <a href="#faq-intro">Browse all 33 ↓</a>
+                  <a href="#in-crisis">I need help now <span>→</span></a>
                 </div>
               </div>
+              <nav class="notes" aria-label="Go straight to an answer">
+                <a href="#where-to-start"><span>Where do I start?</span></a>
+                <a href="#anti-aa"><span>Is this site anti-AA?</span></a>
+                <a href="#therapy-cost"><span>What if I can’t afford therapy?</span></a>
+              </nav>
             </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-callout ry-prose" style="margin-top:56px;">
-                  <span class="ry-callout__eyebrow">Didn't find it?</span>
-                  <h3 class="ry-callout__title">Ask me directly</h3>
-                  <p>If your question isn't here, or an answer raised more questions than it settled, get in touch. Feedback, lived experience, resource suggestions, and professional dialogue are all welcome &mdash; and questions people actually ask are how this page grows.</p>
-                  <p style="margin-bottom:0;"><a class="ry-btn" href="contact">Get in touch</a></p>
+          </header>
+          <div id="faq-intro">
+            <div class="v3-wrap">
+              <div class="controls" hidden>
+                <div class="query" role="search">
+                  <label for="faq-search" class="visually-hidden">Search all questions and answers</label>
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15.4 15.4 6 6"/></svg>
+                  <input type="search" id="faq-search" placeholder="Search the FAQ" autocomplete="off" spellcheck="false" aria-controls="faq-master" enterkeyhint="search">
+                  <button type="button" id="clear-search" aria-label="Clear search" hidden>×</button>
+                </div>
+                <div class="settings">
+                  <span role="status" id="faq-count" aria-live="polite" aria-atomic="true">33 questions</span>
+                  <button type="button" id="open-all" aria-controls="faq-master">Expand all</button>
                 </div>
               </div>
+              <nav class="topics" aria-label="Browse by topic"><a href="#faq-about-the-site-its-author">About the site<span>5</span></a>
+        <a href="#faq-about-the-approach">Approach<span>7</span></a>
+        <a href="#faq-about-the-content">Reading the site<span>5</span></a>
+        <a href="#faq-about-the-tfr-model">TFR Model<span>4</span></a>
+        <a href="#faq-about-the-tools-downloads">Tools & downloads<span>4</span></a>
+        <a href="#faq-about-getting-help">Getting help<span>5</span></a>
+        <a href="#faq-about-the-site-s-limits">Site limits<span>3</span></a></nav>
             </div>
           </div>
+          <div id="faq-master">
+            <div id="empty" class="v3-wrap" hidden>
+              <h2>No matches.</h2>
+              <p>Try a shorter search, like “cost”, “AA” or “worksheet”.</p>
+              <button type="button">Show all questions</button>
+            </div>
+            <section class="chapter" id="faq-about-the-site-its-author" aria-labelledby="title-1">
+          <div class="v3-wrap v3-grid">
+            <div class="chapter-head">
+              <div class="v3-kicker">Topic 01 &nbsp; / &nbsp; <span>5 questions</span></div>
+              <h2 id="title-1">The site & its author</h2>
+              <a href="#faq-intro">Back to topics ↑</a>
+            </div>
+            <div class="entries"><details id="who-built-this" data-keywords="Austan Sloan background founder trust">
+          <summary><span class="qno" aria-hidden="true">01</span><span>Who created this site, and why should I trust it?</span></summary>
+          <div class="answer"><p>This site was built entirely by me — one person — out of the frustration of spending years cycling through publicly funded treatment that always ended the same way.</p>
+        <p>I’m not asking for your trust, exactly. What I’m asking is that you read it and see if it makes sense.</p>
+        <p>The lived experience behind it is mine. Where I’m drawing on research, you can follow the references and see what the authors actually found. If you want to know a little more about the guy who put it all together, <a href="about-me">here’s my story</a>.</p></div>
+        </details>
+        <details id="clinician" data-keywords="credentials qualified licence license qualifications Austan">
+          <summary><span class="qno" aria-hidden="true">02</span><span>Are you a licensed therapist or clinician?</span></summary>
+          <div class="answer"><p><strong>No. Not even close.</strong></p>
+        <p>I’m a former heavy-duty mechanic who ended up behind a desk in oil and gas — not exactly the standard credentials for a recovery website.</p>
+        <p>What I do hold is something you won’t find on any licensing board. A doctorate in lived addiction experience and a PhD in the consequences of childhood trauma and neglect, earned the hard way over twenty-five years.</p>
+        <p>The clinical research on this site is real, it’s cited, and it’s been decades in the making. I just happen to have read it from the inside.</p></div>
+        </details>
+        <details id="endorsement" data-keywords="reliable trustworthy sources evidence">
+          <summary><span class="qno" aria-hidden="true">03</span><span>Is this site peer-reviewed or clinically endorsed?</span></summary>
+          <div class="answer"><p>No. I draw on peer-reviewed research, but nobody has peer-reviewed this website. It hasn’t been vetted by a clinical body or endorsed by any organization.</p>
+        <p>What it has been is built with care, sourced from research and written by someone who’s lived it.</p>
+        <p><strong>Take it seriously. Verify what resonates. Bring it to your clinician.</strong></p></div>
+        </details>
+        <details id="recover-you" data-keywords="name recover you identity">
+          <summary><span class="qno" aria-hidden="true">04</span><span>Why is this called Recover-You instead of Recovery?</span></summary>
+          <div class="answer"><p>Because recovery implies returning to something. And the guy I was before addiction was already fractured, already surviving on borrowed time, already wired for threat.</p>
+        <p>When you spend your childhood figuring out who you need to be to get by, how much of a chance do you get to figure out who you actually are?</p>
+        <p>That’s the <em>you</em> in Recover-You. For me, a lot of the work was getting to know the person underneath the one I’d been performing.</p></div>
+        </details>
+        <details id="affiliations" data-keywords="independent sponsor money ads paid">
+          <summary><span class="qno" aria-hidden="true">05</span><span>Is this site affiliated with any treatment centre, program, or organization?</span></summary>
+          <div class="answer"><p>No. And I intend to keep it that way. The moment this site affiliates with a treatment centre, a program, or an organization, the message becomes entangled with someone else’s agenda. I have no interest in that.</p>
+        <p>This site exists for the person it’s written for. The survivor. My only responsibility here is to you.</p></div>
+        </details></div>
+          </div>
         </section>
+        <section class="chapter v3-band" id="faq-about-the-approach" aria-labelledby="title-2">
+          <div class="v3-wrap v3-grid">
+            <div class="chapter-head">
+              <div class="v3-kicker">Topic 02 &nbsp; / &nbsp; <span>7 questions</span></div>
+              <h2 id="title-2">The approach</h2>
+              <a href="#faq-intro">Back to topics ↑</a>
+            </div>
+            <div class="entries"><details id="anti-aa" data-keywords="alcoholics anonymous 12 steps twelve step groups meetings">
+          <summary><span class="qno" aria-hidden="true">06</span><span>Is this site anti-AA or anti-12-step?</span></summary>
+          <div class="answer"><p><strong>No. If AA is helping you, keep going.</strong> People find real structure, community and sobriety there. I have no interest in taking that away from anyone.</p>
+        <p>I wrote <a href="problem-with-aa">the piece on AA</a> for the person who’s been trying like hell to make it fit and keeps getting told the problem is them.</p>
+        <p>I have concerns about how moral inventory and some of the messaging around character defects can land for someone already carrying a lifetime of shame. If we’re willing to question somebody’s honesty and willingness, we ought to be just as willing to question whether the model fits.</p></div>
+        </details>
+        <details id="disease" data-keywords="disease model alcohol">
+          <summary><span class="qno" aria-hidden="true">07</span><span>Are you saying addiction isn’t a disease?</span></summary>
+          <div class="answer"><p>I’m not trying to settle the entire <a href="disease-of-addiction">disease debate</a> here. I’m pointing out that addiction is often presented far more cleanly than the evidence or lived reality supports.</p>
+        <p>If trauma came first, addiction may be better understood as an adaptation, symptom, or downstream consequence — not the whole story by itself. The label matters less to me than whether it leads to better care, more agency, and a fuller understanding of what actually happened.</p></div>
+        </details>
+        <details id="professional-care" data-keywords="medical advice substitute">
+          <summary><span class="qno" aria-hidden="true">08</span><span>Does this site replace therapy or professional treatment?</span></summary>
+          <div class="answer"><p><strong>No.</strong> This site is education, not treatment. It can help you understand patterns, ask better questions, and make better use of professional care, but it is not a substitute for therapy, detox, or crisis support.</p>
+        <p>If something here helps you put words to what you’ve been struggling to explain, take that page to your next appointment. You can start there.</p></div>
+        </details>
+        <details id="already-in-treatment" data-keywords="counsellor counselor program">
+          <summary><span class="qno" aria-hidden="true">09</span><span>Can I use this site if I’m currently in a program or working with a therapist?</span></summary>
+          <div class="answer"><p>Yes. If you’re in a program or working with a therapist and it is helping, <strong>protect that.</strong> This site is meant to support good care, not compete with it.</p>
+        <p>If something here challenges what you’ve been told, bring it into the room and talk it through. A solid clinician should be able to engage the ideas without getting defensive.</p></div>
+        </details>
+        <details id="trauma-history" data-keywords="cptsd complex">
+          <summary><span class="qno" aria-hidden="true">10</span><span>Do I need to have a trauma history for this to apply to me?</span></summary>
+          <div class="answer"><p>The site was written with trauma survivors in mind, especially people whose addiction sits on top of developmental injury, neglect, or chronic stress.</p>
+        <p>That said, a lot of the material still applies more broadly. If nervous system dysregulation, shame, emotional overwhelm, or <a href="cptsd-behaviours">repeating patterns</a> are part of your life, there may be something useful here even if you would not describe your past as traumatic.</p></div>
+        </details>
+        <details id="trauma-label" data-keywords="childhood cptsd neglect">
+          <summary><span class="qno" aria-hidden="true">11</span><span>What if I don’t identify with the word “trauma”?</span></summary>
+          <div class="answer"><p>That’s common. Many people hear <a href="what-is-trauma">“trauma”</a> and think only of obvious catastrophic events. But trauma can also come from what was chronic, relational, or missing — neglect, instability, humiliation, emotional absence, or growing up without safety.</p>
+        <p>You do not need to force the label. Just stay curious. If the patterns described here feel uncomfortably familiar, the wording matters less than the reality it points to.</p></div>
+        </details>
+        <details id="mental-health" data-keywords="anxious depressed medications">
+          <summary><span class="qno" aria-hidden="true">12</span><span>Is this site only for people with addiction, or does it apply to mental health struggles more broadly?</span></summary>
+          <div class="answer"><p>Broader than you might think — and honestly, probably broader than most people are comfortable admitting.</p>
+        <p>I’ve come to believe that, for some of us, what gets labelled anxiety, depression or “general life dissatisfaction” can be the same core wound wearing a different coat. I can’t tell you whether that’s true for you.</p>
+        <p>I think about the people sitting in therapy week after week, slowly circling the same topics — never quite landing on the thing underneath. Or the ones who listed their symptoms, got a prescription, and whose entire ongoing care became a quick check-in and a dosage bump when things started slipping. No one ever actually <em>talking</em> about what started all of this. My issue is with the conversation that never happened. Medication helped me.</p>
+        <p>That slow drift — managing symptoms without ever touching the root — can build something. Shame, mostly. And a quiet loss of faith that anything is ever really going to change.</p>
+        <p>If any of that sounds familiar, this site may have more for you than you’d expect. The labels matter less than the patterns.</p></div>
+        </details></div>
+          </div>
+        </section>
+        <section class="chapter" id="faq-about-the-content" aria-labelledby="title-3">
+          <div class="v3-wrap v3-grid">
+            <div class="chapter-head">
+              <div class="v3-kicker">Topic 03 &nbsp; / &nbsp; <span>5 questions</span></div>
+              <h2 id="title-3">Reading the site</h2>
+              <a href="#faq-intro">Back to topics ↑</a>
+            </div>
+            <div class="entries"><details id="where-to-start" data-keywords="new beginner reading order first visit begin">
+          <summary><span class="qno" aria-hidden="true">13</span><span>Where should I start if I’m completely new to this?</span></summary>
+          <div class="answer"><p>I’d start with <a href="why-this-site-exists">Why This Site Exists</a>. That’ll give you some idea of where I’m coming from. Then head to <a href="start-here">Start Here</a> for the reading order.</p>
+        <p>The site is built progressively, and it’s meant to be taken at your own pace. You don’t need to read everything at once.</p>
+        <p>One honest word of caution. If you’re in a hard place right now, some of this material may bring things closer to the surface before it helps settle them. If you’re in crisis, <a href="resources-alberta-health#crisis">reach out for support first</a>. Come back here when you have a bit of ground under you.</p></div>
+        </details>
+        <details id="shorter-path" data-keywords="overwhelming overwhelmed quick short">
+          <summary><span class="qno" aria-hidden="true">14</span><span>The content is overwhelming — is there a shorter path through it?</span></summary>
+          <div class="answer"><p>Yes. Go to <a href="start-here#why">What brought you here?</a> Pick the question that sounds most like you. Read that page. Leave the rest alone for now.</p>
+        <p>If you’re overwhelmed <em>right now</em>, I’d skip the reading altogether and go straight to the <a href="regulation-tools#rt-in-the-moment-tools-under-5-minutes">tools you can try in under five minutes</a>.</p>
+        <p>This site was built around one life. Mine. If you’re navigating addiction, trauma or both, some of this may land a lot closer to home than you expect. Stop when you need to. Come back when you’re ready.</p></div>
+        </details>
+        <details id="treatment-messages" data-keywords="rehab">
+          <summary><span class="qno" aria-hidden="true">15</span><span>Some of this challenges things I was taught in treatment. Is that intentional?</span></summary>
+          <div class="answer"><p>Yes. That is deliberate. When the research and the standard messaging in treatment diverge, I’m not going to pretend they match.</p>
+        <p>That does not mean everything you were taught was useless. It means some models are incomplete. Friction is not always a sign something is wrong. Sometimes it’s a sign you are finally seeing the missing piece.</p></div>
+        </details>
+        <details id="sobriety-without-healing" data-keywords="sober feel worse stopped drinking relapse">
+          <summary><span class="qno" aria-hidden="true">16</span><span>What do you mean when you say “dry drunk” or “sobriety without healing”?</span></summary>
+          <div class="answer"><p>What I’m talking about is getting sober while the underlying wounds, beliefs, nervous system patterns and relationship problems remain largely untouched.</p>
+        <p>For trauma survivors, sobriety can remove the substance while leaving the pain <a href="when-sobriety-feels-worse">fully online</a>. On the outside it may look like progress. On the inside it can feel raw, angry, empty, or unbearable. That is why abstinence matters, but cannot be the whole job.</p></div>
+        </details>
+        <details id="trauma-informed" data-keywords="therapist training difference trauma informed focused">
+          <summary><span class="qno" aria-hidden="true">17</span><span>What’s the difference between trauma-informed and trauma-focused care?</span></summary>
+          <div class="answer"><p><strong>Trauma-informed</strong> describes how you’re treated. Does the program take trauma into account? Are safety, trust and choice built into the way people work with you?</p>
+        <p><strong>Trauma-focused</strong> describes what you’re working on. A trained clinician works directly with you on the effects of traumatic experiences.</p>
+        <p>A program can do both. Before I’d take “trauma-informed” on a website as an answer, I’d ask, <strong>“If I need trauma therapy, who actually does that work with me? Is it available here? If it isn’t, how do I get there?”</strong></p>
+        <p><a href="types-of-therapy">Compare trauma-focused treatments and supporting therapies</a>.</p></div>
+        </details></div>
+          </div>
+        </section>
+        <section class="chapter v3-band" id="faq-about-the-tfr-model" aria-labelledby="title-4">
+          <div class="v3-wrap v3-grid">
+            <div class="chapter-head">
+              <div class="v3-kicker">Topic 04 &nbsp; / &nbsp; <span>4 questions</span></div>
+              <h2 id="title-4">The TFR Model</h2>
+              <a href="#faq-intro">Back to topics ↑</a>
+            </div>
+            <div class="entries"><details id="tfr-model" data-keywords="stage 1.5 education">
+          <summary><span class="qno" aria-hidden="true">18</span><span>What is the TFR Model and how is it different from other recovery models?</span></summary>
+          <div class="answer"><p>The <a href="tfr-model#model-sequence">Trauma-Focused Recovery Model</a> is my attempt to name a sequencing problem. Treatment taught me how to manage my drinking long before I understood what I’d been trying to manage through it.</p>
+        <p>The part I’ve given a place of its own is <a href="tfr-model#missing-middle">Stage 1.5, trauma literacy</a>. What can trauma look like? How might it connect to my drinking? What help is available, and how do I get to it?</p>
+        <p>You can learn that while you’re getting stable. You can work on rebuilding your life at the same time. You get a say in whether and when you want trauma therapy. Nobody should have to pass another course to get help.</p></div>
+        </details>
+        <details id="tfr-evidence" data-keywords="evidence research proof">
+          <summary><span class="qno" aria-hidden="true">19</span><span>Is the TFR Model evidence-based?</span></summary>
+          <div class="answer"><p><strong>TFR hasn’t been tested or validated as a complete model.</strong> I call it evidence-informed for that reason.</p>
+        <p>There’s research on trauma-focused therapies, psychoeducation, regulation and treating PTSD alongside substance use. That doesn’t establish that my particular way of putting those pieces together works, or that everybody needs them in the same order.</p>
+        <p>You can <a href="tfr-model#sources">read what I drew on</a> and see the limits of the research for yourself.</p></div>
+        </details>
+        <details id="tfr-in-practice" data-keywords="centre center">
+          <summary><span class="qno" aria-hidden="true">20</span><span>Can treatment centres or clinicians use the TFR Model?</span></summary>
+          <div class="answer"><p>Yes. It is meant to be used, challenged, adapted, and tested in real settings. The goal was never to keep it as a private concept on a website.</p>
+        <p>If a clinician, program, or policymaker finds it useful, good. If it helps a team rethink sequencing and stops people from being stabilized but never actually treated, it has already done something worthwhile.</p>
+        <p>One place to start is <a href="tfr-model#handoff">the conversation before discharge</a>. If the referral falls through, does the person walking out the door know who to call?</p></div>
+        </details>
+        <details id="counsellor" data-keywords="counselor therapist">
+          <summary><span class="qno" aria-hidden="true">21</span><span>I took this to my counsellor and they hadn’t heard of it — is that normal?</span></summary>
+          <div class="answer"><p>Yes. The name and the specific framework are mine. I’d be more surprised if they <em>had</em> heard of it.</p>
+        <p>What matters is whether they recognize the ideas underneath it. Take the part that made sense to you into the room. A good clinician doesn’t need to know the name in advance to have that conversation.</p></div>
+        </details></div>
+          </div>
+        </section>
+        <section class="chapter" id="faq-about-the-tools-downloads" aria-labelledby="title-5">
+          <div class="v3-wrap v3-grid">
+            <div class="chapter-head">
+              <div class="v3-kicker">Topic 05 &nbsp; / &nbsp; <span>4 questions</span></div>
+              <h2 id="title-5">Tools & downloads</h2>
+              <a href="#faq-intro">Back to topics ↑</a>
+            </div>
+            <div class="entries"><details id="worksheets" data-keywords="worksheet download guide">
+          <summary><span class="qno" aria-hidden="true">22</span><span>Are the worksheets meant to be used alone or with a therapist?</span></summary>
+          <div class="answer"><p>Both, depending on the tool and your current stability. Some of the material is appropriate for self-reflection. Some of it can stir up more than people expect and is better used alongside a therapist or trusted support.</p>
+        <p>If a worksheet is helping you organize and reflect, great. If it’s flooding you, destabilizing you or pulling up material you can’t contain, <strong>put it down and get support around it.</strong></p></div>
+        </details>
+        <details id="which-workbook" data-keywords="downloads workbook worksheets guide pdf tools">
+          <summary><span class="qno" aria-hidden="true">23</span><span>What’s the difference between the Chart Your Life worksheet and the Survival-to-Security guide?</span></summary>
+          <div class="answer"><p><a href="chart-your-life">Chart Your Life</a> helps you lay out events, symptoms, substance use, relationships and major turning points so you can see where the patterns are. <a href="assets/chart-your-life.pdf" download>Download the worksheet (PDF)</a>.</p>
+        <p><a href="attachment#anav-stc">Survival to Security</a> is for the “Okay, I can see the pattern. Now what?” part. It gets into safety, regulation, attachment injury and what it might actually take to change how you relate to people. <a href="assets/Survival-to-Security.pdf" target="_blank" rel="noopener">Open the workbook (PDF)</a>.</p></div>
+        </details>
+        <details id="using-the-guide" data-keywords="workbook attachment safety">
+          <summary><span class="qno" aria-hidden="true">24</span><span>Is the Survival-to-Security guide safe to use on my own?</span></summary>
+          <div class="answer"><p>Sometimes, yes. It assumes you’ve had some practice with <a href="regulation-tools">grounding and settling yourself</a>.</p>
+        <p>If you’re in crisis, highly dissociated, freshly sober and overwhelmed, or easily pushed outside your window of tolerance, <strong>don’t treat it like a solo deep dive.</strong> Get support first. Go slowly, preferably with a therapist or someone you trust available to help.</p></div>
+        </details>
+        <details id="whitepaper" data-keywords="download white paper pdf">
+          <summary><span class="qno" aria-hidden="true">25</span><span>Who is the TFR Whitepaper written for?</span></summary>
+          <div class="answer"><p>I had clinicians, program leaders and people working inside the system in mind when I wrote the <a href="assets/TFR-Model-Whitepaper.pdf" target="_blank" rel="noopener">TFR whitepaper (PDF)</a>.</p>
+        <p>That said, if you’re sitting on the other side of the desk, it may give you language to ask for better trauma care or a clearer plan for what happens when treatment ends. The <a href="tfr-model">shorter version is here</a>.</p></div>
+        </details></div>
+          </div>
+        </section>
+        <section class="chapter v3-band" id="faq-about-getting-help" aria-labelledby="title-6">
+          <div class="v3-wrap v3-grid">
+            <div class="chapter-head">
+              <div class="v3-kicker">Topic 06 &nbsp; / &nbsp; <span>5 questions</span></div>
+              <h2 id="title-6">Getting help</h2>
+              <a href="#faq-intro">Back to topics ↑</a>
+            </div>
+            <div class="entries"><details id="in-crisis" data-keywords="urgent emergency immediate need help now crisis suicide suicidal helpline phone help 988 911">
+          <summary><span class="qno" aria-hidden="true">26</span><span>I’m in crisis right now — what do I do?</span></summary>
+          <div class="answer"><p><strong>If you’re in immediate danger or there’s a medical emergency in Canada or the U.S., <a href="tel:911">call 911</a>.</strong></p>
+        <p>In Canada, if you’re thinking about suicide or you’re worried about someone else, <a href="tel:988">call 988</a> or <a href="sms:988">text 988</a>. The Suicide Crisis Helpline is available 24/7.</p>
+        <p>In Alberta, <a href="tel:211">211</a> can help you find local mental health and addiction supports. The Edmonton Distress Line is <a href="tel:+17804824357">780-482-HELP (4357)</a>.</p>
+        <p>In the United States, <a href="tel:988">988</a> connects you to the Suicide &amp; Crisis Lifeline, 24/7.</p>
+        <p>Please don’t wait for an email back from me. <a href="resources-alberta-health#crisis">Find immediate support in Alberta</a>.</p></div>
+        </details>
+        <details id="alberta-treatment" data-keywords="rehab centres centers inpatient addiction help calgary edmonton AHS intake funding">
+          <summary><span class="qno" aria-hidden="true">27</span><span>I’m in Alberta — where do I start if I need actual treatment?</span></summary>
+          <div class="answer"><p>The right first step is the one that gets you connected to real humans quickly.</p>
+        <p><strong>If you need help getting into the public system</strong>, start with the <a href="resources-alberta-health#regional-intake">AHS / Recovery Alberta guide</a>. It covers mental health intake, outpatient care and assessment, with <a href="resources-alberta-health#ahs-accordion">what to say when you call</a>. If you’re looking for <a href="resources-detox">detox and stabilization</a>, I’ve given that its own page.</p>
+        <p><strong>If you’re looking at residential treatment</strong>, go straight to <a href="resources-treatment-centres#directory">Alberta Treatment Centres</a>. You can compare locations, who each program serves, what intake involves and how to apply. No need to wade through 211 to find what’s already here.</p>
+        <p>I’d <a href="resources-treatment-centres#treatment-One">get more than one application going</a>. And if things are urgent, use <a href="resources-alberta-health#crisis">crisis services or emergency care</a> instead of waiting for the perfect plan.</p></div>
+        </details>
+        <details id="therapy-cost" data-keywords="cheap cost free afford therapy financial insurance coverage funding fees benefits lower cost no money counselling counseling">
+          <summary><span class="qno" aria-hidden="true">28</span><span>What if I can’t afford therapy?</span></summary>
+          <div class="answer"><p>Cost is a real barrier — and not a small one. In Alberta, access to trauma-informed or addiction-focused therapy is genuinely limited for people without benefits or the means to pay out of pocket. That frustration is valid, and it isn’t a reflection of how hard you’re trying.</p>
+        <ul><li>Ask your <a href="resources-alberta-health#regional-intake">local public intake service</a> about publicly funded care, what’s covered and how long the wait is.</li>
+        <li>Ask private therapists directly, “Do you have any sliding-scale spots? If they’re full, do you keep a cancellation list?”</li>
+        <li>Check student clinics for lower-cost sessions with supervised therapists in training.</li>
+        <li>Ask <a href="tel:211">211 Alberta</a> about subsidized counselling through community agencies.</li></ul>
+        <p>The <a href="resources-trauma-therapy#support">lower-cost options I’ve found in Alberta</a> are in one place, along with <a href="resources-trauma-therapy#accordion-finance">how to have the cost and benefits conversation</a>.</p>
+        <p>These options are hard to track down and change frequently. Even when you find one, a long waitlist is often the next wall. I’ll keep updating the list as I find reliable information. If you’ve found something that worked for you, <a href="contact">pass it along</a>.</p></div>
+        </details>
+        <details id="choosing-a-therapist" data-keywords="counsellor counselor find trauma therapist consult questions">
+          <summary><span class="qno" aria-hidden="true">29</span><span>How do I find a trauma-informed therapist?</span></summary>
+          <div class="answer"><p>Start by asking direct questions <strong>before you book</strong>. “Trauma-informed” can mean almost anything. Here’s how I’d use a 15-minute consult.</p>
+        <ul><li>“What training do you have in trauma processing?”</li>
+        <li>“Do you work with addiction and dissociation?”</li>
+        <li>“How do we decide when I’m stable enough to do the deeper work?”</li>
+        <li>“If I shut down or get completely overwhelmed in a session, what do you do?”</li></ul>
+        <p>Listen for specifics. You’re trying to get a feel for fit, competence and safety before you hand someone your story.</p>
+        <p>The <a href="resources-trauma-therapy">therapist guide</a> covers where to look in Alberta, trauma-informed versus trauma-trained, red flags, cost and benefits. You can also <a href="resources-trauma-therapy#consult">print the consult questions</a>.</p></div>
+        </details>
+        <details id="can-i-get-better" data-keywords="hope relapse relapsed hopeless give up sober">
+          <summary><span class="qno" aria-hidden="true">30</span><span>I’ve tried everything. Is it actually possible to get better?</span></summary>
+          <div class="answer"><p>Yes. Recovery can still happen even after a long time, a lot of damage, and a lot of failed attempts. Brains change. Nervous systems change. People change.</p>
+        <p>That doesn’t mean progress is quick or clean. It means <strong>hopelessness is not the same thing as impossibility.</strong></p>
+        <p>Sometimes the problem isn’t that you’re beyond help. It’s that you were given the wrong kind of help, in the wrong order, for too long.</p></div>
+        </details></div>
+          </div>
+        </section>
+        <section class="chapter" id="faq-about-the-site-s-limits" aria-labelledby="title-7">
+          <div class="v3-wrap v3-grid">
+            <div class="chapter-head">
+              <div class="v3-kicker">Topic 07 &nbsp; / &nbsp; <span>3 questions</span></div>
+              <h2 id="title-7">The site’s limits</h2>
+              <a href="#faq-intro">Back to topics ↑</a>
+            </div>
+            <div class="entries"><details id="community" data-keywords="groups online discussion chat">
+          <summary><span class="qno" aria-hidden="true">31</span><span>Why doesn’t this site have a community forum or peer support?</span></summary>
+          <div class="answer"><p>Because doing that well is harder than it looks. A peer space for trauma survivors and people in recovery can help, but it can also become unsafe, uncontained, or accidentally harmful fast if it is not properly built and moderated.</p>
+        <p>Right now, I would rather do no forum than do a careless one. The site is still early, and I’m trying to build slowly enough that the quality does not collapse under the ambition.</p></div>
+        </details>
+        <details id="contact" data-keywords="email reach out contact Austan">
+          <summary><span class="qno" aria-hidden="true">32</span><span>Can I contact you directly?</span></summary>
+          <div class="answer"><p>Yes. <a href="contact">Write to me here</a>. I do read what comes in.</p>
+        <p>I cannot promise immediate replies or ongoing personal support, and I am not a <a href="resources-alberta-health#crisis">crisis resource</a>. But thoughtful messages, feedback, corrections, and genuine outreach are welcome.</p></div>
+        </details>
+        <details id="updates" data-keywords="feedback corrections science research">
+          <summary><span class="qno" aria-hidden="true">33</span><span>Will this site be updated as new research comes out?</span></summary>
+          <div class="answer"><p>Yes. The site is meant to evolve. As the research gets better, the pages should get better too.</p>
+        <p>I also want <a href="contact">pressure-testing from readers</a>. If something is unclear, outdated, too absolute, or just weakly argued, it should be sharpened. That is how this becomes more useful over time.</p></div>
+        </details></div>
+          </div>
+        </section>
+          </div>
+          <section class="v3-wrap v3-grid v3-section closer">
+            <div><div class="v3-kicker">Didn’t find it?</div><h2>Ask me directly.</h2></div>
+            <div>
+              <p>If your question isn’t here, or an answer raised more questions than it settled, get in touch. Feedback, lived experience, resource suggestions and professional dialogue are all welcome.</p>
+              <p><strong>Questions people actually ask are how this page grows.</strong></p>
+              <div class="v3-links"><a href="contact">Get in touch →</a><a href="#faq-intro">Back to topics ↑</a></div>
+            </div>
+          </section>
+        </article>
 
-        <!-- =========================== TICKER =========================== -->
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
-            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
-            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for community &amp; mental health referrals <i>&bull;</i> Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
+            <span class="ry-ticker-item" aria-hidden="true">Feeling overwhelmed by what you&rsquo;ve read? Support is here <i>&bull;</i> Call <strong>988</strong> anywhere in Canada, 24/7 Suicide Crisis Line <i>&bull;</i> In Alberta call <strong>211</strong> for mental health, addiction and community supports <i>&bull;</i> Edmonton Distress Line <strong>780-482-HELP</strong> <i>&bull;</i> <strong>911</strong> in emergencies <i>&bull;</i></span>
           </div></div>
         </section>
-
-        <script src="assets/js/ry-ash.js"></script>
 
         <!-- ============================= -->
         <!-- FOOTER -->
@@ -790,7 +1027,7 @@
                 <a href="sitemap">Site Map</a>
               </div>
               <div class="col-lg-4 mb-3 mb-lg-0 text-center">
-                <span class="ry-footer-copy">&copy; 2025 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
+                <span class="ry-footer-copy">&copy; 2025–2026 Recover-<span class="ry-red-letter">Y</span>ou. All rights reserved</span>
               </div>
               <div class="col-lg-4 text-lg-end">
                 <span class="ry-footer-copy">Calgary, Alberta</span>
@@ -816,9 +1053,10 @@
         <button type="button" class="privacy-modal__close" aria-label="Close privacy policy" data-close-policy="">&times;</button>
       </div>
       <div class="privacy-modal__body">
-        <p><strong>Last updated:</strong> March 2026</p>
-        <p>If you reach out through the contact form, I'll collect your name, email, and message &mdash; nothing more. That information is used only to get back to you. It's not shared, sold, or used for anything else.</p>
-        <p>This site uses two analytics tools to help me understand how people find and use it. Google Analytics is only active if you choose to allow analytics cookies. Netlify Web Analytics runs quietly in the background using general server data &mdash; no cookies, no individual tracking.</p>
+        <p><strong>Last updated:</strong> December 2026</p>
+        <p>The contact form asks for your email and message. Your name, topic and location are optional. If you include them, they come through with your message. That information is used only to get back to you. It's not shared, sold, or used for anything else.</p>
+        <p>I use Fathom Analytics to see how people find and use this site. Fathom runs without analytics cookies. My hosting provider, Netlify, may also compile traffic statistics from server logs through Netlify Web Analytics.</p>
+        <p>Google Analytics loads with analytics cookies turned off by default. If you decline, Google can still receive measurements without those cookies. If you accept, Google can also use analytics cookies.</p>
         <p>A few third-party services help keep the site running &mdash; things like hosting and the contact form. Some of these are based outside Canada, so your information may be processed there. I've chosen providers I trust, but I want you to know.</p>
         <p>Please don't share anything urgent or crisis-related through the contact form &mdash; it's not monitored in real time. If you're in immediate distress, please reach out to a crisis line or emergency services.</p>
         <p>Questions about this policy, or want to see or correct something I have about you? You can reach me through the contact page &mdash; I'm happy to help.</p>
@@ -830,7 +1068,7 @@
   <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent banner" aria-live="polite">
     <div class="cookie-banner-inner">
       <p class="cookie-banner-text">
-        <strong>Optional analytics:</strong> I use optional analytics to understand how people use the site, where pages lose people, and what needs improvement. You can decline and still use the site normally. If you decline, I may ask again later in case your preferences change.
+        <strong>Analytics cookies</strong> · Can Google Analytics use cookies to help me understand how people use this site? You can decline and still use the site normally. Cookieless analytics can still run either way. I may ask again later.
       </p>
       <div class="cookie-banner-actions">
         <button id="cookie-decline" class="cookie-btn cookie-btn-decline" type="button">Decline</button>
@@ -846,6 +1084,7 @@
   <script src="assets/vendor/greensock/ScrollTrigger.min.js"></script>
   <script src="assets/vendor/greensock/ScrollSmoother.min.js"></script>
   <script src="assets/vendor/greensock/ScrollToPlugin.min.js"></script>
+  <script src="assets/vendor/slick/1.8.1/slick.min.js"></script>
 
   <!-- Main Theme JS -->
   <script src="assets/js/theme.js"></script>
@@ -856,156 +1095,113 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-ash.js"></script>
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      const root = document.querySelector('.questions');
+      const get = id => document.getElementById(id);
+      const field = get('faq-search');
+      const clear = get('clear-search');
+      const count = get('faq-count');
+      const toggle = get('open-all');
+      const empty = get('empty');
+      function normalize(value) {
+        return value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g,'')
+          .replace(/\b(a\.a\.?|aa)\b/g,'aa').replace(/\b([0-9])[- ]([0-9])[- ]([0-9])\b/g,'$1$2$3')
+          .replace(/[^a-z0-9]+/g,' ').trim();
       }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
+      const groups = Array.from(root.querySelectorAll('.chapter'), section => {
+        const link = root.querySelector('.topics a[href="#' + section.id + '"]');
+        const title = section.querySelector('h2').textContent;
+        const rows = Array.from(section.querySelectorAll('details'), panel => {
+          const question = panel.querySelector('summary span:last-child').textContent;
+          const answer = Array.from(panel.querySelectorAll('.answer p,.answer li'), p => p.textContent).join(' ');
+          const text = ' '+normalize([title,question,answer,panel.dataset.keywords].join(' '))+' ';
+          return {panel,text};
         });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+        return {section,link,rows};
       });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
+      const all = groups.flatMap(g => g.rows);
+      let visible = all;
+      function updateButton() {
+        toggle.hidden = !visible.length;
+        toggle.textContent = visible.length && visible.every(r=>r.panel.open) ? 'Collapse all' : 'Expand all';
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
+      function label(n) { return n + (n===1 ? ' question' : ' questions'); }
+      const common = new Set('a an the can cant i im to it if is do how for my on of should am are does what this and me you'.split(' '));
+      function filter() {
+        const query = normalize(field.value);
+        const terms = query ? query.split(' ') : [];
+        const specific = terms.filter(w=>!common.has(w));
+        const words = specific.length ? specific : terms;
+        visible = [];
+        for (const {section,link,rows} of groups) {
+          let matches = 0;
+          for (const row of rows) {
+            const ok = words.every(w => w.length<=2 ? row.text.includes(' '+w+' ') : row.text.includes(w));
+            row.panel.hidden = !ok;
+            if (ok) { visible.push(row); matches++; }
           }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
+          section.hidden = link.hidden = !matches;
+          section.querySelector('.chapter-head .v3-kicker span').textContent = label(matches);
+          link.querySelector('span').textContent = matches;
+        }
+        count.textContent = query ? label(visible.length) + ' found' : label(all.length);
+        empty.hidden = visible.length>0;
+        root.querySelector('.topics').hidden = !visible.length;
+        clear.hidden = !field.value;
+        updateButton();
+      }
+      function reset() { field.value=''; filter(); field.focus(); }
+      clear.addEventListener('click', reset);
+      empty.querySelector('button').addEventListener('click',reset);
+      field.addEventListener('input',filter);
+      field.addEventListener('keydown', e=>{
+        if (e.isComposing) return;
+        if (e.key==='Escape') { e.preventDefault(); reset(); }
+        if (e.key==='Enter' && visible.length) {
+          e.preventDefault();
+          const panel = visible[0].panel;
+          if (visible.length===1) panel.open = true;
+          panel.querySelector('summary').focus({preventScroll:true});
+          panel.scrollIntoView({block:'start'});
+        }
+      });
+      toggle.addEventListener('click',()=>{
+        const open = !visible.every(r=>r.panel.open);
+        visible.forEach(r=>r.panel.open=open);
+        updateButton();
+      });
+      root.addEventListener('toggle',updateButton,true);
+      function reveal(hash) {
+        const target=get(hash.slice(1));
+        if (!target || !root.contains(target)) return;
+        if (target.closest('[hidden]')) { field.value=''; filter(); }
+        if (target.matches('details')) target.open=true;
+        return target;
+      }
+      root.addEventListener('click',e=>{
+        const a=e.target.closest('a[href^="#"]');
+        if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        if (a.matches('.v3-links a:first-child') && field.value) { field.value=''; filter(); }
+        const target=reveal(a.hash);
+        if (!target) return;
+        // Keep the native hash and the scroll offset below the fixed header.
+        e.stopPropagation();
+        target.tabIndex=-1;
+      },true);
+      function follow() {
+        const target=reveal(location.hash);
+        if (target) requestAnimationFrame(()=>target.scrollIntoView({behavior:'instant'}));
+      }
+      root.querySelector('.controls').hidden=false;
+      window.addEventListener('pageshow',e=>{filter(); if (!e.persisted) follow();});
+      window.addEventListener('hashchange',follow);
+      filter();
+      reveal(location.hash);
     })();
   </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
-
   <script>
     /* Privacy policy modal */
     (function () {

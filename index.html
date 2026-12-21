@@ -125,6 +125,41 @@
     ]
   }
   </script>
+  <style>
+    .ry-home-hero h1.ry-home-mega-word { font-size: 12.8vw; margin-top: -22svh; }
+    .ry-home-action { position: absolute; z-index: 6; top: 53%; left: 50%; transform: translateX(-50%); width: min(88%, 33rem); text-align: center; }
+    .ry-home-action p { color: #eee; font: 500 clamp(1rem, 1.4vw, 1.25rem)/1.45 'Poppins', sans-serif; margin: 0 auto 1rem; text-wrap: balance; }
+    .ry-help-link { display: inline-flex; align-items: center; min-height: 46px; padding: .7rem 1.5rem; background: #ac172b; color: white; font-weight: 700; border-radius: 2px; }
+    .ry-help-link:hover { background: #c31b32; color: white; }
+    .ry-start-link { margin-left: .4rem; border: 1px solid #aaa; background: #111; }
+    .ry-start-link:hover { background: #303030; }
+    .ry-entry-links { scroll-margin-top: 90px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; background: #101010; padding: clamp(28px, 5vw, 72px) max(6vw, calc((100% - 1080px)/2)); }
+    .ry-entry-links h2 { grid-column: 1/-1; color: #ff6876; margin: 0 0 .55rem; font: 700 .82rem/1.4 'Poppins', sans-serif; text-transform: uppercase; letter-spacing: .12em; }
+    .ry-entry-links a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 72px; padding: 18px; background: #1c1b1c; color: #fafafa; font-weight: 600; line-height: 1.4; border: 1px solid #493537; border-left: 3px solid #ac172b; }
+    .ry-entry-links a:hover { background: #292224; }
+    .ry-entry-links a::after { content: '\2192' / ''; color: #ff7380; }
+    .ry-street-still { position: absolute; z-index: 5; left: 50%; top: 38%; transform: translate(-50%, -50%); width: 92%; height: auto; }
+    .ry-home-hero:not(.ry-moving) :is(.ry-home-mega-video,.ry-home-mega-fusion,.ry-home-mega-red-layer,.sk__parallax-fixer,.ry-ash-canvas) { display: none; }
+    .ry-home-hero.ry-moving .ry-street-still { display: none; }
+    .ry-home-hero:not(.ry-moving)::after { content: none; }
+    .ry-help-link:focus-visible, .ry-entry-links a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+    @media (max-width: 991.98px) {
+      .ry-home-hero .ry-home-vertical-note { display: block; right: 16px; bottom: 24px; }
+      .ry-home-vertical-note strong { right: 60px; font-size: .76rem; }
+      .ry-home-vertical-note p { right: 46px; font-size: .68rem; }
+      .ry-home-vertical-note__mark { font-size: 2.65rem; }
+    }
+    @media (max-width: 767.98px) {
+      .ry-home-hero h1.ry-home-mega-word { margin-top: -53svh; font-size: 13.4vw; }
+      .ry-home-action { top: 30%; }
+      .ry-home-hero-copy { max-width: calc(100% - 108px); }
+      body:has(#cookie-banner[style*="block"]) .ry-home-hero-copy,
+      body:has(#cookie-banner[style*="block"]) .ry-home-vertical-note { bottom: max(26%, 200px); }
+      .ry-entry-links { grid-template-columns: 1fr; }
+      .ry-street-still { top: 21%; width: 96%; }
+      .ry-home-action .ry-help-link { padding-inline: .9rem; }
+    }
+  </style>
 </head>
 
 <body class="sk__homepage sk__home-mega-text-video dark-shade-1-bg home-page">
@@ -234,7 +269,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -306,15 +340,16 @@
         <!-- ============================= -->
         <!-- HERO -->
         <!-- ============================= -->
-        <section class="sk__hero-section sk__mega-video-text-section sk__parallax-background-section sk__parallax-fixer-section ry-home-hero ry-ashfield">
+        <section class="sk__hero-section sk__mega-video-text-section sk__parallax-background-section sk__parallax-fixer-section ry-home-hero">
           <div class="sk__parallax-background-element sk__absolute sk__image-back-cover sk__parallax-fixer"></div>
+          <img class="ry-street-still" src="images/v3-street-wordmark.png" width="1300" height="185" alt="">
           <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
 
           <!-- Final monochrome street footage revealed through the wordmark. -->
           <div class="sk__video-container sk__parallax-hero-video sk__absolute sk__image-back-cover ry-home-mega-video">
             <div class="sk__pattern-overlay" aria-hidden="true"></div>
-            <video class="sk__video" id="ry-home-hero-video" preload="auto" autoplay loop muted playsinline aria-hidden="true">
-              <source src="video/recover-you-hero.mp4" type="video/mp4">
+            <video class="sk__video" id="ry-home-hero-video" preload="none" loop muted playsinline aria-hidden="true">
+
             </video>
           </div>
 
@@ -326,6 +361,12 @@
           <!-- Identical second text layer keeps only the Y solid red. -->
           <div class="sk__absolute sk__flex-center ry-home-mega-red-layer" aria-hidden="true">
             <h1 class="h1-hero-mega-text ry-home-mega-word ry-home-mega-red-word"><span>RECOVER</span><span class="ry-home-mega-separator"><i class="icon-chevron-right" aria-hidden="true"></i></span><strong>Y</strong><span>OU</span></h1>
+          </div>
+
+          <div class="ry-home-action">
+            <p>Free recovery education and real ways to find help in Alberta.</p>
+            <a class="ry-help-link" href="resources-alberta-health.html">Find help in Alberta</a>
+            <a class="ry-help-link ry-start-link" href="start-here.html">Start here</a>
           </div>
 
           <div class="ry-home-hero-copy">
@@ -341,7 +382,6 @@
 
           <h1 class="visually-hidden">Recover-You</h1>
 
-          <a class="ry-scroll-cue" href="#what-is-recover-you" aria-label="Scroll to learn more"><span class="icon-chevron-down"></span></a>
         </section>
         <!-- /.sk__hero-section -->
 
@@ -374,6 +414,13 @@
             </div>
           </div>
         </section>
+
+        <nav class="ry-entry-links" aria-labelledby="ry-reading-label">
+          <h2 id="ry-reading-label">What brings you here?</h2>
+          <a href="when-sobriety-feels-worse.html">I&rsquo;m sober and still struggling</a>
+          <a href="for-loved-ones.html">I&rsquo;m worried about someone</a>
+          <a href="brain-on-fire.html">How are trauma and addiction connected?</a>
+        </nav>
 
         <!-- ============================= -->
         <!-- WHAT IS RECOVER-YOU -->
@@ -698,28 +745,33 @@
   </script>
 
   <script>
-    /* Pause the native hero video when it is not visible or motion is reduced. */
     (function () {
-      const video = document.getElementById('ry-home-hero-video');
-      if (!video) return;
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-      function play() {
-        if (!reduceMotion && !document.hidden) video.play().catch(function () {});
+      const hero = document.querySelector('.ry-home-hero');
+      const video = hero.querySelector('video');
+      const motion = matchMedia('(min-width: 992px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+      let visible = true;
+      function update() {
+        if (!motion.matches) {
+          hero.classList.remove('ry-moving');
+          if (video.hasAttribute('src')) {
+            video.pause();
+            video.removeAttribute('src');
+            video.load();
+          }
+          return;
+        }
+        if (!visible || document.hidden) { video.pause(); return; }
+        if (!video.hasAttribute('src')) video.src = 'video/recover-you-hero.mp4';
+        video.play().catch(function () {});
       }
-      function pause() { video.pause(); }
-
-      if ('IntersectionObserver' in window) {
-        new IntersectionObserver(function (entries) {
-          if (entries[0].isIntersecting) play(); else pause();
-        }, { rootMargin: '80px 0px' }).observe(video);
-      }
-
-      document.addEventListener('visibilitychange', function () {
-        if (document.hidden) pause(); else play();
-      });
-
-      if (reduceMotion) pause(); else play();
+      video.addEventListener('playing', function () { hero.classList.toggle('ry-moving', motion.matches); });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (entries) {
+        visible = entries[0].isIntersecting;
+        update();
+      }).observe(hero);
+      motion.addEventListener('change', update);
+      document.addEventListener('visibilitychange', update);
+      update();
     })();
   </script>
 

@@ -13,23 +13,23 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>DBT Skills: Balancing Acceptance &amp; Change in Recovery | Recover-You</title>
+  <title>DBT and the Painful Middle | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="Dialectical Behaviour Therapy for trauma and addiction: holding acceptance and change at the same time, the four core skills, and what the tools do to a nervous system stuck on high.">
+  <meta name="description" content="Austan Sloan on Dialectical Behaviour Therapy, the painful middle between reason and emotion, and the skills he uses in addiction recovery.">
   <meta name="keywords" content="DBT skills, dialectical behaviour therapy addiction, wise mind, distress tolerance, emotion regulation, interpersonal effectiveness, DBT vs CBT, Marsha Linehan">
 
-  <meta property="og:title" content="Dialectical Behavior Therapy (DBT)">
-  <meta property="og:description" content="Holding two truths in the painful middle.">
+  <meta property="og:title" content="DBT and the Painful Middle | Recover-You">
+  <meta property="og:description" content="Austan Sloan on Dialectical Behaviour Therapy, the painful middle between reason and emotion, and the skills he uses in addiction recovery.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/dbt">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="DBT | Recover-You">
-  <meta name="twitter:description" content="It&rsquo;s not this or that. It&rsquo;s this and that.">
+  <meta name="twitter:title" content="DBT and the Painful Middle | Recover-You">
+  <meta name="twitter:description" content="Austan Sloan on Dialectical Behaviour Therapy, the painful middle between reason and emotion, and the skills he uses in addiction recovery.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/dbt">
@@ -59,16 +59,179 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- DBT page layer (the dialectic, the four core skills) -->
-  <link href="assets/css/ry-dbt.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
+  <style>
+    @media screen {
+      .dbt [tabindex="-1"]:focus { outline:none; }
+      .dbt .v3-hero { --v3-title-size:min(9vw,130px); position:relative; overflow:hidden; background:#09090a; min-height:clamp(610px,49vw,800px); }
+      .dbt .v3-hero .ry-page-hero__bg { position:absolute; inset:52% 0 auto auto; width:min(60vw, calc(50% + 154px)); height:auto; aspect-ratio:3/2; background:center/cover no-repeat; transform:translateY(-50%); filter:brightness(1.48); mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(180deg,transparent,#000 12% 75%,transparent); mask-composite:intersect; }
+      .dbt .v3-hero .v3-wrap { position:relative; z-index:2; }
+      .dbt .v3-deck, .dbt .v3-intro { max-width:43%; text-wrap:pretty; }
+      .dbt .v3-links { width:fit-content; }
+      .dbt .split { display:grid; grid-template-columns:1fr 1fr; gap:6%; align-items:center; }
+      .dbt figure.ry-figure { max-width:540px; margin-inline:auto; }
+      .dbt .ry-figure img { border-radius:4px; }
+      .dbt .ry-zoom-btn { position:static; margin-top:12px; }
+      .dbt .plan h3 { border-top:1px solid var(--line); padding-top:24px; margin-top:30px; }
+      .dbt #real-world-dialectics { position:relative; isolation:isolate; background:radial-gradient(ellipse 43% 72% at 0 32%,#90adcb15,transparent),radial-gradient(ellipse 38% 68% at 100% 72%,#bd213126,transparent),#121315; }
+      .dbt .room-light { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; }
+      .dbt #real-world-dialectics .ry-hero-particles-toggle { bottom:16px; right:clamp(72px,7vw,96px); top:auto; }
+      .dbt #real-world-dialectics .ry-hero-particles-toggle:not([hidden]) + .v3-wrap { padding-bottom:max(76px,clamp(64px,7vw,102px)); }
+      .dbt p a { font-size:inherit; }
+      .dbt #where-next h2 a { font:inherit; text-decoration:none; letter-spacing:inherit; display:inline-block; }
+      .dbt #where-next h2 span { color:var(--accent); }
+      .dbt .v3-punch, .dbt .v3-quote { text-wrap:pretty; }
+    }
+    @media screen and (max-width:1100px) {
+      .dbt .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+      .dbt .v3-links a { justify-content:center; }
+      .dbt .v3-links a:not(:first-child) { background:#212124; border-radius:3px; }
+    }
+    @media screen {
+      .dbt .paper-only {display:none}
+      .dbt .v3-hero {--v3-title-size:clamp(135px,13vw,190px);--v3-mobile-title:24vw;background:#0b0b0e}
+      .dbt .v3-hero .ry-page-hero__bg {width:min(52vw,830px);right:3%;top:51%;filter:none;mask-image:radial-gradient(ellipse 69% 72%,black 65%,transparent 100%)}
+      .dbt .v3-deck {max-width:45%}
+      .dbt .v3-links {gap:14px 20px}
+      .dbt .notice {font-size:16px;color:#c9c8cd;padding:0 0 0 20px;margin-bottom:48px;border-left:2px solid #a84749}
+      .dbt .sentence,.dbt .pairs li {display:grid;grid-template-columns:1fr 85px 1fr;align-items:center}
+      .dbt .sentence {border-block:1px solid var(--line);margin:36px auto;padding:32px 0;max-width:890px;color:white;font:600 clamp(19px,1.7vw,25px)/1.33 Poppins,sans-serif;letter-spacing:-.025em}
+      .dbt .sentence div:first-child,.dbt .pairs span:first-child {text-align:right}
+      .dbt .sentence b {display:block;font:700 12px/1.6 Lato,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#ff7577;margin-bottom:10px}
+      .dbt .sentence span,.dbt .pairs b {font:italic 26px/1.4 Georgia,serif;text-align:center;color:#ff7779}
+      .dbt #painful-middle {background:linear-gradient(120deg,#1d1e21,#121214 57%,#1d1618)}
+      .dbt #real-world-dialectics {background-color:#08080b}
+      .dbt .pairs {padding:0;margin:48px auto 0;list-style:none;max-width:970px}
+      .dbt .pairs li {margin:0;border-top:1px solid var(--line);padding:20px 0;color:white;font:600 clamp(17px,1.38vw,21px)/1.46 Poppins,sans-serif;letter-spacing:-.018em}
+      .dbt .pairs li:last-child {border-bottom:1px solid var(--line)}
+      .dbt .pairs b {position:relative;width:58px;justify-self:center;font-size:22px}
+      .dbt .pairs b:before,.dbt .pairs b:after {content:"";width:40px;height:40px;position:absolute;top:50%;transform:translateY(-50%);left:0;border:1px solid #ff75753d;border-radius:50%}
+      .dbt .pairs b:after {left:auto;right:0}
+      .dbt #why-matters {--v3-columns:1.2fr .8fr}
+      .dbt .ry-figure {padding:0;width:min(100%,395px)}
+      .dbt .skills {counter-reset:skills;display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:40px 0}
+      .dbt .skill {counter-increment:skills;background:linear-gradient(135deg,#202126,#171719);border:1px solid #39393c;border-radius:6px;padding:clamp(24px,3vw,40px)}
+      .dbt .skill h3 {font-size:clamp(21px,1.9vw,27px);margin-bottom:18px}
+      .dbt .skill h3:before {content:counter(skills,decimal-leading-zero);display:block;color:#ff696c;font:400 42px/1 'Bebas Neue',sans-serif;margin-bottom:18px}
+      .dbt .skill ul {padding:18px 0 0 18px;margin:0;border-top:1px solid #3a3a3e}
+      .dbt .skill li {margin:0 0 10px;padding-left:5px}
+      .dbt .skill li::marker {color:#ff7376}
+      .dbt .skill li a {font:inherit}
+      .dbt #tipp {max-width:850px;margin-inline:auto;scroll-margin-top:96px}
+      .dbt #my-experience .v3-narrow {margin-top:46px}
+      .dbt #dbt-brain-body {background-color:#101a20;background-position:96% 48%;background-repeat:no-repeat;background-size:min(53vw,850px);position:relative;isolation:isolate}
+      .dbt #dbt-brain-body:before {position:absolute;content:"";inset:0;z-index:-1;background:linear-gradient(90deg,#0e171c 45%,transparent 68% 85%,#101a20 98%),linear-gradient(#101a20,transparent 18% 80%,#101a20)}
+      .dbt #dbt-brain-body .v3-wrap>* {max-width:51%}
+      .dbt #logic {padding-top:32px}
+      .dbt #logic h3 {font-size:clamp(26px,2.4vw,38px);margin-bottom:30px}
+      .dbt #closing-remark h2 {max-width:900px}
+      .dbt #closing-remark .v3-punch {max-width:795px}
+      .dbt .steps {display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin:50px 0}
+      .dbt .steps div {border-top:1px solid #4a4a4c;padding-top:24px}
+      .dbt .steps h3 {color:#ff7577;margin-bottom:13px}
+    }
+    @media screen and (min-width:601px) and (max-width:1150px) {
+      .dbt .v3-links {display:grid;grid-template-columns:1fr 1fr;gap:9px}
+      .dbt .v3-links a {justify-content:center}
+      .dbt .v3-links a:not(:first-child) {background:#212124;border-radius:3px}
+      .dbt .v3-hero .ry-page-hero__bg {right:1%;width:51vw;top:46%}
+      .dbt #dbt-brain-body {background-size:61vw;background-position:117% center}
+    }
+    @media screen and (max-width:800px) {
+      .dbt .skills,.dbt .steps {grid-template-columns:1fr;gap:20px}
+      .dbt #why-matters .ry-figure {max-width:315px}
+      .dbt #my-experience .v3-narrow {margin-top:24px;max-width:none}
+      .dbt #dbt-brain-body {background-size:100% auto;background-position:center -12vw}
+      .dbt #dbt-brain-body:before {background:linear-gradient(transparent 47vw,#101a20 79vw)}
+      .dbt #dbt-brain-body .v3-wrap {padding-top:74vw}
+      .dbt #dbt-brain-body .v3-wrap>* {max-width:none}
+      .dbt #my-experience .ry-figure {max-width:300px}
+      .dbt .pairs li {grid-template-columns:1fr 76px 1fr}
+    }
+    @media screen and (max-width:600px) {
+      .dbt .v3-hero {min-height:0;padding:calc(74px + 64vw) 0 74px}
+      .dbt .v3-hero .ry-page-hero__bg {width:92vw;right:4vw;top:62px;transform:none}
+      .dbt .v3-hero .v3-kicker {font-size:10px}
+      .dbt .v3-links {width:100%;gap:8px}
+      .dbt .v3-deck,.dbt .v3-intro {max-width:none}
+      .dbt .sentence,.dbt .pairs li {grid-template-columns:1fr;gap:8px;text-align:center;padding:24px 0}
+      .dbt .sentence div:first-child,.dbt .pairs span:first-child {text-align:center}
+      .dbt .pairs li {gap:14px;text-wrap:balance}
+      .dbt .pairs {margin-top:32px}
+      .dbt .notice {font-size:15px;margin-bottom:38px}
+      .dbt .skill {padding:24px 18px}
+      .dbt #logic {padding-top:8px}
+    }
+    @media screen {
+      .dbt #closing-remark h2 {max-width:none;font-size:clamp(30px,3.15vw,47px);text-wrap:balance}
+      .dbt #closing-remark h2 br {display:block}
+    }
+    @media screen and (min-width:601px) and (max-width:960px) {
+      .dbt .v3-hero .v3-kicker span {display:block;margin:3px 0 0;border:0;padding:0}
+    }
+    @media print {
+      @page { margin:.65in .75in .7in; }
+      .dbt #where-next,.dbt .v3-actions,.dbt .ry-zoom-btn,.dbt .v3-hero .v3-kicker span,.dbt br { display:none!important; }
+      .dbt .v3-section,.dbt .v3-hero,.dbt #why { min-height:0; padding:0!important; }
+      .dbt .v3-narrow { max-width:none; }
+      .dbt .v3-kicker { font:bold 9pt/1.3 Arial,sans-serif; letter-spacing:.11em; margin-bottom:7pt; }
+      .dbt h1 { font:bold 29pt/1.08 Arial,sans-serif; text-transform:none; margin:0 0 7pt; }
+      .dbt h2 { font:bold 20pt/1.15 Arial,sans-serif; margin:0 0 10pt; }
+      .dbt h3 { font:bold 14pt/1.15 Arial,sans-serif; margin:12pt 0 5pt; }
+      .dbt p,.dbt p a,.dbt .v3-lead { font:11.5pt/1.35 Arial,sans-serif; margin:0 0 8pt; }
+      .dbt .v3-quote,.dbt .v3-punch { font:bold 14pt/1.25 Arial,sans-serif; margin:11pt 0; }
+      .dbt .v3-callout { padding-left:12pt; border-color:#ab1619; }
+      .dbt .v3-deck { font:bold 13pt/1.2 Arial,sans-serif; margin:0 0 4pt; }
+      .dbt #sources * { background:transparent!important; }
+      .dbt #sources summary { font:bold 13pt/1.15 Arial,sans-serif; padding:12pt 0 8pt; }
+      .dbt #sources details[open] { padding-bottom:9pt; }
+      .dbt #sources details p,.dbt #sources details a { font:11pt/1.32 Arial,sans-serif; margin-bottom:7pt; }
+      .dbt a,.dbt #sources details a { text-decoration:underline; text-decoration-color:#777; text-underline-offset:2px; }
+      .dbt a[href^="https"]::after { content:none; }
+      .dbt :focus-visible { outline:none!important; }
+    }
+    @media print {
+      .dbt #real-world-dialectics,.dbt #dbt-core-skills,.dbt #my-experience,.dbt #dbt-vs-cbt,.dbt #closing-remark,.dbt #sources {break-before:page}
+      .dbt .v3-media {padding-top:0!important}
+      .dbt #painful-middle,.dbt #why-matters,.dbt #dbt-brain-body,.dbt #logic {border-top:1px solid #ccc;margin-top:15pt;padding-top:13pt!important}
+      .dbt .v3-intro {margin-bottom:8pt}
+      .dbt .v3-kicker,.dbt .steps h3,.dbt .skills h3,.dbt #sources summary {color:#9d191d!important}
+      .dbt .notice {font:10pt/1.25 Arial,sans-serif;padding-left:9pt;border-left:2pt solid #ab1619;margin:8pt 0}
+      .dbt .venn {float:right;width:148pt;height:auto;margin:0 0 6pt 12pt}
+      .dbt .sentence,.dbt .pairs li {display:grid;grid-template-columns:1fr 42pt 1fr;align-items:center;border-top:1px solid #ddd;margin:0;padding:8pt 0;font:bold 11.5pt/1.26 Arial,sans-serif}
+      .dbt .sentence div:first-child,.dbt .pairs span:first-child {text-align:right}
+      .dbt .sentence b {display:block;font:bold 10pt/1.4 Arial,sans-serif;color:#97141b!important}
+      .dbt .sentence span,.dbt .pairs b {text-align:center;font:italic 14pt Georgia,serif;color:#97141b!important}
+      .dbt .sentence {margin:10pt 0;border-bottom:1px solid #ddd}
+      .dbt .pairs {margin:12pt 0 0;list-style:none;padding:0}
+      .dbt #intro p,.dbt #painful-middle p {font:11pt/1.28 Arial,sans-serif;margin:0 0 6pt}
+      .dbt #intro .v3-punch,.dbt #painful-middle .v3-quote {font-weight:bold}
+      .dbt #why-matters h2 {font-size:16pt}
+      .dbt #why-matters p,.dbt #real-world-dialectics p {font-size:11pt;line-height:1.28}
+      .dbt .skills ul {padding:0 0 0 16pt;margin:6pt 0}
+      .dbt .skill p,.dbt .skill li,.dbt .skill a,.dbt #tipp p,.dbt #tipp a {font:11pt/1.24 Arial,sans-serif;margin:0 0 3pt}
+      .dbt .v3-aside {margin:10pt 0 0;padding:0 0 0 10pt}
+      .dbt .v3-aside h3 {margin-bottom:6pt}
+      .dbt #my-experience p,.dbt #dbt-brain-body p {font-size:12pt;line-height:1.46;margin-bottom:12pt}
+      .dbt #my-experience .v3-punch {font-size:15pt}
+      .dbt #logic h3 {font-size:16pt;margin-top:0}
+      .dbt #logic .v3-quote {margin:8pt 0}
+      .dbt .notes {border-top:1px solid #aaa;margin-top:20pt}
+      .dbt .notes h3 {margin-bottom:12pt}
+      .dbt .notes p {margin:14pt 0 0}
+      .dbt .notes div {height:24pt;border-bottom:1px solid #ccc}
+      .dbt #sources details p {max-width:none}
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Dialectical Behavior Therapy (DBT)",
-    "description": "How DBT holds acceptance and change together, its four core skill modules, and why it reaches what CBT alone cannot.",
+    "headline": "DBT and the Painful Middle",
+    "description": "Austan Sloan on Dialectical Behaviour Therapy, the painful middle between reason and emotion, and the skills he uses in addiction recovery.",
     "url": "https://recover-you.ca/dbt",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -185,7 +348,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,453 +415,255 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/dbt-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Two Truths</span>
-              <h1 class="ry-page-hero__title">Dialectical Behavior Therapy (DBT)</h1>
-              <p class="ry-page-hero__sub">Holding two truths in the painful middle</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#intro" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
-
-        <!-- ==================== WHAT IS DBT ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="intro">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">15 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/DBT.pdf" download="DBT-Recover-You.pdf" data-fathom-event="download-pdf-dbt" aria-label="Download the full DBT page as a printable PDF">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>7 pages</span><span>346 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <span class="ry-section-eyebrow"><i>//</i> The Basics</span>
-                <h2 class="ry-eyebrow-h">What is <strong>DBT?</strong></h2>
-              </div>
+        <article class="v3 dbt" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero" data-hero-particles="dust" tabindex="-1">
+            <div class="ry-page-hero__bg v3-screen" style="background-image:url('images/webp/dbt-hero.webp')"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; Two truths <span>10 min read</span></div>
+              <h1 id="article-title">DBT</h1>
+              <p class="v3-deck">Dialectical Behaviour Therapy</p>
+              <p class="v3-intro">Holding two truths in the painful middle.</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#intro">Start reading ↓</a><a href="#painful-middle">Wise Mind</a><a href="#dbt-core-skills">Four skills</a><a href="#sources">Sources &amp; PDF</a>
+              </nav>
             </div>
+            <button type="button" class="ry-hero-particles-toggle v3-screen" hidden>Pause animation</button>
+          </header>
 
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-7">
-                <div class="ry-prose">
-                  <p><strong>Dialectical Behavior Therapy (DBT)</strong> was originally built for people whose emotions don't just run hot — they run the whole show. Developed to treat chronic suicidality, self-harm, and borderline personality disorder, it has since proven itself across trauma, addiction, depression, and anxiety. The short version: wherever emotional overwhelm is quietly — or loudly — driving the wreckage, DBT has something to offer.</p>
-                  <p>If <strong>CBT</strong> is about catching distorted thoughts and cross-examining them like a skeptical lawyer, <strong>DBT</strong> is about what to do when you're too flooded to think straight in the first place. It doesn't ask you to logic your way out of a five-alarm nervous system. It hands you tools to survive the storm — so that once it passes, you can actually choose what comes next. That's a meaningfully different problem, and it needs a meaningfully different solution.</p>
-                </div>
-                <div class="ry-callout ry-callout--red">
-                  <span class="ry-callout__eyebrow">DBT in a sentence</span>
-                  <p><strong>DBT in a sentence:</strong> <em>This is real, and it's happening</em> (acceptance) — <em>and here's what I can do about it</em> (change). Both. At the same time. Yes, it's exactly as uncomfortable as it sounds.</p>
-                </div>
-                <div class="ry-note">
-                  <span class="ry-note__label">Who it's for</span>
+          <section id="intro" class="v3-wrap v3-section v3-narrow">
+            <aside class="notice">This page mentions suicide and self-harm. If either is on your mind right now, please reach out. In Canada you can call or text 988 for the 24/7 Suicide Crisis Helpline.</aside>
+            <div class="v3-kicker">The basics</div>
+            <h2>What is DBT?</h2>
+            <p class="v3-lead">Dialectical Behaviour Therapy was originally built for people whose emotions don’t just run hot. They run the whole show.</p>
+            <p>Dr. Marsha Linehan developed DBT to help people struggling with chronic suicidal behaviour and self-harm. Much of the early <a href="https://pubmed.ncbi.nlm.nih.gov/1845222/">research</a> involved women with borderline personality disorder.</p>
+            <p>What interested me was what to do when I was too flooded to think straight in the first place. DBT doesn’t ask you to logic your way out of a five-alarm nervous system.</p>
+            <div class="sentence">
+              <div><b>Acceptance</b>This is real, and it’s happening.</div>
+              <span>and</span>
+              <div><b>Change</b>Here’s what I can do about it.</div>
+            </div>
+            <p class="v3-punch">Both. At the same time. Yes, it’s exactly as uncomfortable as it sounds.</p>
+          </section>
+
+          <section id="painful-middle" class="v3-band">
+            <div class="v3-wrap v3-section v3-narrow">
+              <img class="paper-only venn" src="images/webp/dbt-hero.webp" width="1000" height="667" alt="Reason and emotion overlap. Wisdom is crossed out and replaced with the painful middle.">
+              <div class="v3-kicker">Wise Mind</div>
+              <h2>The painful middle</h2>
+              <p>On one side of that diagram you’ve got reason. Facts, logic, rational thought. On the other, emotion. Feelings, urges, the raw unfiltered signal of being alive and currently overwhelmed.</p>
+              <p>In the middle lies what DBT calls <strong>Wise Mind.</strong> Which sounds serene. A little mountain-top-ish, honestly. In practice, it rarely feels that way, especially the first time you land there. It feels awkward, exposed, and frankly annoying. That’s why I call it the painful middle.</p>
+              <p>Your nervous system is screaming for the relief of an extreme. Fight, flee, freeze, fix, drink, disappear. And the middle path offers none of those exits. Not right away.</p>
+              <p class="v3-quote v3-callout ry-reveal" data-reveal="up">It’s the agony of the pause. The specific ache of holding still while every cell in your body is voting to run.</p>
+              <p>Lean too far into emotion and you’re trading tomorrow for five minutes of relief. Lean too far into reason and you’re suppressing something real. Which doesn’t disappear, it just waits. Sometimes with interest.</p>
+              <p>What I had to learn was that I could be uncomfortable and still be safe. When there’s actual danger, getting to safety comes first.</p>
+            </div>
+          </section>
+
+          <section id="real-world-dialectics">
+            <canvas class="room-light v3-screen" aria-hidden="true"></canvas>
+            <button type="button" class="ry-hero-particles-toggle v3-screen" hidden>Pause animation</button>
+            <div class="v3-wrap v3-section">
+              <div class="v3-narrow">
+                <div class="v3-kicker">Real-world dialectics</div>
+                <h2>“I can hold both.”</h2>
+                <p>The word <em>dialectical</em> gets at how two apparently opposing things can both be true. That sounds philosophical right up until you’re mid-argument with yourself at 2 a.m.</p>
+                <p>Think about politics. And I know, bear with me. People split into camps, each convinced their side holds the entire truth and the other side holds none of it. It’s exhausting to watch and, if we’re honest, embarrassing to participate in.</p>
+                <p class="v3-punch">We’d rather be certain than accurate.</p>
+                <p>Addiction and trauma can create the exact same dynamic internally. “I’m fine” or “I’m completely broken.” “They’re entirely to blame” or “It’s all my fault.” No middle ground. No nuance. No room to breathe.</p>
+              </div>
+              <ul class="pairs plan">
+                <li class="ry-reveal" data-reveal="up"><span>I am doing the best I can</span> <b>and</b> <span>I need to do better.</span></li>
+                <li class="ry-reveal" data-reveal="up"><span>I accept myself as I am</span> <b>and</b> <span>I have to change.</span></li>
+                <li class="ry-reveal" data-reveal="up"><span>I’m proud of the progress I’ve made</span> <b>and</b> <span>I know I still have a long way to go.</span></li>
+                <li class="ry-reveal" data-reveal="up"><span>I can love someone deeply</span> <b>and</b> <span>recognize they are not healthy for me right now.</span></li>
+                <li class="ry-reveal" data-reveal="up"><span>I regret choices I’ve made</span> <b>and</b> <span>I refuse to let them define me forever.</span></li>
+                <li class="ry-reveal" data-reveal="up"><span>Growth can feel painfully slow</span> <b>and</b> <span>I’m still further ahead than I was yesterday.</span></li>
+              </ul>
+            </div>
+          </section>
+
+          <section id="why-matters" class="v3-wrap v3-section v3-grid v3-media">
+            <div>
+              <div class="v3-kicker">Why DBT matters in recovery</div>
+              <h2>When reasoning has already left the building</h2>
+              <p>We feel too much, too fast, too often. And most of us were never given the tools to slow any of it down.</p>
+              <p>DBT is what I reach for when I’m pushed past my limit. When something happens and my emotions spool so tight that if you handed me a CBT worksheet, I’d throw the pen across the room before I got to the first box.</p>
+              <p>Where <a href="cbt">CBT</a> taught me to catch distorted thoughts, DBT gave me survival skills for when my nervous system went nuclear. It met me where logic couldn’t. When reasoning had already left the building and my body had declared a state of emergency without consulting me.</p>
+            </div>
+            <figure class="ry-figure" data-ry-zoom="images/webp/cbt-overwhelm-v2.webp" data-ry-zoom-alt="A frustrated man snaps a yellow pencil. Only the first field of his CBT worksheet is scribbled over." data-ry-zoom-label="Enlarge illustration">
+              <img src="images/webp/cbt-overwhelm-v2.webp" alt="A frustrated man snaps a yellow pencil. Only the first field of his CBT worksheet is scribbled over." width="1024" height="1536" loading="lazy">
+            </figure>
+          </section>
+
+          <section id="dbt-core-skills" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Skills training</div>
+              <h2>The four core skills of DBT</h2>
+              <p class="v3-lead">Staying present. Surviving a crisis without making it worse. Managing emotions before they take over. Communicating your needs in ways that don’t detonate the relationship.</p>
+              <p>If more than one of those hit close to home, welcome.</p>
+              <div class="skills">
+                <div class="skill">
+                  <h3>Mindfulness</h3>
+                  <p>Training yourself to notice and name what’s happening right now, without immediately judging it, fixing it, or running from it.</p>
                   <ul>
-                      <li>People whose emotions move fast and hit hard — impulsivity, self-harm, substance use, all of it.</li>
-                      <li>Anyone stuck in black-and-white thinking, shame spirals, or the specific chaos of loving people badly.</li>
-                      <li>People who are done with "just breathe" advice and want tools that actually hold up when everything's on fire.</li>
+                    <li>Observing sensations without labelling them “good” or “bad.”</li>
+                    <li>Describe it as accurately as you can. “I notice sadness.”</li>
+                    <li>Participate in the current moment, even when everything in you wants to check out.</li>
                   </ul>
                 </div>
-                <div class="ry-prose">
-                  <p>The word <em>dialectical</em> means two opposite things can both be true at the same time. That sounds philosophical right up until you're mid-argument with yourself at 2am — and suddenly it's the most practical idea you've ever encountered. <strong>It loosens the grip of all-or-nothing thinking. And in that loosening, there's finally room to move.</strong></p>
-                </div>
-                <p class="ry-sources-note"><strong>Evidence snapshot:</strong> DBT has more randomized controlled trial support for emotion dysregulation and self-destructive behaviour than almost any other therapy in this space — reduced self-harm, fewer hospitalizations, measurably better functioning. It earns its reputation.</p>
-              </div>
-
-              <div class="col-12 col-lg-4 offset-lg-1">
-                <div class="ry-note" style="margin-top:0;">
-                  <span class="ry-note__label">Dialectical Examples</span>
-                  <p>Two statements that look like opposites — and both are true:</p>
-                  <ul class="ry-dialectics">
-                    <li class="ry-dialectic ry-reveal" data-reveal="up">
-                      <div class="ry-dialectic__pair">
-                        <p class="ry-dialectic__side"><em>I am doing the best I can</em></p>
-                        <span class="ry-dialectic__and">and</span>
-                        <p class="ry-dialectic__side"><em>I need to do better.</em></p>
-                      </div>
-                    </li>
-                    <li class="ry-dialectic ry-reveal" data-reveal="up">
-                      <div class="ry-dialectic__pair">
-                        <p class="ry-dialectic__side"><em>I accept myself as I am</em></p>
-                        <span class="ry-dialectic__and">and</span>
-                        <p class="ry-dialectic__side"><em>I have to change.</em></p>
-                      </div>
-                    </li>
-                  </ul>
-                </div>
-                <div class="ry-note">
-                  <span class="ry-note__label">CBT vs. DBT in practice</span>
+                <div class="skill">
+                  <h3>Distress tolerance</h3>
+                  <p>Getting through intense emotion without making the aftermath worse than it had to be.</p>
                   <ul>
-                      <li><strong>CBT:</strong> Identify thought → test it → reframe it.</li>
-                      <li><strong>DBT:</strong> Notice feeling or urge → stabilize body → act by values.</li>
+                    <li>Give yourself a break from an urge by getting absorbed in an activity.</li>
+                    <li>Practise radical acceptance. You can acknowledge what’s happening without approving of it.</li>
+                    <li>Learn the <a href="#tipp">TIPP skills</a> with someone who can help you use them safely.</li>
+                  </ul>
+                </div>
+                <div class="skill">
+                  <h3>Emotion regulation</h3>
+                  <p>Learning to recognize patterns early, before the wave is already over your head.</p>
+                  <ul>
+                    <li>Track what sets you off. Pay attention to sleep, food, stress and isolation.</li>
+                    <li>Build positive experiences deliberately, instead of waiting for them to happen.</li>
+                    <li>Try <a href="https://counseling.uoregon.edu/magic-opposite-action">opposite action</a> when the urge doesn’t fit the facts or acting on it would make things worse.</li>
+                  </ul>
+                </div>
+                <div class="skill">
+                  <h3>Interpersonal effectiveness</h3>
+                  <p>Assertiveness and empathy. For anyone who grew up learning that those two things couldn’t coexist, this module is quietly revolutionary.</p>
+                  <ul>
+                    <li><strong>DEAR MAN</strong> helps you ask for what you need or say no.</li>
+                    <li><strong>GIVE</strong> helps you look after the relationship while you do it.</li>
+                    <li><strong>FAST</strong> helps you hold on to your self-respect when the pressure to fold is real.</li>
                   </ul>
                 </div>
               </div>
+              <aside class="v3-aside" id="tipp">
+                <h3>A necessary caveat on TIPP</h3>
+                <p>The four skills are temperature, intense exercise, paced breathing and paired muscle relaxation. Very cold water and intense exercise can change your heart rate quickly. Check with a clinician before trying either, especially if you have a heart condition, take medication that slows your heart rate, have an eating disorder or react badly to cold. <a href="https://cge.tulane.edu/sites/default/files/TIPP%20skills.pdf">Read the safety note in Linehan’s handout (PDF).</a></p>
+                <p>If you’re using these skills to get through urges to hurt yourself, please bring someone qualified into that conversation. You shouldn’t have to figure this out alone.</p>
+              </aside>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+          </section>
 
-        <!-- ==================== THE PAINFUL MIDDLE ==================== -->
-        <section class="ry-split ry-split--reverse" id="painful-middle">
-          <div class="ry-split__media" style="background-image:url('images/webp/painful-middle.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> Wise Mind</span>
-            <h2 class="ry-eyebrow-h">The <strong>Painful Middle</strong></h2>
-            <p>The diagram on the left illustrates one of the most important ideas in DBT. On one side: <strong>Reason</strong> — facts, logic, rational thought. On the other: <strong>Emotion</strong> — feelings, urges, the raw unfiltered signal of being alive and currently overwhelmed.</p>
-            <p>In the middle lies what DBT calls <strong>Wise Mind</strong>. Which sounds serene. A little mountain-top-ish, honestly. In practice, it rarely feels that way — especially the first time you land there. It feels awkward, exposed, and frankly annoying. That's why I call it <em>the painful middle.</em></p>
-            <p>It's painful because getting there means acting against every instinct you have. Your nervous system is screaming for the relief of an extreme — fight, flee, freeze, fix, drink, disappear — and the middle path offers none of those exits. Not right away. It's the agony of the pause. The specific ache of holding still while every cell in your body is voting to run.</p>
-            <p>Lean too far into emotion and you're trading tomorrow for five minutes of relief. Lean too far into reason and you're suppressing something real — which doesn't disappear, it just waits. Sometimes with interest. The middle asks you to hold both at once: the emotional truth <em>and</em> the rational truth, in the same hands, at the same time. Nobody said it was going to be comfortable.</p>
-            <p>Here's what DBT taught me, and what I've found to actually be true: discomfort is not danger. It's data. It's your body registering that something is different this time — that you're staying present in the space where real change happens, instead of bolting from it the way you always have.</p>
-            <p>The painful middle isn't a flaw in the process. It <em>is</em> the process. It's where old reflexes meet new awareness — and where, if you can stand to stay long enough, something that actually resembles integration begins.</p>
-            <blockquote class="ry-pullquote"><strong>Wise Mind is not a calm place you stumble into. It's the painful middle where you choose to act differently.</strong></blockquote>
-          </div>
-        </section>
-
-        <!-- ==================== REAL-WORLD DIALECTICS ==================== -->
-        <section id="real-world-dialectics">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Holding Two Truths</span>
-                <h2 class="ry-eyebrow-h">Real-World <strong>Dialectics</strong></h2>
-                <div class="ry-prose">
-                  <p>Life doesn't do clean-cut. Addiction, trauma, and recovery especially don't — they're full of contradictions that refuse to resolve neatly. DBT doesn't try to iron them flat. It teaches you to hold two opposing truths at the same time without one cancelling the other out. That turns out to be harder than it sounds, and more useful than almost anything else I've learned.</p>
-                  <p>Think about politics — and I know, bear with me. People split into camps, each convinced their side holds the entire truth and the other side holds none of it. It's exhausting to watch and, if we're honest, embarrassing to participate in. Most issues contain a genuine thread of truth on both ends. The problem was never the difference of opinion. It's our near-total inability to tolerate complexity — and our even greater inability to admit when we're wrong. We'd rather be certain than accurate. That instinct costs us everywhere it shows up.</p>
-                  <p>Addiction and trauma create the exact same dynamic internally. Under enough stress, the mind defaults hard to either/or: <em>"I'm fine"</em> or <em>"I'm completely broken."</em> <em>"They're entirely to blame"</em> or <em>"It's all my fault."</em> No middle ground. No nuance. No room to breathe. DBT trains the both/and muscle — so that over time, your first instinct when faced with complexity isn't to collapse it into a side, but to stay with it long enough to actually respond well. That's a skill. And like every skill, it gets easier with repetition.</p>
-                </div>
-                <blockquote class="ry-pullquote"><strong>"I can hold both."</strong><br/> Four words. The quiet ones that separate emotional survival from emotional intelligence.</blockquote>
-                <ul class="ry-dialectics">
-                  <li class="ry-dialectic ry-reveal" data-reveal="up">
-                    <span class="ry-dialectic__topic">Recovery</span>
-                    <div class="ry-dialectic__pair">
-                      <p class="ry-dialectic__side">I'm proud of the progress I've made</p>
-                      <span class="ry-dialectic__and">and</span>
-                      <p class="ry-dialectic__side">I know I still have a long way to go.</p>
-                    </div>
-                  </li>
-                  <li class="ry-dialectic ry-reveal" data-reveal="up">
-                    <span class="ry-dialectic__topic">Relationships</span>
-                    <div class="ry-dialectic__pair">
-                      <p class="ry-dialectic__side">I can love someone deeply</p>
-                      <span class="ry-dialectic__and">and</span>
-                      <p class="ry-dialectic__side">recognize they are not healthy for me right now.</p>
-                    </div>
-                  </li>
-                  <li class="ry-dialectic ry-reveal" data-reveal="up">
-                    <span class="ry-dialectic__topic">Self-View</span>
-                    <div class="ry-dialectic__pair">
-                      <p class="ry-dialectic__side">I regret choices I've made</p>
-                      <span class="ry-dialectic__and">and</span>
-                      <p class="ry-dialectic__side">I refuse to let them define me forever.</p>
-                    </div>
-                  </li>
-                  <li class="ry-dialectic ry-reveal" data-reveal="up">
-                    <span class="ry-dialectic__topic">Healing Pace</span>
-                    <div class="ry-dialectic__pair">
-                      <p class="ry-dialectic__side">Growth can feel painfully slow</p>
-                      <span class="ry-dialectic__and">and</span>
-                      <p class="ry-dialectic__side">I'm still further ahead than I was yesterday.</p>
-                    </div>
-                  </li>
-                </ul>
-                <div class="ry-prose">
-                  <p>These truths don't compete — they coexist. The more you practise holding both, the lower the internal tension gets. The less black-and-white thinking runs the show. The more options open up that rigid certainty was quietly hiding from you. That's the dialectical move. That's where recovery stops being maintenance and starts becoming something else.</p>
-                </div>
+          <section id="my-experience" class="v3-wrap v3-section">
+            <div class="v3-grid v3-media">
+              <figure class="ry-figure" data-ry-zoom="images/webp/dbt-experience.webp" data-ry-zoom-alt="Orange light follows the nerves from the brain down one side of a blue silhouette." data-ry-zoom-label="Enlarge illustration">
+                <img src="images/webp/dbt-experience.webp" alt="Orange light follows the nerves from the brain down one side of a blue silhouette." width="1024" height="1024" loading="lazy">
+              </figure>
+              <div>
+                <div class="v3-kicker">My experience with DBT</div>
+                <h2>“This is a feeling, not a command.”</h2>
+                <p>In moments of panic or craving, I leaned hard on distress tolerance. Cold showers. Paced breathing. And my personal go-to, a couple of cold, wet cloths and a chair to lean back in.</p>
+                <p class="v3-punch">Despite what every workbook insists, splashing water on my face does absolutely nothing except make me wetter and angrier.</p>
+                <p>I had to adjust several of these skills before they did anything at all for my particular body. That’s not cheating. That’s the point.</p>
               </div>
             </div>
-          </div>
-        </section>
+            <div class="v3-narrow">
+              <p>When emotions spiralled, mindfulness gave me something I hadn’t had before. A small but real gap between the feeling and what I did with it. For someone who had spent years on autopilot, that gap was everything.</p>
+              <p>Over time, emotion regulation built something that actually resembled a foundation. Steadier sleep, more consistent routines, less ambient chaos.</p>
+              <p>And interpersonal effectiveness taught me how to stop swinging between total silence and complete detonation. I learned to speak up, ask for what I needed, and hold a boundary without spending three days apologizing for having one.</p>
+              <p><strong>For me, that last part was the hardest skill on the list.</strong></p>
+            </div>
+          </section>
 
-        <!-- ==================== WHY DBT MATTERS ==================== -->
-        <section class="ry-split" id="why-matters">
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> The Gap It Fills</span>
-            <h2 class="ry-eyebrow-h">Why DBT Matters <strong>in Recovery</strong></h2>
-            <p>Addiction and trauma don't just distort thoughts. They dysregulate the entire nervous system. We feel too much, too fast, too often — and most of us were never given the internal tools to slow any of it down. Logical reasoning alone cannot override a flooded body. You cannot think your way out of a hijacked amygdala. Doesn't matter how smart you are, how much you want it, or how many times you've tried.</p>
-            <p>That's the gap <strong>DBT</strong> was built to fill. It doesn't ask you to think your way out. It grounds the body first — so the mind has somewhere stable to land. It's not about control. It's about skilful survival through the worst of it, until genuine choice becomes possible again. That distinction matters more than it might sound.</p>
-            <p>What makes it particularly powerful in recovery is that it respects the biology of overwhelm rather than pathologizing it. It doesn't shame you for struggling to regulate. It starts from the position that your nervous system learned what it learned for real reasons — and then it gives you something better to work with. That's a meaningful shift from most of what gets handed to people in treatment settings.</p>
-            <p>Acceptance and change. The body and the mind. The instinct and the value. DBT holds all of it at once. That's not a small thing when everything in you has been pulling in opposite directions for years and nobody has ever handed you a way to hold it.</p>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/cbt-overwhelm.webp');"></div>
-        </section>
+          <section id="dbt-brain-body" style="background-image:url('images/webp/brain-dbt.webp')">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">The brain and body</div>
+              <h2>What changed in that gap?</h2>
+              <p>In a <a href="https://pubmed.ncbi.nlm.nih.gov/25038629/">small brain imaging study</a>, 11 people with borderline personality disorder looked at a series of pictures before and after a year of DBT. After treatment, their amygdala responded less strongly. The people who showed a bigger drop in response to repeated unpleasant images also reported more improvement in regulating their emotions.</p>
+              <p>Eleven people. That’s worth keeping in mind.</p>
+              <p>What I can tell you about my own nervous system is that I could feel the urge and still have a say in what happened next.</p>
+            </div>
+          </section>
 
-        <!-- ==================== THE FOUR CORE SKILLS ==================== -->
-        <section id="dbt-core-skills">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">The Four Core Skills of DBT</h2>
-                <div class="ry-prose">
-                  <p>Developed by Dr. Marsha Linehan, DBT is organized around four skill modules that work together as a system. Each one targets a different breakdown point: the inability to stay present, the inability to survive a crisis without making it worse, the inability to manage emotions before they take over, and the inability to communicate needs in ways that don't detonate the relationship. If more than one of those hit close to home — welcome. You're exactly where you need to be.</p>
-                </div>
+          <section id="dbt-vs-cbt" class="v3-wrap v3-section">
+            <div class="v3-narrow">
+              <div class="v3-kicker">DBT &amp; CBT</div>
+              <h2>Sisters, not rivals.</h2>
+              <p>Sometimes DBT gets stacked against CBT as though you have to pick a side. You don’t. DBT grew out of cognitive behavioural therapy. Here’s how I used the two.</p>
+            </div>
+            <div class="sentence">
+              <div><b>CBT</b>Catch the thought. Test it. Change it.</div>
+              <span>and</span>
+              <div><b>DBT</b>Feel the feeling. Ride it out. Choose differently.</div>
+            </div>
+            <div id="logic" class="v3-narrow">
+              <h3>I used to pride myself on being the logical one.</h3>
+              <p>Rational by nature, allergic to drama, always the one with the measured response. For most of my life I operated on the assumption that decisions were either logical or emotional — and if those were the options, logic was obviously the right call. Bulletproof. Irrefutable. Safe.</p>
+              <p>What I didn’t see, what took years to finally admit, was that most of my so-called logical decisions were made while I was emotionally compromised. I wasn’t choosing logic over emotion. I was using logic to dress emotion up in something more presentable and send it out into the world with clean hands.</p>
+              <p>Relationships were where this showed up most clearly. When someone hurt me, I didn’t explode. I reasoned.</p>
+              <p class="v3-quote v3-callout ry-reveal" data-reveal="up">“I can’t trust you, so I’m out.”</p>
+              <p>Calm. Measured. Airtight. Nobody could argue with it. Which was exactly the point.</p>
+              <p><strong>What I never said out loud was that I also wanted them to hurt.</strong> I wanted them to feel what I felt, without giving them anything they could use against me. So I picked up logic instead of anger. Different delivery. Same weapon. Clean hands. Loaded argument. And I walked away feeling righteous while quietly doing exactly what I’d told myself I wasn’t doing.</p>
+              <p>Those choices cost me. I ended relationships I didn’t actually want to end. Cut ties I still valued. Carried the aftermath of decisions I’d convinced myself were purely rational when they were anything but. The logic was real. The motivation behind it was something else entirely.</p>
+              <p>That’s where Wise Mind finally made sense to me. Both are always in the room. The work is learning to pause long enough so neither one gets to run the show uncontested.</p>
+              <p class="v3-punch">Back to the painful middle. Where the decisions you can actually live with get made.</p>
+            </div>
+          </section>
+
+          <section id="closing-remark" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">The last word</div>
+              <h2>CBT retrained my thoughts. <br>DBT kept me alive long enough to use them.</h2>
+              <div class="steps">
+                <div><h3>See it</h3><p>Name the thought. Name the feeling. Name the urge. You can’t work with what you haven’t acknowledged.</p></div>
+                <div><h3>Steady it</h3><p>Give your body a chance to settle. For me, sometimes that meant paced breathing. The problem could wait.</p></div>
+                <div><h3>Choose it</h3><p>Act on what matters to you. The choice doesn’t have to be perfect. It just has to be yours.</p></div>
+              </div>
+              <p class="v3-punch">It was the middle path between feeling everything and feeling nothing. And it turned out that path wasn’t weakness. It was the only direction that led anywhere worth going.</p>
+              <div class="paper-only notes">
+                <h3>Two truths, in my own words</h3>
+                <p>What can I accept about where I am today?</p>
+                <div></div><div></div>
+                <p>And what do I want to change?</p>
+                <div></div><div></div>
+                <p>What’s one thing I can do next that leaves room for both?</p>
+                <div></div><div></div>
               </div>
             </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11">
-                <ul class="ry-skills">
-                  <li class="ry-skill ry-reveal" data-reveal="up">
-                    <h3 class="ry-skill__name">Mindfulness</h3>
-                    <p class="ry-skill__body">Training yourself to notice and name what's happening right now — without immediately judging it, fixing it, or running from it. It builds the gap between stimulus and response that most people with trauma history never had.</p>
-                    <ul class="ry-skill__points">
-                      <li>Observing sensations without labelling them "good" or "bad."</li>
-                      <li>Describing experience accurately: "I notice sadness" — not "I am sadness."</li>
-                      <li>Participating fully in the current moment, even when everything in you wants to check out.</li>
-                    </ul>
-                    <p class="ry-skill__benefit"><strong>Proven benefit:</strong> Improves emotion regulation and reduces rumination (Linehan et al., 2015).</p>
-                  </li>
-                  <li class="ry-skill ry-reveal" data-reveal="up">
-                    <h3 class="ry-skill__name">Distress Tolerance</h3>
-                    <p class="ry-skill__body">Learning to survive intense emotion without reaching for something destructive. Not fixing the storm. Not pretending it isn't there. Getting through it without making the aftermath worse than it had to be.</p>
-                    <ul class="ry-skill__points">
-                      <li>Using <strong>TIPP</strong> (Temperature, Intense Exercise, Paced Breathing, Paired Muscle Relaxation) to physically reset the nervous system.</li>
-                      <li>Distracting with activities, contributions, comparisons, or sensations (ACCEPTS).</li>
-                      <li>Practising radical acceptance of what cannot be changed right now — which is not the same as approving of it.</li>
-                    </ul>
-                    <p class="ry-skill__benefit"><strong>Proven benefit:</strong> Shown to reduce self-harm and impulsive coping (Neacsiu et al., 2010).</p>
-                  </li>
-                  <li class="ry-skill ry-reveal" data-reveal="up">
-                    <h3 class="ry-skill__name">Emotion Regulation</h3>
-                    <p class="ry-skill__body">Understanding and managing emotions so they stop dictating behaviour. This module teaches you to recognize patterns early — before the wave is already over your head — and build the kind of resilience that doesn't depend on everything going well.</p>
-                    <ul class="ry-skill__points">
-                      <li>Tracking emotion triggers and vulnerability factors — sleep, nutrition, stress, isolation.</li>
-                      <li>Building positive experiences deliberately, rather than waiting for them to happen.</li>
-                      <li>Applying "opposite action" — doing the reverse of what the emotion is demanding, when that demand is going to cost you.</li>
-                    </ul>
-                    <p class="ry-skill__benefit"><strong>Proven benefit:</strong> Increases emotional stability and decreases relapse risk (Axelrod et al., 2011).</p>
-                  </li>
-                  <li class="ry-skill ry-reveal" data-reveal="up">
-                    <h3 class="ry-skill__name">Interpersonal Effectiveness</h3>
-                    <p class="ry-skill__body">Communicating needs and boundaries in a way that doesn't sacrifice either self-respect or the relationship to get there. Assertiveness and empathy — held together instead of traded off. For anyone who grew up learning that those two things couldn't coexist, this module is quietly revolutionary.</p>
-                    <ul class="ry-skill__points">
-                      <li>Using <strong>DEAR MAN</strong> to ask for what you need or say no — clearly, without apologizing for either.</li>
-                      <li>Applying <strong>GIVE</strong> skills to maintain the relationship through validation and genuine gentleness.</li>
-                      <li>Practising <strong>FAST</strong> to hold onto self-respect when the pressure to fold is real.</li>
-                    </ul>
-                    <p class="ry-skill__benefit"><strong>Proven benefit:</strong> Enhances relationship satisfaction and boundary-setting (Barnicot et al., 2019).</p>
-                  </li>
-                </ul>
+          </section>
+
+          <section id="sources">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Sources &amp; further reading</div>
+              <h2>Behind the skills</h2>
+              <details>
+                <summary>How DBT works</summary>
+                <p>The <a href="https://behavioraltech.org/dialectical-behavior-therapy-dbt/">Behavioral Tech Institute</a> explains the difference between learning a few skills and taking part in a full outpatient DBT programme. Standard DBT includes individual therapy, skills training, phone coaching and a consultation team for clinicians.</p>
+                <p id="ref-linehan-2015">Marsha Linehan’s <a href="https://www.guilford.com/books/DBT-Skills-Training-Manual/Marsha-Linehan/9781462556359">DBT Skills Training Manual</a> covers the four modules. Her <a href="https://www.uaf.edu/mentalhealth/dbt-group-handouts/Mindfulness%20Handout%203-3A.pdf">Wise Mind handout (PDF)</a> shows where reason and emotion overlap. “The painful middle” is my name for how that felt.</p>
+              </details>
+              <details>
+                <summary>Self-harm and borderline personality disorder</summary>
+                <p id="ref-linehan-1993"><a href="https://pubmed.ncbi.nlm.nih.gov/1845222/">Linehan et al. (1991)</a> published an early randomized trial of DBT in women with borderline personality disorder (BPD) and a history of repeated self-harm.</p>
+                <p id="ref-stoffers-2012">A <a href="https://www.cochrane.org/evidence/CD012955_psychological-therapies-people-borderline-personality-disorder">2020 Cochrane review</a> found that DBT may reduce self-harm and improve day-to-day functioning compared with usual care for BPD. The evidence for those comparisons was low certainty.</p>
+              </details>
+              <details>
+                <summary>Addiction and trauma</summary>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/10598211/">Linehan et al. (1999)</a> found greater reductions in drug use with DBT than with usual care in women with BPD and drug dependence. That finding is specific to the group studied.</p>
+                <p id="ref-harned-2012"><a href="https://pubmed.ncbi.nlm.nih.gov/24562087/">Harned et al. (2014)</a> tested adding prolonged exposure for PTSD to DBT in a pilot trial involving 26 women. Learning to get through a crisis and working directly on trauma memories are different parts of treatment.</p>
+              </details>
+              <details>
+                <summary>Emotion regulation and the brain</summary>
+                <p><a href="https://pubmed.ncbi.nlm.nih.gov/25038629/">Goodman et al. (2014)</a> compared 11 people with BPD receiving DBT with 11 healthy volunteers. The study looked at how the brain responded to pictures. It couldn’t isolate the effects of any one skill.</p>
+              </details>
+              <div class="v3-actions v3-screen">
+                <a href="assets/website-pdfs/DBT.pdf" download="DBT-Recover-You.pdf" data-fathom-event="download-pdf-dbt">Download the guide (PDF) ↓</a>
+                <button type="button" data-v3-print hidden>Print or save this article</button>
               </div>
             </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <div class="ry-prose">
-                  <p>Together these four modules don't erase emotion. They give you the capacity to carry it without being flattened by it. The long-term outcomes are well-documented: better emotional control, stronger relationships, and a quality of life that stops being entirely determined by the worst thing that ever happened to you.</p>
-                </div>
-              </div>
+          </section>
+          <section id="where-next" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Up next &nbsp; / &nbsp; Therapeutic models</div>
+              <h2><a class="ry-reveal" data-reveal="up" href="life-traps">Your Life Traps <span aria-hidden="true">→</span></a></h2>
+              <p>The 11 schema patterns that silently run your behaviour from the background.</p>
+              <div class="v3-actions"><a href="better-model-of-care">More Than Managed</a><a href="role-of-therapy">Make Therapy Work</a><a href="connection">Connection Is Medicine</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
             </div>
-          </div>
-        </section>
-
-        <!-- ==================== MY EXPERIENCE ==================== -->
-        <section class="ry-split ry-split--reverse" id="my-experience">
-          <div class="ry-split__media" style="background-image:url('images/webp/dbt-experience.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> Lived Experience</span>
-            <h2 class="ry-eyebrow-h">My Experience <strong>With DBT</strong></h2>
-            <p>Where CBT taught me to catch distorted thoughts, DBT gave me survival skills for when my nervous system went nuclear. It met me where logic couldn't — when reasoning had already left the building and my body had declared a state of emergency without consulting me.</p>
-            <p>DBT is what I reach for when I'm pushed past my limit. When something happens and my emotions spool so tight that if you handed me a CBT worksheet, I'd throw the pen across the room before I got to the first box. These are the tools that bring me back from the edge — not by solving the problem, but by calming my body enough that logic can re-enter the room. In DBT terms: lowering allostatic load. Resetting the stress baseline so my nervous system stops running at full tilt and starts functioning like it belongs to an adult.</p>
-            <p>In moments of panic or craving, I leaned hard on distress tolerance. Cold showers. Paced breathing. And my personal go-to: soaking a couple of cloths in cold water, leaning back in a chair, and draping them over my face with my nose exposed. Despite what every workbook insists, splashing water on my face does absolutely nothing except make me wetter and angrier. This method actually works. That's the thing about DBT skills — they're not one-size-fits-all, and the workbook version is just a starting point. Adjust until it works for your body. That's not cheating. That's the point.</p>
-            <p>When emotions spiraled, mindfulness gave me something I hadn't had before: a small but real gap between the feeling and what I did with it. "This is a feeling, not a command." It didn't erase anything — it just gave me enough space to witness what was happening instead of obeying it automatically. For someone who had spent years on autopilot, that gap was everything.</p>
-            <p>Over time, emotion regulation built something that actually resembled a foundation — steadier sleep, more consistent routines, less ambient chaos. And interpersonal effectiveness taught me how to stop swinging between total silence and complete detonation. I learned to speak up, ask for what I needed, and hold a boundary without spending three days apologizing for having one. For me, that last part was the hardest skill on the list.</p>
-            <p>The longer I worked with it, the more I understood what DBT actually was. Not just coping. Not just crisis management. It was the middle path between feeling everything and feeling nothing — and it turned out that path wasn't weakness. It was the only direction that led anywhere worth going.</p>
-          </div>
-        </section>
-
-        <!-- ==================== THE BRAIN AND BODY ==================== -->
-        <section class="ry-diptych-section" id="dbt-brain-body">
-          <div class="ry-diptych-section__bg" style="background-image:url('images/webp/brain-dbt.webp');"></div>
-          <div class="ry-diptych-section__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <h2 class="ry-band-title" style="margin-bottom:24px;"><span class="ry-slash">//</span> Why DBT Works: <strong>The Brain and Body</strong></h2>
-                <div class="ry-prose">
-                  <p>DBT is more than a coping toolkit. It's a direct intervention in the stress systems that trauma and addiction keep permanently jammed on high. Every skill is quietly doing something neurological — teaching the brain and body, through repetition, to stop treating every difficult emotion like an incoming threat that requires immediate action.</p>
-                </div>
-                <div class="ry-spec-grid">
-                  <div class="ry-spec-card ry-reveal" data-reveal="up">
-                    <span class="ry-spec-card__name">Amygdala</span>
-                    <span class="ry-spec-card__role">Fear & Threat Centre</span>
-                    <div class="ry-prose ry-spec-card__body"><p>Trauma makes this region hypersensitive — scanning constantly for danger that may no longer exist, firing on things that don't warrant it, and doing so faster than conscious thought can intervene. DBT skills like <strong>mindfulness</strong> and <strong>distress tolerance</strong> help quiet it down over time, teaching the body the difference between intensity and actual danger. Those are not the same thing, even when they feel identical.</p></div>
-                  </div>
-                  <div class="ry-spec-card ry-reveal" data-reveal="up">
-                    <span class="ry-spec-card__name">HPA Axis</span>
-                    <span class="ry-spec-card__role">Stress Response</span>
-                    <div class="ry-prose ry-spec-card__body"><p>Chronic trauma keeps cortisol and adrenaline circulating long after the original threat has passed. The body stays primed for a fight that ended years ago. Techniques like <strong>grounding</strong>, <strong>paced breathing</strong>, and <strong>STOP</strong> interrupt that cycle and begin to lower the cumulative physiological cost of living in a nervous system that never got the all-clear signal.</p></div>
-                  </div>
-                  <div class="ry-spec-card ry-reveal" data-reveal="up">
-                    <span class="ry-spec-card__name">Autonomic Nervous System</span>
-                    <div class="ry-prose ry-spec-card__body"><p>Many trauma survivors spend their lives bouncing between <strong>fight/flight</strong> (hyperarousal) and <strong>shutdown</strong> (hypoarousal) with almost nothing in between. DBT builds the capacity to return to balance — rather than getting stuck at either extreme and spending years assuming that's just who you are.</p></div>
-                  </div>
-                  <div class="ry-spec-card ry-reveal" data-reveal="up">
-                    <span class="ry-spec-card__name">Prefrontal Cortex</span>
-                    <span class="ry-spec-card__role">Impulse Control</span>
-                    <div class="ry-prose ry-spec-card__body"><p>Every time you feel the urge and don't act on it impulsively, you strengthen the neural pathways that make that choice slightly more available next time. The repetition compounds. The wiring actually changes. That's not a metaphor or a motivational poster. That's neuroscience.</p></div>
-                  </div>
-                </div>
-                <div class="ry-callout ry-callout--red">
-                  <span class="ry-callout__eyebrow">Bottom Line</span>
-                  <p>DBT doesn't just change behaviour. It retrains the nervous system to stop treating every feeling like an emergency requiring immediate and often destructive action. The skills are the repetitions. The repetitions are the rewiring.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== DBT AND CBT ==================== -->
-        <section id="dbt-vs-cbt">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> Two Toolkits</span>
-                <h2 class="ry-eyebrow-h">DBT vs CBT: <strong>Sisters, Not Rivals</strong></h2>
-                <div class="ry-prose">
-                  <p>Sometimes DBT gets stacked against CBT as though you have to pick a side. You don't. They're not competitors — they're companions, each reaching the places the other can't quite get to on its own.</p>
-                </div>
-
-                <!-- the same component as the dialectics above: this is the
-                     page's own claim about these two therapies, and the
-                     layout should not quietly rank them -->
-                <ul class="ry-dialectics">
-                  <li class="ry-dialectic">
-                    <div class="ry-dialectic__pair">
-                      <p class="ry-dialectic__side"><strong>CBT says:</strong> Catch the thought. Test it. Change it.</p>
-                      <span class="ry-dialectic__and">and</span>
-                      <p class="ry-dialectic__side"><strong>DBT says:</strong> Feel the feeling. Ride it out. Choose differently.</p>
-                    </div>
-                  </li>
-                </ul>
-
-                <blockquote class="ry-pullquote"><strong>It's not this or that. It's this <em>and</em> that.</strong></blockquote>
-                <div class="ry-prose">
-                  <p>I used to pride myself on being the logical one. Rational by nature, allergic to drama, always the one with the measured response. For most of my life I operated on the assumption that decisions were either logical or emotional — and if those were the options, logic was obviously the right call. Bulletproof. Irrefutable. Safe.</p>
-                  <p>What I didn't see — what took years to finally admit — was that most of my so-called logical decisions were made while I was emotionally compromised. I wasn't choosing logic over emotion. I was using logic to dress emotion up in something more presentable and send it out into the world with clean hands.</p>
-                </div>
-                <div class="ry-note">
-                  <span class="ry-note__label">Where it showed up</span>
-                  <p>Relationships were where this showed up most clearly. When someone hurt me, I didn't explode. I reasoned. "I can't trust you, so I'm out." Calm. Measured. Airtight. Nobody could argue with it — which was exactly the point. What I never said out loud was that I also wanted them to hurt. I wanted them to feel what I felt, without giving them anything they could use against me. So I picked up logic instead of anger. Different delivery. Same weapon. Clean hands. Loaded argument. And I walked away feeling righteous while quietly doing exactly what I'd told myself I wasn't doing.</p>
-                </div>
-                <div class="ry-prose">
-                  <p>Those choices cost me. I ended relationships I didn't actually want to end. Cut ties I still valued. Carried the aftermath of decisions I'd convinced myself were purely rational when they were anything but. What I called reason was reason that had been quietly commandeered by emotions I hadn't been willing to acknowledge. The logic was real. The motivation behind it was something else entirely.</p>
-                  <p>That's where <strong>Wise Mind</strong> finally made sense to me. It's not about choosing logic over emotion. It's about recognizing that both are always in the room — always influencing, always shaping — and that the work is learning to pause long enough so neither one gets to run the show uncontested. Back to the painful middle. Where the decisions you can actually live with get made.</p>
-                </div>
-                <div class="ry-callout ry-callout--red">
-                  <span class="ry-callout__eyebrow">Unified Approach</span>
-                  <p>Together, CBT and DBT cover both fronts: the mind's distortions and the body's overreactions. In recovery you rarely need to choose between them. You need both, working the same problem from different angles — until the angles start to feel less like opposites and more like the same direction.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== CLOSING REMARK ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="closing-remark">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> The Last Word</span>
-                <h2 class="ry-eyebrow-h">Closing <strong>Remark</strong></h2>
-                <div class="ry-prose">
-                  <p>CBT retrained my thoughts. DBT kept me alive long enough to use them. In recovery, knowing what's distorted isn't enough — you need tools that keep you upright while you're still in the middle of figuring everything out. These two do that. Together. From different angles. And between them, they cover most of the ground that a flooded, exhausted nervous system needs covered.</p>
-                </div>
-                <div class="ry-spec-grid">
-                  <div class="ry-spec-card ry-reveal" data-reveal="up">
-                    <span class="ry-spec-card__name">See It</span>
-                    <div class="ry-prose ry-spec-card__body"><p>Name the thought. Name the feeling. Name the urge. You can't work with what you haven't acknowledged. Awareness is the off-ramp — and it's always the first move.</p></div>
-                  </div>
-                  <div class="ry-spec-card ry-reveal" data-reveal="up">
-                    <span class="ry-spec-card__name">Steady It</span>
-                    <div class="ry-prose ry-spec-card__body"><p>Ground the body before you try to reason with the mind. Paced breathing, TIPP, cold water, whatever actually works for you. The mind needs somewhere stable to land before it can do anything useful.</p></div>
-                  </div>
-                  <div class="ry-spec-card ry-reveal" data-reveal="up">
-                    <span class="ry-spec-card__name">Choose It</span>
-                    <div class="ry-prose ry-spec-card__body"><p>Act by values, not by reflex. The choice doesn't have to be perfect — it just has to be yours. Small decisions made deliberately compound into something that eventually starts to look like a life.</p></div>
-                  </div>
-                </div>
-                <div class="ry-prose">
-                  <p>DBT gave me those tools. Not the ability to stop feeling — I've come to believe that was never the goal anyway. The capacity to carry the weight of my emotions without being flattened by them. And in that space — that hard-won, uncomfortable, sometimes excruciating middle ground — enough room to finally start the actual work of rebuilding.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="life-traps">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">Your Life Traps</div>
-                    <p>The 11 schema patterns that silently run your behaviour from the background.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="better-model-of-care">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">More Than Managed</div>
-                    <p>Why stabilizing symptoms isn't healing — and what trauma-aware care must add.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="role-of-therapy">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Make Therapy Work</div>
-                    <p>How to find the right fit and get the most from the therapeutic process.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="connection">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Connection Is Medicine</div>
-                    <p>The Harvard data: human connection is the cornerstone of lasting recovery.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-linehan-1993">Linehan, M. M. (1993). <strong>Cognitive-Behavioral Treatment of Borderline Personality Disorder.</strong> Guilford Press. Also: Linehan, M. M., et al. (1991). <strong>Cognitive-behavioral treatment of chronically parasuicidal borderline patients.</strong> <em>Archives of General Psychiatry, 48</em>(12), 1060–1064. Linehan's foundational text established DBT's theoretical framework — the biosocial model, the dialectical philosophy, and the four skill modules — alongside the first RCT demonstrating significantly fewer suicide attempts, hospitalizations, and treatment dropout compared to treatment as usual. The clinical and philosophical origin point for everything this page describes. <a href="https://www.goodreads.com/book/show/421520.Cognitive_Behavioral_Treatment_of_Borderline_Personality_Disorder" rel="noopener" target="_blank">View on Goodreads</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/1845222/" rel="noopener" target="_blank">View 1991 RCT on PubMed</a></li>
-                  <li id="ref-stoffers-2012">Stoffers-Winterling, J. M., et al. (2012). <strong>Psychological therapies for people with borderline personality disorder.</strong> <em>Cochrane Database of Systematic Reviews, 8</em>, CD005652. Cochrane systematic review — the gold standard of clinical evidence synthesis — finding that DBT had the strongest evidence base among psychological therapies for BPD symptoms, including self-harm, suicidality, and hospitalizations, superior to treatment as usual across multiple trials. Directly substantiates the claim that DBT has more RCT support for emotion dysregulation and self-destructive behavior than almost any other therapy in this space. <a href="https://pubmed.ncbi.nlm.nih.gov/22895952/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-linehan-2015">Linehan, M. M. (2015). <strong>DBT Skills Training Manual</strong> (2nd ed.). Guilford Press. The comprehensive skills reference covering all four DBT modules — mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness — providing the clinical and practical detail behind the skills this page introduces. <a href="https://www.goodreads.com/book/show/21413263-dbt-skills-training" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-harned-2012">Harned, M. S., et al. (2012). <strong>Treating PTSD in suicidal and self-injuring women with borderline personality disorder: development and preliminary evaluation of a DBT prolonged exposure protocol.</strong> <em>Behaviour Research and Therapy, 50</em>(6), 381–386. Documents the development of DBT PE — integrating prolonged exposure for PTSD into the DBT framework — establishing that DBT can be extended beyond stabilization to address underlying trauma, directly relevant to this page's recovery context. <a href="https://pubmed.ncbi.nlm.nih.gov/22503959/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-vdk-2014">Van der Kolk, B. A. (2014). <strong>The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma.</strong> Viking. Provides the neurobiological grounding for why DBT's emphasis on distress tolerance and nervous system regulation matters for trauma survivors — explaining how the skills this page describes correspond to measurable changes in the brain's threat-detection and emotional regulation systems. <a href="https://www.goodreads.com/book/show/18693771-the-body-keeps-the-score" rel="noopener" target="_blank">View on Goodreads</a></li>
-                </ol>
-                <p class="ry-sources-note">These sources span DBT's clinical origins, its Cochrane-level evidence base, and its application to trauma and addiction recovery. They are for educational context, not medical advice.</p>
-              </div>
-            </div>
-          </div>
-        </section>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -708,8 +672,9 @@
           </div></div>
         </section>
 
-        <script src="assets/js/ry-ash.js"></script>
+        <script src="assets/js/ry-hero-particles.js"></script>
         <script src="assets/js/ry-reveal.js"></script>
+        <script src="assets/js/ry-zoom.js"></script>
 
         <!-- ============================= -->
         <!-- FOOTER -->
@@ -803,153 +768,98 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
+    // A few points of light at the edges of the paired statements, synced to the hero control.
+    (() => {
+      const section = document.getElementById('real-world-dialectics');
+      const canvas = section.querySelector('.room-light');
+      const ctx = canvas.getContext('2d');
+      if (!ctx || !window.IntersectionObserver || !window.ResizeObserver) return;
+      const toggle = section.querySelector('.ry-hero-particles-toggle');
+      const gallery = document.querySelector('#page-hero .ry-hero-particles-toggle');
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      let w, h, margin, motes = [], visible = false, paused = false;
+      let frame = 0, last = 0, time = 0;
 
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
+      const lights = ['205,219,238','255,112,107'].map(rgb => {
+        const sprite = document.createElement('canvas');
+        sprite.width = sprite.height = 48;
+        const pen = sprite.getContext('2d');
+        const glow = pen.createRadialGradient(24,24,0,24,24,24);
+        for (const [stop,alpha] of [[0,1],[.15,.94],[.28,.42],[.5,.12],[1,0]]) {
+          glow.addColorStop(stop, 'rgba(' + rgb + ',' + alpha + ')');
         }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+        pen.fillStyle = glow;
+        pen.fillRect(0,0,48,48);
+        return sprite;
       });
-    })();
-  </script>
 
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
+      function draw() {
+        ctx.clearRect(0,0,w,h);
+        for (const p of motes) {
+          const y = ((p.y * h - time * p.speed) % h + h) % h;
+          const x = p.x * w + 13 * Math.sin(time * .45 + p.phase);
+          const edge = Math.min(x,w-x);
+          const fade = Math.max(0,Math.min(1,edge/12,y/60,(h-y)/60));
+          const side = Math.max(0,Math.min(1,(margin + 30 - edge) / Math.min(90,margin+18)));
+          const flicker = .78 + .22 * Math.sin(time * .8 + p.phase);
+          ctx.globalAlpha = fade * flicker * (.13 + .8 * side) * p.alpha;
+          ctx.drawImage(p.light,x-p.r,y-p.r,2*p.r,2*p.r);
         }
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
 
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
+      function tick(now) {
+        if (!last || now-last >= 32) {
+          if (last) time += Math.min(.08,(now-last)/1000);
+          last = now;
+          draw();
+        }
+        frame = requestAnimationFrame(tick);
+      }
 
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
+      function sync() {
+        toggle.hidden = reduced.matches;
+        toggle.textContent = paused ? 'Resume animation' : 'Pause animation';
+        if (frame) cancelAnimationFrame(frame);
+        frame = last = 0;
+        if (reduced.matches) ctx.clearRect(0,0,w,h);
+        else if (visible && !paused && !document.hidden && motes.length) frame = requestAnimationFrame(tick);
+      }
+
+      function resize() {
+        w = section.clientWidth;
+        h = section.clientHeight;
+        if (!w || !h || reduced.matches) return sync();
+        margin = (w - section.querySelector('.v3-wrap').clientWidth) / 2;
+        const dpr = Math.min(devicePixelRatio || 1,1.6,Math.sqrt(3400000/(w*h)));
+        canvas.width = Math.round(w*dpr);
+        canvas.height = Math.round(h*dpr);
+        ctx.setTransform(dpr,0,0,dpr,0,0);
+        const count = Math.min(185,Math.max(48,Math.round(w*h/8300)));
+        motes.length = Math.min(count,motes.length);
+        while (motes.length < count) {
+          const near = Math.random(), soft = Math.random() < .14;
+          const edge = Math.random() * (margin + 12) / w;
+          motes.push({
+            x: Math.random() < .55 ? Math.random() : Math.random() < .5 ? edge : 1-edge,
+            y: Math.random(), phase: Math.random()*Math.PI*2, speed: 5 + near*12,
+            r: (2.4 + near*near*4.8) * (soft ? 1.9 : 1),
+            alpha: (.52 + near*.4) * (soft ? .28 : 1),
+            light: lights[Math.random() < .7 ? 0 : 1]
+          });
+        }
+        draw();
+        sync();
+      }
+
+      gallery.addEventListener('click', () => { paused = !paused; sync(); });
+      toggle.addEventListener('click', () => gallery.click());
+      document.addEventListener('visibilitychange',sync);
+      reduced.addEventListener('change',resize);
+      new ResizeObserver(resize).observe(section);
+      new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(section);
+      resize();
     })();
   </script>
 

@@ -13,24 +13,24 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>Identity Beyond Addiction: Rebuilding Your Core Values | Recover-You</title>
+  <title>Who Are You, Really? | Identity, Values and Beliefs | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="Addiction is not an identity. Discover a structured, values-based framework to analyze your assumptions, challenge old beliefs, and build a self-directed life.">
+  <meta name="description" content="Austan Sloan on getting sober, figuring out who he was underneath the labels, and finding his values in the moments he couldn’t let go of.">
   <meta name="keywords" content="identity in recovery, values and beliefs, rebuilding identity after addiction, trauma-born values, self-trust, self-efficacy, integration">
 
-  <meta property="og:title" content="Identity Beyond Addiction: Who Are You Without the Labels?">
-  <meta property="og:description" content="Recovery isn&rsquo;t just about stopping a behavior&mdash;it&rsquo;s about starting a life. Use this practical framework to define your values and reclaim your identity.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:title" content="Who Are You, Really? | Identity, Values and Beliefs | Recover-You">
+  <meta property="og:description" content="Austan Sloan on getting sober, figuring out who he was underneath the labels, and finding his values in the moments he couldn’t let go of.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/identity-hero.webp">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/identity-values-and-beliefs">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Identity, Values &amp; Beliefs | Recover-You">
-  <meta name="twitter:description" content="The system taught me how to stop drinking. It didn&rsquo;t teach me how to stop disappearing.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:title" content="Who Are You, Really? | Identity, Values and Beliefs | Recover-You">
+  <meta name="twitter:description" content="Austan Sloan on getting sober, figuring out who he was underneath the labels, and finding his values in the moments he couldn’t let go of.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/identity-hero.webp">
 
   <link rel="canonical" href="https://recover-you.ca/identity-values-and-beliefs">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,16 +59,181 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Identity page layer (beliefs/values, signals, framework, chain) -->
-  <link href="assets/css/ry-ivb.css" rel="stylesheet">
+  <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    @media screen {
+      .identity { --gold:#efbd87; --v3-columns: .92fr 1.08fr }
+      .identity [tabindex="-1"]:focus { outline:none }
+      .identity [hidden] { display:none!important }
+      .identity .v3-hero { --v3-title-size:min(8.6vw,122px); --v3-mobile-title:16vw; position:relative; overflow:hidden; background:#080a0b; min-height:clamp(590px,50vw,810px) }
+      .identity .v3-hero .ry-page-hero__bg { position:absolute; inset:52% -4% auto auto; width:min(65vw,1200px); height:auto; aspect-ratio:3/2; background:center/cover no-repeat; transform:translateY(-50%); mask-image:linear-gradient(90deg,transparent 3%,#000 23%),linear-gradient(transparent,#000 13% 79%,transparent); mask-composite:intersect }
+      .identity .v3-hero .v3-wrap { position:relative; z-index:2 }
+      .identity .v3-deck { max-width:44%; text-wrap:balance }
+      .identity .v3-links { width:fit-content; gap:12px 22px }
+      .identity .v3-lead { margin-bottom:1em }
+      .identity .v3-punch,.identity .v3-quote { text-wrap:pretty }
+      .identity p a { font-size:inherit }
+      .identity #integration { position:relative; isolation:isolate; background:radial-gradient(ellipse 41% 90% at 0 36%,#a7502926,transparent),radial-gradient(ellipse 35% 70% at 100% 72%,#d7a54116,transparent),#121315 }
+      .identity .room-light { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none }
+      .identity #integration .ry-hero-particles-toggle { bottom:16px; right:clamp(72px,7vw,96px); top:auto }
+      .identity #integration .v3-wrap { padding-bottom:max(78px,7vw) }
+      .identity #where-next h2 a { font:inherit; text-decoration:none; letter-spacing:inherit; display:inline-block }
+      .identity #where-next h2 span { color:var(--accent) }
+    }
+    @media screen and (max-width:1100px) {
+      .identity .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:9px }
+      .identity .v3-links a { justify-content:center }
+      .identity .v3-links a:not(:first-child) { background:#212124; border-radius:3px }
+      .identity .v3-hero .v3-kicker span { display:block; margin:3px 0 0; border:none; padding:0 }
+    }
+    @media screen and (max-width:800px) {
+      .identity .v3-hero .ry-page-hero__bg { width:74vw; right:-8%; top:48% }
+    }
+    @media screen and (max-width:600px) {
+      .identity .v3-hero { min-height:0; padding:calc(62vw + 54px) 0 78px }
+      .identity .v3-hero .ry-page-hero__bg { width:108vw; right:-4%; top:48px; transform:none; mask-image:linear-gradient(transparent,#000 16% 73%,transparent) }
+      .identity .v3-links { width:100% }
+      .identity .v3-deck { max-width:100% }
+      .identity .v3-hero .v3-kicker { font-size:10px; letter-spacing:.1em }
+      .identity .v3-hero .v3-kicker span { display:block; margin-top:3px }
+    }
+    @media print {
+      @page { margin:.6in .7in }
+      .identity #where-next,.identity .v3-actions,.identity .v3-hero .v3-kicker span,.identity br { display:none!important }
+      .identity .v3-section,.identity .v3-hero,.identity #why,.identity details[open] { min-height:0; padding:0!important }
+      .identity .v3-narrow { max-width:none }
+      .identity h1 { font:bold 26pt/1.1 Arial,sans-serif; text-transform:none }
+      .identity h2 { font:bold 18pt/1.2 Arial,sans-serif; margin:14pt 0 7pt }
+      .identity h3,.identity .v3-punch,.identity .v3-quote { font:bold 13pt/1.25 Arial,sans-serif; margin:9pt 0 }
+      .identity p,.identity details p,.identity p a,.identity .v3-lead,.identity li { font:11pt/1.29 Arial,sans-serif; margin:0 0 6pt }
+      .identity .v3-kicker { margin:12pt 0 4pt; break-after:avoid }
+      
+      .identity a { text-decoration-color:#666; text-underline-offset:2px }
+    }
+    @media screen {
+      .identity { --gold:#f1c589; --fine:#ffffff30; --v3-columns:1fr 1fr; --sage:#aaced0 }
+      .identity .v3-hero { --v3-title-size:min(8.8vw,123px); --v3-mobile-title:16.9vw; background:#090b0c }
+      .identity .v3-hero .ry-page-hero__bg { width:min(68vw,1270px); top:53%; right:-9%; mask-image:linear-gradient(90deg,transparent 4%,#000 34%),linear-gradient(transparent,#000 9% 74%,transparent) }
+      .identity h1 em { font-size:1.14em }
+      .identity .v3-hero h1,.identity .v3-deck { text-shadow:0 3px 16px #0007 }
+      .identity .v3-deck { max-width:min(470px,45%) }
+      .identity .ry-figure { margin:auto; width:100%; max-width:560px }
+      .identity .ry-figure img { border-radius:5px }
+      .identity .ry-zoom-btn { position:static; margin-top:12px }
+      .identity #flawed-foundation { background:#11110f }
+      .identity #flawed-foundation img { mask-image:linear-gradient(90deg,transparent,#000 9% 90%,transparent) }
+      .identity #flawed-foundation .ry-figure,.identity #vague-values .ry-figure { grid-area:1/1 }
+      .identity .after-art,.identity .father { padding-top:45px; margin-top:52px; border-top:1px solid var(--fine) }
+      .identity .pair { display:grid; grid-template-columns:1fr 1fr; gap:4%; margin:42px auto 52px }
+      .identity .pair>div { padding:30px clamp(22px,3vw,42px) 34px; border-top:2px solid var(--sage); background:linear-gradient(165deg,#192526,#101315) }
+      .identity .pair>div+div { border-color:var(--gold); background:linear-gradient(165deg,#2d241b,#151415) }
+      .identity .pair h3 { margin:0 0 18px; font-size:clamp(24px,2.25vw,31px) }
+      .identity #beliefs-values h3,.identity .pair .v3-kicker { color:var(--sage) }
+      .identity #beliefs-values .pair>div+div h3,.identity .pair>div+div .v3-kicker { color:var(--gold) }
+      .identity #pain-blueprint { background:#0f1516 }
+      .identity .signals { max-width:820px; margin:50px auto; border-top:1px solid #c4e8de3b }
+      .identity .signals>div { display:grid; grid-template-columns:34% 1fr; align-items:center; padding:20px 0; gap:16px; border-bottom:1px solid #c4e8de3b }
+      .identity .signals dt { display:flex; align-items:center; gap:18px; font:600 clamp(22px,2vw,26px)/1.3 Poppins,Arial,sans-serif; color:var(--gold); letter-spacing:-.02em; position:relative }
+      .identity .signals dt::before { content:""; height:1px; background:#b88956; flex:1; order:1 }
+      .identity .signals dt::after { content:""; width:8px; height:8px; border:solid #e0b078; border-width:1px 1px 0 0; transform:rotate(45deg); position:absolute; right:1px }
+      .identity .signals dd { margin:0 }
+      .identity #framework { display:grid; grid-template-columns:.76fr 1fr; gap:38px 9%; align-items:start }
+      .identity #framework .v3-actions { gap:16px 24px }
+      .identity #framework button { margin:0; font:700 16px/1.5 Lato,Arial,sans-serif; color:#fff }
+      .identity #print-steps { padding:12px 19px; background:#bf161d; border:0; border-radius:3px }
+      .identity #print-steps:hover { background:#9f1015 }
+      .identity .steps { counter-reset:method; list-style:none; padding:0; margin:0; grid-area:1/2/3/3 }
+      .identity .steps li { counter-increment:method; padding:24px 0 23px 64px; position:relative; border-top:1px solid var(--fine); margin:0 }
+      .identity .steps li::before { content:counter(method,decimal-leading-zero); font:400 43px/1 'Bebas Neue',Impact,sans-serif; color:var(--gold); position:absolute; left:0; top:22px }
+      .identity .steps h3 { margin-bottom:10px }
+      .identity .steps p { font-size:17px }
+      .identity .method-end { align-self:start; color:#dedada; font-size:18px }
+      .identity #framework { grid-template-rows:auto 1fr }
+      .identity #trauma-born { background:#141416 }
+      .identity #trauma-born h2 { max-width:940px }
+      .identity .origin { max-width:780px }
+      .identity .pair .v3-kicker { margin-bottom:12px }
+      .identity #trauma-born .pair>div { background:linear-gradient(145deg,#223030,#191b1c) }
+      .identity #trauma-born .pair>div+div { background:linear-gradient(145deg,#30251c,#1d1b18) }
+      .identity #self-trust { background:radial-gradient(ellipse at 80% 15%,#60451c31,transparent 43%),#131210 }
+      .identity .father { margin-bottom:40px; padding-bottom:40px; border-bottom:1px solid var(--fine) }
+      .identity .father .v3-quote,.identity #integration .v3-quote em,.identity #integration .v3-punch strong { color:var(--gold) }
+      .identity #integration { background:radial-gradient(ellipse at 0% 38%,#24393d66,transparent 44%),radial-gradient(ellipse at 99% 60%,#62370f40,transparent 46%),#080a0b }
+      .identity .chain { display:grid; grid-template-columns:repeat(3,1fr); list-style:none; padding:0; margin:44px 0 56px }
+      .identity .chain li { position:relative; padding:24px 0; font:600 clamp(20px,2.1vw,29px)/1.3 Poppins,Arial,sans-serif; letter-spacing:-.03em; color:#c4c3c4; border-block:1px solid var(--fine); margin:0 }
+      .identity .chain strong { display:block; font-weight:600; color:var(--gold) }
+      .identity .chain li+li { padding-left:10% }
+      .identity .chain li:not(:last-child)::after { content:"→"; position:absolute; font:400 34px/1 Lato,Arial,sans-serif; color:var(--gold); right:6%; top:calc(50% - 17px) }
+    }
+    .identity .sheet-head { display:none }
+    @media screen and (max-width:1100px) {
+      .identity .v3-hero .ry-page-hero__bg { width:74vw; right:-12% }
+      .identity #framework { column-gap:6% }
+      .identity .chain li+li { padding-left:6% }
+      .identity .chain li:not(:last-child)::after { right:2% }
+    }
+    @media screen and (max-width:800px) {
+      .identity .v3-section { padding-block:76px }
+      .identity #framework,.identity .pair { display:block }
+      .identity .pair>div+div,.identity .method-end { margin-top:22px }
+      .identity .steps { margin-top:32px }
+      .identity .ry-figure { margin:0 auto }
+      .identity #vague-values .ry-figure { grid-area:auto }
+      .identity .after-art,.identity .father { margin-top:32px; padding-top:32px }
+      .identity .chain { display:block; margin:28px 0 36px }
+      .identity .chain li,.identity .chain li+li { padding:15px 0; border-bottom:none }
+      .identity .chain li:last-child { border-bottom:1px solid var(--fine) }
+      .identity .chain strong { display:inline }
+      .identity .chain li:not(:last-child)::after { content:"↓"; right:0; font-size:23px; top:calc(50% - 12px) }
+    }
+    @media screen and (max-width:600px) {
+      .identity .v3-hero .ry-page-hero__bg { width:106vw; right:-3%; top:57px; mask-image:linear-gradient(transparent,#000 8% 72%,transparent) }
+      .identity .v3-hero { padding-top:calc(62vw + 58px) }
+      .identity .v3-deck { max-width:100% }
+      .identity .pair,.identity .signals { margin:30px auto 38px }
+      .identity .signals>div { display:block; padding:16px 0 }
+      .identity .signals dt { margin-bottom:6px }
+      .identity .signals dt::before,.identity .signals dt::after { display:none }
+      .identity .steps li { padding-left:44px }
+      .identity .steps li::before { font-size:33px; top:24px }
+      .identity .steps h3 { font-size:20px }
+      .identity .chain li { font-size:clamp(17px,4.8vw,21px); padding-right:20px }
+    }
+    @media print {
+      .identity .v3-media { padding:0!important }
+      .identity #intro p,.identity #flawed-foundation p { line-height:1.22; margin-bottom:4pt }
+      .identity #intro .v3-callout { margin-top:6pt }
+      .identity .v3-grid p:last-child,.identity .father p:last-child { margin-bottom:6pt }
+      .identity :focus-visible { outline:none }
+      .identity .ry-figure,.identity .ry-zoom-btn { display:none!important }
+      .identity p,.identity li,.identity p a,.identity .v3-lead { font:10.5pt/1.29 Arial,sans-serif; margin:0 0 5pt; orphans:2; widows:2 }
+      .identity h2 { margin:8pt 0 6pt; font-size:16pt }
+      .identity .v3-punch,.identity .v3-quote,.identity h3 { font:bold 12pt/1.25 Arial,sans-serif; margin:8pt 0 5pt; break-inside:avoid }
+      .identity .v3-callout { padding-left:10pt; border-color:#666 }
+      .identity .v3-kicker { margin-top:10pt }
+      .identity .signals { margin:9pt 0; font:11pt/1.3 Arial,sans-serif }
+      .identity .signals dt,.identity .signals dd { display:inline; margin:0 6pt 0 0 }
+      .identity ol { padding-left:18pt; margin:8pt 0 }
+      .identity .steps li,.identity .pair>div,.identity .father,.identity .chain { break-inside:avoid }
+      .identity #beliefs-values,.identity #framework,.identity #trauma-born,.identity #self-trust,.identity #integration { break-before:page }
+      .identity.prompts-only>:not(#framework),.identity.prompts-only #framework>:not(.sheet-head,.steps),.identity.prompts-only .steps p { display:none!important }
+      .identity.prompts-only #framework { break-before:auto }
+      .identity.prompts-only .sheet-head { display:block; margin-bottom:16pt }
+      .identity.prompts-only .sheet-head h2 { font-size:23pt }
+      .identity.prompts-only .steps li { margin:0 0 15pt; font-weight:bold }
+      .identity.prompts-only .steps li::after { display:block; content:""; border-block:1px solid #999; height:49pt; margin-top:21pt }
+      .identity.prompts-only .steps li::before { content:""; display:block; height:0; position:relative; top:68pt; border-bottom:1px solid #999 }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Identity, Values and Beliefs",
-    "description": "Rebuilding identity in recovery: separating beliefs from values, and finding values inside what hurt most.",
+    "headline": "Who Are You, Really? Identity, Values and Beliefs",
+    "description": "Austan Sloan on getting sober, figuring out who he was underneath the labels, and finding his values in the moments he couldn’t let go of.",
     "url": "https://recover-you.ca/identity-values-and-beliefs",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -93,7 +258,7 @@
       <div class="mcurtain ry-mcurtain-single">
         <div class="ry-curtain-inner">
           <img class="ry-curtain-logo" src="images/webp/recover-you-logo-white.webp" alt="Recover-You" width="600" height="200">
-          <span class="ry-curtain-title">IDENTITY, VALUES & BELIEFS</span>
+          <span class="ry-curtain-title">WHO ARE YOU, REALLY?</span>
         </div>
       </div>
     </section>
@@ -185,7 +350,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,338 +417,259 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/identity-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Foundations</span>
-              <h1 class="ry-page-hero__title">Identity, Values & Beliefs</h1>
-              <p class="ry-page-hero__sub">Rebuilding From the Inside Out</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#intro" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
+        <article class="v3 identity" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero" data-hero-particles="morning" tabindex="-1">
+            <div class="ry-page-hero__bg v3-screen" style="background-image:url('images/webp/identity-hero.webp')"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; Identity &amp; growth <span>11 min read</span></div>
+              <h1 id="article-title">Who Are You, <br><em>Really?</em></h1>
+              <p class="v3-deck">Identity, values and beliefs in recovery.</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#intro">Start here ↓</a><a href="#beliefs-values">Beliefs &amp; values</a><a href="#framework">The 5 steps</a><a href="#self-trust">Self-trust</a>
+              </nav>
+            </div>
+            <button class="ry-hero-particles-toggle v3-screen" type="button" hidden>Pause animation</button>
+          </header>
 
-        <!-- ============================ INTRO ============================= -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+          <section id="intro" class="v3-section v3-wrap v3-narrow">
+            <div class="v3-kicker">Early sobriety</div>
+            <h2>The question that stayed.</h2>
+            <p class="v3-lead">When I first got sober, I didn’t feel like I had an identity at all. It wasn’t reflection. It was an existential crisis.</p>
+            <p>I’d ask myself <strong>“Who the hell am I?”</strong> and the only answers that came back were ugly. Someone who couldn’t get sober, couldn’t do anything right, and certainly wasn’t worth saving.</p>
+            <p>In all my time in treatment, no one ever sat me down to talk about identity. Relapse prevention plans, coping-skills workshops, group check-ins. But identity reconstruction? <strong>Never once.</strong></p>
+            <p>And that’s a massive gap, because identity is the personal <em>why</em> underneath everything. Without it, you can walk out with a certificate and a clean date and still have no idea who you are, what you stand for, or why staying sober matters beyond just not dying.</p>
+            <p>The missing piece was never willpower or discipline. It was direction.</p>
+            <p class="v3-quote v3-callout">The system taught me how to stop drinking. It didn’t teach me how to stop disappearing.</p>
+            <p>I didn’t arrive at that in theory. I learned it the hard way, by getting sober, losing the coping mechanism that had been holding everything together, and discovering there was nothing underneath that I recognized as me.</p>
+            <p>That’s the part nobody prepares you for. <strong>The substance leaves. The question stays.</strong></p>
+          </section>
 
-        <section id="intro">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-readtime">12 min read</span>
-                <h2 class="ry-eyebrow-h">Identity, Values, and Beliefs: Rebuilding From the Inside Out</h2>
-                <div class="ry-prose ry-lede">
-                  <p>When I first got sober, I didn't feel like I had an identity at all. It wasn't reflection. It was an existential crisis. I'd ask myself "Who the hell am I?" and the only answers that came back were ugly: someone who couldn't get sober, couldn't do anything right, and certainly wasn't worth saving.</p>
-                  <p>In all my time in treatment, no one ever sat me down to talk about identity. Relapse prevention plans, coping-skills workshops, group check-ins. But identity reconstruction? Never once. And that's a massive gap, because identity is the personal <em>why</em> underneath everything. Without it, you can walk out with a certificate and a clean date and still have no idea who you are, what you stand for, or why staying sober matters beyond just not dying.</p>
+          <section id="flawed-foundation" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-grid v3-media">
+                <div>
+                  <div class="v3-kicker">Identities built by trauma</div>
+                  <h2>A shorthand version of “Austan.”</h2>
+                  <p>Before recovery, my identity wasn’t something I had chosen. It was something trauma assembled for me out of whatever materials were available at the time.</p>
+                  <p>For most of my life I lived under a pile of labels. <strong>Criminal, alcoholic, addict, liar, black sheep, fuck-up.</strong></p>
+                  <p>Eventually I stopped fighting them and started wearing them like armor. They hurt. But they were familiar. A shorthand version of “Austan” that the world seemed to recognize, and as long as I kept performing the role, the chaos around me had a kind of logic to it.</p>
                 </div>
-                <blockquote class="ry-pullquote">
-                  <p>The missing piece was never willpower or discipline. It was direction. The system taught me how to stop drinking. It didn't teach me how to stop disappearing.</p>
-                </blockquote>
-                <div class="ry-prose">
-                  <p>I didn't arrive at that in theory. I learned it the hard way: by getting sober, losing the coping mechanism that had been holding everything together, and discovering there was nothing underneath that I recognized as me. That's the part nobody prepares you for. The substance leaves. The question stays.</p>
-                </div>
-                <div class="ry-note">
-                  <span class="ry-note__label">Bottom Line:</span>
-                  <p>Recovery isn't just about staying sober. It's about building a life worth staying sober for. Without identity, it's like being handed a map with no destination.</p>
-                </div>
+                <figure class="ry-figure" data-ry-zoom="images/webp/identity-masks.webp" data-ry-zoom-alt="A man holds a cracked mask to his face. Other masks carry the labels “Addict” and “Liar.”" data-ry-zoom-label="Enlarge illustration">
+                  <img src="images/webp/identity-masks.webp" alt="A man holds a cracked mask to his face. Other masks carry the labels “Addict” and “Liar.”" width="1200" height="800" loading="lazy" decoding="async">
+                </figure>
+              </div>
+              <div class="v3-narrow after-art">
+                <p>Underneath all of it sat a set of beliefs I never examined. That I was broken, unworthy, unlovable. When life occasionally handed me evidence to the contrary, I couldn’t absorb it. I’d discount it, deflect it, or wait for it to be taken back.</p>
+                <p class="v3-punch">Life didn’t know me the way I knew myself. Or so I thought.</p>
+                <p>Lying, manipulating, controlling situations. I can see the kid who learned early that the world wasn’t safe and built accordingly. I wasn’t trying to hurt people. I was trying to stay ahead of the pain.</p>
+                <p>Those tools worked once. By the time I was an adult, they were doing more damage than anything they were meant to prevent.</p>
+                <p>For years I defended a version of myself that wasn’t actually me. Putting down the bottle was just the beginning. The real work was figuring out what was underneath the mask after so many years of forgetting it was there.</p>
               </div>
             </div>
-          </div>
-        </section>
-        </div><!-- /.ry-ashfield -->
+          </section>
 
-        <!-- ==================== THE FLAWED FOUNDATION ===================== -->
-        <section class="ry-split" id="flawed-foundation">
-          <div class="ry-split__media" style="background-image:url('images/webp/identity-masks.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> The Flawed Foundation</span>
-            <h2 class="ry-eyebrow-h"><strong>Identities Built by Trauma</strong></h2>
-            <p>Before recovery, my identity wasn't something I had chosen. It was something trauma assembled for me out of whatever materials were available at the time.</p>
-            <p>For most of my life I lived under a pile of labels: criminal, alcoholic, addict, liar, black sheep, fuck-up. Eventually I stopped fighting them and started wearing them like armor. They hurt. But they were familiar. A shorthand version of "Austan" that the world seemed to recognize, and as long as I kept performing the role, the chaos around me had a kind of logic to it.</p>
-            <p>Underneath all of it sat a set of beliefs I never examined: that I was broken, unworthy, unlovable. When life occasionally handed me evidence to the contrary, I couldn't absorb it. I'd discount it, deflect it, or wait for it to be taken back. Life didn't know me the way I knew myself. Or so I thought.</p>
-            <blockquote class="ry-pullquote">
-              <p>Survival strategies aren't moral failures. They're outdated defenses that once kept us alive.</p>
-            </blockquote>
-            <p>Lying, manipulating, controlling situations. None of that was evidence of bad character. It was evidence of a kid who learned early that the world wasn't safe and built accordingly. I wasn't trying to hurt people. I was trying to stay ahead of the pain. Those tools worked once. By the time I was an adult, they were doing more damage than anything they were meant to prevent.</p>
-            <p>For years I defended a version of myself that wasn't actually me. It was the mask: the constructed thing, built for survival and mistaken for identity. The real work of recovery wasn't putting down the bottle. That was just the beginning. It was figuring out what was underneath the mask after so many years of forgetting it was there.</p>
-            <p>Reverse-engineering a broken machine to find the corrupted code it had been running since childhood. That's the closest I can get to describing it.</p>
-          </div>
-        </section>
-
-        <!-- ==================== BELIEFS vs VALUES ========================= -->
-        <section class="ry-split ry-ivb-split--alternate" id="beliefs-values">
-          <div class="ry-split__media" style="background-image:url('images/webp/value-blueprint.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <span class="ry-section-eyebrow"><i>//</i> Beliefs vs. Values</span>
-            <h2 class="ry-eyebrow-h"><strong>Why the Difference Matters</strong></h2>
-            <p>Beliefs are what I think. Values are what I do. That distinction sounds simple until you realize most people have never actually separated the two. And that confusion is exactly where the gap between who you think you are and how you actually behave lives.</p>
-
-            <!-- Head and hands: the section's own thesis sentence, drawn.
-                 The bullets are NOT presented as three matched pairs. -->
-            <div class="ry-bv">
-              <div class="ry-bv__col ry-bv--head">
-                <h3 class="ry-bv__name">Beliefs</h3>
-                <ul class="ry-bv__list">
-                  <li>Live in my head: inherited, adopted, or absorbed without my knowledge.</li>
-                  <li>Shape my stories, assumptions, and the way I talk to myself.</li>
-                  <li>I can <em>believe</em> honesty matters and still lie when I'm scared enough.</li>
-                </ul>
+          <section id="beliefs-values" class="v3-wrap v3-section">
+            <div class="v3-kicker">The distinction that mattered to me</div>
+            <h2>Beliefs are what I think. <br>Values are what I do.</h2>
+            <div class="pair">
+              <div>
+                <h3>In my head</h3>
+                <p>My beliefs shape my stories, my assumptions, and the way I talk to myself. Some I inherited. Some I adopted. Some I absorbed without knowing it.</p>
+                <p><strong>I can <em>believe</em> honesty matters and still lie when I’m scared enough.</strong></p>
               </div>
-              <div class="ry-bv__col ry-bv--hands">
-                <h3 class="ry-bv__name">Values</h3>
-                <ul class="ry-bv__list">
-                  <li>Live in my hands: in the choices I make and the lines I refuse to cross.</li>
-                  <li>Revealed under pressure, not in comfortable moments.</li>
-                  <li>If I consistently act against it, it's not a value. It's an aspiration at best.</li>
-                </ul>
+              <div>
+                <h3>In my hands</h3>
+                <p>My values show up in the choices I make and the lines I refuse to cross. What I show up for, what I protect, what I’m willing to lose something over.</p>
+                <p><strong>What happens when telling the truth is going to cost me something?</strong></p>
               </div>
             </div>
+            <div class="v3-narrow">
+              <p class="v3-punch">Words are easy. The rest is the truth.</p>
+              <p>My values aren’t only revealed by my best behaviour. They show up in my failures too. That pit in my stomach after a betrayal or a relapse wasn’t proof I was broken. It was proof there was something intact underneath, still trying to orient me toward something better.</p>
+              <p>The shame was painful. The signal inside it was useful.</p>
+            </div>
+          </section>
 
-            <blockquote class="ry-pullquote">
-            <p>Values don't live in my words. They live in what I actually build: what I show up for, what I protect, what I'm willing to lose something over. Words are easy. The rest is the truth.</p>
-            </blockquote>
-            <p>My values aren't only revealed by my best behaviour. They show up in my failures too. That pit in my stomach after a betrayal or a relapse wasn't proof I was broken. It was proof there was something intact underneath, still trying to orient me toward something better. The shame was painful. The signal inside it was useful.</p>
-            <p>Each failure refined the edges of what I actually valued, sculpting vague ideals into something defined, usable, and honest. The tension between how I acted and how I wished I had acted wasn't hypocrisy. It was direction. And direction, it turns out, is exactly what identity is built from.</p>
-          </div>
-        </section>
-
-        <!-- ==================== PAIN AS A BLUEPRINT ======================= -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="pain-blueprint">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> Pain as a Blueprint</span>
-                <h2 class="ry-eyebrow-h"><strong>Discovering Values Through What Hurts</strong></h2>
-                <div class="ry-prose">
-                  <p>For a long time, treatment told me to build values from happy memories. I'd sit there trying to choose words that sounded noble: honesty, compassion, integrity. But they felt completely hollow. I didn't lack vocabulary. I lacked connection. Those words belonged to someone I hadn't met yet.</p>
-                  <p>Everything shifted when I flipped the question. Instead of asking "What makes me happy?" I started asking <strong>"What breaks my heart? What still keeps me up at night? What am I most ashamed of?"</strong> That's where the real material was.</p>
+          <section id="pain-blueprint" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-grid v3-media">
+                <div>
+                  <div class="v3-kicker">Pain as a blueprint</div>
+                  <h2>“What breaks my heart?”</h2>
+                  <p>For a long time, treatment told me to build values from happy memories. I’d sit there trying to choose words that sounded noble. Honesty, compassion, integrity. But they felt completely hollow.</p>
+                  <p><strong>I didn’t lack vocabulary. I lacked connection. Those words belonged to someone I hadn’t met yet.</strong></p>
+                  <p>Everything shifted when I flipped the question. Instead of asking “What makes me happy?” I started asking “What breaks my heart? What still keeps me up at night? What am I most ashamed of?”</p>
+                  <p>That’s where the real material was.</p>
                 </div>
-                <blockquote class="ry-pullquote">
-                  <p>Pain became my blueprint. My values were born out of what hurt the most.</p>
-                </blockquote>
-
-                <!-- Each feeling, and what the page says it points at. -->
-                <div class="ry-signals">
-                  <div class="ry-signal ry-reveal" data-reveal="up" style="--i:0">
-                    <span class="ry-signal__name">Regret</span>
-                    <span class="ry-signal__arrow" aria-hidden="true"></span>
-                    <p class="ry-signal__means">where I violated something that mattered</p>
-                  </div>
-                  <div class="ry-signal ry-reveal" data-reveal="up" style="--i:1">
-                    <span class="ry-signal__name">Anger</span>
-                    <span class="ry-signal__arrow" aria-hidden="true"></span>
-                    <p class="ry-signal__means">what I was trying to protect</p>
-                  </div>
-                  <div class="ry-signal ry-reveal" data-reveal="up" style="--i:2">
-                    <span class="ry-signal__name">Guilt</span>
-                    <span class="ry-signal__arrow" aria-hidden="true"></span>
-                    <p class="ry-signal__means">the standard I wished I had lived by</p>
-                  </div>
-                </div>
-
-                <div class="ry-prose">
-                  <p>My emotions weren't random pain signals. They were messengers, each one pointing at something I cared about more than I'd admitted. If joy felt unreachable, I started with pain. That's where my values were hiding. Not in the good moments. In the ones I couldn't let go of.</p>
-                  <p>Pain wasn't punishment. It was <strong>data.</strong> And once I started reading it that way, it stopped being something to escape and became something to actually use.</p>
-                  <p>That shift, from avoiding pain to interrogating it, is what eventually pulled me toward trauma, neuroscience, and psychology. Not to validate what I already believed, but to find language for what I was already experiencing. What I'd had to piece together out of desperation turned out to be exactly what the research was pointing at. I wasn't broken in a unique way. I was human in a very documented one.</p>
-                </div>
+                <figure class="ry-figure" data-ry-zoom="images/webp/value-blueprint.webp" data-ry-zoom-alt="A man draws a cracked mask on a drafting board in the light of a window." data-ry-zoom-label="Enlarge illustration">
+                  <img src="images/webp/value-blueprint.webp" alt="A man draws a cracked mask on a drafting board in the light of a window." width="1200" height="800" loading="lazy" decoding="async">
+                </figure>
+              </div>
+              <dl class="signals">
+                <div><dt>Regret</dt><dd>Where I violated something that mattered.</dd></div>
+                <div><dt>Anger</dt><dd>What I was trying to protect.</dd></div>
+                <div><dt>Guilt</dt><dd>The standard I wished I had lived by.</dd></div>
+              </dl>
+              <div class="v3-narrow">
+                <p>If joy felt unreachable, I started with pain. That’s where my values were hiding. Not in the good moments. In the ones I couldn’t let go of.</p>
+                <p>Pain wasn’t punishment. It was <strong>data.</strong> And once I started reading it that way, it stopped being something to escape and became something to actually use.</p>
+                <p>That shift is what eventually pulled me toward trauma, neuroscience, and psychology. I was looking for language for what I was already experiencing.</p>
+                <p class="v3-punch">I wasn’t broken in a unique way. I was human in a very documented one.</p>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== THE FRAMEWORK ============================= -->
-        <section id="framework">
-          <div class="container sk__pb-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> A Framework</span>
-                <h2 class="ry-eyebrow-h"><strong>How I Actually Did This</strong></h2>
-                <div class="ry-prose">
-                  <p>Once I understood that my values were buried inside my pain, not waiting for me in some better version of myself, I needed a way to get to them. This is the process that worked:</p>
-                </div>
-
-                <!-- Numbered, because the order is the method: step four
-                     operates on whatever step three surfaced. -->
-                <ol class="ry-method">
-                  <li class="ry-method__step">I wrote down the painful memories that wouldn't let go: the ones I'd spent years trying to outrun. Not to relive them. To read them differently.</li>
-                  <li class="ry-method__step">For each one, I asked: <em>what does this moment reveal about what I actually care about?</em> Betraying a friend showed me that loyalty, to the <em>right</em> people, on my own terms, was a core value I'd been violating for years.</li>
-                  <li class="ry-method__step">I looked for the values that kept appearing across different memories. When the same thing surfaced in ten different stories, that wasn't a coincidence. That was an anchor.</li>
-                  <li class="ry-method__step">I made them specific enough to be usable. "Responsibility" was too broad to mean anything. "Fatherly responsibility: show up consistently, tell the truth, be someone she can rely on even when it scares me." That was something I could actually measure myself against.</li>
-                  <li class="ry-method__step">I kept them visible and built the smallest possible daily actions around them. Not grand gestures. Repetition. That's how values become identity.</li>
-                </ol>
-
-                <div class="ry-prose">
-                  <p>If a memory felt too heavy to look at directly, I started smaller: a single moment, a flash, one regret. The goal was never to reopen wounds. It was to finally understand what they'd been trying to tell me.</p>
-                  <p>This process wasn't comfortable. But it was the most clarifying thing I've done in recovery. Pain didn't crush me when I faced it this way. It oriented me. And when it got too heavy to carry alone, I asked for help. That part mattered just as much as the rest.</p>
-                </div>
+          <section id="framework" class="v3-section v3-wrap">
+            <div class="sheet-head">
+              <div class="v3-kicker">Recover-You &nbsp; / &nbsp; Who Are You, Really?</div>
+              <h2>Finding my values</h2>
+              <p>Start with a moment you feel comfortable thinking about. A few words are enough. For step three, compare it with another moment. You can leave anything blank.</p>
+            </div>
+            <div class="method-head">
+              <div class="v3-kicker">Finding my values &nbsp; / &nbsp; Five steps</div>
+              <h2>How I actually did this.</h2>
+              <p>If a memory felt too heavy to look at directly, I started smaller. A single moment, a flash, one regret. The goal was never to reopen wounds. It was to finally understand what they’d been trying to tell me.</p>
+              <div class="v3-actions v3-screen">
+                <button type="button" id="print-steps" hidden>Print the five prompts</button>
+                <button type="button" data-v3-print hidden>Print article</button>
               </div>
             </div>
-          </div>
-        </section>
-        </div><!-- /.ry-ashfield -->
+            <ol class="steps">
+              <li>
+                <h3>What still sticks with me?</h3>
+                <p>I wrote down the painful memories that wouldn’t let go. The ones I’d spent years trying to outrun. Not to relive them. To read them differently.</p>
+              </li>
+              <li>
+                <h3>What did I care about in that moment?</h3>
+                <p>Betraying a friend showed me that loyalty, to the <em>right</em> people, on my own terms, was a core value I’d been violating for years.</p>
+              </li>
+              <li>
+                <h3>What keeps showing up?</h3>
+                <p>I compared the memories. When the same value surfaced in ten different stories, that wasn’t a coincidence. That was an anchor.</p>
+              </li>
+              <li>
+                <h3>What does that value mean to me, specifically?</h3>
+                <p>“Responsibility” was too broad to mean anything. “Fatherly responsibility” gave me something I could measure myself against. Show up consistently. Tell the truth. Be someone she can rely on even when it scares me.</p>
+              </li>
+              <li>
+                <h3>What’s one small thing I can do today?</h3>
+                <p>I kept my values visible and built the smallest possible daily actions around them. Not grand gestures. Repetition. That’s how values become identity.</p>
+              </li>
+            </ol>
+            <p class="method-end v3-callout">This process wasn’t comfortable. But it was the most clarifying thing I’ve done in recovery. And when it got too heavy to carry alone, I asked for help. <strong>That part mattered just as much as the rest.</strong></p>
+          </section>
 
-        <!-- ==================== TRAUMA-BORN VALUES ======================== -->
-        <section id="trauma-born">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> Trauma-Born Values</span>
-                <h2 class="ry-eyebrow-h"><strong>Survival Tools or Lifelong Traps</strong></h2>
-                <div class="ry-prose">
-                  <p>Some of my values weren't chosen. They were forged in survival. And for a long time I couldn't tell the difference between a value that was genuinely mine and a coping strategy I'd promoted to a life philosophy because it was the only thing that kept me functional.</p>
+          <section id="trauma-born" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Survival and identity</div>
+              <h2>For years I mistook my trauma responses for personality.</h2>
+              <p class="v3-lead">My hypervigilance felt like conscientiousness. My emotional walls felt like strength. My inability to ask for help felt like independence.</p>
+              <p class="origin">I couldn’t tell the difference between a value that was genuinely mine and a coping strategy I’d promoted to a life philosophy because it was the only thing that kept me functional.</p>
+              <div class="pair">
+                <div>
+                  <div class="v3-kicker">What I kept</div>
+                  <h3>Safety</h3>
+                  <p>Growing up unsafe made me obsessively protective. Of myself, of people I loved, of anything that felt fragile.</p>
+                  <p>Over time, once I examined it honestly, that instinct became something real. <strong>Creating safety for the people around me so no one who matters to me ever has to feel what I felt growing up.</strong></p>
                 </div>
-
-                <!-- Same origin, different destination. The badge is the
-                     author's own parenthetical, moved where it can be seen. -->
-                <div class="ry-forks">
-                <div class="ry-fork ry-fork--kept ry-reveal" data-reveal="up" style="--i:0">
-                  <span class="ry-fork__label">Example 1</span>
-                  <h3 class="ry-fork__name">Safety</h3>
-                  <span class="ry-fork__badge">Survival → Real Value</span>
-                  <p class="ry-fork__body">Growing up unsafe made me obsessively protective: of myself, of people I loved, of anything that felt fragile. Over time, once I examined it honestly, that instinct became something real: <strong>creating safety for the people around me so no one who matters to me ever has to feel what I felt growing up.</strong> The wound became the mission.</p>
-                </div>
-                <div class="ry-fork ry-fork--trap ry-reveal" data-reveal="up" style="--i:1">
-                  <span class="ry-fork__label">Example 2</span>
-                  <h3 class="ry-fork__name">"I Need No One"</h3>
-                  <span class="ry-fork__badge">Survival → Trap</span>
-                  <p class="ry-fork__body">Neglect taught me early that needing people was dangerous. Independence wasn't a preference. It was armor. For years it worked. Then it didn't. The same skill that kept me alive as a kid became the wall that kept me isolated as an adult: <strong>craving connection while actively dismantling every situation where it might actually happen.</strong> Not a value. A wound running on autopilot.</p>
-                </div>
-                </div>
-
-                <div class="ry-prose">
-                  <p>Not every survival-born value deserves to stay. But the ones that don't aren't flaws. They were solutions to real problems you faced at a time when you had no better options. The question isn't "is this bad?" It's "does it still serve me, or is it costing me more than it's protecting me?"</p>
-                  <p>The audit that changed everything for me was simple: <em>What does this value give me? What does it cost me? And am I willing to keep paying that price?</em> Strengths forged in trauma don't expire on their own. They stay until you examine them. Most people never do, which is why the same patterns keep showing up in different relationships, different situations, different decades.</p>
-                  <p>For years I mistook my trauma responses for personality. My hypervigilance felt like conscientiousness. My emotional walls felt like strength. My inability to ask for help felt like independence. It took a long time to understand that what I'd been calling character traits were actually survival adaptations. And that difference matters enormously when you're trying to figure out who you actually are underneath all of it.</p>
-                </div>
-                <blockquote class="ry-pullquote">
-                <p>Some chains look like virtues until you name what they cost.</p>
-                </blockquote>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== VAGUE VALUES ============================== -->
-        <section class="ry-split" id="vague-values">
-          <div class="ry-split__media" style="background-image:url('images/webp/vague-values.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h">Vague Values Can Trap You</h2>
-            <p>Words like loyalty and responsibility sound noble. They're also completely useless until you define what they actually mean to you. An undefined value doesn't guide you. It gets hijacked.</p>
-            <p>Loyalty to someone who keeps hurting you isn't integrity. It's bondage with better branding. Responsibility without limits doesn't make you dependable. It makes you a resource people drain until there's nothing left. The word sounds like a virtue. The practice becomes self-erasure.</p>
-            <p>I had to get specific. Not because I was being pedantic, but because a vague value is a gap, and other people's agendas fill gaps. If I didn't define what loyalty meant to me, someone else would define it for me. And I'd spend years being loyal to their priorities while calling it a personal value.</p>
-            <div class="ry-askset">
-              <span class="ry-askset__label">The questions that forced clarity:</span>
-              <ul class="ry-askset__list">
-                <li>Loyal to whom, exactly?</li>
-                <li>At what cost, and who's actually paying it?</li>
-                <li>Is this about integrity, or is it about fear?</li>
-              </ul>
-            </div>
-            <p>Clarity didn't make my values smaller. It made them <em>mine.</em> And a value that's genuinely yours is the only kind that holds when everything else is falling apart.</p>
-          </div>
-        </section>
-
-        <!-- ==================== FROM VALUES TO SELF-TRUST ================= -->
-        <section class="ry-split ry-ivb-split--alternate" id="self-trust">
-          <div class="ry-split__media" style="background-image:url('images/webp/self-trust.webp');"></div>
-          <div class="ry-split__body ry-prose">
-            <h2 class="ry-eyebrow-h">From Values to Self-Trust</h2>
-            <p>I used to think I had to erase my past to build a future. That healing meant starting over with a clean slate, as if everything that happened could be quarantined and eventually disposed of. What I understand now is that the past isn't the problem. It's the foundation. The framing I'm rebuilding on, not something I have to pretend never existed.</p>
-            <p>Every time I acted in alignment with my values, even in small, barely-visible ways, something shifted. <strong>A quiet internal recognition: the person I was trying to become and the person I already was had moved one step closer together.</strong> That feeling isn't dramatic. But it compounds.</p>
-            <p>That's how self-trust actually begins: not from streaks or perfect behaviour, but from choosing alignment again and again, especially when it would have been easier not to. And when I fell short (which I did, regularly), I learned to own it, repair what I could, and refuse to use it as evidence that I was irredeemable. That last part is what kept the compass intact. <span class="ry-hl">My values weren't a straitjacket. They were the way back home.</span></p>
-            <p>For me, the clearest test of this came down to one value I had to define entirely in my own language: <em>fatherly responsibility.</em> Not the vague "be a good dad." That's an aspiration, not a value. A value is specific enough to be measured: <strong>show up consistently, tell the truth, and be someone my daughter can rely on even when it frightens me.</strong> And it does frighten me, because as an addict, showing up for <em>myself</em> consistently was closer to the punchline of a bad joke. Something I almost never did, and that failure almost cost me my life more than once. So making the deliberate choice to do it repeatedly, for someone genuinely precious to me, carries a weight that "just show up" doesn't come close to capturing. Living that value wasn't only about keeping a promise to her. It was repairing something that had been broken long before she arrived. That's what a deeply personal value actually feels like. Not obligation. Repair in real time.</p>
-            <p>With repeated alignment came self-trust. With self-trust came confidence. With confidence came something I'd never really had before. <strong>Self-efficacy: the lived, embodied belief that <em>my actions actually change things.</em></strong> Not hope. Not theory. Evidence. And once I had that, life stopped being something I was enduring and started becoming something I was building on purpose.</p>
-          </div>
-        </section>
-
-        <!-- ==================== INTEGRATION =============================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="integration">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center text-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <span class="ry-section-eyebrow"><i>//</i> Integration</span>
-                <h2 class="ry-eyebrow-h"><strong>Living From the Inside Out</strong></h2>
-
-                <!-- The author wrote this as a chain and the next sentence
-                     turns on it ("when those three align"). Split on his own
-                     line breaks; no term added, nothing reordered. -->
-                <ol class="ry-chain">
-                  <li class="ry-chain__link">My beliefs shape my values.</li>
-                  <li class="ry-chain__link">My values shape my identity.</li>
-                  <li class="ry-chain__link">My identity shapes my recovery.</li>
-                </ol>
-
-                <div class="ry-prose" style="text-align:left;">
-                  <p>When those three align, sobriety stops being about abstinence and becomes about <em>becoming.</em> That's not a slogan. It's the difference between white-knuckling it and actually having somewhere to go.</p>
-                  <p>It took nearly dying for me to understand that alcohol was never the problem. It was the anesthetic. Without it, I was raw. An exposed nerve with no tools and no language for what I was actually dealing with. I had stripped away the symptom and left the cause completely untouched. Not because I failed. Because no one had shown me what I was actually up against.</p>
-                  <p>Addiction and trauma are not my identity. They are experiences I survived. They shaped me, significantly and undeniably, but they do not get to define who I am on the other side of them. That part is mine to decide.</p>
-                  <p>Knowing my values gave me something I hadn't had in any previous attempt at recovery: a direction. Not just away from something. Toward something. When I lived by what actually mattered to me, even imperfectly, even inconsistently, I stopped performing survival and started building a life.</p>
-                  <p>The body collapses under allostatic load when it's forced to adapt indefinitely without rest. Identity collapses the same way, when it's forced to perform indefinitely without authenticity. Recovery, at its core, is the process of relieving both: the biological and the self, until something finally holds.</p>
-                </div>
-                <blockquote class="ry-pullquote ry-pullquote--center">
-                <p>The opposite of addiction isn't connection. <em class="ry-hl">It's integration.</em></p>
-                </blockquote>
-                <div class="ry-prose" style="text-align:left;">
-                  <p>Connection matters. Deeply, genuinely, and as its own essential thing. But <strong>integration is what <em>heals.</em></strong> It's the work of gathering every scattered piece of yourself: the beliefs, the values, the history, the survival strategies, the shame, the wins, the person you were and the person you're still becoming. Letting all of it belong to the same self. Not performing one piece for one audience and hiding the rest. All of it. One person. Coherent.</p>
-                  <p>Defining your identity isn't a therapeutic exercise. It isn't optional. <strong class="ry-hl">It <em>is</em> the goal.</strong></p>
+                <div>
+                  <div class="v3-kicker">What kept me stuck</div>
+                  <h3>“I need no one.”</h3>
+                  <p>Neglect taught me early that needing people was dangerous. Independence wasn’t a preference. It was armor. For years it worked. Then it didn’t.</p>
+                  <p>The same skill that kept me alive as a kid kept me isolated as an adult. <strong>Craving connection while actively dismantling every situation where it might actually happen.</strong></p>
                 </div>
               </div>
+              <div class="v3-narrow">
+                <p>Those were solutions to real problems at a time when I had no better options. The question wasn’t “Is this bad?”</p>
+                <p class="v3-quote v3-callout">What does this value give me? What does it cost me? And am I willing to keep paying that price?</p>
+                <p><strong>Some chains look like virtues until you name what they cost.</strong></p>
+              </div>
             </div>
-          </div>
-        </section>
-        </div><!-- /.ry-ashfield -->
+          </section>
 
-        <!-- ==================== WHERE TO NEXT ============================= -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center text-center">
-              <div class="col-12 col-lg-9">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede">Follow the next step in order, or branch out into related topics.</p>
-              </div>
+          <section id="vague-values" class="v3-wrap v3-section v3-grid v3-media">
+            <div>
+              <div class="v3-kicker">Vague values can trap you</div>
+              <h2>Loyal to whom, exactly?</h2>
+              <p>Words like loyalty and responsibility sound noble. They’re also completely useless until you define what they actually mean to you.</p>
+              <p class="v3-punch">Loyalty to someone who keeps hurting you isn’t integrity. It’s bondage with better branding.</p>
+              <p>Responsibility without limits doesn’t make you dependable. It makes you a resource people drain until there’s nothing left.</p>
+              <p>If I didn’t define what loyalty meant to me, someone else would define it for me. And I’d spend years being loyal to their priorities while calling it a personal value.</p>
+              <p><strong>At what cost, and who’s actually paying it? Is this about integrity, or is it about fear?</strong></p>
+              <p>Clarity didn’t make my values smaller. It made them <em>mine.</em></p>
             </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="spirituality">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">Whatever Moves You</div>
-                    <p>Why spirituality belongs in recovery — whatever you choose to call it.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="the-resilience-lie">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Resilience Lie</div>
-                    <p>Why 'children are resilient' is often a myth with a steep deferred cost.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="life-traps">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Your Life Traps</div>
-                    <p>The 18 schema patterns that silently run your behaviour from the background.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="shame-grief-false-self">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Mask You Wear</div>
-                    <p>How shame builds a false self, and why it was never the truth about you.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
+            <figure class="ry-figure" data-ry-zoom="images/webp/vague-values.webp" data-ry-zoom-alt="A man stands among signs pointing in different directions, including loyalty and self-respect." data-ry-zoom-label="Enlarge illustration">
+                  <img src="images/webp/vague-values.webp" alt="A man stands among signs pointing in different directions, including loyalty and self-respect." width="1200" height="800" loading="lazy" decoding="async">
+                </figure>
+          </section>
+
+          <section id="self-trust" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-grid v3-media">
+                <div>
+                  <div class="v3-kicker">From values to self-trust</div>
+                  <h2>What changed when I followed through.</h2>
+                  <p>I used to think I had to erase my past to build a future. That healing meant starting over with a clean slate, as if everything that happened could be quarantined and eventually disposed of.</p>
+                  <p>Every time I acted in alignment with my values, even in small, barely visible ways, something shifted. <strong>The person I was trying to become and the person I already was had moved one step closer together.</strong></p>
+                  <p>And when I fell short (which I did, regularly), I learned to own it, repair what I could, and refuse to use it as evidence that I was irredeemable.</p>
                 </div>
+                <figure class="ry-figure" data-ry-zoom="images/webp/self-trust.webp" data-ry-zoom-alt="A man walks across interlocking pieces marked honesty, courage and loyalty." data-ry-zoom-label="Enlarge illustration">
+                  <img src="images/webp/self-trust.webp" alt="A man walks across interlocking pieces marked honesty, courage and loyalty." width="1200" height="800" loading="lazy" decoding="async">
+                </figure>
+              </div>
+              <div class="v3-narrow father">
+                <p>For me, the clearest test of this came down to one value I had to define entirely in my own language. <em>Fatherly responsibility.</em></p>
+                <p>Not the vague “be a good dad.” That’s an aspiration, not a value. A value is specific enough to be measured.</p>
+                <p class="v3-quote">Show up consistently, tell the truth, and be someone my daughter can rely on even when it frightens me.</p>
+                <p>And it does frighten me, because as an addict, showing up for <em>myself</em> consistently was closer to the punchline of a bad joke. Something I almost never did, and that failure almost cost me my life more than once.</p>
+                <p>So making the deliberate choice to do it repeatedly, for someone genuinely precious to me, carries a weight that “just show up” doesn’t come close to capturing.</p>
+                <p>Living that value wasn’t only about keeping a promise to her. It was repairing something that had been broken long before she arrived.</p>
+                <p>That’s what a deeply personal value actually feels like. <strong>Not obligation. Repair in real time.</strong></p>
+              </div>
+              <div class="v3-narrow">
+                <p>With repeated alignment came self-trust. With self-trust came confidence. With confidence came something I’d never really had before.</p>
+                <p><strong>Self-efficacy.</strong> The lived, embodied belief that <em>my actions actually change things.</em> Not hope. Not theory. Evidence.</p>
+                <p>And once I had that, life stopped being something I was enduring and started becoming something I was building on purpose.</p>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
+
+          <section id="integration">
+            <canvas class="room-light v3-screen" aria-hidden="true"></canvas>
+            <button class="ry-hero-particles-toggle v3-screen" type="button" hidden>Pause animation</button>
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Integration</div>
+              <h2>Living from the inside out.</h2>
+              <ol class="chain">
+                <li>My beliefs shape <strong>my values.</strong></li>
+                <li>My values shape <strong>my identity.</strong></li>
+                <li>My identity shapes <strong>my recovery.</strong></li>
+              </ol>
+              <div class="v3-narrow">
+                <p>When those three align, sobriety stops being about abstinence and becomes about <em>becoming.</em> That’s the difference between white-knuckling it and actually having somewhere to go.</p>
+                <p>It took nearly dying for me to understand what alcohol had been doing for me. It was the anesthetic. Without it, I was raw. An exposed nerve with no tools and no language for what I was actually dealing with.</p>
+                <p>I had stripped away the symptom and left the cause completely untouched. Not because I failed. Because no one had shown me what I was actually up against.</p>
+                <p><strong>Addiction and trauma are not my identity. They are experiences I survived.</strong> They shaped me, significantly and undeniably, but they do not get to define who I am on the other side of them. That part is mine to decide.</p>
+                <p>Knowing my values gave me something I hadn’t had in any previous attempt at recovery. A direction. Not just away from something. Toward something.</p>
+                <p class="v3-quote v3-callout">The opposite of addiction isn’t connection. <em>It’s integration.</em></p>
+                <p><a href="connection">Connection matters.</a> Deeply, genuinely, and as its own essential thing. But for me, integration is what heals.</p>
+                <p>It’s the work of gathering every scattered piece of yourself. The beliefs, the values, the history, the survival strategies, the shame, the wins, the person you were and the person you’re still becoming.</p>
+                <p>Letting all of it belong to the same self. Not performing one piece for one audience and hiding the rest. All of it. One person. Coherent.</p>
+                <p class="v3-punch">Defining your identity isn’t a therapeutic exercise. It isn’t optional. <strong>It <em>is</em> the goal.</strong></p>
+                <div class="v3-actions v3-screen"><a href="#framework">Back to the five steps ↑</a><a href="connection">Connection Is Medicine</a></div>
+              </div>
+            </div>
+          </section>
+          <section id="where-next" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Up next &nbsp; / &nbsp; Spirituality</div>
+              <h2><a class="ry-reveal" data-reveal="up" href="spirituality">Whatever Moves You <span aria-hidden="true">→</span></a></h2>
+              <p>Why spirituality belongs in recovery, whatever you choose to call it.</p>
+              <div class="v3-actions"><a href="the-resilience-lie">The Resilience Lie</a><a href="life-traps">Your Life Traps</a><a href="shame-grief-false-self">The Mask You Wear</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+            </div>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -685,156 +770,114 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-reveal.js"></script>
+  <script src="assets/js/ry-zoom.js"></script>
+  <script src="assets/js/ry-hero-particles.js"></script>
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+    (() => {
+      const page = document.querySelector('article.identity');
+      const button = document.getElementById('print-steps');
+      if (!window.print) return;
+      button.hidden = false;
+      button.addEventListener('click', () => {
+        page.classList.add('prompts-only');
+        window.print();
       });
+      window.addEventListener('afterprint', () => page.classList.remove('prompts-only'));
     })();
-  </script>
+    // A few points of light at the edges of the closing section, synced to the hero control.
+    (() => {
+      const section = document.getElementById('integration');
+      const canvas = section.querySelector('.room-light');
+      const ctx = canvas.getContext('2d');
+      if (!ctx || !window.IntersectionObserver || !window.ResizeObserver) return;
+      const toggle = section.querySelector('.ry-hero-particles-toggle');
+      const gallery = document.querySelector('#page-hero .ry-hero-particles-toggle');
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      let w, h, margin, motes = [], visible = false, paused = false;
+      let frame = 0, last = 0, time = 0;
 
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
+      const lights = ['255,211,139','255,242,210'].map(rgb => {
+        const sprite = document.createElement('canvas');
+        sprite.width = sprite.height = 48;
+        const pen = sprite.getContext('2d');
+        const glow = pen.createRadialGradient(24,24,0,24,24,24);
+        for (const [stop,alpha] of [[0,1],[.15,.94],[.28,.42],[.5,.12],[1,0]]) {
+          glow.addColorStop(stop, 'rgba(' + rgb + ',' + alpha + ')');
+        }
+        pen.fillStyle = glow;
+        pen.fillRect(0,0,48,48);
+        return sprite;
+      });
 
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
+      function draw() {
+        ctx.clearRect(0,0,w,h);
+        for (const p of motes) {
+          const y = ((p.y * h - time * p.speed) % h + h) % h;
+          const x = p.x * w + 13 * Math.sin(time * .45 + p.phase);
+          const edge = Math.min(x,w-x);
+          const fade = Math.max(0,Math.min(1,edge/12,y/60,(h-y)/60));
+          const side = Math.max(0,Math.min(1,(margin + 30 - edge) / Math.min(90,margin+18)));
+          const flicker = .78 + .22 * Math.sin(time * .8 + p.phase);
+          ctx.globalAlpha = fade * flicker * (.13 + .8 * side) * p.alpha;
+          ctx.drawImage(p.light,x-p.r,y-p.r,2*p.r,2*p.r);
         }
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
+
+      function tick(now) {
+        if (!last || now-last >= 32) {
+          if (last) time += Math.min(.08,(now-last)/1000);
+          last = now;
+          draw();
+        }
+        frame = requestAnimationFrame(tick);
+      }
+
+      function sync() {
+        toggle.hidden = reduced.matches;
+        toggle.textContent = paused ? 'Resume animation' : 'Pause animation';
+        if (frame) cancelAnimationFrame(frame);
+        frame = last = 0;
+        if (reduced.matches) ctx.clearRect(0,0,w,h);
+        else if (visible && !paused && !document.hidden && motes.length) frame = requestAnimationFrame(tick);
+      }
+
+      function resize() {
+        w = section.clientWidth;
+        h = section.clientHeight;
+        if (!w || !h || reduced.matches) return sync();
+        margin = (w - section.querySelector('.v3-wrap').clientWidth) / 2;
+        const dpr = Math.min(devicePixelRatio || 1,1.6,Math.sqrt(3400000/(w*h)));
+        canvas.width = Math.round(w*dpr);
+        canvas.height = Math.round(h*dpr);
+        ctx.setTransform(dpr,0,0,dpr,0,0);
+        const count = Math.min(185,Math.max(48,Math.round(w*h/8300)));
+        motes.length = Math.min(count,motes.length);
+        while (motes.length < count) {
+          const near = Math.random(), soft = Math.random() < .14;
+          const edge = Math.random() * (margin + 12) / w;
+          motes.push({
+            x: Math.random() < .55 ? Math.random() : Math.random() < .5 ? edge : 1-edge,
+            y: Math.random(), phase: Math.random()*Math.PI*2, speed: 5 + near*12,
+            r: (2.4 + near*near*4.8) * (soft ? 1.9 : 1),
+            alpha: (.52 + near*.4) * (soft ? .28 : 1),
+            light: lights[Math.random() < .7 ? 0 : 1]
+          });
+        }
+        draw();
+        sync();
+      }
+
+      gallery.addEventListener('click', () => { paused = !paused; sync(); });
+      toggle.addEventListener('click', () => gallery.click());
+      document.addEventListener('visibilitychange',sync);
+      reduced.addEventListener('change',resize);
+      new ResizeObserver(resize).observe(section);
+      new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(section);
+      resize();
     })();
   </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
-
   <script>
     /* Privacy policy modal */
     (function () {

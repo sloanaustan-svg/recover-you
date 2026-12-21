@@ -13,24 +13,24 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>Spirituality in Recovery: Meaning on Your Terms | Recover-You</title>
+  <title>Whatever Moves You | Spirituality in Recovery | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="A grounded look at spirituality in recovery, including religious trauma, honest belief, meaning, connection, hope, and practices that help the nervous system settle.">
-  <meta name="keywords" content="spirituality in recovery, religious trauma, higher power recovery, meaning and purpose, faith and addiction, connection, hope, nervous system regulation">
+  <meta name="description" content="Austan Sloan on following Christ, making room for religious trauma and doubt, and finding meaning in recovery with or without faith.">
+  <meta name="keywords" content="spirituality in recovery, faith, Christian recovery, religious trauma, higher power, meaning, connection, hope">
 
-  <meta property="og:title" content="Spirituality in Recovery: Or Whatever You Wanna Call It">
-  <meta property="og:description" content="Spirituality does not have to be assigned, pressured, or even named. What matters is whether it is honest, useful, and truly yours.">
-  <meta property="og:image" content="images/og-home.jpg">
+  <meta property="og:title" content="Whatever Moves You | Spirituality in Recovery | Recover-You">
+  <meta property="og:description" content="Austan Sloan on following Christ, making room for religious trauma and doubt, and finding meaning in recovery with or without faith.">
+  <meta property="og:image" content="https://recover-you.ca/images/webp/core-themes-2.webp">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/spirituality">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Spirituality in Recovery | Recover-You">
-  <meta name="twitter:description" content="A practical, trauma-aware look at meaning, connection, hope, and spiritual practice on your own terms.">
-  <meta name="twitter:image" content="images/og-home.jpg">
+  <meta name="twitter:title" content="Whatever Moves You | Spirituality in Recovery | Recover-You">
+  <meta name="twitter:description" content="Austan Sloan on following Christ, making room for religious trauma and doubt, and finding meaning in recovery with or without faith.">
+  <meta name="twitter:image" content="https://recover-you.ca/images/webp/core-themes-2.webp">
 
   <link rel="canonical" href="https://recover-you.ca/spirituality">
   <link href="favicon.ico" rel="icon" type="image/x-icon">
@@ -59,16 +59,150 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Spirituality page layer -->
-  <link href="assets/css/ry-spirituality.css" rel="stylesheet">
+  <link href="assets/css/ry-hero-particles.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    @media screen {
+      .faith { --gold:#efbd87; --v3-columns: .92fr 1.08fr }
+      .faith [tabindex="-1"]:focus { outline:none }
+      .faith [hidden] { display:none!important }
+      .faith .v3-hero { --v3-title-size:min(8.6vw,122px); --v3-mobile-title:16vw; position:relative; overflow:hidden; background:#080a0b; min-height:clamp(590px,50vw,810px) }
+      .faith .v3-hero .ry-page-hero__bg { position:absolute; inset:52% -4% auto auto; width:min(65vw,1200px); height:auto; aspect-ratio:3/2; background:center/cover no-repeat; transform:translateY(-50%); mask-image:linear-gradient(90deg,transparent 3%,#000 23%),linear-gradient(transparent,#000 13% 79%,transparent); mask-composite:intersect }
+      .faith .v3-hero .v3-wrap { position:relative; z-index:2 }
+      .faith .v3-deck { max-width:44%; text-wrap:balance }
+      .faith .v3-links { width:fit-content; gap:12px 22px }
+      .faith .v3-lead { margin-bottom:1em }
+      .faith .v3-punch,.faith .v3-quote { text-wrap:pretty }
+      .faith p a { font-size:inherit }
+      .faith #conclusion { position:relative; isolation:isolate; background:radial-gradient(ellipse 41% 90% at 0 36%,#a7502926,transparent),radial-gradient(ellipse 35% 70% at 100% 72%,#d7a54116,transparent),#121315 }
+      .faith .room-light { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none }
+      .faith #conclusion .ry-hero-particles-toggle { bottom:16px; right:clamp(72px,7vw,96px); top:auto }
+      .faith #conclusion .v3-wrap { padding-bottom:max(78px,7vw) }
+      .faith #where-next h2 a { font:inherit; text-decoration:none; letter-spacing:inherit; display:inline-block }
+      .faith #where-next h2 span { color:var(--accent) }
+    }
+    @media screen and (max-width:1100px) {
+      .faith .v3-links { display:grid; grid-template-columns:1fr 1fr; gap:9px }
+      .faith .v3-links a { justify-content:center }
+      .faith .v3-links a:not(:first-child) { background:#212124; border-radius:3px }
+      .faith .v3-hero .v3-kicker span { display:block; margin:3px 0 0; border:none; padding:0 }
+    }
+    @media screen and (max-width:800px) {
+      .faith .v3-hero .ry-page-hero__bg { width:74vw; right:-8%; top:48% }
+    }
+    @media screen and (max-width:600px) {
+      .faith .v3-hero { min-height:0; padding:calc(62vw + 54px) 0 78px }
+      .faith .v3-hero .ry-page-hero__bg { width:108vw; right:-4%; top:48px; transform:none; mask-image:linear-gradient(transparent,#000 16% 73%,transparent) }
+      .faith .v3-links { width:100% }
+      .faith .v3-deck { max-width:100% }
+      .faith .v3-hero .v3-kicker { font-size:10px; letter-spacing:.1em }
+      .faith .v3-hero .v3-kicker span { display:block; margin-top:3px }
+    }
+    @media print {
+      @page { margin:.6in .7in }
+      .faith #where-next,.faith .v3-actions,.faith .v3-hero .v3-kicker span,.faith br { display:none!important }
+      .faith .v3-section,.faith .v3-hero,.faith #why,.faith details[open] { min-height:0; padding:0!important }
+      .faith .v3-narrow { max-width:none }
+      .faith h1 { font:bold 26pt/1.1 Arial,sans-serif; text-transform:none }
+      .faith h2 { font:bold 18pt/1.2 Arial,sans-serif; margin:14pt 0 7pt }
+      .faith h3,.faith .v3-punch,.faith .v3-quote { font:bold 13pt/1.25 Arial,sans-serif; margin:9pt 0 }
+      .faith p,.faith details p,.faith p a,.faith .v3-lead,.faith li { font:11pt/1.29 Arial,sans-serif; margin:0 0 6pt }
+      .faith .v3-kicker { margin:12pt 0 4pt; break-after:avoid }
+      
+      .faith a { text-decoration-color:#666; text-underline-offset:2px }
+    }
+    @media screen {
+      .faith { --gold:#f3c58f; --fine:#ffffff29; --v3-columns:1.04fr .96fr }
+      .faith .v3-hero { --v3-title-size:min(9vw,127px); --v3-mobile-title:17.5vw; background:#0c0a09 }
+      .faith .v3-hero .ry-page-hero__bg { width:min(69vw,1230px); top:51%; right:-10%; background-size:207% auto; background-position:100% 0; mask-image:linear-gradient(90deg,transparent 2%,#000 33%),linear-gradient(transparent,#000 15% 74%,transparent 99%) }
+      .faith .v3-hero h1,.faith .v3-deck { text-shadow:0 3px 14px #000b }
+      .faith .v3-deck { max-width:min(42%,450px) }
+      .faith #why h2 { font-size:clamp(33px,3vw,46px) }
+      .faith #why .v3-punch { margin:1.35em 0 .5em; color:var(--gold) }
+      .faith #rooms { background:radial-gradient(ellipse 58% 48% at 83% 22%,#773a0d42,transparent 90%),#121111 }
+      .faith .ry-figure { margin-inline:auto; width:100%; max-width:520px }
+      .faith .ry-figure img { border-radius:6px }
+      .faith .ry-zoom-btn { position:static; margin-top:14px }
+      .faith .choice { margin-top:clamp(42px,5vw,74px); padding-top:clamp(36px,4vw,62px); border-top:1px solid var(--fine) }
+      .faith #bargaining { --v3-columns:.9fr 1.1fr }
+      .faith #bargaining .ry-figure { max-width:425px }
+      .faith #bargaining figcaption { font-size:14px; color:#bcbaba }
+      .faith #mechanism { background:linear-gradient(90deg,#0a0a0bee 5%,#111213db 47%,#10141666),url('images/webp/mountains.webp') center 50% / cover no-repeat }
+      .faith #mechanism p { color:white }
+      .faith #mechanism .v3-kicker { color:#ffd59e }
+      .faith #mechanism .v3-punch { margin-top:1.2em }
+      .faith .paths { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; margin:42px 0 0 }
+      .faith .paths h3 { margin:22px 0 12px; font-size:clamp(20px,1.68vw,23px); color:var(--gold) }
+      .faith .paths p { font-size:17px; line-height:1.55 }
+      .faith .paths>div { display:grid; grid-template-rows:auto auto 1fr auto; align-content:start }
+      .faith .paths p+p { margin:0; border-top:1px solid var(--fine); padding-top:17px; min-height:128px }
+      .faith .scene { aspect-ratio:1.55; width:100%; background-image:url('images/webp/core-themes.webp'); background-size:216% auto; border-radius:5px }
+      .faith .sky { background-position:100% 0 }
+      .faith .talk { background-position:0 100% }
+      .faith .pray { background-position:2% 0 }
+      .faith .candle { background-position:96% 100% }
+      .faith .naming { margin-top:54px; padding-top:50px; border-top:1px solid var(--fine) }
+      .faith #conclusion { background:radial-gradient(ellipse 52% 54% at 2% 50%,#8b43152b,transparent),radial-gradient(ellipse 52% 38% at 100% 70%,#9d72142b,transparent),#121110 }
+      .faith #conclusion .v3-callout { border-color:#d09a5f }
+      .faith #conclusion .v3-section { padding-bottom:max(100px,8vw) }
+      .faith .scripture { margin-top:52px; padding-top:44px; border-top:1px solid #efbd8766 }
+      .faith .scripture h3 { font-size:clamp(23px,2vw,28px); margin:0 0 22px; color:var(--gold) }
+      .faith .scripture .v3-punch { margin-block:1.1em }
+      .faith #curiosity .v3-actions { margin-top:42px }
+    }
+    @media screen and (max-width:1099px) {
+      .faith .paths { grid-template-columns:1fr 1fr; gap:42px 34px }
+      .faith .paths p+p { min-height:100px }
+      .faith .v3-hero .ry-page-hero__bg { width:71vw; right:-13%; top:50% }
+    }
+    @media screen and (max-width:800px) {
+      .faith .v3-section,.faith #why { padding-block:76px }
+      .faith #rooms .ry-figure { margin-block:8px 0 }
+      .faith #bargaining .ry-figure { grid-row:2 }
+      .faith .paths { gap:36px 20px }
+      .faith #mechanism { background-image:linear-gradient(90deg,#111315ee,#101416b8),url('images/webp/mountains.webp') }
+    }
+    @media screen and (max-width:600px) {
+      .faith .v3-hero .ry-page-hero__bg { top:48px; width:106vw; right:-3%; mask-image:linear-gradient(transparent,#000 15% 76%,transparent 98%) }
+      .faith .v3-hero { padding-top:calc(65vw + 52px) }
+      .faith .v3-deck { max-width:100% }
+      .faith #why h2 { font-size:30px }
+      .faith .v3-section,.faith #why { padding-block:66px }
+      .faith .paths { grid-template-columns:1fr }
+      .faith .paths>div { display:block }
+      .faith .paths h3 { font-size:24px; margin-top:16px }
+      .faith .paths p+p { min-height:0; padding-top:0; border:none }
+      .faith .naming { margin-top:38px; padding-top:36px }
+    }
+    @media print {
+      .faith :focus-visible { outline:none }
+      .faith .v3-media { padding:0!important }
+      .faith .ry-figure,.faith .ry-zoom-btn { display:none!important }
+      .faith p,.faith p a,.faith .v3-lead { font:11pt/1.35 Arial,sans-serif; margin:0 0 7pt; orphans:2; widows:2 }
+      .faith h2 { font-size:17pt; margin:9pt 0 7pt }
+      .faith .v3-punch,.faith .v3-quote,.faith h3 { font:bold 13pt/1.3 Arial,sans-serif; margin:10pt 0 7pt; break-inside:avoid }
+      .faith .v3-callout { padding-left:11pt; border-color:#555 }
+      .faith .paths>div,.faith .scripture,.faith #curiosity { break-inside:avoid }
+      .faith #bargaining,.faith #conclusion,.faith .scripture { break-before:page }
+      .faith #rooms .v3-grid p:last-child { margin-bottom:5pt }
+      .faith :is(#why,#rooms,#bargaining,#mechanism,#application) p { font-size:10.5pt; line-height:1.25; margin-bottom:5pt }
+      .faith :is(#why,#rooms,#bargaining,#mechanism,#application) :is(.v3-punch,.v3-quote,h3) { font-size:12pt; margin:7pt 0 5pt }
+      .faith .v3-kicker { margin-top:8pt }
+      .faith #application h2,.faith #mechanism h2 { font-size:16pt }
+      .faith .paths { display:grid; grid-template-columns:1fr 1fr; column-gap:18pt; margin:6pt 0 10pt }
+      .faith .paths>div { border-top:1px solid #aaa }
+      .faith #application .paths p { font-size:10pt; margin-bottom:4pt; line-height:1.2 }
+      .faith #application .paths h3 { margin:5pt 0 3pt }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Spirituality in Recovery",
-    "description": "A trauma-aware exploration of spirituality, meaning, connection, hope, and regulating practices in recovery.",
+    "headline": "Whatever Moves You",
+    "description": "Austan Sloan on following Christ, making room for religious trauma and doubt, and finding meaning in recovery with or without faith.",
     "url": "https://recover-you.ca/spirituality",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -93,7 +227,7 @@
       <div class="mcurtain ry-mcurtain-single">
         <div class="ry-curtain-inner">
           <img class="ry-curtain-logo" src="images/webp/recover-you-logo-white.webp" alt="Recover-You" width="600" height="200">
-          <span class="ry-curtain-title">SPIRITUALITY</span>
+          <span class="ry-curtain-title">WHATEVER MOVES YOU</span>
         </div>
       </div>
     </section>
@@ -185,7 +319,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,236 +386,169 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-  <section class="ry-page-hero" id="page-hero">
-    <div class="ry-page-hero__bg" style="background-image:url('images/webp/spirituality-hero.webp');"></div>
-    <div class="ry-page-hero__scrim"></div>
-    <div class="container ry-page-hero__inner">
-      <div class="row"><div class="col-12 col-lg-9">
-        <span class="ry-hero-eyebrow">Meaning, Belief &amp; Recovery</span>
-        <h1 class="ry-page-hero__title">Spirituality</h1>
-        <p class="ry-page-hero__sub">Or whatever you wanna call it</p>
-      </div></div>
-    </div>
-    <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-  </section>
-  <section class="ry-sp-intro ry-ashfield" id="why">
-    <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <div class="alt-font text-medium-gray d-inline-flex align-items-center gap-2 margin-20px-bottom" style="font-size:13px; letter-spacing:0.06em; text-transform:uppercase; opacity:0.75;">
-            <i class="far fa-clock text-deep-pink" style="font-size:14px; opacity:1;"></i> <span>10 min read</span>
-          </div>
-          <h5 class="alt-font text-extra-dark-gray"><span class="text-deep-pink">//</span> The Problem: <strong>Authenticity</strong> vs. <strong>Assignment</strong></h5>
-          <p class="text-medium line-height-28 sm-line-height-26">Before anything else on this page: if the word "spirituality" already has you bracing, that response is valid, and this page is still for you.<br>
-          <br>
-          For some people, religion wasn't a refuge. <strong><em>It was part of the trauma.</em></strong> Shame dressed up in scripture. Conditional love with theological justification. Communities that offered belonging and then revoked it when you needed it most. If that's your history, not one part of this page will tell you the path back to healing runs through the thing that hurt you. It doesn't have to. That pain deserves acknowledgment before any talk of faith can feel safe. Your healing doesn't require resolving that question first.</p>
-          <p class="text-medium line-height-28 sm-line-height-26">This page is also for the person who simply isn't there yet. The one who finds the God conversation exhausting, who sat in a meeting watching people talk about their Higher Power and felt nothing except the quiet suspicion that something was wrong with them for not feeling it too. Nothing was wrong with you. Authenticity can't be rushed. Faith that's assigned rather than discovered rarely holds when things get hard.</p>
-          <div class="ry-divider"></div>
-          <p class="line-height-28 sm-line-height-26">I've sat in those rooms myself. AA, NA, CA, CMA. I was there during a period when I'd deliberately kept my own faith on the sidelines. I've watched the faces of newcomers when the conversation shifted toward God. Not with judgment. With recognition. That look of quiet desperation, of someone trying to make something fit that didn’t fit, stays with you.</p>
-          <div class="ry-sp-affirmation bg-light-gray padding-25px-all border-radius-6 box-shadow-large margin-25px-top margin-25px-bottom">
-            <h6 class="alt-font text-extra-dark-gray mb-10"><i class="fas fa-hand-point-right text-deep-pink margin-5px-right"></i> <strong>Authenticity Beats Obligation. Every Time.</strong></h6>
-            <p class="text-medium mb-0">Whatever you eventually call your anchor (prayer, meditation, nature, music, poetry, the group itself, a doorknob, or nothing with a name at all), it lands deeper and holds longer when it's truly yours. Not assigned. Not pressured. Not part of a program's curriculum. Chosen. On your own terms. In your own time.</p>
-          </div>
-          <p class="line-height-28 sm-line-height-26">I believe it's possible to make meaningful, lasting progress in recovery before spirituality enters the picture, or without it ever entering the picture in any traditional sense. I say that because I've done it. For a long time my foundation was built on trauma work, education, and honest effort. I didn't reject faith. I kept it at a distance until I was ready to engage with it on my own terms. What I found when I got there was something that actually held. But that's my story, not a prescription.</p>
-          <p class="line-height-28 sm-line-height-26">Some argue that the 12 Steps, and specifically the "Higher Power" component, is where spirituality belongs in recovery. I understand that argument. I've seen it work for people. But there's a difference between spirituality as a curriculum and spirituality as a calling. One is assigned at intake after a drug test. The other arrives on its own terms. <strong>Those aren't the same thing. For many people, especially those with trauma woven into their religious history, treating them as interchangeable does real harm.</strong></p>
-          <p class="line-height-28 sm-line-height-26">What holds, across wildly different belief systems, across every flavor of faith and non-faith, is the connection you arrive at honestly. God, Buddha, Jehovah, nature, the group, the music, the poems, the silence, the stars. The form matters far less than the honesty behind it. Half-hearted belief assigned under pressure rarely survives contact with real life. What's truly yours usually does.</p><!-- RICK & MORTY SIDE-BY-SIDE BLOCK -->
-          <div class="ry-sp-mirror row align-items-center margin-30px-top margin-20px-bottom">
-            <div class="col-md-5">
-              <figure class="w-100 bg-extra-dark-gray border-radius-6 box-shadow-large overflow-hidden">
-                <img alt="Rick and Morty screenshot" class="w-100" height="500" src="images/webp/rick-no-god.webp" width="500">
-                <figcaption class="text-very-small text-center text-white-2 opacity7 padding-10px-all">
-                  Modified screenshot from <em>Rick and Morty</em>, used for commentary and critique.
-                </figcaption>
-              </figure>
+        <article class="v3 faith" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero" data-hero-particles="morning" tabindex="-1">
+            <div class="ry-page-hero__bg v3-screen" style="background-image:url('images/webp/core-themes-2.webp')"></div>
+            <canvas class="ry-hero-particles" aria-hidden="true"></canvas>
+            <div class="v3-wrap">
+              <div class="v3-kicker">Austan Sloan &nbsp; / &nbsp; Meaning &amp; recovery <span>8 min read</span></div>
+              <h1 id="article-title">Whatever <br><em>Moves You</em></h1>
+              <p class="v3-deck">Spirituality. Or whatever you wanna call it.</p>
+              <nav class="v3-links" aria-label="In this article">
+                <a href="#why">Start here ↓</a><a href="#rooms">The meetings</a><a href="#application">Four ideas</a><a href="#conclusion">My faith</a>
+              </nav>
             </div>
-            <div class="col-md-7">
-              <h6 class="alt-font text-extra-dark-gray margin-10px-bottom">A quick pop-culture mirror</h6>
-              <div class="separator-line-horrizontal-full bg-deep-pink opacity6 width-80 center-col margin-30px-bottom"></div>
+            <button class="ry-hero-particles-toggle v3-screen" type="button" hidden>Pause animation</button>
+          </header>
 
-              <div class="margin-15px-bottom">
-                <div class="ry-sp-dialogue margin-10px-bottom">
-                  <span class="text-small"><strong>Rick:</strong> "Oh sweet Jesus hear my prayer. Oh my God, I gotta fix this thing. Please God in heaven. Please God, oh Lord hear my prayer."</span>
-                </div><br>
-                <div class="ry-sp-dialogue margin-10px-bottom">
-                  <span class="text-small"><strong>Rick:</strong> "YES! … f*ck you God, not today, b*tch! Yes, I did it — there is no God — in your face!"</span>
+          <section id="why" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">Before anything else</div>
+            <h2>If the word “spirituality” already has you bracing, this page is still for you.</h2>
+            <p class="v3-lead">For some people, religion wasn’t a refuge. <strong>It was part of the trauma.</strong></p>
+            <p>Shame dressed up in scripture. Conditional love with theological justification. Communities that offered belonging and then revoked it when you needed it most.</p>
+            <p>If that’s your history, not one part of this page will tell you the path back to healing runs through the thing that hurt you. It doesn’t have to.</p>
+            <p>And if you simply don’t believe in God, you don’t owe anyone an explanation for that, either.</p>
+            <p class="v3-punch">I’m a follower of Christ.</p>
+            <p>That’s not a footnote or a disclosure. It’s a real part of who I am and how I understand the world.</p>
+            <p>I’m not here to hand you a belief system or suggest you’d be doing better if you had one.</p>
+          </section>
+
+          <section id="rooms" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-grid v3-media">
+                <div>
+                  <div class="v3-kicker">AA, NA, CA, CMA</div>
+                  <h2>I’ve sat in those rooms myself.</h2>
+                  <p>I was there during a period when I’d deliberately kept my own faith on the sidelines. I’ve watched the faces of newcomers when the conversation shifted toward God. Not with judgment. With recognition.</p>
+                  <p>That look of quiet desperation, of someone trying to make something fit that didn’t fit, stays with you.</p>
+                  <p>If you sat in a meeting watching people talk about their Higher Power and felt nothing except the quiet suspicion that something was wrong with you for not feeling it too, <strong>nothing was wrong with you.</strong></p>
                 </div>
-                <p class="text-small opacity7 margin-10px-top">
-                  *Dialogue paraphrased and screenshot modified for commentary purposes. This material is used solely to illustrate a behavioural pattern in the context of addiction recovery education, not to reproduce, distribute, or substitute for the original work. All rights remain with the respective copyright holders.
-                </p>
+                <figure class="ry-figure" data-ry-zoom="images/webp/spirituality-hero.webp" data-ry-zoom-label="Enlarge illustration" data-ry-zoom-alt="A lighthearted illustration of Jesus shrugging with both palms up.">
+                  <img src="images/webp/spirituality-hero.webp" alt="A lighthearted illustration of Jesus shrugging with both palms up." width="1536" height="1024" loading="lazy" decoding="async">
+                </figure>
               </div>
+              <div class="v3-narrow choice">
+                <p>I understand the argument for the Higher Power component of the 12 Steps. I’ve seen it work for people.</p>
+                <p class="v3-quote v3-callout">But there’s a difference between spirituality as a curriculum and spirituality as a calling.</p>
+                <p>One is assigned at intake after a drug test. The other arrives on its own terms.</p>
+                <p>For many people, especially those with trauma woven into their religious history, treating them as interchangeable does real harm.</p>
+                <p>I believe it’s possible to make meaningful, lasting progress in recovery before spirituality enters the picture, or without it ever entering the picture in any traditional sense.</p>
+                <p>For a long time my foundation was built on trauma work, education, and honest effort. I didn’t reject faith. I kept it at a distance until I was ready to engage with it on my own terms.</p>
+                <p>What I found when I got there was something that actually held.</p>
+                <p><strong>Authenticity beats obligation. Every time.</strong></p>
+              </div>
+            </div>
+          </section>
 
-              <p>
-                That flip isn't just humor. Urgency, submission, appeal. Then the moment passes, and it's dismissed just as fast. That's what belief looks like when it's used as a coping strategy rather than something truly held.
-              </p>
-              <p>
-                I've watched this exact pattern in recovery settings. The desperation is real. On your knees, bargaining for relief. And when the pressure lifts, the belief goes with it.
-              </p>
-              <p>
-                If you've ever promised anything just to get out of a moment, then walked it back once you felt safe, you've felt this.
-              </p>
+          <section id="bargaining" class="v3-section v3-wrap v3-grid v3-media">
+            <figure class="ry-figure" data-ry-zoom="images/webp/rick-no-god.webp" data-ry-zoom-label="Enlarge comic" data-ry-zoom-alt="Before treatment, Rick pleads with God to hear his prayer. After treatment, he takes all the credit and declares there is no God.">
+              <img src="images/webp/rick-no-god.webp" width="500" height="500" alt="Before treatment, Rick pleads with God to hear his prayer. After treatment, he takes all the credit and declares there is no God." loading="lazy" decoding="async">
+              <figcaption>Modified screenshot from <em>Rick and Morty</em>. Dialogue paraphrased for commentary.</figcaption>
+            </figure>
+            <div>
+              <div class="v3-kicker">Bargaining for relief</div>
+              <h2>“Please, Lord, hear my prayer.”</h2>
+              <p class="v3-lead">And the second the crisis is over, Rick’s back to “Yes! I did it! There is no God!”</p>
+              <p>I’ve watched this exact pattern in recovery settings. The desperation is real. On your knees, bargaining for relief. And when the pressure lifts, the promise goes with it.</p>
+              <p>If you’ve ever promised anything just to get out of a moment, then walked it back once you felt safe, you’ve felt this.</p>
+              <p><strong>The part that gets me is how fast “please” turns into “I did it.”</strong></p>
             </div>
-          </div>
-          <div class="ry-sp-takeaway-card bg-white padding-25px-all border-radius-6 box-shadow-large margin-30px-top">
-            <h6 class="alt-font text-extra-dark-gray mb-10"><i class="fas fa-lightbulb text-deep-pink margin-5px-right"></i> <strong>Takeaway</strong></h6>
-            <p class="text-medium mb-0">Spirituality grabbed as a bargaining chip rarely transforms anyone. What lasts is what's chosen freely, lived consistently, and integrated honestly with everything else you're building. Whatever that looks like for you, that's the version worth finding.</p>
-          </div>
-          <p class="line-height-28 sm-line-height-26 margin-30px-top">Over time I started noticing a pattern. People found meaning through wildly different paths (God, Buddha, nature, music, meditation, poetry, community, service, silence) and so many of them landed in the same places: peace, resilience, a renewed sense of direction. That made me curious. Not about which belief was correct, but about what they all had in common. What was the thread underneath all of it that actually moved people forward?</p>
-          <p class="line-height-28 sm-line-height-26 last-paragraph-no-margin">That question is what the rest of this page is about. Not which path is right. What all the paths that work seem to share.</p>
-        </div>
-      </div>
-    </div>
-  </section><!-- start section -->
-  <section class="ry-sp-mechanism p-0" id="mechanism">
-    <div class="container-fluid p-0">
-      <div class="row row-cols-1 row-cols-lg-2 m-0">
-        <div class="ry-sp-mechanism__visual col position-relative md-h-550px sm-h-350px cover-background" style="background-image: url('images/webp/core-themes.webp');"></div>
-        <div class="ry-sp-mechanism__content col last-paragraph-no-margin padding-eight-lr padding-seven-tb xl-padding-five-tb xl-padding-six-lr md-padding-twelve-lr md-padding-ten-tb sm-padding-15px-lr">
-          <h5 class="alt-font text-light-gray"><strong>The Mechanism:</strong> The Lowest Common Denominator</h5>
-          <p class="text-medium line-height-28 sm-line-height-26">Whether you call it God, the universe, the human spirit, nature, the group, or (as the classic 12-step joke goes) a doorknob, something happens when whatever you've found actually works. Strip away the labels and the common denominator looks like this:</p>
-          <ul class="list-style-01 margin-15px-bottom">
-            <li class="margin-10px-bottom">
-              <strong>Perspective:</strong> You stop being the sole center of the story and recognize something larger than your cravings, your pain, or your worst moment.
-              <ul class="list-unstyled margin-5px-top">
-                <li class="d-flex align-items-start opacity8 text-small"><img alt="" class="margin-5px-right opacity7" height="14" src="images/icon-turn-right.png" width="14"> <span class="alt-font">For one person this is kneeling in prayer. For another it's standing at the edge of a mountain feeling genuinely small in the best possible way. Both work. The mechanism is the same.</span></li>
-              </ul>
-            </li>
-            <li class="margin-10px-bottom">
-              <strong>Connection:</strong> To God, to people, to nature, to meaning itself. Whatever form it takes, it directly counters the isolation that fuels addiction and keeps it alive.
-              <ul class="list-unstyled margin-5px-top">
-                <li class="d-flex align-items-start opacity8 text-small"><img alt="" class="margin-5px-right opacity7" height="14" src="images/icon-turn-right.png" width="14"> <span class="alt-font">Some feel it in a church pew. Others in a forest, a meeting, a conversation where someone finally told the truth. The location doesn't matter. The felt sense of not being alone does.</span></li>
-              </ul>
-            </li>
-            <li class="margin-10px-bottom">
-              <strong>Hope:</strong> The working belief, not certainty, just belief, that change is possible and that you are not permanently defined by what's happened or what you've done.
-              <ul class="list-unstyled margin-5px-top">
-                <li class="d-flex align-items-start opacity8 text-small"><img alt="" class="margin-5px-right opacity7" height="14" src="images/icon-turn-right.png" width="14"> <span class="alt-font">Hope can live in a Bible verse, a song lyric, a poem someone left on a bathroom wall, or the simple discipline of making it through just this one day. It doesn't need a source you can name. It just needs to be real enough to act on.</span></li>
-              </ul>
-            </li>
-            <li>
-              <strong>A Regulating Anchor:</strong> A practice, any practice, that creates enough predictability and stillness to calm a nervous system that's been running on chaos.
-              <ul class="list-unstyled margin-5px-top">
-                <li class="d-flex align-items-start opacity8 text-small"><img alt="" class="margin-5px-right opacity7" height="14" src="images/icon-turn-right.png" width="14"> <span class="alt-font">Lighting a candle. Repeating a mantra. A moment of silence before the meeting starts. Three deep breaths before getting out of the car. These aren't just rituals. They're nervous system regulation dressed in whatever language makes sense to you.</span></li>
-                <li style="list-style: none; display: inline">
-                  <p class="text-small opacity8 margin-10px-top alt-font">The neuroscience backs this up: prayer, meditation, and ritual activate the same calming pathways regardless of what you call them. (<a class="text-deep-pink text-decoration-underline" href="regulation-tools">Learn how regulation works.</a>)</p>
-                </li>
-              </ul>
-            </li>
-          </ul>
-          <p class="text-medium line-height-28 sm-line-height-26 last-paragraph-no-margin">This is why people who insist they "don't do spirituality" often find themselves doing exactly this, just under different names. The form doesn't matter. <strong>The function does.</strong> And the function is available to everyone.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="ry-sp-application" id="application">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <h5 class="alt-font text-extra-dark-gray margin-10px-bottom"><strong>The Application:</strong> A Practical Starting Point for the Skeptic</h5>
-          <p class="text-medium line-height-28 sm-line-height-26">If the word <em>spirituality</em> still makes you roll your eyes, good. Keep that instinct. Don't adopt a framework that doesn't fit just because someone said you should. Instead, treat this like an experiment. You're not pledging allegiance to anything. You're running a test on what actually helps and paying attention to the results.</p>
-          <div class="row row-cols-1 row-cols-md-2 g-3 margin-10px-top">
-            <div class="col">
-              <div class="ry-sp-practice bg-light-gray padding-25px-all border-radius-6 h-100">
-                <h6 class="alt-font text-extra-dark-gray margin-5px-bottom"><i class="fas fa-mountain text-deep-pink margin-5px-right"></i>Perspective</h6>
-                <p class="line-height-26 mb-0">Step outside tonight and stare at the stars for five uninterrupted minutes. Or watch a documentary about the deep ocean or the universe. The goal isn't belief. It's awe: the specific feeling of being small in something enormous. That feeling does something to the noise inside.</p>
-              </div>
-            </div>
-            <div class="col">
-              <div class="ry-sp-practice bg-light-gray padding-25px-all border-radius-6 h-100">
-                <h6 class="alt-font text-extra-dark-gray margin-5px-bottom"><i class="fas fa-link text-deep-pink margin-5px-right"></i>Connection</h6>
-                <p class="line-height-26 mb-0">Notice where you feel even a flicker of resonance. A meeting, a trail, a piece of music, a conversation that felt real for once. Go back to that place or that thing consistently, without needing to explain why. Consistency is what turns a flicker into something you can rely on.</p>
-              </div>
-            </div>
-            <div class="col">
-              <div class="ry-sp-practice bg-light-gray padding-25px-all border-radius-6 h-100">
-                <h6 class="alt-font text-extra-dark-gray margin-5px-bottom"><i class="fas fa-book text-deep-pink margin-5px-right"></i>Hope</h6>
-                <p class="line-height-26 mb-0">Build your own collection of things that remind you change is possible. Quotes, lyrics, poems, passages. Whatever has ever made you feel like the story isn't over. Keep them somewhere visible. Return to them when the narrative in your head starts running in the wrong direction.</p>
-              </div>
-            </div>
-            <div class="col">
-              <div class="ry-sp-practice bg-light-gray padding-25px-all border-radius-6 h-100">
-                <h6 class="alt-font text-extra-dark-gray margin-5px-bottom"><i class="fas fa-anchor text-deep-pink margin-5px-right"></i>Regulating Anchor</h6>
-                <p class="line-height-26 mb-0">Pick one small, repeatable thing and do it the same way every day. Make coffee mindfully. Light a candle before journaling. Three slow breaths before starting the car. It doesn't need a name or a theology. It just needs to be yours, and to happen consistently enough that your nervous system learns to expect it.</p>
-              </div>
-            </div>
-          </div>
-          <div class="ry-sp-naming bg-white padding-25px-all border-radius-6 box-shadow-large margin-25px-top">
-            <p class="text-medium line-height-28 sm-line-height-26 mb-0">You don't have to call any of this <em>spirituality.</em> Call it perspective, sanity, or just "the thing that helps me not fall apart." The name is entirely optional. What matters is whether it's working, and whether it's truly yours.</p>
-          </div>
-        </div>
-        <div class="ry-sp-panorama col-12 margin-40px-tb"><img alt="Four pathways to meaning: prayer, nature, conversation, and quiet ritual" class="w-100" src="images/webp/core-themes-2.webp"></div>
-        <div class="ry-sp-conclusion col-lg-10 last-paragraph-no-margin" id="conclusion">
-          <h5 class="alt-font text-extra-dark-gray margin-10px-bottom"><strong>The Conclusion:</strong> The Power Within Us</h5>
-          <p class="text-medium line-height-28 sm-line-height-26 margin-15px-bottom">I'll be honest about where I land personally. Not to push you anywhere, but because this page would be incomplete without it. I'm a follower of Christ. That's not a footnote or a disclosure. It's a real part of who I am and how I understand the world.<br>
-          <br>
-          But I didn't bring God into my recovery right away, and that was a deliberate decision. Not because I'd lost faith. Because I was afraid of what I'd do with it if things fell apart again.</p>
-          <p class="margin-15px-bottom">I'd watched it happen enough times to recognize the pattern. Someone enters treatment desperate, reaches for God in the wreckage, and builds their early recovery on that foundation. Then the rubber hits the road. A relapse, a crisis, a moment where prayer doesn't seem to change anything. And the anger that was always looking for somewhere to land finds it. They don't just leave the program. They leave God. And they end up further from both than when they started.<br>
-          <br>
-          I didn't want that to be my story. So I made a quiet decision: do the work first. Build recovery on trauma healing, education, and honest effort. Get stable enough to engage with faith from a place of strength rather than desperation. Then bring God back in, when it could be real, not just a lifeline grabbed in a storm.</p>
-          <blockquote class="ry-sp-pullquote border-color-deep-pink padding-20px-left margin-25px-top margin-20px-bottom">
-          <p class="mb-0 line-height-28">What I found on the other side of that was something I couldn't have manufactured under pressure: a faith that wasn't contingent on my circumstances. One I'd chosen with a clear head, not clutched in a moment of panic. That distinction turned out to matter more than I expected.</p>
-          </blockquote>
-          <p class="margin-15px-bottom">I'm not telling you that's the right sequence for you. It might not be. Some people find God in the middle of the worst moment of their life and it holds: truly, durably, for decades. I've seen that too, and I wouldn't minimize it for anything.<br>
-          <br>
-          What I'm saying is that for me, keeping faith out of my recovery long enough to build something real underneath it made the faith itself more real when it returned. Recovery didn't depend on God. But what I found in recovery made me understand God differently, and that understanding has stayed.</p>
-          <p class="margin-15px-bottom"><em>A note for those who know their Scripture: I'm aware this isn't the sequence God instructs. He doesn't ask us to get stable first and bring Him in later. He meets us in the depths, and that's where He wants to be invited. I know that. But that relationship was too precious to risk on the version of myself still in crisis. I'd seen what happens when faith becomes a casualty of a bad night, and I wasn't willing to put it in those hands. Mine. When things were at their worst. So I made a careful, considered choice to protect it until I could show up to it differently. They don't call it wrestling with God for nothing. I'm not suggesting it was the right call for anyone else. But it was a hill I was prepared to die on, and looking back, I believe it was honored.</em></p>
-          <p class="margin-15px-bottom">So this page isn't a pitch. I'm not here to hand you a belief system or suggest you'd be doing better if you had one. The research is clear that perspective, connection, hope, and a regulating anchor help people heal. Those things can live inside faith, or entirely outside of it. You get to decide what that looks like.<br>
-          <br>
-          What I hope, and I'll say it plainly, is that somewhere in this site, in the way it's written and what it cares about, you might catch a glimpse of something that makes you curious. Not about recovery. About what's underneath it. About what could be waiting on the other side of all this work.<br>
-          <br>
-          That curiosity is yours to follow wherever it leads. I'm not in charge of the destination.</p>
-          <div class="ry-sp-pillars margin-20px-top margin-30px-bottom d-flex flex-wrap justify-content-center">
-            <span class="d-inline-flex align-items-center bg-light-gray border border-deep-pink border-radius-30 px-4 py-2 text-medium font-weight-500 margin-10px-right margin-10px-bottom shadow-sm"><i class="fas fa-mountain text-deep-pink margin-5px-right"></i>Perspective</span> <span class="d-inline-flex align-items-center bg-light-gray border border-deep-pink border-radius-30 px-4 py-2 text-medium font-weight-500 margin-10px-right margin-10px-bottom shadow-sm"><i class="fas fa-link text-deep-pink margin-5px-right"></i>Connection</span> <span class="d-inline-flex align-items-center bg-light-gray border border-deep-pink border-radius-30 px-4 py-2 text-medium font-weight-500 margin-10px-right margin-10px-bottom shadow-sm"><i class="fas fa-sun text-deep-pink margin-5px-right"></i>Hope</span> <span class="d-inline-flex align-items-center bg-light-gray border border-deep-pink border-radius-30 px-4 py-2 text-medium font-weight-500 margin-10px-right margin-10px-bottom shadow-sm"><i class="fas fa-anchor text-deep-pink margin-5px-right"></i>Regulating Anchor</span>
-          </div>
+          </section>
 
-        </div>
-      </div>
-    </div>
-  </section><!-- end blog content section -->
-  <!-- start section -->
-  <section id="where-next">
-    <div class="container sk__py-l">
-      <div class="row justify-content-center text-center">
-        <div class="col-12 col-lg-9">
-          <h2 class="ry-band-title">Where to Next?</h2>
-          <p class="ry-lede">Follow the next step in order, or branch out into related topics.</p>
-        </div>
-      </div>
-      <div class="row justify-content-center">
-        <div class="col-12 col-lg-11">
-          <div class="ry-next-grid">
+          <section id="mechanism">
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">Finding meaning</div>
+              <h2>What did these paths have in common?</h2>
+              <p>Over time I started noticing a pattern. People found meaning through wildly different paths. God, Buddha, nature, music, meditation, poetry, community, service, silence. Or, as the classic 12-step joke goes, a doorknob.</p>
+              <p>And so many of them landed in the same places. Peace, resilience, a renewed sense of direction. That made me curious.</p>
+              <p class="v3-punch">What was the thread underneath all of it that actually moved people forward?</p>
+            </div>
+          </section>
 
-            <a class="ry-next-card ry-next-card--up" href="the-resilience-lie">
-            <span class="ry-next-card__label">Up Next</span>
-            <div class="ry-next-card__title">The Resilience Lie</div>
-            <p>Why 'children are resilient' is often a myth with a steep deferred cost.</p>
-            <span class="ry-next-card__arrow">Read &rarr;</span>
-          </a>
+          <section id="application" class="v3-wrap v3-section">
+            <div class="v3-kicker">A starting point for the skeptic</div>
+            <h2>Try one. See what helps.</h2>
+            <p class="v3-lead">If the word <em>spirituality</em> still makes you roll your eyes, good. Keep that instinct. You’re not pledging allegiance to anything. You’re running a test on what actually helps and paying attention to the results.</p>
+            <div class="paths">
+              <div>
+                <div class="scene sky v3-screen" aria-hidden="true"></div>
+                <h3>Perspective</h3>
+                <p>For one person it’s kneeling in prayer. For another it’s standing at the edge of a mountain feeling genuinely small in the best possible way.</p>
+                <p><strong>Step outside tonight.</strong> Stare at the stars for five uninterrupted minutes. What happens to the noise inside?</p>
+              </div>
+              <div>
+                <div class="scene talk v3-screen" aria-hidden="true"></div>
+                <h3>Connection</h3>
+                <p>Some feel it in a church pew. Others in a forest, a meeting, a conversation where someone finally told the truth.</p>
+                <p><strong>Notice where you felt a little less alone.</strong> Go back there. You don’t need to explain why.</p>
+              </div>
+              <div>
+                <div class="scene pray v3-screen" aria-hidden="true"></div>
+                <h3>Hope</h3>
+                <p>Hope can live in a Bible verse, a song lyric, a poem someone left on a bathroom wall, or the simple discipline of making it through just this one day.</p>
+                <p><strong>Keep one line somewhere visible.</strong> Whatever has ever made you feel like the story isn’t over.</p>
+              </div>
+              <div>
+                <div class="scene candle v3-screen" aria-hidden="true"></div>
+                <h3>Something steady</h3>
+                <p>Lighting a candle. A moment of silence before the meeting starts. Three slow breaths before getting out of the car.</p>
+                <p><strong>Pick one small, repeatable thing.</strong> Do it the same way for a few days. See if it helps you settle.</p>
+              </div>
+            </div>
+            <div class="v3-narrow naming">
+              <p class="v3-punch">You don’t have to call any of this <em>spirituality.</em> Call it perspective, sanity, or just “the thing that helps me not fall apart.”</p>
+              <p>The name is entirely optional. What matters is whether it’s working, and whether it’s truly yours.</p>
+              <div class="v3-actions v3-screen"><a href="regulation-tools">Calm Your Nervous System</a><a href="connection">Connection Is Medicine</a></div>
+            </div>
+          </section>
 
-            <a class="ry-next-card" href="identity-values-and-beliefs">
-            <span class="ry-next-card__label">Explore</span>
-            <div class="ry-next-card__title">Who Are You, Really?</div>
-            <p>Rebuilding identity, values, and beliefs trauma dismantled from inside out.</p>
-            <span class="ry-next-card__arrow">Read &rarr;</span>
-          </a>
-            <a class="ry-next-card" href="healing-trauma">
-            <span class="ry-next-card__label">Explore</span>
-            <div class="ry-next-card__title">Post-Traumatic Growth</div>
-            <p>What healing from trauma actually looks like — it's not a straight line.</p>
-            <span class="ry-next-card__arrow">Read &rarr;</span>
-          </a>
-            <a class="ry-next-card" href="connection">
-            <span class="ry-next-card__label">Explore</span>
-            <div class="ry-next-card__title">Connection Is Medicine</div>
-            <p>The Harvard data: human connection is the cornerstone of lasting recovery.</p>
-            <span class="ry-next-card__arrow">Read &rarr;</span>
-          </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+          <section id="conclusion">
+            <canvas class="room-light v3-screen" aria-hidden="true"></canvas>
+            <button class="ry-hero-particles-toggle v3-screen" type="button" hidden>Pause animation</button>
+            <div class="v3-wrap v3-section v3-narrow">
+              <div class="v3-kicker">My faith</div>
+              <h2>Why I kept God on the sidelines.</h2>
+              <p class="v3-lead">I didn’t bring God into my recovery right away, and that was a deliberate decision. Not because I’d lost faith. <strong>Because I was afraid of what I’d do with it if things fell apart again.</strong></p>
+              <p>I’d watched it happen enough times to recognize the pattern. Someone enters treatment desperate, reaches for God in the wreckage, and builds their early recovery on that foundation.</p>
+              <p>Then the rubber hits the road. A relapse, a crisis, a moment where prayer doesn’t seem to change anything. And the anger that was always looking for somewhere to land finds it.</p>
+              <p>They don’t just leave the program. They leave God. And they end up further from both than when they started.</p>
+              <p>I didn’t want that to be my story.</p>
+              <p>So I made a quiet decision. Do the work first. Build recovery on trauma healing, education, and honest effort. Get stable enough to engage with faith from a place of strength rather than desperation. Then bring God back in, when it could be real, not just a lifeline grabbed in a storm.</p>
+              <p class="v3-quote v3-callout">What I found on the other side of that was something I couldn’t have manufactured under pressure. A faith that wasn’t contingent on my circumstances.</p>
+              <p>One I’d chosen with a clear head, not clutched in a moment of panic. That distinction turned out to matter more than I expected.</p>
+              <p>I’m not telling you that’s the right sequence for you. It might not be. Some people find God in the middle of the worst moment of their life and it holds, truly, durably, for decades. I’ve seen that too, and I wouldn’t minimize it for anything.</p>
+              <p>What I’m saying is that for me, keeping faith out of my recovery long enough to build something real underneath it made the faith itself more real when it returned.</p>
+              <p>Recovery didn’t depend on God. <strong>But what I found in recovery made me understand God differently, and that understanding has stayed.</strong></p>
+              <div class="scripture">
+                <h3>A note for those who know their Scripture</h3>
+                <p>I’m aware this isn’t the sequence God instructs. He doesn’t ask us to get stable first and bring Him in later. <strong>He meets us in the depths, and that’s where He wants to be invited.</strong></p>
+                <p>I know that.</p>
+                <p>But that relationship was too precious to risk on the version of myself still in crisis. I’d seen what happens when faith becomes a casualty of a bad night, and I wasn’t willing to put it in those hands.</p>
+                <p class="v3-punch">Mine. When things were at their worst.</p>
+                <p>So I made a careful, considered choice to protect it until I could show up to it differently. They don’t call it wrestling with God for nothing.</p>
+                <p>I’m not suggesting it was the right call for anyone else. But it was a hill I was prepared to die on, and looking back, I believe it was honored.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="curiosity" class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">One last thing</div>
+            <h2>What I hope.</h2>
+            <p>What I hope, and I’ll say it plainly, is that somewhere in this site, in the way it’s written and what it cares about, you might catch a glimpse of something that makes you curious.</p>
+            <p>Not about recovery. About what’s underneath it. About what could be waiting on the other side of all this work.</p>
+            <p class="v3-quote v3-callout">That curiosity is yours to follow wherever it leads. I’m not in charge of the destination.</p>
+            <div class="v3-actions v3-screen"><a href="#application">Back to the four ideas ↑</a><button type="button" data-v3-print hidden>Print article</button></div>
+          </section>
+
+          <section id="where-next" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Up next &nbsp; / &nbsp; The cost of surviving</div>
+              <h2><a class="ry-reveal" data-reveal="up" href="the-resilience-lie">The Resilience Lie <span aria-hidden="true">→</span></a></h2>
+              <p>What gets overlooked when we say “children are resilient”?</p>
+              <div class="v3-actions"><a href="identity-values-and-beliefs">Who Are You, Really?</a><a href="healing-trauma">Post-Traumatic Growth</a><a href="connection">Connection Is Medicine</a><a class="v3-top" href="#page-hero" data-ry-back-top>Back to top ↑</a></div>
+            </div>
+          </section>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -584,159 +650,103 @@
   <!-- Keeps dropdowns from opening off the right edge of the viewport -->
   <script src="assets/js/ry-nav-fit.js"></script>
 
-  <!-- Subtle visual atmosphere used behind the opening section -->
-  <script src="assets/js/ry-ash.js"></script>
-
-  <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-reveal.js"></script>
+  <script src="assets/js/ry-zoom.js"></script>
+  <script src="assets/js/ry-hero-particles.js"></script>
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
+    // A few points of light at the edges of the personal reflection, synced to the hero control.
+    (() => {
+      const section = document.getElementById('conclusion');
+      const canvas = section.querySelector('.room-light');
+      const ctx = canvas.getContext('2d');
+      if (!ctx || !window.IntersectionObserver || !window.ResizeObserver) return;
+      const toggle = section.querySelector('.ry-hero-particles-toggle');
+      const gallery = document.querySelector('#page-hero .ry-hero-particles-toggle');
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      let w, h, margin, motes = [], visible = false, paused = false;
+      let frame = 0, last = 0, time = 0;
 
-      const hero = document.getElementById('page-hero');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
+      const lights = ['255,211,139','255,242,210'].map(rgb => {
+        const sprite = document.createElement('canvas');
+        sprite.width = sprite.height = 48;
+        const pen = sprite.getContext('2d');
+        const glow = pen.createRadialGradient(24,24,0,24,24,24);
+        for (const [stop,alpha] of [[0,1],[.15,.94],[.28,.42],[.5,.12],[1,0]]) {
+          glow.addColorStop(stop, 'rgba(' + rgb + ',' + alpha + ')');
         }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+        pen.fillStyle = glow;
+        pen.fillRect(0,0,48,48);
+        return sprite;
       });
-    })();
-  </script>
 
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
+      function draw() {
+        ctx.clearRect(0,0,w,h);
+        for (const p of motes) {
+          const y = ((p.y * h - time * p.speed) % h + h) % h;
+          const x = p.x * w + 13 * Math.sin(time * .45 + p.phase);
+          const edge = Math.min(x,w-x);
+          const fade = Math.max(0,Math.min(1,edge/12,y/60,(h-y)/60));
+          const side = Math.max(0,Math.min(1,(margin + 30 - edge) / Math.min(90,margin+18)));
+          const flicker = .78 + .22 * Math.sin(time * .8 + p.phase);
+          ctx.globalAlpha = fade * flicker * (.13 + .8 * side) * p.alpha;
+          ctx.drawImage(p.light,x-p.r,y-p.r,2*p.r,2*p.r);
         }
       }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
+
+      function tick(now) {
+        if (!last || now-last >= 32) {
+          if (last) time += Math.min(.08,(now-last)/1000);
+          last = now;
+          draw();
+        }
+        frame = requestAnimationFrame(tick);
+      }
+
+      function sync() {
+        toggle.hidden = reduced.matches;
+        toggle.textContent = paused ? 'Resume animation' : 'Pause animation';
+        if (frame) cancelAnimationFrame(frame);
+        frame = last = 0;
+        if (reduced.matches) ctx.clearRect(0,0,w,h);
+        else if (visible && !paused && !document.hidden && motes.length) frame = requestAnimationFrame(tick);
+      }
+
+      function resize() {
+        w = section.clientWidth;
+        h = section.clientHeight;
+        if (!w || !h || reduced.matches) return sync();
+        margin = (w - section.querySelector('.v3-wrap').clientWidth) / 2;
+        const dpr = Math.min(devicePixelRatio || 1,1.6,Math.sqrt(3400000/(w*h)));
+        canvas.width = Math.round(w*dpr);
+        canvas.height = Math.round(h*dpr);
+        ctx.setTransform(dpr,0,0,dpr,0,0);
+        const count = Math.min(185,Math.max(48,Math.round(w*h/8300)));
+        motes.length = Math.min(count,motes.length);
+        while (motes.length < count) {
+          const near = Math.random(), soft = Math.random() < .14;
+          const edge = Math.random() * (margin + 12) / w;
+          motes.push({
+            x: Math.random() < .55 ? Math.random() : Math.random() < .5 ? edge : 1-edge,
+            y: Math.random(), phase: Math.random()*Math.PI*2, speed: 5 + near*12,
+            r: (2.4 + near*near*4.8) * (soft ? 1.9 : 1),
+            alpha: (.52 + near*.4) * (soft ? .28 : 1),
+            light: lights[Math.random() < .7 ? 0 : 1]
+          });
+        }
+        draw();
+        sync();
+      }
+
+      gallery.addEventListener('click', () => { paused = !paused; sync(); });
+      toggle.addEventListener('click', () => gallery.click());
+      document.addEventListener('visibilitychange',sync);
+      reduced.addEventListener('change',resize);
+      new ResizeObserver(resize).observe(section);
+      new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(section);
+      resize();
     })();
   </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
-
   <script>
     /* Privacy policy modal */
     (function () {

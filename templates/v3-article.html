@@ -1,0 +1,96 @@
+<!-- V3 article body. The starter script supplies the site header, navigation and footer. -->
+        <article class="v3" aria-labelledby="article-title">
+          <header id="page-hero" class="v3-hero" style="background-image: var(--v3-overlay), url('{{image}}')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">[Section] <span>[Minutes] min read</span></div>
+              <h1 id="article-title">{{title}}</h1>
+              <p class="v3-deck">[One line in Austan’s voice]</p>
+              <p class="v3-intro">[What will readers recognize or learn here?]</p>
+              <nav class="v3-links" aria-label="On this page">
+                <a href="#why">Read <span aria-hidden="true">↓</span></a>
+                <a href="#example">[Topic]</a>
+                <a href="#watch">Watch</a>
+                <a href="#sources">Research <span aria-hidden="true">↓</span></a>
+              </nav>
+            </div>
+          </header>
+
+          <!-- Optional ash. Keep the canvas and wrapper together with ry-ash.js. -->
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="why" class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">01 &nbsp; / &nbsp; Austan Sloan</div>
+                <h2>[Opening line from the original essay]</h2>
+              </div>
+              <div>
+                <p>[Personal experience drawn from the source page]</p>
+                <p class="v3-punch">[A line worth giving room to breathe]</p>
+              </div>
+            </section>
+          </div>
+
+          <!-- Swap in a page-specific illustration, exercise, chart or interactive here. -->
+          <section class="v3-band" id="example">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">02 &nbsp; / &nbsp; [Topic]</div>
+              <h2>[Reader’s question]</h2>
+              <p class="v3-lead">[Explain the concept in plain language]</p>
+              <div class="v3-grid">
+                <div class="ry-reveal" data-reveal="up">
+                  <h3>[Illustrative example]</h3>
+                  <p>[Mark imagined scenes as imagined]</p>
+                </div>
+                <div class="ry-reveal" data-reveal="up" style="--i:1">
+                  <h3>[Another perspective]</h3>
+                  <p>[Context and alternative explanations]</p>
+                </div>
+              </div>
+              <aside class="v3-aside">
+                <h3>[What the example can and cannot tell you]</h3>
+                <p>[Explain uncertainty without implying a diagnosis or a history]</p>
+              </aside>
+            </div>
+          </section>
+
+          <section class="v3-wrap v3-section v3-narrow">
+            <div class="v3-kicker">03 &nbsp; / &nbsp; Recovery</div>
+            <h2>[What this meant for me]</h2>
+            <p>[Keep the specific lived detail and what remains difficult]</p>
+            <p class="v3-quote v3-callout">[Original words from the author]</p>
+            <p>[One realistic way forward]</p>
+          </section>
+
+          <!-- Optional media. Use a real link and thumbnail, or remove this block and its jump link. -->
+          <section id="watch" class="v3-wrap v3-section v3-grid v3-media">
+            <a class="v3-video" href="[Video URL]" target="_blank" rel="noopener" aria-label="Watch [title] in a new tab">
+              <!-- Add the existing thumbnail here as an img with width, height, loading="lazy" and alt="". -->
+              <span aria-hidden="true">▶</span>
+            </a>
+            <div>
+              <div class="v3-kicker">Watch &nbsp; / &nbsp; [Speaker]</div>
+              <h2>[Video title]</h2>
+              <p>[Why this matters to Austan or the reader]</p>
+              <a href="[Video URL]" rel="noopener" target="_blank">Watch the video ↗</a>
+            </div>
+          </section>
+
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; sources</div>
+              <h2>[What the research says]</h2>
+              <details>
+                <summary>[One question per panel]</summary>
+                <p>[Findings, population, and limits]</p>
+                <a href="[Source URL]">[Study or organization] ↗</a>
+              </details>
+              <div class="v3-actions" id="where-next">
+                <a href="[Next page slug]">Up next &nbsp; / &nbsp; [Article] →</a>
+                <button type="button" data-v3-print hidden>Print or save as PDF</button>
+                <a class="v3-top" href="#page-hero">Back to top ↑</a>
+              </div>
+            </div>
+          </section>
+        </article>
+        <script src="assets/js/ry-ash.js"></script>
+        <script src="assets/js/ry-reveal.js"></script>

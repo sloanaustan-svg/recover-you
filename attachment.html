@@ -16,20 +16,20 @@
   <title>Before You Had Words: Attachment Styles, Trauma &amp; Addiction Recovery | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="Learn how secure, anxious, avoidant, and disorganized attachment shape trauma, addiction, relationships, nervous system safety, and recovery.">
+  <meta name="description" content="How early relationships shape expectations about closeness, what attachment anxiety and avoidance can feel like, and a personal account of addiction and recovery.">
   <meta name="keywords" content="attachment styles, anxious attachment, avoidant attachment, disorganized attachment, fearful-avoidant, internal working model, attachment and addiction, earned secure attachment, codependency, Bowlby, Ainsworth">
 
   <meta property="og:title" content="Before You Had Words: Attachment Styles &amp; Recovery">
-  <meta property="og:description" content="You learned what connection felt like long before you had words for it. Why the way you reach for people, pull away, and cope makes more sense than you think.">
+  <meta property="og:description" content="How early relationships shape expectations about closeness, what attachment anxiety and avoidance can feel like, and a personal account of addiction and recovery.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/attachment">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Before You Had Words | Recover-You">
-  <meta name="twitter:description" content="Your relationship patterns aren't random. They're learned safety strategies.">
+  <meta name="twitter:description" content="How early relationships shape expectations about closeness, what attachment anxiety and avoidance can feel like, and a personal account of addiction and recovery.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/attachment">
@@ -61,6 +61,62 @@
   <link href="assets/css/ry-article.css" rel="stylesheet">
   <!-- Attachment page layer (style cards, steps, PDF preview) -->
   <link href="assets/css/ry-attachment.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/ry-v3.css">
+  <style>
+    .attachment .v3-hero {
+      --v3-crop: right 37% / 62% auto;
+      --v3-edges: linear-gradient(0deg,#080b0d,transparent 23%,transparent 78%,#080b0d);
+      --v3-fade: right 37% / 100% min(100%, 40vw);
+      --v3-shade: #09090a 38%, #09090aaf 50%, #09090a12 65%;
+      --v3-mobile-space: clamp(206px,57vw,310px);
+      --v3-mobile-crop: center top / auto 65%;
+      --v3-mobile-title: 17.5vw;
+    }
+    .attachment h1 { color: #ff4649; }
+    .attachment .v3-intro { font-style: italic; font-size: 20px; }
+    .attachment #why h2 { font-size: clamp(30px,3vw,45px); }
+    .attachment .att-patterns {
+      background: linear-gradient(#09090ad9, #09090af5), url('images/webp/patterns-bg.webp') center / cover;
+    }
+    .att-message { margin: 0 auto 45px; text-align: center; }
+    .att-message span { display: block; color: #c5c5c8; font-size: 14px; margin-bottom: 10px; }
+    .att-message p { display: inline-block; position: relative; padding: 14px 26px; background: #e4e5e9; color: #151519; border-radius: 28px; font: 600 clamp(20px,2.3vw,30px)/1.3 Poppins,Arial,sans-serif; }
+    .att-message p::after { content: ""; position: absolute; bottom: 0; left: -6px; border: solid #e4e5e9; border-width: 0 0 12px 0; border-radius: 0 0 100% 0; width: 28px; height: 28px; transform: rotate(12deg); }
+    .att-styles { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+    .att-styles .ry-style-card { padding: clamp(24px, 3vw, 38px); margin: 0; background-color: #141416; }
+    .att-styles h3, .attachment .ry-step__eyebrow, .att-next span { color: #ff7375; font: 900 13px/1.5 Lato,Arial,sans-serif; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 15px; }
+    .att-styles .att-voice { font-size: clamp(21px, 1.85vw, 26px); color: white; font-weight: 700; line-height: 1.35; }
+    .attachment .ry-step p, .att-styles p { font-size: 17px; line-height: 1.55; }
+    .attachment .ry-step h3 { margin-bottom: 16px; }
+    .attachment .att-close { margin: 42px auto 0; max-width: 710px; }
+    .attachment .ry-preview { width: min(100%, 350px); margin-inline: auto; }
+    .attachment .ry-preview__page img { width: 100%; height: auto; }
+    .attachment .ry-preview__dot { width: 44px; height: 44px; background: #28282b; color: white; font-weight: 700; }
+    .attachment .ry-preview__dot[aria-selected="true"], .attachment .att-download { background: #c5161e; transform: none; }
+    .attachment .ry-preview__dot:hover, .attachment .att-download:hover { background: #a00c14; color: white; }
+    html:not(.ry-js) .attachment .ry-preview__dots { display: none; }
+    .attachment .att-download { display: inline-block; padding: 12px 20px; border-radius: 4px; text-decoration: none; }
+    .attachment .att-next { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 32px; padding-block: 56px; }
+    .att-next span { display: block; margin-bottom: 8px; }
+    .att-next a { font-size: 18px; }
+    @media (max-width: 960px) {
+      .attachment .att-next { grid-template-columns: 1fr 1fr; }
+      .attachment .v3-hero { --v3-crop: right center / 66% auto; --v3-fade: center / 100% min(100%, 42vw); }
+    }
+    @media (max-width: 800px) {
+      .att-styles { grid-template-columns: 1fr; }
+      .attachment .ry-preview { order: 2; }
+      .attachment .v3-intro { font-size: 18px; }
+    }
+    @media (max-width: 420px) {
+      .attachment .att-next { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .attachment .att-next { display: none; }
+      .attachment .att-styles, .attachment .ry-steps { display: block; }
+      .attachment .ry-step, .attachment .ry-style-card { break-inside: avoid; padding: 8pt; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
@@ -68,7 +124,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Before You Had Words: Attachment Styles, Trauma & Addiction Recovery",
-    "description": "How secure, anxious, avoidant, and disorganized attachment shape trauma, addiction, relationships, and recovery.",
+    "description": "How early relationships shape expectations about closeness, what attachment anxiety and avoidance can feel like, and a personal account of addiction and recovery.",
     "url": "https://recover-you.ca/attachment",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -100,7 +156,7 @@
 
     <!-- Back to top button -->
     <div class="sk__back-to-top-wrap">
-      <a class="sk__back-to-top" href="#smooth-content"><span class="sk__back-to-top"></span></a>
+      <a class="sk__back-to-top" aria-label="Back to top" href="#smooth-content"><span class="sk__back-to-top"></span></a>
     </div>
 
     <!-- Mobile menu bar -->
@@ -185,7 +241,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -254,607 +309,231 @@
       <div id="smooth-content">
 
         <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/attachment-hero.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">Trauma Foundations</span>
-              <h1 class="ry-page-hero__title">Before You Had Words</h1>
-              <p class="ry-page-hero__sub">You learned what connection felt like long before you had words for it. Why the way you reach for people, pull away, and cope makes more sense than you think.</p>
-            </div></div>
+        <article class="v3 attachment" aria-labelledby="attachment-title">
+          <header id="page-hero" class="v3-hero" style="background-image: var(--v3-overlay), url('images/webp/attachment-hero.webp')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">Trauma foundations <span>5 min read</span></div>
+              <h1 id="attachment-title">Attachment</h1>
+              <p class="v3-deck">Before you had words.</p>
+              <p class="v3-intro">“When people pull away, I feel rejected. When they move closer, I usually want to run.”</p>
+              <nav class="v3-links" aria-label="On this page">
+                <a href="#why">Read <span aria-hidden="true">↓</span></a>
+                <a href="#anav-styles">Four patterns</a>
+                <a href="#anav-stc">Workbook</a>
+                <a href="#sources">Research <span aria-hidden="true">↓</span></a>
+              </nav>
+            </div>
+          </header>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="why" class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">01 &nbsp; / &nbsp; Austan Sloan</div>
+                <h2>If you put the anxious and avoidant styles in a blender, you’d get me.</h2>
+              </div>
+              <div id="anav-reflection">
+                <p>Even now, something as ordinary as a partner not replying to a text for a few hours can feel like a siren going off inside me.</p>
+                <p>My chest tightens. My stomach drops. It’s that same hollow quiet I remember as a kid. The uncertainty of when, or whether, they’d come back.</p>
+                <p>I want closeness, but when I get it, something in me tightens. I start scanning for what might go wrong. There’s no winning position. There’s just the constant low-grade exhaustion of managing a nervous system that can’t decide what it actually wants.</p>
+                <p class="v3-punch">I wasn’t afraid of people so much as I was afraid of needing them.</p>
+              </div>
+            </section>
           </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
 
-        <!-- ==================== ASH FIELD + THE FOUNDATION ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">16 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/Attachment-Styles.pdf" download="Attachment-Styles-Recover-You.pdf" data-fathom-event="download-pdf-attachment-styles" aria-label="Download the full attachment styles page as a printable PDF, 10 pages, 369 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>10 pages</span><span>369 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> The Foundation: What Attachment Really Means</h2>
-<p>Attachment theory began with <strong>John Bowlby and Mary Ainsworth</strong>,
-            who recognized that a child's bond with their caregiver is not simply emotional,
-            it is a <a href="/what-is-trauma">biological survival system</a>.
-            Bowlby argued that these early experiences create what he called an
-            <strong class="ry-hl">Internal Working Model</strong>,
-            a mental blueprint that shapes our lifelong expectations
-            of ourselves, of others, and of whether the world is fundamentally safe.
-</p><p>
-            At its core, <strong>attachment isn't about love, it's about safety.</strong>
-            It is the body's first education in trust:
-            who shows up, who doesn't,
-            and what happens to you in the space between.
-            This blueprint is built less from grand moments
-            and more from thousands of small ones,
-            the tone of a voice, the reliability of comfort,
-            the quiet experience of being seen
-            before you had words for what that meant.
-          </p>
-<p>
-            The child doesn't <em>think</em> their way into this model.
-            They <em>feel</em> their way in.
-            The nervous system learns, through repetition,
-            whether <a href="/connection">connection</a> offers a <strong>"Secure Base"</strong> to explore the world from,
-            or whether it is a source of confusion, unpredictability, and fear.
-            That learning happens before language.
-            It goes deep.
-          </p>
-<p>
-            For those of us born in the 1900's, none of this language existed in any mainstream way.
-            No one at the kitchen table was talking about a "secure base," or the idea that your earliest relationships
-            were quietly wiring your nervous system long before you had words for any of it.
-            That conversation lived in research papers and clinical offices, not in ordinary homes.
-            If you are reading this and the whole concept feels new, that is worth noting:
-            it may be just as unfamiliar to you as it was to me.
-            That isn't a gap in you. It's a gap in the era we were handed.
-          </p>
-                </div>
-
-                <div class="ry-ifthen">
-                  <p class="ry-ifthen__lead">When care is <strong>consistent and attuned</strong>, the model that forms sounds like:</p>
-                  <p class="ry-ifthen__quote">&ldquo;I am worthy of care, and I can rely on others to help me regulate.&rdquo;</p>
-                </div>
-                <div class="ry-ifthen">
-                  <p class="ry-ifthen__lead">When it&rsquo;s <strong>unpredictable, absent, or frightening</strong>, the model shifts to survival:</p>
-                  <p class="ry-ifthen__quote">&ldquo;I am on my own, people are unreliable, and connection is a threat.&rdquo;</p>
-                </div>
-
-                <div class="ry-prose">
-<p>Because all of this is encoded before language, it lives in us as feeling rather than thought,
-            which is what makes it so hard to recognize in ourselves.
-            You tend to see the blueprint in your behaviour
-            long before you ever hear it in your self-talk.
-</p><p>
-            Those lessons don't stay in childhood.
-            They become <strong>embodied templates</strong>,
-            fast, automatic, largely unconscious responses
-            that shape how we connect, ask for help, and cope under pressure.
-            When things get hard, we don't fall back on logic.
-            We fall back on the blueprint.
-            This is why <a href="trauma-addiction-evidence">attachment sits at the center of addiction</a>:
-            if your internal map says people aren't safe,
-            a substance often becomes the only
-            <strong>"secure base"</strong> you feel you have left.
-            Not a choice. A conclusion drawn in childhood
-            that nobody ever helped you revise.
-            <a href="shame-grief-false-self">That conclusion has a name, and it lives inside the shame that built around it.</a>
-</p>
-                </div>
-
-                <div class="ry-framework">
-                  <figure class="ry-framework__figure">
-                    <a class="ry-framework__image-link" href="images/internal-working-model.jpg" target="_blank" rel="noopener" aria-label="Open the full-resolution Internal Working Model in a new tab">
-                      <img src="images/webp/internal-working-model.webp" alt="Internal Working Model &ndash; Trauma and Addiction Edition framework" width="1200" height="2000" loading="lazy" decoding="async">
-                    </a>
-                    <figcaption class="ry-framework__actions">
-                      <span>Open the image for full resolution, or:</span>
-                      <a class="ry-btn ry-framework__download" href="output/pdf/internal-working-model.pdf" download="Internal-Working-Model-Recover-You.pdf" data-fathom-event="download-pdf-internal-working-model">Download the full-size PDF &darr;</a>
-                    </figcaption>
-                  </figure>
-                  <div>
-                    <span class="ry-framework__eyebrow">Framework</span>
-                    <h3 class="ry-framework__title">Internal Working Model, Trauma &amp; Addiction Edition</h3>
-<p>This is a visual map of how your internal working model forms, and how it can change. Built specifically for trauma 
-                      survivors and those with addiction histories. It gives you a way to 
-                      trace backwards, from where you are now, all the way to what was 
-                      likely the origin of the chaos.
-</p><p>
-                      Two things it's designed to show you. First, you make sense. You are 
-                      not the way you are for no reason, every pattern in this framework 
-                      was a logical response to real conditions. Second, you are not locked 
-                      in. These are not personality defects. They are survival strategies, 
-                      and the science on <a href="neuroplasticity">neuroplasticity</a> and attachment repair is 
-                      unambiguous, they can change.
-                    </p>
-                  </div>
-                </div>
+          <section class="v3-band" id="anav-biology">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <figure class="ry-reveal" data-reveal="up">
+                <img src="images/webp/what-it-feels-like.webp" alt="A woman reaches out as two figures turn away." width="1024" height="1024" loading="lazy">
+              </figure>
+              <div>
+                <div class="v3-kicker">02 &nbsp; / &nbsp; The first relationships</div>
+                <h2>Who do you go to when you’re scared?</h2>
+                <p>Attachment is the bond that draws a child towards a particular person for comfort and protection. Watch a little kid at a playground. Off they go. Halfway up the ladder, they turn around to see if you’re still there.</p>
+                <p>You are. They keep climbing.</p>
+                <p>That’s what attachment researchers mean by a <strong>secure base</strong>. Knowing someone is there can make it easier to venture out. And when the kid takes a tumble, that same person can be a safe place to land.</p>
+                <p>Now imagine being hurt by the very person you’d ordinarily run to for comfort. Where the hell do you go with that?</p>
+                <p>Long before a child can explain any of this, they’re learning what to expect when they reach for someone. John Bowlby called those expectations an <strong>internal working model</strong>.</p>
+                <details>
+                  <summary>Explore the internal working model</summary>
+                  <p>Can I count on you? What happens if I need too much? Over time, the answers we expect can shape what we ask for, what we hide and how we read someone else’s silence.</p>
+                  <p>This map is for people trying to make sense of trauma and addiction. Use it to put words to a pattern you recognize. It can’t work backwards from a behaviour and tell you what happened in childhood.</p>
+                  <p><a href="images/internal-working-model.jpg" target="_blank" rel="noopener">Open the full-size image ↗</a> &nbsp; <a href="output/pdf/internal-working-model.pdf" download="Internal-Working-Model-Recover-You.pdf" data-fathom-event="download-pdf-internal-working-model">Download the map (PDF) ↓</a></p>
+                </details>
               </div>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+          </section>
 
-        <!-- ==================== BIOLOGY OF SAFETY ==================== -->
-        <section id="anav-biology">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center g-5">
-              <div class="col-12 col-lg-5">
-                <figure class="ry-concept">
-                  <img src="images/webp/oxytocin.webp" alt="Oxytocin and nervous system bonding illustration" width="900" height="900" loading="lazy" decoding="async">
-                </figure>
+          <section id="anav-styles" class="att-patterns">
+            <div class="v3-wrap v3-section v3-anchor">
+              <div class="v3-kicker">03 &nbsp; / &nbsp; Four adult attachment patterns</div>
+              <h2>Same text. Four different conversations.</h2>
+              <p class="v3-lead">Imagine you’ve had a rough night with someone you love. The next morning, this shows up on your phone.</p>
+              <div class="att-message ry-reveal" data-reveal="up">
+                <span>Today &nbsp; 8:14 AM</span>
+                <p>Can we talk tonight?</p>
               </div>
-              <div class="col-12 col-lg-7">
-                <span class="ry-section-eyebrow"><i>//</i> Biological Foundations</span>
-                <div class="ry-prose">
-<h2 class="ry-eyebrow-h">The Biology of Safety and Connection</h2>
-<p>Before attachment was a psychological theory, it was a biological necessity. Human infants are born neurologically unfinished, their nervous systems rely on caregivers not just for food and protection, but for <strong>regulation.</strong> A calm, responsive adult doesn't just comfort a distressed child. They help bring the child's physiology back into balance.</p>
-<p>Two systems drive this process. The <a href="brain-on-fire"><strong>HPA axis</strong> releases <strong>cortisol</strong></a> when the brain detects threat. <strong>Oxytocin</strong>, the brain's bonding neurochemical, helps quiet that response when connection feels safe. When a reliable caregiver soothes a distressed child, oxytocin rises, cortisol falls, and the nervous system settles. Repeated thousands of times, the body learns a rule:</p>
-<blockquote class="ry-pullquote">
-<p>Connection regulates stress.</p>
-</blockquote>
-<p>When early environments are chaotic, neglectful, or frightening, that learning breaks down. <a href="toxic-stress">Chronic stress keeps the HPA axis activated</a>, flooding the developing brain with prolonged cortisol exposure. Research also suggests early adversity can alter oxytocin receptor expression through epigenetic mechanisms, potentially reducing sensitivity to the very signals that social bonding depends on.</p>
-<p>The result is a nervous system wired to <strong>seek connection for survival</strong> that simultaneously struggles to <strong>feel safe within it.</strong> The need for people doesn't disappear. The body's ability to experience closeness as regulating may.</p>
-<p>This is the biological foundation of insecure attachment, not a theory about relationships, but a record of how the brain's <strong>stress and bonding systems were trained during the years they were being built.</strong></p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE FOUR STYLES ==================== -->
-        <section class="ry-styles-band" id="anav-styles">
-          <div class="ry-styles-band__bg" style="background-image:url('images/webp/patterns-bg.webp');" aria-hidden="true"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center text-center">
-              <div class="col-12 col-lg-8">
-                <h2 class="ry-band-title">Examining:<br>The 4 <span class="ry-hl">Attachment</span> Styles</h2>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                  <article class="ry-style-card ry-reveal" data-reveal="up">
-                    <div class="ry-style-card__head">
-                      <span class="ry-style-card__num" aria-hidden="true">01</span>
-                      <h3 class="ry-style-card__name">Secure Attachment</h3>
-                    </div>
-                    <p>Formed when caregivers are reliable, responsive, and emotionally available. These children grow into adults who are comfortable with both intimacy and independence, which sounds almost offensively simple until you realize how rare it actually is. They can say "I need you" without spiraling, and "I need space" without a three-day guilt hangover. They expect relationships to be reciprocal and safe because, early on, they were.</p>
-                    <p>At its core, secure attachment carries one body-level belief: <strong>"I'm worthy of care, and other people are generally safe to depend on."</strong></p>
-                    <p>In adulthood, this often looks like:</p>
-                    <ul>
-                      <li>Asking for help without it feeling like a personal failure</li>
-                      <li>Trusting that conflict can be repaired, not that it signals the end</li>
-                      <li>Feeling basically at home in close relationships rather than waiting for the other shoe to drop</li>
-                    </ul>
-                  </article>
-                  <article class="ry-style-card ry-reveal" data-reveal="up">
-                    <div class="ry-style-card__head">
-                      <span class="ry-style-card__num" aria-hidden="true">02</span>
-                      <h3 class="ry-style-card__name">Anxious (Preoccupied) Attachment</h3>
-                    </div>
-                    <p>Born from inconsistency, a caregiver who sometimes showed up with warmth and sometimes simply didn't. The child learns that love is unpredictable and therefore must be constantly monitored, earned, and defended against losing.</p>
-                    <p>The nervous system wires around one quiet terror: if you stop working for it, it disappears. So you don't stop working for it.</p>
-                    <p>As adults, this can look like:</p>
-                    <ul>
-                      <li>Treating a three-hour delayed text as actionable evidence of impending abandonment</li>
-                      <li>Needing reassurance so frequently that asking for it starts to feel embarrassing</li>
-                      <li>Mistaking emotional intensity and chaos for depth, because calm feels suspiciously like indifference</li>
-                    </ul>
-                    <p>Underneath all of it is one simple truth: <strong>the fear of being left never fully fades, it just changes strategies.</strong></p>
-                  </article>
-                  <article class="ry-style-card ry-reveal" data-reveal="up">
-                    <div class="ry-style-card__head">
-                      <span class="ry-style-card__num" aria-hidden="true">03</span>
-                      <h3 class="ry-style-card__name">Avoidant (Dismissive) Attachment</h3>
-                    </div>
-                    <p>Formed when a child's needs were minimized, mocked, or ignored. The lesson lands early and hard: vulnerability is weakness, needing people is a liability, and self-sufficiency is the only reliable option.</p>
-                    <p>So the nervous system stops reaching out and starts shutting down instead. Connection becomes something to manage from a safe distance, not something to relax into. Intimacy gets treated like a slow leak: contained, monitored, and never quite allowed to flood the room.</p>
-                    <p>As adults, avoidants often:</p>
-                    <ul>
-                      <li>Dismiss emotional needs with impressive efficiency ("I'm fine, it's not a big deal"), including their own</li>
-                      <li>Feel genuinely smothered by what other people call normal closeness</li>
-                      <li>Disappear when conflict arrives, then genuinely not understand why that's a problem</li>
-                    </ul>
-                    <p>What reads as independence is usually a learned self-protection strategy, <strong>a way to avoid the specific pain of needing someone who might not show up.</strong></p>
-                  </article>
-                  <article class="ry-style-card ry-reveal" data-reveal="up">
-                    <div class="ry-style-card__head">
-                      <span class="ry-style-card__num" aria-hidden="true">04</span>
-                      <h3 class="ry-style-card__name">Disorganized (Fearful-Avoidant) Attachment</h3>
-                    </div>
-                    <p>This one develops when the caregiver was both the source of comfort <em>and</em> the source of fear, a pattern that often overlaps with <a href="four-trauma-responses">survival responses</a>. The nervous system tries to solve an equation that has no solution:</p>
-                    <ul>
-                      <li><em>"I want closeness, but closeness is dangerous."</em></li>
-                    </ul>
-                    <p>Neurologically, it's the amygdala (threat detector) and the nucleus accumbens (reward center) firing simultaneously, the brain screaming "Go!" and "Stop!" at the exact same moment. The result is that trapped, disoriented feeling where love registers as both magnetic and menacing. It is not drama. It is two survival systems running contradictory programs at the same time, with you stuck in the middle wondering why you can't just act normal.</p>
-                    <p>Adults with this pattern may crave connection and panic when it arrives. Idealize a partner one week, find them unbearable the next. Relationships become a tug-of-war between fear of abandonment and fear of engulfment, exhausting for everyone involved, including the person living it.</p>
-                    <p>It's not confusion for the sake of drama. It's a nervous system trying to solve an impossible equation: <strong>the person I run to is also the person I have to run from.</strong></p>
-                  </article>
-
-                <article class="ry-style-card ry-style-card--aside ry-reveal" data-reveal="up">
-                  <div class="ry-style-card__head">
-                    <h3 class="ry-style-card__name"><span class="ry-slash">//</span> The Loved-One Paradox</h3>
-                  </div>
-                  <p>There is one additional dynamic that is absolutely worth mentioning here: sometimes the deepest wound is not only the trauma itself, but the relationship it happens inside of.</p>
-                  <p>Trauma caused by a stranger is horrific. But trauma caused by a parent, caregiver, partner, or trusted loved one carries another kind of injury. The person who should represent safety becomes part of the danger. The person the child may need for comfort, protection, food, shelter, identity, and survival may also be the person creating the fear, or failing to stop it.</p>
-                  <p>This is where attachment becomes brutally complicated. A child cannot simply walk away from the person they depend on. So the nervous system is forced into a contradiction: <strong class="text-deep-pink">recognize the danger clearly and risk losing the attachment, or preserve the attachment by minimizing, excusing, compartmentalizing, forgetting, or blaming themselves for what happened.</strong></p>
-                  <p>That does not make the trauma less real. It makes the survival strategy more understandable. The child may accept the apology. They may run back toward the same person who hurt them. They may bury the truth, soften it, explain it away, or turn the blame inward because attachment is not optional to a child. Attachment is survival.</p>
-                  <p><em><a class="text-deep-pink" href="https://susanzola.com/wp-content/uploads/8.What-is-a-Betrayal-Trauma-Jennifer-Freyd.pdf" rel="noopener noreferrer" target="_blank">Betrayal trauma theory</a> offers one lens for understanding this paradox. I am not presenting it as a perfect explanation for every survivor's experience. I am offering it as a useful theory, and a painfully important dynamic to consider: sometimes trauma does not only teach the body that the world is unsafe. It teaches the child that love, danger, comfort, and betrayal can all wear the same face.</em></p>
+              <div class="att-styles" id="anav-feels">
+                <article class="ry-style-card ry-reveal" data-reveal="up">
+                  <h3>Secure</h3>
+                  <p class="att-voice">“Well, this should be fun. But we’ve sorted things out before.”</p>
+                  <p>You’d rather skip the argument. You still expect there’ll be room for what both of you have to say.</p>
+                </article>
+                <article class="ry-style-card ry-reveal" data-reveal="up" style="--i:1">
+                  <h3>Anxious / preoccupied</h3>
+                  <p class="att-voice">“Tonight? What the hell am I supposed to do until tonight?”</p>
+                  <p>You’re three drafts into an apology and you’re still trying to figure out what you’re apologizing for.</p>
+                </article>
+                <article class="ry-style-card ry-reveal" data-reveal="up">
+                  <h3>Avoidant / dismissing</h3>
+                  <p class="att-voice">“We talked about it last night. I’m fine.”</p>
+                  <p>Putting some distance between you and the conversation feels like the first chance you’ve had to breathe.</p>
+                </article>
+                <article class="ry-style-card ry-reveal" data-reveal="up" style="--i:1">
+                  <h3>Fearful-avoidant</h3>
+                  <p class="att-voice">“Thank God they texted. I can’t do this. I’m turning my phone off.”</p>
+                  <p>You want reassurance from the same person you suddenly feel an overwhelming urge to get away from.</p>
                 </article>
               </div>
+              <aside class="v3-aside ry-reveal" data-reveal="up" id="anav-patterns">
+                <h3>One text tells you very little.</h3>
+                <p>These are imagined reactions. A lot depends on who sent the message and what happened last night. You might feel secure with a friend and anxious with a partner. If someone has hurt you, wanting distance may make perfect sense.</p>
+                <p>None of these reactions can diagnose you, label your partner or prove anything about your childhood.</p>
+              </aside>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== VIDEO: THE HIDDEN DRIVER ==================== -->
-        <section id="anav-hidden-driver">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center g-5">
-              <div class="col-12 col-lg-6 order-lg-2">
-                <p class="ry-video-caption">Why Attachment Theory Is So Important</p>
-                <a class="ry-video-card" href="https://www.youtube.com/watch?v=_uvwh9x_MQ0" rel="noopener" target="_blank" aria-label="Watch: Why Attachment Theory Is So Important, on YouTube">
-                  <img src="https://img.youtube.com/vi/_uvwh9x_MQ0/hqdefault.jpg" alt="Watch: Why Attachment Theory Is So Important" loading="lazy" width="480" height="360">
-                  <span class="ry-video-card__play" aria-hidden="true"></span>
-                  <span class="ry-video-card__bar">Watch on YouTube</span>
-                </a>
-                <p class="ry-video-caption"><em>A clear breakdown of all four styles, and why adult relationship patterns are usually nervous-system strategies, not personality flaws.</em></p>
+          <section id="anav-addiction" class="v3-wrap v3-narrow v3-section">
+            <div class="v3-kicker">04 &nbsp; / &nbsp; Boundaries &amp; addiction</div>
+            <h2>I made myself easier to keep.</h2>
+            <p>Stating boundaries is especially hard for me. Growing up, I learned to take what I could get. Boundaries weren’t options. They were luxuries that risked loss.</p>
+            <p>Asking for space or saying “this doesn’t feel right” could mean disconnection, anger or abandonment. So I adapted instead. I bent. I went quiet. I made myself easier to keep.</p>
+            <p>When someone crosses a line, I often freeze. If I speak up, there’s a voice that warns me I could start a fight the relationship can’t survive. If I stay silent, I feel violated and resentful.</p>
+            <p>So I sit in the tension and do nothing, while the pressure builds into something that will eventually find its own exit.</p>
+            <p class="v3-quote v3-callout">“I’ll leave you before you hurt me.”</p>
+            <p>When I get there, I convince myself I’m taking control. Really, I’m trying to escape the helplessness. For years, that’s the moment I’d reach for something to take the edge off.</p>
+            <p>I thought I was using to escape pain. I was. But I was also trying to manage how close I could stand to be to another human being.</p>
+            <p>When intimacy felt overwhelming, alcohol or drugs made closeness bearable. When the isolation got unbearable, they quieted the specific ache of being alone without actually having to risk being with someone.</p>
+            <p class="v3-punch">For me, part of recovery has been learning to tolerate connection without anaesthesia.</p>
+          </section>
+
+          <section class="v3-band" id="earned-secure-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">05 &nbsp; / &nbsp; Practising repair</div>
+              <h2>What could you say back?</h2>
+              <p class="v3-lead">If it’s safe to talk and you want to, here’s one way that conversation might go. You’re allowed to have a boundary even when you’re scared of the response.</p>
+              <div class="ry-steps">
+                <article class="ry-step ry-reveal" data-reveal="up">
+                  <span class="ry-step__eyebrow">01 &nbsp; / &nbsp; Notice</span>
+                  <h3>Catch the assumption</h3>
+                  <p>“I’ve read four words and already decided I’m getting dumped.”</p>
+                  <p>What do I actually know? They want to talk tonight.</p>
+                </article>
+                <article class="ry-step ry-reveal" data-reveal="up" style="--i:1">
+                  <span class="ry-step__eyebrow">02 &nbsp; / &nbsp; Ask</span>
+                  <h3>Get some context</h3>
+                  <p>“Yeah, I can talk at seven. Can you tell me what’s on your mind? I’m getting a bit wound up guessing.”</p>
+                </article>
+                <article class="ry-step ry-reveal" data-reveal="up" style="--i:2">
+                  <span class="ry-step__eyebrow">03 &nbsp; / &nbsp; Repair</span>
+                  <h3>Own your part</h3>
+                  <p>“I’m sorry I walked out last night. I needed a break. I should’ve told you that. I still want to talk about what hurt.”</p>
+                </article>
               </div>
-              <div class="col-12 col-lg-6 order-lg-1">
-                <span class="ry-section-eyebrow"><i>//</i> Attachment: The Hidden Driver</span>
-                <div class="ry-prose">
-<h2 class="ry-eyebrow-h">Why your <strong>relationship patterns</strong> aren't random, they're <strong>learned safety strategies</strong></h2>
-<p>Attachment theory is a map of how your <a href="regulation-tools">nervous system learned to find safety</a> through, or away from, other people. If closeness felt reliable, you learned to move toward it. If it felt unpredictable, invasive, or absent, your brain adapted. Not because you were broken, because you were surviving the emotional environment you grew up in.</p>
-<p>The video covers all four styles practically, and flags something worth knowing: anxious and avoidant partners tend to lock into a cycle, one pursues, the other withdraws, both convinced the other is the problem, both just reacting to threat in opposite directions. Recognizing that loop is usually the first step to breaking it.</p>
-<p>The most important takeaway: a secure relationship can feel boring at first, not because it lacks depth, but because it lacks danger. For a nervous system trained on chaos, calm registers as wrong. Healing often means learning to tolerate stability you don't quite trust yet.</p>
-<blockquote class="ry-pullquote">
-<p>"Most people aren't 'bad at relationships', they're repeating whatever their nervous system learned was necessary to stay emotionally safe."</p>
-</blockquote>
+              <p class="att-close">I’m nowhere near perfect at this. But I’m better than I was, mostly because I finally understand what I’m working with. I can see the pattern now instead of being swallowed by it. That’s not nothing. That’s actually where everything else starts.</p>
+            </div>
+          </section>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="anav-stc" class="v3-wrap v3-section v3-grid v3-media">
+              <div class="ry-preview v3-screen">
+                <div class="ry-preview__stage">
+                  <div id="sheet-1" class="ry-preview__page is-active" role="tabpanel" aria-labelledby="tab-1"><img src="images/webp/STC1.webp?v=89e2b95d" alt="Survival to Security. A step-by-step guide to attachment repair after trauma and addiction." width="1224" height="1584" loading="lazy"></div>
+                  <div id="sheet-2" class="ry-preview__page" role="tabpanel" aria-labelledby="tab-2"><img src="images/webp/STC2.webp?v=89e2b95d" alt="Before you begin. Who the workbook is for, how to use it and the contents." width="1224" height="1584" loading="lazy"></div>
+                  <div id="sheet-3" class="ry-preview__page" role="tabpanel" aria-labelledby="tab-3"><img src="images/webp/STC3.webp?v=89e2b95d" alt="A survival system, not a flaw. How attachment and addiction can affect self-trust." width="1224" height="1584" loading="lazy"></div>
+                </div>
+                <div class="ry-preview__dots" role="tablist" aria-label="Workbook preview pages">
+                  <button type="button" id="tab-1" class="ry-preview__dot" role="tab" aria-controls="sheet-1" aria-selected="true" aria-label="Preview page 1">1</button>
+                  <button type="button" id="tab-2" class="ry-preview__dot" role="tab" aria-controls="sheet-2" aria-selected="false" aria-label="Preview page 2">2</button>
+                  <button type="button" id="tab-3" class="ry-preview__dot" role="tab" aria-controls="sheet-3" aria-selected="false" aria-label="Preview page 3">3</button>
                 </div>
               </div>
+              <div>
+                <div class="v3-kicker">Workbook &nbsp; / &nbsp; Preview pages 1–3 of 21</div>
+                <h2>Survival to Security</h2>
+                <p>I built this because most programs I attended were missing something. Clear, actionable steps for those of us who run hot and cold at the same time and are tired of understanding the pattern without knowing what to actually do with it.</p>
+                <p>The workbook assumes you’ve already had some practice with grounding and settling yourself. If that’s new territory, start with <a href="regulation-tools">regulation tools</a>.</p>
+                <a class="att-download" href="assets/Survival-to-Security.pdf?v=89e2b95d" target="_blank" rel="noopener">Open the full workbook (PDF) ↗</a>
+              </div>
+            </section>
+          </div>
+
+          <section id="anav-codependency" class="v3-wrap v3-grid v3-media v3-section">
+            <a class="v3-video" href="https://www.youtube.com/watch?v=u-A_55ZiMow" target="_blank" rel="noopener" aria-label="Watch Tim Fletcher on codependency and attachment on YouTube in a new tab">
+              <img src="https://img.youtube.com/vi/u-A_55ZiMow/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+              <span aria-hidden="true">▶</span>
+            </a>
+            <div>
+              <div class="v3-kicker">Watch &nbsp; / &nbsp; Tim Fletcher</div>
+              <h2>When boundaries feel like betrayal</h2>
+              <p>What struck me most was how Tim talks about the things we do to keep the peace. It helped me understand why boundaries once felt like betrayal, and why focusing on myself felt selfish even when I was drowning.</p>
+              <p><a href="https://www.youtube.com/watch?v=u-A_55ZiMow" rel="noopener" target="_blank">Codependency and Complex Trauma, Part 7 ↗</a></p>
+              <p id="anav-hidden-driver">For an introduction, watch <a href="https://www.youtube.com/watch?v=_uvwh9x_MQ0" rel="noopener" target="_blank">Adam Lane Smith on attachment theory ↗</a></p>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== WHAT THIS FEELS LIKE ==================== -->
-        <section class="ry-split ry-split--reverse" id="anav-feels">
-          <div class="ry-split__media" style="background-image:url('images/webp/what-it-feels-like.webp');"></div>
-          <div class="ry-split__body ry-prose">
-<h2 class="ry-eyebrow-h"><strong>What this feels like</strong><br/>
-Not sure where you fit? Notice which of these land:</h2>
-<h3>Anxious Attachment:</h3>
-<p><em>(Core fear: abandonment. Substances soothe the panic and chase the closeness.)</em></p>
-<ul class="p-0">
-<li><em>"Does a three-hour delayed text feel like a five-alarm emergency you need to numb immediately?"</em></li>
-<li><em>"Does your partner's mood determine whether you can stay sober today?"</em></li>
-<li><em>"Do you use to quiet the voice that says you're too much, and about to be left?"</em></li>
-</ul>
-<h3>Avoidant Attachment:</h3>
-<p><em>(Core fear: engulfment. Substances protect distance and restore the illusion of control.)</em></p>
-<ul class="p-0">
-<li><em>"Does 'we need to talk' make you want to disappear, or skip straight to getting high?"</em></li>
-<li><em>"Is using alone the only time a relationship isn't asking something of you?"</em></li>
-<li><em>"Does asking for help in recovery feel like a worse failure than the relapse itself?"</em></li>
-</ul>
-<h3>Disorganized Attachment:</h3>
-<p><em>(Core fear: both. Substances numb the whiplash of 'come here / go away', the exhausting push-pull that never fully resolves.)</em></p>
-<ul class="p-0">
-<li><em>"Do you crave closeness, then feel suffocated the moment it actually arrives?"</em></li>
-<li><em>"Do you use to dull the swing between desperately wanting connection and needing to escape it?"</em></li>
-<li><em>"Do you create the chaos, and then use the chaos as the reason you relapsed?"</em></li>
-</ul>
-<p>These patterns are common, well-documented, and, despite how permanent they can feel, highly responsive to the right work.</p>
-          </div>
-        </section>
-
-        <!-- ==================== ATTACHMENT AND ADDICTION ==================== -->
-        <section class="ry-split" id="anav-addiction">
-          <div class="ry-split__body ry-prose">
-<h2 class="ry-eyebrow-h">Attachment and Addiction: Regulating <strong>Connection Through Substances</strong></h2>
-<p>For many of us with disorganized or anxious-avoidant attachment, substances weren't just about numbing pain, they were a way to manage connection itself.</p>
-<p>When intimacy felt overwhelming, alcohol or drugs made closeness feel bearable, sometimes, in a twisted way, even safe. When isolation felt unbearable, they filled the gap just enough to quiet the specific ache of being alone without actually having to risk being with someone.</p>
-<p>The bottle doesn't judge. The pill doesn't leave. The high creates a sense of control in a nervous system that learned early that emotional connection was chaos. That's not weakness, that's a logical substitution in a system that had run out of better options.</p>
-<p>For a long time I didn't understand this about myself. I thought I was using to escape pain. I was, but more specifically, I was using to modulate attachment. To toggle between the two poles my nervous system couldn't navigate any other way:</p>
-<blockquote class="ry-pullquote">
-<p><em class="ry-hl"><strong>Numbing the anxiety of closeness</strong></em></p>
-<p><em class="ry-hl"><strong>Easing the panic of disconnection</strong></em></p>
-</blockquote>
-<p>The same wiring follows you into recovery. Wanting support one moment and pushing it away the next. Trusting someone until they get slightly too close, or make one small misstep, and then pulling back completely. It looks like hypocrisy from the outside. From the inside it's a nervous system still trying to find equilibrium in a body that was never taught what safe connection actually feels like. It's not personal. It's not weakness. It's the old program running in new circumstances.</p>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/addiction-connection.webp');"></div>
-        </section>
-
-        <!-- ==================== MY REFLECTION ==================== -->
-        <section id="anav-reflection">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <div class="ry-prose">
-<p>My Reflection:<br/>
-          Living as an <strong>Anxious-Avoidant (Disorganized Attachment)</strong>
-</p><p>If you put the anxious and avoidant styles in a blender, you'd get me.</p>
-<p>I learned to fear closeness and emptiness at the same time. I wasn't afraid of people so much as I was afraid of needing them, because needing someone had never once felt safe.</p>
-<p>I want closeness, but when I get it, something in me tightens. Two equally valid but completely opposing parts fight for control at the same time. I start scanning for what might go wrong. When people pull away, I feel rejected. <em>When they move closer, I usually want to run.</em> There is no winning position. There is only the constant low-grade exhaustion of managing a nervous system that can't decide what it actually wants.</p>
-<p>Stating boundaries is especially hard for me. Growing up, I learned to take what I could get. <strong>Boundaries weren't options, they were luxuries that risked loss.</strong> Asking for space or saying <em>"this doesn't feel right"</em> could mean disconnection, anger, or abandonment. So I adapted instead. I bent. I went quiet. I made myself easier to keep.</p>
-<p>That wiring still lives in me. When someone crosses a line, I often freeze, caught between two losing options. If I speak up, there's a voice that warns: <em>you could start a fight the relationship can't survive.</em> If I stay silent, I feel violated and resentful. So I sit in the tension and do nothing, while the pressure builds into something that will eventually find its own exit.</p>
-<p>When it does, I convince myself I'm taking control. <strong>But really I'm just trying to escape the helplessness:</strong></p>
-<blockquote class="ry-pullquote">
-<p><em class="ry-hl"><strong>I'll leave you before you hurt me.</strong></em></p>
-</blockquote>
-<p>It's not paradoxical logic. It's not even logic. <strong>Because not choosing to act is still making a choice.</strong> It's just a choice made from fear instead of safety, and fear is a terrible navigator.</p>
-<div class="ry-note">
-<p><em>For years, that's the moment I'd reach for something to take the edge off, not to escape the person, but to quiet the alarm in my body.</em></p>
-</div>
-<p>These patterns are pre-verbal. They live in the body, not the mind. Mine learned early that connection was both vital and volatile, that love meant proximity one moment and disappearance the next, with no reliable signal for which was coming. <em>That unpredictability wired my nervous system to brace for loss before it ever arrived.</em></p>
-<p>Even now, something as ordinary as a partner not replying to a text for a few hours can feel like a siren going off inside me. For most people it's annoying. For me <em>it can trigger the same physiological panic that once followed my parent's absence</em>, the hollow quiet, the uncertainty of when or whether they'd come back. My chest tightens. My stomach drops. My brain floods with old data that says silence equals danger. <strong>It's never about the text. It's about the body remembering what abandonment felt like.</strong></p>
-<p>What's helped most is recognizing that both parts, the anxious part that craves reassurance and the avoidant part that fears dependence, are trying to protect me. <em>Neither is wrong. They just learned opposite lessons in unsafe conditions.</em> Knowing that doesn't erase the fear. But it gives me something I never had growing up: a map. I can see the pattern now instead of being swallowed by it. That's not nothing. That's actually where everything else starts.</p>
-                </div>
+          <section id="sources" class="v3-band">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; sources</div>
+              <h2>What the labels leave out</h2>
+              <details>
+                <summary>What do researchers mean by attachment?</summary>
+                <p>John Bowlby developed attachment theory. Mary Ainsworth and colleagues studied what young children did when a caregiver left and returned. Researchers look at a particular child’s relationship with a particular caregiver. A child can have more than one attachment relationship.</p>
+                <p>A responsive adult can help a distressed child settle. Over many interactions, the child learns what to expect when they seek help. No parent gets every moment right.</p>
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13797008/">A review of attachment theory and research with young children ↗</a>
+              </details>
+              <details>
+                <summary>Do I have to fit one of the four styles?</summary>
+                <p>No. Many adult relationship studies measure two dimensions. <strong>Anxiety</strong> concerns how much you worry that someone won’t be there for you. <strong>Avoidance</strong> concerns how uncomfortable you feel relying on someone or getting close.</p>
+                <p>The four labels describe combinations of those dimensions. You can land anywhere in between. How secure you feel can vary across relationships and over time.</p>
+                <p><a href="https://labs.psychology.illinois.edu/~rcfraley/measures/measures.html">Fraley on measuring adult attachment ↗</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/28813288/">Simpson &amp; Rholes on stress and relationships ↗</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/29189026/">Changes within relationships ↗</a></p>
+              </details>
+              <details>
+                <summary>Is fearful-avoidant the same as disorganized attachment?</summary>
+                <p>You’ll hear both terms used for the push and pull I’ve described. In research, they come from different ways of studying attachment. Fearful-avoidant describes high anxiety and high avoidance in adult self-reports. Disorganized attachment in infancy refers to particular behaviours trained observers see during a structured assessment with a caregiver.</p>
+                <p>One label can’t establish the other. Even a formal observation of disorganized infant attachment cannot, on its own, establish maltreatment.</p>
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5600694/">Granqvist and colleagues on interpreting infant attachment ↗</a>
+              </details>
+              <details>
+                <summary>How strong is the link with substance use?</summary>
+                <p>Fairbairn and colleagues combined 34 samples involving 56,721 people. On average, people who felt more secure in their relationships reported slightly less substance use later. The correlation was small (r = −0.11).</p>
+                <p>The researchers studied substance use, which includes people who never develop an addiction. That association can’t establish why a particular person uses. My account of what I got from using is mine.</p>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/29494194/">Fairbairn et al. (2018), longitudinal meta-analysis ↗</a>
+              </details>
+              <details>
+                <summary>Can I keep a copy or go deeper?</summary>
+                <p>Use Print or save as PDF below for the current page. These earlier resources use some of the attachment labels more loosely than the research above.</p>
+                <ul>
+                  <li><a href="assets/website-pdfs/Attachment-Styles.pdf" download="Attachment-Styles-Recover-You.pdf" data-fathom-event="download-pdf-attachment-styles">Original long-form guide (PDF) ↓</a></li>
+                  <li><a href="output/pdf/internal-working-model.pdf" download="Internal-Working-Model-Recover-You.pdf" data-fathom-event="download-pdf-internal-working-model">Internal working model (PDF) ↓</a></li>
+                  <li><a href="assets/Survival-to-Security.pdf?v=89e2b95d">Survival to Security workbook (PDF) ↗</a></li>
+                </ul>
+              </details>
+              <div class="v3-actions">
+                <button type="button" data-v3-print hidden>Print or save as PDF</button>
+                <a class="v3-top" href="#page-hero">Back to top ↑</a>
               </div>
             </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-11 col-xl-10">
-                <figure class="ry-figure">
-                  <img src="images/webp/confused-angry-yelling.webp" alt="Illustration of conflicted attachment activation and emotional overwhelm" width="1400" height="700" loading="lazy" decoding="async">
-                </figure>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-8">
-                <div class="ry-prose">
-<h2 class="ry-eyebrow-h">Healing the <strong>Attachment–Addiction</strong> Loop</h2>
-<p class="ry-lede">Real recovery isn't just abstaining from a substance. It's learning to tolerate <a href="connection">connection</a> without anesthesia.</p>
-<p>It means teaching your body, slowly, repeatedly, with more patience than feels reasonable, that safety isn't something you have to earn, perform for, or control. That it can arise naturally, inside you and with the right people around you. Your nervous system won't believe this immediately. That's fine. It doesn't have to. It just has to be shown, enough times, that the evidence accumulates.</p>
-<p>I'm nowhere near perfect at this. But I'm better than I was, mostly because I finally understand what I'm working with. For years I had no language for any of it, let alone a path forward. Now I at least know what healing can look like, even if practicing it is a whole different challenge. Every honest conversation, every boundary voiced and respected, every rupture that gets repaired rather than abandoned, each one is a small exposure to safety. Enough of them, and the nervous system starts to update its threat assessment. Slowly. Nonlinearly. But actually.</p>
-<p>Healing isn't about becoming fearless. It's about becoming safe enough inside yourself that fear doesn't get to make the decisions anymore.</p>
-<h3>Why Attachment Work <strong>Matters in Recovery</strong></h3>
-<p>If trauma wired your brain for survival, attachment work rewires it for connection. You can't heal in isolation from the patterns that taught you to fear closeness, because those patterns are running in every <a href="relationships">relationship you're trying to build your recovery inside of</a>. Building secure attachment, first internally, then externally, is how recovery shifts from white-knuckling sobriety to something that actually feels like freedom.</p>
-<p>Because until the nervous system feels safe in connection, addiction will always whisper the same lie:</p>
-<blockquote class="ry-pullquote">
-<p>"You're only safe when you're alone."</p>
-</blockquote>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+          </section>
 
-        <!-- ==================== FEATURED QUOTE ==================== -->
-        <section class="ry-quote-section" aria-label="Featured quote">
-          <div class="ry-quote-pattern" aria-hidden="true"></div>
-          <div class="container sk__py-m text-center ry-z2">
-            <div class="row justify-content-center"><div class="col-lg-9 col-md-11">
-              <h4 class="text-white fw-normal mb-3">The more healthy relationships a child has, the more likely he will be to recover from trauma and thrive. Relationships are the agents of change and the most powerful therapy is human love.</h4>
-              <p class="ry-quote-cite mb-0">Bruce D. Perry</p>
-            </div></div>
-          </div>
-        </section>
-
-        <!-- ==================== VIDEO: CODEPENDENCY ==================== -->
-        <section id="anav-codependency">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center g-5">
-              <div class="col-12 col-lg-6">
-                <p class="ry-video-caption">Tim Fletcher &ndash; Codependency and Attachment Issues in CPTSD</p>
-                <a class="ry-video-card" href="https://www.youtube.com/watch?v=u-A_55ZiMow" rel="noopener" target="_blank" aria-label="Watch: Tim Fletcher on codependency and attachment issues in C-PTSD, on YouTube">
-                  <img src="https://img.youtube.com/vi/u-A_55ZiMow/hqdefault.jpg" alt="Watch: Tim Fletcher &ndash; Codependency and Attachment Issues in CPTSD" loading="lazy" width="480" height="360">
-                  <span class="ry-video-card__play" aria-hidden="true"></span>
-                  <span class="ry-video-card__bar">Watch on YouTube</span>
-                </a>
-                <p class="ry-video-caption"><em>Tim breaks down how <strong>codependency</strong> and <strong>attachment wounds</strong> emerge in those with <strong>CPTSD</strong>, showing how early relational trauma wires us to seek safety through caretaking, control, or emotional fusion, strategies that make connection feel both essential and dangerous.</em></p>
-              </div>
-              <div class="col-12 col-lg-6">
-                <span class="ry-section-eyebrow"><i>//</i> Attachment in Complex Trauma</span>
-                <div class="ry-prose">
-<h2 class="ry-eyebrow-h">Why <strong>codependency</strong> is really an <strong>attachment strategy</strong></h2>
-<p>For many of us with complex trauma, codependency isn’t a character flaw, it’s an <em>adaptation</em>. Tim Fletcher explains how those raised in unpredictable, chaotic, or emotionally neglectful environments learned to survive by staying hyper-attuned to others and disconnecting from their own needs. What looks like people-pleasing on the surface is often an attachment-driven attempt to secure safety and avoid abandonment.</p>
-<p>What struck me most was how Tim reframes codependency not as weakness, but as the nervous system’s best available solution when love and danger blur together. It helped me understand why boundaries once felt like betrayal, and why focusing on myself felt selfish even when I was drowning.</p>
-<p>He also makes it clear that healing attachment wounds isn’t about cutting people off or finally becoming “independent.” It’s about learning to connect from a place of authenticity rather than fear. That shift, from survival to genuine connection, is the heart of recovery.</p>
-<blockquote class="ry-pullquote">
-<p>“When you grow up needing to earn love or prevent chaos, you start confusing control with care. Codependency isn’t love gone wrong, it’s love learned in survival mode.”, Tim Fletcher</p>
-</blockquote>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== COMMON PATTERNS ==================== -->
-        <section class="ry-split" id="anav-patterns">
-          <div class="ry-split__body ry-prose">
-<h2 class="ry-eyebrow-h">Common Attachment Patterns in <strong>Childhood Adversity Survivors</strong></h2>
-<p>For people who grew up in chaotic or neglectful environments, disorganized and anxious-avoidant patterns are the most common. They reflect a nervous system caught between two survival imperatives:</p>
-<blockquote class="ry-pullquote">
-<p><em class="ry-hl"><strong>1. Reach for help.</strong></em></p>
-<p><em class="ry-hl"><strong>2. Protect yourself from harm.</strong></em></p>
-</blockquote>
-<p>In adulthood, that wiring can manifest as:</p>
-<ul class="p-0">
-<li>Choosing emotionally unavailable partners</li>
-<li>Feeling unworthy of stable love</li>
-<li>Mistaking intensity for intimacy</li>
-<li>Sabotaging safety because it feels unfamiliar (my personal favorite)</li>
-</ul>
-<p>But these aren't character flaws, they're survival strategies that outlived their usefulness. <a href="cptsd-behaviours">Many of them have a clinical name, and a map for getting out.</a></p>
-          </div>
-          <div class="ry-split__media" style="background-image:url('images/webp/common-patterns.webp');"></div>
-        </section>
-
-        <!-- ==================== EARNED SECURITY: THREE STEPS ==================== -->
-        <section id="earned-secure-band">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center text-center">
-              <div class="col-12 col-lg-8">
-                <h2 class="ry-eyebrow-h" style="margin-bottom:12px;justify-content:center;">From Survival to Earned Security</h2>
-                <p class="ry-lede" style="color:rgba(255,255,255,0.66) !important;">Three steps, in order. Identify the pattern, soothe the system, then practice the repair.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-steps">
-                  <article class="ry-step ry-reveal" data-reveal="up" style="--i:0">
-                    <span class="ry-step__eyebrow">Step 1, Identify the Pattern</span>
-                    <h3 class="ry-step__title">Name the Strategy, Not the "Flaw"</h3>
-                    <p class="ry-step__lead">Attachment styles aren't personality defects, they're <strong>survival strategies your nervous system designed.</strong> Your body didn't default to these patterns because something's wrong with you. It chose them because they kept you safe once. Earned security starts when you can see the loop while you're still inside it.</p>
-                    <p class="ry-step__item"><strong>Anxious:</strong> <em>"Closeness = survival. Distance = threat."</em></p>
-                    <div class="ry-step__rule" aria-hidden="true"></div>
-                    <p class="ry-step__item"><strong>Avoidant:</strong> <em>"Closeness = loss of self. Space = oxygen."</em></p>
-                    <div class="ry-step__rule" aria-hidden="true"></div>
-                    <p class="ry-step__item"><strong>Disorganized:</strong> <em>"I need you desperately, and you terrify me."</em></p>
-                    <div class="ry-step__rule" aria-hidden="true"></div>
-                    <p class="ry-step__note">The work: catch the reflex before it hijacks the response. Label it as <strong>nervous system activation</strong>, not a verdict on who you are.</p>
-                  </article>
-                  <article class="ry-step ry-reveal" data-reveal="up" style="--i:1">
-                    <span class="ry-step__eyebrow">Step 2, Soothe the System</span>
-                    <h3 class="ry-step__title">Regulate Before You Relate</h3>
-                    <p class="ry-step__lead">Attachment responses aren't cognitive errors, they're <strong>threat responses.</strong> When the nervous system detects danger, higher brain function goes offline and the old script runs automatically. Security is built by teaching your body, repeatedly: <em>"This moment is not that moment."</em></p>
-                    <p class="ry-step__item"><strong>For anxious activation:</strong> interrupt the urgency loop before it sends the text.</p>
-                    <div class="ry-step__rule" aria-hidden="true"></div>
-                    <p class="ry-step__item"><strong>Tools:</strong> box breathing (4-4-4-4), 5-4-3-2-1 grounding, self-validate before you reach out, 10-minute pause before sending the text.</p>
-                    <div class="ry-step__rule" aria-hidden="true"></div>
-                    <p class="ry-step__item"><strong>For avoidant shutdown:</strong> stay in the room without flooding.</p>
-                    <div class="ry-step__rule" aria-hidden="true"></div>
-                    <p class="ry-step__item"><strong>Tools:</strong> name what's happening in your body, take time-bound space ("20 minutes, then I'm back"), make micro-bids for connection, orienting (name 5 things you can see right now).</p>
-                    <p class="ry-step__note">Regulation isn't repression. It's lowering the volume so you can respond instead of react.</p>
-                  </article>
-                  <article class="ry-step ry-reveal" data-reveal="up" style="--i:2">
-                    <span class="ry-step__eyebrow">Step 3, Practice Secure Actions</span>
-                    <h3 class="ry-step__title">Earned Security Is Built Through Repair</h3>
-                    <p class="ry-step__lead">Earned secure attachment doesn't mean you stop getting activated. It means you can <strong>come back to connection</strong> after the rupture, without abandoning yourself in the process. Security isn't a destination. It's a practice built through repetition, honesty, held boundaries, and repair.</p>
-                    <p class="ry-step__item"><strong>State your need clearly:</strong> "This is what I'm feeling. This is what would help."</p>
-                    <div class="ry-step__rule" aria-hidden="true"></div>
-                    <p class="ry-step__item"><strong>Hold boundaries without abandonment:</strong> "I need to step away, but I'm not leaving you."</p>
-                    <div class="ry-step__rule" aria-hidden="true"></div>
-                    <p class="ry-step__item"><strong>Repair quickly and imperfectly:</strong> own your impact, clear the misunderstanding, reconnect, even when it's messy. Especially when it's messy.</p>
-                    <p class="ry-step__note">Do this enough times and something shifts: closeness stops feeling like annihilation, distance stops feeling like death, and your relationships stop being run by reflexes you never chose and were never asked to keep. <a href="relationships">What that shift looks like in practice, especially in recovery, is worth understanding before you get there.</a></p>
-                  </article>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SURVIVAL TO SECURITY (PDF) ==================== -->
-        <!-- ===== ash field: the last stretch before Where to Next ===== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="anav-stc">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center g-5">
-              <div class="col-12 col-lg-6 order-lg-1">
-                <div class="ry-preview">
-                  <div class="ry-preview__stage">
-                    <img class="ry-preview__page is-active" src="images/webp/STC1.webp" alt="Survival to Security, preview page 1" width="1545" height="2000" loading="lazy" decoding="async">
-                    <img class="ry-preview__page" src="images/webp/STC2.webp" alt="Survival to Security, preview page 2" width="1545" height="2000" loading="lazy" decoding="async">
-                    <img class="ry-preview__page" src="images/webp/STC3.webp" alt="Survival to Security, preview page 3" width="1545" height="2000" loading="lazy" decoding="async">
-                  </div>
-                  <div class="ry-preview__dots" role="tablist" aria-label="Preview pages">
-                    <button class="ry-preview__dot" type="button" role="tab" aria-selected="true" aria-label="Preview page 1"></button>
-                    <button class="ry-preview__dot" type="button" role="tab" aria-selected="false" aria-label="Preview page 2"></button>
-                    <button class="ry-preview__dot" type="button" role="tab" aria-selected="false" aria-label="Preview page 3"></button>
-                  </div>
-                  <p class="ry-preview__caption">Preview &mdash; 3 pages</p>
-                </div>
-              </div>
-              <div class="col-12 col-lg-6 order-lg-2">
-                <span class="ry-section-eyebrow"><i>//</i> For Disorganized (Anxious-Avoidant) Attachment</span>
-                <div class="ry-prose">
-                  <h2 class="ry-eyebrow-h">Survival &rarr; Security: A Structured Attachment Rewire</h2>
-<p>I built this because most programs I attended were missing something: <strong>clear, actionable steps</strong> for people whose attachment system runs both hot and cold simultaneously, and who are tired of understanding their pattern without knowing what to actually do with it.
-</p><p>Written specifically for disorganized attachment, the push-pull, come-here / go-away wiring that shows up constantly in trauma and addiction recovery. It assumes a basic regulation foundation is already in place (breathwork, grounding, stabilization). This isn't beginner material. It's for people ready to move from understanding the pattern to actively doing something about it.</p>
-                </div>
-                <a class="ry-btn" href="assets/survival-to-security.pdf" target="_blank" rel="noopener">Survival &rarr; Security (PDF)</a>
-                <p class="ry-video-caption" style="text-align:left;margin-top:16px;">Built for survivors ready to practice secure connection, not just read about it.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center text-center">
-              <div class="col-12 col-lg-8">
-                <h2 class="ry-eyebrow-h" style="margin-bottom:12px;justify-content:center;">Where to Next?</h2>
-                <p class="ry-lede" style="color:rgba(255,255,255,0.66) !important;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="toxic-stress">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">Toxic Stress</div>
-                    <p>How chronic adversity rewires the developing brain from the inside out.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="what-is-trauma">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Survive Now, Pay Later</div>
-                    <p>Trauma is a survival solution with a deferred cost, start here.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="shame-grief-false-self">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Mask You Wear</div>
-                    <p>How shame builds a false self, and why it was never the truth about you.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="critical-window">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Critical Window</div>
-                    <p>Why early development shapes the nervous system in ways time alone can't undo.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-bowlby-1988">Bowlby, J. (1988). <strong>A Secure Base: Parent-Child Attachment and Healthy Human Development.</strong> Basic Books. Classic overview of how the caregiver functions as a secure base and how early attachment becomes the biological and psychological foundation for later mental health, directly tied to this page’s framing of safety, not love alone, as the core of attachment. <a href="https://www.goodreads.com/book/show/690495.A_Secure_Base" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-bowlby-1969">Bowlby, J. (1969). <strong>Attachment and Loss, Vol. 1: Attachment.</strong> Basic Books. Introduces attachment as a biologically based survival system and the idea of the Internal Working Model, the mental blueprint this page describes as the pre-verbal map of self, others, and safety that later adult relationships follow. <a href="https://archive.org/details/attachmentlossvo00john" rel="noopener" target="_blank">View on Internet Archive</a></li>
-                  <li id="ref-ainsworth-1978">Ainsworth, M. D. S., Blehar, M. C., Waters, E., &amp; Wall, S. (1978). <strong>Patterns of Attachment: A Psychological Study of the Strange Situation.</strong> Lawrence Erlbaum. Strange Situation research that empirically identified secure, anxious/ambivalent, and avoidant patterns in infancy, the foundation for the four-style framework this page extends into anxious, avoidant, and disorganized adult attachment. <a href="https://search.worldcat.org/title/4194069" rel="noopener" target="_blank">Find via WorldCat</a></li>
-                  <li id="ref-hazan-shaver-1987">Hazan, C., &amp; Shaver, P. (1987). <strong>Romantic love conceptualized as an attachment process.</strong> <em>Journal of Personality and Social Psychology, 52</em>(3), 511–524. Extends attachment theory into adult romantic relationships, showing that early attachment patterns map onto adult styles of pursuing, clinging, or distancing, grounding this page’s claim that your relationship patterns are nervous-system strategies, not random personality quirks. <a href="https://pubmed.ncbi.nlm.nih.gov/3572722/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-main-kaplan-cassidy-1985">Main, M., Kaplan, N., &amp; Cassidy, J. (1985). <strong>Security in infancy, childhood, and adulthood: A move to the level of representation.</strong> <em>Monographs of the Society for Research in Child Development, 50</em>(1–2), 66–104. Shows that adults’ own attachment representations predict their children’s attachment classifications, the empirical backbone for this page’s discussion of how attachment patterns and “blueprints” transmit across generations. <a href="https://psycnet.apa.org/record/1986-06136-001" rel="noopener" target="_blank">View on PsycNet</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4085672/" rel="noopener" target="_blank">View supporting research on PMC</a></li>
-                  <li id="ref-main-hesse-1990">Main, M., &amp; Hesse, E. (1990). <strong>Parents’ unresolved traumatic experiences are related to infant disorganized attachment status.</strong> In M. Greenberg, D. Cicchetti, &amp; E. M. Cummings (Eds.), <em>Attachment in the Preschool Years.</em> Links caregivers’ unresolved trauma to disorganized attachment in their children, supporting this page’s point that chaotic early care wires the system to both reach for and fear closeness, and that these patterns are often intergenerational. <a href="https://psycnet.apa.org/record/1990-98608-010" rel="noopener" target="_blank">View record</a></li>
-                  <li id="ref-schore-2001">Schore, A. N. (2001). <strong>The effects of early relational trauma on right brain development, affect regulation, and infant mental health.</strong> <em>Infant Mental Health Journal, 22</em>(1–2), 201–269. Details how early attachment disruptions alter right‑brain development and stress regulation systems, giving the neurological basis for this page’s description of attachment as “the biology of safety” and for the idea that chaotic care wires the nervous system for hypervigilance. <a href="https://www.allanschore.com/pdf/SchoreIMHJTrauma01.pdf" rel="noopener" target="_blank">Full PDF (author site)</a></li>
-                  <li id="ref-siegel-1999">Siegel, D. J. (1999). <strong>The Developing Mind: How Relationships and the Brain Shape Who We Are.</strong> Guilford Press. Integrates attachment theory with neuroscience, showing how early relational experiences become implicit, body‑level templates, supporting the page’s language about “embodied patterns” that fire faster than conscious thought and run adult relationships under stress. <a href="https://www.goodreads.com/book/show/44941.The_Developing_Mind" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-flores-2004">Flores, P. J. (2004). <strong>Addiction as an Attachment Disorder.</strong> Jason Aronson. Clinical text arguing that insecure attachment creates vulnerability to using substances as a substitute secure base, directly echoing this page’s framing of alcohol and drugs as a “replacement attachment figure” when people feel safer with a bottle than with other humans. <a href="https://www.goodreads.com/book/show/2175623.Addiction_as_an_Attachment_Disorder" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-carnes-1997">Carnes, P. (1997). <strong>The Betrayal Bond: Breaking Free of Exploitive Relationships.</strong> Health Communications. Describes trauma bond dynamics, where exploitation is misread as intimacy and the body resists leaving what it was conditioned to need, backing this page’s discussion of why leaving unsafe relationships can feel more threatening than staying. <a href="https://www.goodreads.com/book/show/141678.The_Betrayal_Bond" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-walker-2013">Walker, P. (2013). <strong>Complex PTSD: From Surviving to Thriving.</strong> Azure Coyote. Clinically informed guide to C‑PTSD, the 4F responses, and fawn/people‑pleasing as survival strategies, providing additional context for this page’s description of codependency and attachment strategies as adaptations rather than character defects. <a href="https://www.pete-walker.com/complextptsdbook.html" rel="noopener" target="_blank">Access author site</a></li>
-                  <li id="ref-koob-volkow-2010">Koob, G. F., &amp; Volkow, N. D. (2010). <strong>Neurocircuitry of addiction.</strong> <em>Neuropsychopharmacology, 35</em>(1), 217–238. Summarizes the reward–stress–craving circuitry of addiction, supporting this page’s link between attachment wounds, stress systems, and why substances can come to feel like the only reliable regulator for an attachment‑injured nervous system. <a href="https://pubmed.ncbi.nlm.nih.gov/19710631/" rel="noopener" target="_blank">View on PubMed</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2805560/" rel="noopener" target="_blank">Free full text</a></li>
-                </ol>
-                <p class="ry-sources-note">These sources span classic attachment theory, developmental neuroscience, and clinical work on addiction and trauma bonds, grounding this page&rsquo;s claim that relationship patterns are survival strategies wired into the nervous system rather than fixed personality flaws. They are educational and not medical advice.</p>
-              </div>
-            </div>
-          </div>
-        </section>
+          <nav class="v3-wrap att-next" id="where-next" aria-label="Related articles">
+            <a class="ry-reveal" data-reveal="up" href="toxic-stress"><span>Up next</span>Toxic Stress →</a>
+            <a class="ry-reveal" data-reveal="up" style="--i:1" href="what-is-trauma"><span>Explore</span>What Is Trauma? →</a>
+            <a class="ry-reveal" data-reveal="up" style="--i:2" href="shame-grief-false-self"><span>Explore</span>The Mask You Wear →</a>
+            <a class="ry-reveal" data-reveal="up" style="--i:3" href="critical-window"><span>Explore</span>The Critical Window →</a>
+          </nav>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -960,154 +639,7 @@ Not sure where you fit? Notice which of these land:</h2>
   <script src="assets/js/ry-nav-fit.js"></script>
 
   <!-- Recover-You custom scripts -->
-  <script>
-    /* Site-wide reading progress bar */
-    (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
-      }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
-      }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
-      }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
-    })();
-  </script>
-
-  <script>
-    /* Magnetic CTA hover */
-    (function () {
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion) return;
-      const strength = 14;
-      document.querySelectorAll('.ry-magnetic').forEach(function (btn) {
-        btn.addEventListener('mousemove', function (e) {
-          const rect = btn.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          btn.style.transform = 'translate(' + (x / rect.width * strength).toFixed(1) + 'px,' + (y / rect.height * strength).toFixed(1) + 'px)';
-        });
-        btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
-      });
-    })();
-  </script>
-
-  <script>
-    /* Hero typewriter */
-    (function () {
-      const el = document.getElementById('ry-dynamic-word');
-      const cursor = document.getElementById('ry-cursor');
-      if (!el || !cursor) return;
-
-      const sequence = ['CONTROL', 'CLARITY', 'HOPE', 'YOU'];
-      let wordIndex = 0, charIndex = 0, isDeleting = false;
-      const typingSpeed = 105, deletingSpeed = 130, finalTypingSpeed = 300;
-      const pauseBetweenWords = 1600, pauseBeforeNextWord = 350;
-
-      function type() {
-        const currentWord = sequence[wordIndex];
-        const isFinalWord = wordIndex === sequence.length - 1;
-        const currentTypingSpeed = isFinalWord ? finalTypingSpeed : typingSpeed;
-
-        if (!isDeleting) {
-          el.textContent = currentWord.substring(0, charIndex + 1);
-          charIndex++;
-          if (charIndex === currentWord.length) {
-            if (isFinalWord) {
-              setTimeout(function () { cursor.style.animation = 'none'; cursor.style.opacity = '0'; }, 900);
-              return;
-            }
-            isDeleting = true;
-            setTimeout(type, pauseBetweenWords);
-            return;
-          }
-          setTimeout(type, currentTypingSpeed);
-        } else {
-          el.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex++;
-            setTimeout(type, pauseBeforeNextWord);
-            return;
-          }
-          setTimeout(type, deletingSpeed);
-        }
-      }
-      window.addEventListener('load', function () { setTimeout(type, 2600); });
-    })();
-  </script>
-
-  <script>
-    /* Checklist reveal-on-scroll */
-    (function () {
-      const items = document.querySelectorAll('#how-it-helps .ry-checklist li');
-      if (!items.length) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
-      items.forEach(function (item) { observer.observe(item); });
-    })();
-  </script>
-
-  <script>
-    /* About strip — draw the route graphic in on scroll */
-    (function () {
-      const strip = document.getElementById('about-strip');
-      if (!strip) return;
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-drawn');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
-      observer.observe(strip);
-    })();
-  </script>
+  <script src="assets/js/ry-v3.js"></script>
 
   <script>
     /* Privacy policy modal */

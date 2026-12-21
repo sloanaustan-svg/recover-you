@@ -13,23 +13,23 @@
   <script src="https://cdn.usefathom.com/script.js" data-site="RLTMTAUT" data-included-domains="recover-you.ca,www.recover-you.ca" defer></script>
   <!-- / Fathom -->
 
-  <title>Misdiagnosed: When Trauma Masquerades as Other Disorders | Recover-You</title>
+  <title>When Trauma Is Misdiagnosed | Recover-You</title>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta name="author" content="Austan Sloan | Recover-You">
-  <meta name="description" content="How unrecognised trauma can mimic, amplify or sit underneath ADHD, anxiety, depression, BPD, OCD, ODD and substance use disorder, and why screening for it changes the treatment plan.">
+  <meta name="description" content="Austan Sloan on the gap between looking functional and being okay. Explore seven diagnoses, how trauma can be missed, and questions to take to your next appointment.">
   <meta name="keywords" content="trauma misdiagnosis, ADHD or trauma, CPTSD misdiagnosed as BPD, trauma screening, complex trauma, diagnostic overshadowing, misdiagnosed anxiety, trauma-informed assessment">
 
-  <meta property="og:title" content="Misdiagnosed &amp; Misunderstood?">
-  <meta property="og:description" content="How trauma hides in plain sight.">
+  <meta property="og:title" content="When Trauma Is Misdiagnosed">
+  <meta property="og:description" content="Austan Sloan on the gap between looking functional and being okay. Explore seven diagnoses, how trauma can be missed, and questions to take to your next appointment.">
   <meta property="og:image" content="images/og-home.jpg">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://recover-you.ca/misdiagnosed">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Misdiagnosed &amp; Misunderstood? | Recover-You">
-  <meta name="twitter:description" content="They described the smoke, not the fire.">
+  <meta name="twitter:title" content="When Trauma Is Misdiagnosed | Recover-You">
+  <meta name="twitter:description" content="Austan Sloan on the gap between looking functional and being okay. Explore seven diagnoses, how trauma can be missed, and questions to take to your next appointment.">
   <meta name="twitter:image" content="images/og-home.jpg">
 
   <link rel="canonical" href="https://recover-you.ca/misdiagnosed">
@@ -59,16 +59,113 @@
   <link href="assets/css/ry-home.css" rel="stylesheet">
   <!-- Shared article component layer -->
   <link href="assets/css/ry-article.css" rel="stylesheet">
-  <!-- Misdiagnosed page layer (the diagnosis cards, screening, costs) -->
-  <link href="assets/css/ry-misdx.css" rel="stylesheet">
+  <link href="assets/css/ry-v3.css" rel="stylesheet">
+  <style>
+    .misdx .v3-hero {
+      --v3-title-size: clamp(65px,7.9vw,134px);
+      --v3-mobile-title: 13.6vw;
+      --v3-crop: right center / 65% auto;
+      --v3-shade: #09090a 35%,#09090ac7 42%,#09090a05 62%;
+      --v3-edges: linear-gradient(0deg,#080b0d 2%,transparent 25%,transparent 87%,#080b0d);
+      --v3-fade: center / 100% min(100%,37vw);
+      --md-offset: clamp(58px,12vw,95px);
+      --v3-mobile-crop: center var(--md-offset) / 100% auto;
+      --v3-mobile-space: calc(54vw + var(--md-offset));
+    }
+    .misdx .v3-links { gap: 14px 24px; }
+    .misdx .v3-intro { max-width: min(41%,425px); font-style: italic; }
+    .misdx #why { --v3-columns: 1fr 1fr; align-items: start; }
+    .md-file { --paper: #f4f0e6; margin-top: 10px; position: relative; }
+    .md-sheet, .md-tab { background: var(--paper); color: #211f1d; }
+    .md-tab { width: fit-content; padding: 13px 28px 8px; border-radius: 9px 20px 0 0; }
+    .md-tab, .md-heading { font: 700 12px/1.5 'Courier New',monospace; letter-spacing: .095em; text-transform: uppercase; }
+    .md-sheet { position: relative; padding: 22px clamp(22px,2.7vw,36px) 30px; border-radius: 0 7px 7px; box-shadow: 4px 5px #bfb7a4,8px 10px #79705f,10px 16px 30px #0006; }
+    .md-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; justify-content: space-between; padding-bottom: 18px; border-bottom: 2px solid #242221; }
+    .md-reveal { display: flex; align-items: center; gap: 10px; padding: 10px 14px; min-height: 44px; background: #ae141a; color: white; border-radius: 4px; border: 0; font: 700 16px/1.35 Lato,Arial,sans-serif; letter-spacing: 0; text-transform: none; }
+    .md-reveal::after { content: "+"; font: 23px/1 Arial,sans-serif; }
+    .md-reveal[aria-expanded="true"]::after { content: "−"; }
+    .md-reveal[hidden], .md-note[hidden] { display: none; }
+    .md-reveal:hover { background: #870b10; }
+    .md-reveal:focus-visible { outline-color: #222; }
+    .md-lines { list-style: none; padding: 0; margin: 0; }
+    .misdx .md-lines li { padding: 19px 0; margin: 0; color: #242328; border-bottom: 1px solid #c0baac; font: 700 clamp(16px,1.3vw,18px)/1.5 'Courier New',monospace; letter-spacing: -.035em; }
+    .md-note { display: block; margin-top: 9px; color: #991a20; font: italic 20px/1.38 Georgia,serif; letter-spacing: -.01em; }
+    .misdx .md-caption { margin: 24px 0 0; font-size: 15px; color: #c4c1be; }
+    @media (prefers-reduced-motion: no-preference) {
+      .md-note:not([hidden]) { animation: dx-note-in .38s ease-out backwards; }
+      #note-social { animation-delay: .09s; }
+      #note-confident { animation-delay: .18s; }
+      @keyframes dx-note-in { from { opacity: 0; transform: translateY(7px); } }
+    }
+    .misdx .md-cartoon { width: min(100%,465px); justify-self: center; }
+    .md-zoom { padding: 0; margin: auto; border: 0; border-radius: 6px; max-width: 96vw; max-height: 95vh; background: #f6f2e9; }
+    .md-zoom::backdrop { background: #000c; }
+    .md-zoom button { display: block; margin-left: auto; padding: 10px 18px; font: 700 16px/1.5 Lato,Arial,sans-serif; background: #ae141a; color: white; border: 0; }
+    .md-zoom img { display: block; width: min(96vw, 800px, 95vh - 46px); height: auto; }
+    .md-cartoon a { cursor: zoom-in; display: block; background: #f6f2e9; padding: 5% 2% 0; border-radius: 6px; overflow: hidden; }
+    .misdx .md-cartoon figcaption { font-size: 16px; color: #ddd; text-align: center; }
+    .md-questions { border-left: 2px solid #dd3c41; margin: 28px 0; padding-left: 22px; }
+    .md-questions dt { color: #fff; font-weight: 800; }
+    .md-questions dd { margin: 0 0 13px; color: #ccc; font-size: 17px; }
+    .md-overlap { background: linear-gradient(90deg,#101112f5,#101112d9),url('images/webp/misdiagnosed-bg2.webp') center top / cover no-repeat; }
+    .md-example { --v3-columns: 1fr 1fr; }
+    .md-diagnoses { margin: clamp(48px,5.8vw,80px) auto 0; max-width: 870px; }
+    .misdx .md-diagnoses > h3 { font-size: clamp(25px,2.4vw,34px); }
+    .md-diagnoses > p { max-width: 68ch; }
+    .misdx .md-diagnoses summary { font: 400 17px/1.45 Lato,Arial,sans-serif; }
+    .md-diagnoses summary strong { display: block; font: 600 19px/1.45 Poppins,Arial,sans-serif; color: #fff; margin-bottom: 4px; }
+    .md-diagnoses details[open] summary strong, .md-diagnoses summary:hover strong { color: #ff797b; }
+    .misdx .md-ask { color: white; font: 700 21px/1.4 Lato,sans-serif; border-left: 3px solid var(--accent); padding-left: 18px; }
+    .misdx .md-safety { padding: 14px 18px; background: #292224; }
+    .misdx details { scroll-margin-top: 85px; }
+    .misdx #cost { --v3-columns: 1fr 1fr; }
+    .md-books { padding-left: 22px; }
+    .misdx #sources .md-print-note { margin-top: 22px; font-size: 15px; color: #bcbcbc; }
+    .md-next { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 30px; padding-block: 54px; border-top: 1px solid var(--line); }
+    .md-next span { display: block; color: #ff797b; text-transform: uppercase; letter-spacing: .12em; font: 900 12px/1.4 Lato,Arial,sans-serif; margin-bottom: 9px; }
+    .md-next a { font-size: 18px; }
+    @media (max-width: 960px) {
+      .md-next { grid-template-columns: 1fr 1fr; }
+      .md-heading { letter-spacing: .05em; }
+      .misdx .v3-links { max-width: 420px; gap: 9px; display: grid; grid-template-columns: 1fr 1fr; }
+      .misdx .v3-links a { justify-content: center; border-radius: 4px; font-size: 15px; }
+      .misdx .v3-links a:not(:first-child) { background: #232326; }
+    }
+    @media (max-width: 800px) {
+      .misdx .v3-hero { min-height: 0; padding: var(--v3-mobile-space) 0 26px; --v3-overlay: linear-gradient(#09090a var(--md-offset),transparent calc(var(--md-offset) + 3vw),transparent calc(var(--md-offset) + 32vw),#09090a calc(var(--md-offset) + 55vw)); background: none, none var(--v3-mobile-crop) no-repeat, #09090a; }
+      .misdx .v3-hero h1 { font-size: min(var(--v3-mobile-title),83px); }
+      .misdx .v3-intro { max-width: 410px; }
+      .misdx .md-file { margin: 14px 8px 0 0; }
+      .misdx .md-cartoon { width: min(100%,380px); }
+    }
+    @media (max-width: 480px) {
+      .misdx .v3-links a { font-size: clamp(13px,3.7vw,15px); line-height: 1.2; text-align: center; }
+      .md-heading { flex-direction: column; align-items: flex-start; }
+      .md-reveal { width: 100%; justify-content: space-between; }
+      .md-tab { font-size: 11px; padding-inline: 18px; }
+      .md-next { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .v3.misdx figure.md-cartoon:has(img) { display: block !important; width: 235pt; margin: 0 auto 16pt; break-inside: avoid; }
+      .misdx .v3-hero { padding: 0; min-height: auto; }
+      .misdx .v3-hero h1 { font-size: 36pt; }
+      .md-reveal, .md-next, .md-print-note, .misdx #sources .v3-actions { display: none !important; }
+      .md-note[hidden] { display: block !important; }
+      .md-note { font-size: 12pt; animation: none !important; }
+      .md-tab, .md-sheet, .md-heading, .misdx .md-lines li { box-shadow: none; padding: 6pt 0; }
+      .md-file, .md-diagnoses details { break-inside: avoid; }
+      .misdx .ry-ashfield { overflow: visible; }
+      .misdx .md-diagnoses summary strong { font-size: 12pt; }
+    }
+  </style>
   <!-- jQuery -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Misdiagnosed & Misunderstood?",
-    "description": "How trauma can mimic or sit underneath common mental health diagnoses, and why screening for it changes what treatment can reach.",
+    "headline": "When Trauma Is Misdiagnosed",
+    "description": "Austan Sloan on the gap between looking functional and being okay. Explore seven diagnoses, how trauma can be missed, and questions to take to your next appointment.",
     "url": "https://recover-you.ca/misdiagnosed",
     "author": { "@type": "Person", "name": "Austan Sloan" },
     "publisher": { "@type": "Organization", "name": "Recover-You" },
@@ -185,7 +282,6 @@
             <li class="nav-item"><a class="nav-link" href="dsm-explained">DSM vs ICD (Diagnosis Explained)</a></li>
             <li class="nav-item"><a class="nav-link" href="better-model-of-care">What Better Care Requires</a></li>
             <li class="nav-item"><a class="nav-link" href="trauma-avoidant">When Trauma Is Avoided</a></li>
-            <li class="nav-item"><a class="nav-link" href="compassionate-care">Compassionate Care: A Critique</a></li>
           </ul>
         </li>
 
@@ -253,458 +349,251 @@
     <div id="smooth-wrapper" class="pushable-content">
       <div id="smooth-content">
 
-        <!-- ============================= HERO ============================= -->
-        <section class="ry-page-hero" id="page-hero">
-          <div class="ry-page-hero__bg" style="background-image:url('images/webp/misdiagnosed-bg.webp');"></div>
-          <div class="ry-page-hero__scrim"></div>
-          <div class="container ry-page-hero__inner">
-            <div class="row"><div class="col-12 col-lg-9">
-              <span class="ry-hero-eyebrow">A Critical Lens</span>
-              <h1 class="ry-page-hero__title">Misdiagnosed &amp; Misunderstood?</h1>
-              <p class="ry-page-hero__sub">How Trauma Hides in Plain Sight</p>
-            </div></div>
-          </div>
-          <a class="ry-scroll-cue" href="#why" aria-label="Scroll to begin"><span class="icon-chevron-down"></span></a>
-        </section>
-
-        <!-- ==================== EXPLAINED, NOT UNDERSTOOD ==================== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="why">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-readtime">16 min read</span>
-                <a class="ry-pdf-card" href="assets/website-pdfs/When-Trauma-Is-Misdiagnosed.pdf" download="When-Trauma-Is-Misdiagnosed-Recover-You.pdf" data-fathom-event="download-pdf-when-trauma-is-misdiagnosed" aria-label="Download the full Misdiagnosed and Misunderstood page as a printable PDF, 8 pages, 347 KB">
-                  <span class="ry-pdf-card__icon" aria-hidden="true">PDF</span>
-                  <span class="ry-pdf-card__body">
-                    <span class="ry-pdf-card__eyebrow">Prefer paper?</span>
-                    <span class="ry-pdf-card__title">Take this entire page with you</span>
-                    <span class="ry-pdf-card__sub">The complete guide, formatted for print. Read it offline, annotate it, or hand it to someone who needs it.</span>
-                    <span class="ry-pdf-card__meta"><span>PDF</span><span>8 pages</span><span>347 KB</span><span>Free</span></span>
-                  </span>
-                  <span class="ry-pdf-card__action">Download &darr;</span>
-                </a>
-                <h2 class="ry-eyebrow-h"><span class="ry-slash">//</span> <strong>If the labels kept stacking</strong> but nothing ever resolved &mdash; <span class="ry-hl">there&rsquo;s a reason.</span> How trauma disguises itself as <span class="ry-hl">ADHD, anxiety, BPD,</span> and <span class="ry-hl">more</span> &mdash; and why <strong>treating the symptoms without the root keeps you stuck.</strong></h2>
-                <h3 class="ry-band-title" style="font-size:clamp(24px,3vw,32px);margin:34px 0 18px;">Explained. Not understood.</h3>
-                <div class="ry-prose">
-<p>For years I lived under a tower of diagnoses: ADHD, Generalized Anxiety Disorder, Substance Use Disorder, Suicidal Ideation — at one point even possible autism was mentioned. Each one explained a piece of the puzzle. None of them captured what was actually happening inside me. Together they read like a file folder stuffed with symptoms instead of a story.
-</p><p>On paper, I looked functional. Fast-paced work environment, performed well, kept up socially — alcohol saw to that. Presented as confident. Internally I was in constant crisis. Thoughts racing, chest tight, emotions hovering just under the surface — while every coping mechanism I had was quietly making things worse. It felt like running a marathon with no finish line, no rest, and no explanation for why everything hurt so damn much.</p>
-<p><em>It took me an embarrassingly long time to realize the diagnoses weren't wrong — they were just painfully incomplete.</em> They described the smoke, not the fire. <strong>The real driver was trauma.</strong> Not the obvious kind. The quiet, early, cumulative kind — unrecognized by clinicians and actively avoided by me. Until I faced that, everything else was symptom management: an endless cycle of damage control that never once touched what was actually broken.</p>
-<blockquote class="ry-pullquote">
-<p><span class="ry-hl">This page is about what it costs when a system treats your survival as a disorder — and never once asks what you survived.</span> It's about how trauma shapes brains, bodies, and behaviour <em>in ways that look indistinguishable from discrete mental health diagnoses.</em> And it's about what gets lost — emotionally, psychologically, sometimes permanently — <strong>when we keep fixing the leaks without ever finding the busted pipe.</strong></p>
-</blockquote>
-                </div>
-                <div class="ry-note" style="margin-top:30px;">
-                  <span class="ry-note__label">Before You Keep Reading</span>
-<p>This page isn't here to make you question your diagnosis. It's here to offer context that the system may never have given you — especially if no one ever thought to ask what happened to you before the symptoms started.</p><p>
-            This isn't about blame. It's an honest question: <em>are there pieces of your history you've kept off the table?</em> If the answer is yes, it may be worth sitting with why. Not to tear anything open before you're ready. But because those pieces have a way of quietly holding everything else back for as long as they stay buried.</p>
-                </div>
-              </div>
+        <article class="v3 misdx" aria-labelledby="md-title">
+          <header class="v3-hero" id="page-hero" style="background-image: var(--v3-overlay), url('images/webp/misdiagnosed-bg.webp')">
+            <div class="v3-wrap">
+              <div class="v3-kicker">A critical lens <span>5 min read</span></div>
+              <h1 id="md-title">When trauma is<br><em>misdiagnosed</em></h1>
+              <p class="v3-deck">Lots of what. Zero why.</p>
+              <p class="v3-intro">“I didn’t have trauma. I just had problems. That’s what I told myself. That’s what I believed.”</p>
+              <nav class="v3-links" aria-label="On this page">
+                <a href="#why">Read <span aria-hidden="true">↓</span></a>
+                <a href="#not-defined">Diagnosis Roulette</a>
+                <a href="#symptom-vs-root">Seven diagnoses</a>
+                <a href="#sources">Research <span aria-hidden="true">↓</span></a>
+              </nav>
             </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
+          </header>
 
-        <!-- ==================== DIAGNOSED, BUT NOT DEFINED ==================== -->
-        <section id="not-defined">
-          <div class="container sk__py-l">
-            <div class="row align-items-center justify-content-center">
-              <div class="col-12 col-lg-5 margin-30px-bottom">
-                <figure class="ry-figure" style="margin:0;">
-                  <div class="ry-sheet ry-sheet--plate">
-                    <img src="images/doctor-dont-know.png" alt="Cartoon clinician surrounded by speech bubbles guessing: ADHD? Maybe anxiety? SUD? PTSD possibly? Lol, I dunno..." width="800" height="800" loading="lazy" decoding="async">
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section class="v3-wrap v3-section v3-grid v3-media" id="why">
+              <div>
+                <div class="v3-kicker">01 &nbsp; / &nbsp; Austan Sloan</div>
+                <h2>On paper, I looked functional.</h2>
+                <p>By the time I entered serious treatment, I was already carrying a full roster of diagnoses. ADHD. Generalized anxiety disorder. Substance use disorder. Suicidal thoughts were in the mix, too.</p>
+                <p>ADHD explained the distractibility, the restlessness, the impulsivity. Anxiety explained the overthinking, the tension that never quit, the low-grade certainty that something bad was always about to happen.</p>
+                <p>Substance use disorder needed no explanation.</p>
+                <p>Each one made sense on its own. Together they read like a file folder stuffed with symptoms instead of a story.</p>
+              </div>
+              <div class="md-file" aria-labelledby="md-file-title">
+                <div class="md-tab" id="md-file-title">Austan Sloan &nbsp; / &nbsp; On paper</div>
+                <div class="md-sheet">
+                  <div class="md-heading">
+                    <span>How I presented</span>
+                    <button class="md-reveal" type="button" aria-expanded="false" aria-controls="note-work note-social note-confident" hidden>Show my side</button>
                   </div>
-                  <figcaption>&ldquo;Diagnosis Roulette.&rdquo; Fun for the whole <s>family</s> no one, ever.</figcaption>
-                </figure>
-              </div>
-              <div class="col-12 col-lg-6 offset-lg-1">
-                <div class="ry-prose">
-                  <span class="ry-section-eyebrow"><i>//</i> The Part Nobody Asked About</span>
-                  <h2 class="ry-eyebrow-h">Diagnosed, But <strong>Not Defined</strong></h2>
-<p>By the time I entered serious treatment, I was already carrying a full roster of diagnoses. ADHD explained the distractibility, the restlessness, the impulsivity. Anxiety explained the overthinking, the tension that never quit, the low-grade certainty that something bad was always about to happen. Substance use disorder needed no explanation. And at one point, someone floated the possibility of autism — which, honestly, made a certain kind of sense: the hyperfixation, the social exhaustion, the bone-deep feeling that everyone else had been handed a manual for navigating life at birth while I had apparently been dropped on my head and handed a bill.
-</p><p>And while each label made sense on its own, together they felt like a filing cabinet full of symptoms with no file labelled <em>cause.</em> Lots of what. Zero why.</p>
-<p>In all that time, across all those appointments, not one person thought to ask what had happened to me. The questions were always a variation of the same three:</p>
-<ul class="p-0">
-<li><strong>What I was doing:</strong> Drinking, using, shutting down, spacing out, isolating, blowing up.</li>
-<li><strong>What I struggled with:</strong> Focus, panic, sleep, trust, motivation.</li>
-<li><strong>How I felt:</strong> Anxious, numb, reactive, depressed.</li>
-</ul>
-<p>Nobody asked <em>why.</em> And if they had, I'm not sure I could have told them. I'd already swallowed the story that this was simply who I was — a disjointed brain, an outcast personality, a genuinely chaotic person trying to function in a world that made perfect sense to everyone else and somehow none at all to me. I didn't have trauma. I just had problems. That's what I told myself. That's what I believed.</p>
-<p>The truth — the one that took years and real damage to arrive at — is that those symptoms didn't appear out of nowhere. They were responses. Survival strategies. A nervous system doing exactly what it was built to do after years of exposure to things no child should have to endure, let alone quietly absorb as normal.</p>
-<blockquote class="ry-pullquote">
-<p>Unless trauma is part of the conversation, much of what gets labeled as "disorder" is actually a logical response to pain that nobody ever acknowledged.</p>
-</blockquote>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE QUESTION NO ONE ASKED ==================== -->
-        <section id="screening">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> The Question No One Asked</span>
-                <h2 class="ry-eyebrow-h">If you&rsquo;ve ever been diagnosed &mdash; <strong>were you asked about trauma?</strong></h2>
-                <div class="ry-prose">
-<p>Anxiety, ADHD, depression, borderline personality disorder, Substance Use Disorder — or anything else. Think back to those appointments. Did anyone ask what happened to you? Not what you were struggling with — what <em>happened.</em> Childhood. Safety. The family environment. Experiences that might have shaped how your nervous system learned to read the world.</p><p>
-            For many, the answer is no. And that gap is exactly what this page is about.
-</p>
-                </div>
-
-                <h3 class="ry-band-title" style="font-size:clamp(22px,2.6vw,28px);margin:44px 0 14px;">The Principle</h3>
-                <div class="ry-prose">
-<p>Every time someone receives a mental health diagnosis — <em>especially when there are several at once</em> (GAD + ADHD + Depression, SUD plus anxiety, the whole cluster) — clinicians should screen for childhood or developmental trauma. Not to replace diagnoses or throw out medications. To put the symptoms in context. Because context is the difference between a treatment plan that manages the surface and one that actually reaches the root.
-</p>
-                </div>
-
-                <div class="ry-note" style="margin-top:26px;">
-                  <span class="ry-note__label">Why it matters</span>
-<p>Trauma-driven symptoms don't respond to treatment the way standalone conditions do. You can medicate the anxiety and the anxiety comes back. You can address the ADHD and still feel like you're drowning. You can complete the program and relapse anyway. Not because the treatment failed — because the treatment never asked the right question. When trauma is part of the equation and goes unaddressed, the result is predictable: medication increases, revolving-door appointments, years of care that circles the same drain without ever getting closer to the source.</p>
-                </div>
-
-                <div class="ry-note" style="margin-top:22px;">
-                  <span class="ry-note__label">When to screen &mdash; at minimum</span>
-                  <ul class="ry-screen">
-                    <li class="ry-screen__item"><strong>At first diagnosis:</strong> anxiety, ADHD, depression, BPD, SUD, OCD, or anything that looks like trauma-driven dysregulation.</li>
-                    <li class="ry-screen__item"><strong>When diagnoses multiply:</strong> clusters raise the probability of unresolved trauma significantly. One diagnosis can be coincidence. Three is a pattern worth asking about.</li>
-                    <li class="ry-screen__item"><strong>When treatment stalls:</strong> partial response, frequent medication changes, "it helps but doesn't fix it" — that phrase alone should trigger a trauma screen.</li>
-                    <li class="ry-screen__item"><strong>When red flags appear:</strong> dissociation, hypervigilance, emotional shutdown, attachment ruptures, sleep or arousal extremes that don't respond to standard interventions.</li>
-                    <li class="ry-screen__item"><strong>Any history of adversity:</strong> instability, neglect, abuse, caregiver impairment, persistent threat or chaos during childhood. If it's in the history, it belongs in the assessment.</li>
+                  <ul class="md-lines">
+                    <li>Performed well in a fast-paced work environment.
+                      <span class="md-note" id="note-work">It felt like running a marathon with no finish line, no rest, and no explanation for why everything hurt so damn much.</span>
+                    </li>
+                    <li>Kept up socially.
+                      <span class="md-note" id="note-social">Alcohol saw to that.</span>
+                    </li>
+                    <li>Presented as confident.
+                      <span class="md-note" id="note-confident">Internally I was in constant crisis. Thoughts racing, chest tight, emotions hovering just under the surface.</span>
+                    </li>
                   </ul>
                 </div>
-
-                <blockquote class="ry-pullquote"><strong>Bottom line:</strong> Whatever the label &mdash; and especially when there are several &mdash; <em>screen for trauma first.</em> Medication can stabilize. Therapy can reframe. But neither one heals what nobody has named yet.</blockquote>
-
-                <div class="ry-prose">
-<p>The cards below show how trauma presents through the lens of common diagnoses — ADHD, anxiety, depression, SUD, BPD, OCD, ODD. They're illustrations, not replacements for clinical assessment. The point isn't to hand you a new label. It's to show you what the current ones might be missing.</p>
-                </div>
+                <p class="md-caption">My recollection, in my own words.</p>
               </div>
-            </div>
+            </section>
           </div>
-        </section>
 
-        <!-- ==================== SYMPTOM VS ROOT CAUSE ==================== -->
-        <section class="ry-diptych-section" id="symptom-vs-root">
-          <div class="ry-diptych-section__bg" style="background-image:url('images/webp/misdiagnosed-bg2.webp');"></div>
-          <div class="ry-diptych-section__scrim"></div>
-          <div class="container sk__py-l position-relative">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Symptom vs <strong>Root Cause</strong>: Trauma in Disguise</h2>
+          <section class="v3-band" id="not-defined">
+            <div class="v3-wrap v3-section v3-grid v3-media">
+              <figure class="md-cartoon">
+                <a href="images/doctor-dont-know.png" aria-label="Open the original Diagnosis Roulette cartoon full size" target="_blank" rel="noopener">
+                  <img src="images/doctor-dont-know.png" width="800" height="800" alt="A doctor guesses, “ADHD? Maybe anxiety? SUD? PTSD possibly?” His final speech bubble reads, “Lol, I dunno… You’re f*cked!”" loading="lazy" decoding="async">
+                </a>
+                <figcaption>“Diagnosis Roulette.” Fun for the whole <s>family</s> no one, ever.</figcaption>
+              </figure>
+              <div>
+                <div class="v3-kicker">02 &nbsp; / &nbsp; Diagnosis Roulette</div>
+                <h2>At one point, someone floated the possibility of autism.</h2>
+                <p>Which, honestly, made a certain kind of sense. The hyperfixation. The social exhaustion. The bone-deep feeling that everyone else had been handed a manual for navigating life at birth while I had apparently been dropped on my head and handed a bill.</p>
+                <p>In all that time, across all those appointments, the questions were always a variation of the same three.</p>
+                <dl class="md-questions">
+                  <dt>What was I doing?</dt><dd>Drinking, using, shutting down, spacing out, isolating, blowing up.</dd>
+                  <dt>What did I struggle with?</dt><dd>Focus, panic, sleep, trust, motivation.</dd>
+                  <dt>How did I feel?</dt><dd>Anxious, numb, reactive, depressed.</dd>
+                </dl>
+                <p class="v3-punch">Nobody asked why.</p>
               </div>
             </div>
+          </section>
 
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <div class="ry-prose">
-                  <h3 class="ry-band-title" style="font-size:clamp(22px,2.6vw,28px);margin-bottom:12px;">Symptom Whack-A-Mole</h3>
-<p>Trauma doesn't always look like trauma. It's not always flashbacks, nightmares, or visible damage. More often it shows up quietly — in the behaviours you've written off as personality, in the diagnoses that keep stacking without anything ever resolving, in the exhausting sense that you've tried everything and nothing quite reaches whatever is actually wrong. What gets labeled as ADHD, anxiety, depression, BPD, or OCD is sometimes exactly that. And sometimes it's a nervous system that learned survival so thoroughly it never got the signal that the threat was over.
-</p>
+          <section class="v3-wrap v3-section v3-narrow" id="screening">
+            <div class="v3-kicker">03 &nbsp; / &nbsp; The part I left out</div>
+            <h2>And if they had, I’m not sure I could have told them.</h2>
+            <p>I’d already swallowed the story that this was simply who I was. A disjointed brain, an outcast personality, a genuinely chaotic person trying to function in a world that made perfect sense to everyone else and somehow none at all to me.</p>
+            <p>It took me an embarrassingly long time to realize how much those diagnoses got right. And how painfully incomplete the picture still was.</p>
+            <p>For me, the real driver was trauma. The quiet, early, cumulative kind. Unrecognized by clinicians and actively avoided by me.</p>
+            <p class="v3-quote v3-callout">I didn’t have trauma. I just had problems.</p>
+            <p>If someone had put a little box beside the word <em>trauma</em> and asked me to check it, what do you think I’d have done?</p>
+            <p>Now try asking what happened in my house when somebody got angry. Or what I had to do to get through a day that looked perfectly ordinary from the outside.</p>
+            <p>Those are very different questions.</p>
+          </section>
+
+          <section class="md-overlap" id="symptom-vs-root">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">04 &nbsp; / &nbsp; Symptom Whack-A-Mole</div>
+              <h2>“I can’t concentrate.”</h2>
+              <div class="v3-grid md-example">
+                <div>
+                  <p>Imagine a kid who misses half the lesson. Ask what the teacher said and he can’t tell you.</p>
+                  <p>Ask who walked past the classroom, which two kids are getting into it behind him and whether the teacher’s getting pissed off.</p>
+                  <p class="v3-punch">He might be able to tell you all three.</p>
                 </div>
-                <div class="ry-note">
-                  <span class="ry-note__label">Important note</span>
-<p>Nothing on this page is meant to suggest that ADHD, GAD, Depression, BPD, OCD, or Substance Use Disorder aren't real, valid, clinically distinct conditions. They are. Each has its own diagnostic criteria, its own neurobiological basis, and its own evidence-based treatment path. They can — and often do — exist completely independently of trauma.</p><p>
-              The point here is narrower and more specific: trauma can mimic, amplify, or sit underneath these presentations in ways that go undetected when no one asks about it. When that happens, treatment addresses the surface while the root continues doing what roots do — feeding everything above it. The goal isn't to replace one diagnosis with another. It's to make sure the full picture is in the room.</p>
+                <div>
+                  <p>So where was his attention?</p>
+                  <p>Maybe he’s watching for trouble. Maybe he has ADHD. Maybe he was up half the night. Maybe the kids behind him really are giving him a hard time.</p>
+                  <p>We don’t know. We’ve got one observation and a hell of a lot of questions. Ask the kid.</p>
                 </div>
-                <ul class="ry-jumpnav" style="margin-top:34px;">
-                  <li><a href="#dx-sud">SUD</a></li>
-                  <li><a href="#dx-adhd">ADHD</a></li>
-                  <li><a href="#dx-anxiety">Anxiety</a></li>
-                  <li><a href="#dx-depression">Depression</a></li>
-                  <li><a href="#dx-bpd">BPD</a></li>
-                  <li><a href="#dx-odd">ODD</a></li>
-                  <li><a href="#dx-ocd">OCD</a></li>
+              </div>
+              <div class="md-diagnoses">
+                <h3>Seven diagnoses. A second question for each.</h3>
+                <p>These examples are made up. A diagnosis can be wrong. It can also be right and still leave a lot unexplained. Each condition below can occur without a history of trauma, and each can coexist with trauma-related difficulties.</p>
+                <details id="dx-sud">
+                  <summary><span><strong>Substance use disorder</strong> “I drink so I can walk into the room.”</span></summary>
+                  <p class="md-ask">What does the first drink make possible, and what does the rest of the night cost you?</p>
+                  <p>It’s worth asking about both the relief and the loss of control. Someone can need help with substance use and PTSD at the same time. Neither has to wait for the other to disappear.</p>
+                  <p class="md-safety"><strong>A safety note.</strong> After a break from opioids, tolerance can drop. Returning to a previously used amount can cause a fatal overdose.</p>
+                  <p><a href="https://www.ptsd.va.gov/professional/treat/cooccurring/tx_sud_va.asp" target="_blank" rel="noopener">Treating both conditions ↗</a> · <a href="https://www.canada.ca/en/health-canada/services/opioids/opioids-use-disorder-treatment.html" target="_blank" rel="noopener">Health Canada on tolerance ↗</a></p>
+                </details>
+                <details id="dx-adhd">
+                  <summary><span><strong>ADHD</strong> “I read the same paragraph six times.”</span></summary>
+                  <p class="md-ask">When did that start? What happens at home, at work, or on a day when you’ve slept well and feel safe?</p>
+                  <p>An ADHD assessment looks for a persistent pattern that began in childhood and affects more than one setting. Anxiety, poor sleep and traumatic stress can also make it hard to focus. You can have ADHD and be on alert.</p>
+                  <p><a href="https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know" target="_blank" rel="noopener">How ADHD is assessed ↗</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/34392781/" target="_blank" rel="noopener">Trauma histories in adults with ADHD ↗</a></p>
+                </details>
+                <details id="dx-anxiety">
+                  <summary><span><strong>Anxiety</strong> “I’m always waiting for the other shoe to drop.”</span></summary>
+                  <p class="md-ask">What does the worry latch onto? Does it follow you from money to work to your health, or does it spike around particular reminders?</p>
+                  <p>Generalized anxiety can involve hard-to-control worry across many parts of life. Trauma reminders can set off an alarm, too. And sometimes a person is still dealing with a real threat. Ask about that, too.</p>
+                  <p><a href="https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad" target="_blank" rel="noopener">Generalized anxiety disorder ↗</a> · <a href="https://www.nice.org.uk/guidance/ng116/chapter/recommendations" target="_blank" rel="noopener">Recognizing PTSD ↗</a></p>
+                </details>
+                <details id="dx-depression">
+                  <summary><span><strong>Depression</strong> “I’ve stopped answering my friends.”</span></summary>
+                  <p class="md-ask">Do you miss seeing them? Have things you used to love stopped feeling good? Is there something about those particular people you’re avoiding?</p>
+                  <p>Withdrawal can look the same from the outside. Mood, interest, energy, sleep, how long this has lasted and whether you feel safe all matter. Depression and PTSD can occur together.</p>
+                  <p class="md-safety">If you’re thinking about suicide, you can call or text <strong>988</strong> in Canada any time. If you’re in immediate danger, call 911.</p>
+                  <p><a href="https://www.ptsd.va.gov/understand/related/depression_trauma.asp" target="_blank" rel="noopener">Depression and PTSD ↗</a> · <a href="resources-alberta-health#crisis">Crisis support →</a></p>
+                </details>
+                <details id="dx-bpd">
+                  <summary><span><strong>Borderline personality disorder (BPD)</strong> “One change of plans and I’m convinced they’re leaving.”</span></summary>
+                  <p class="md-ask">What did that change mean to you, and is this familiar across relationships or specific to this one?</p>
+                  <p>A clinician assessing BPD looks at patterns over time involving emotions, relationships, self-image and behaviour. Fear of abandonment alone can’t settle the question. A history of trauma is neither required for BPD nor enough to diagnose it.</p>
+                  <p><a href="https://www.nimh.nih.gov/health/publications/borderline-personality-disorder" target="_blank" rel="noopener">Understanding BPD ↗</a> · <a href="attachment">Attachment and relationships →</a></p>
+                </details>
+                <details id="dx-odd">
+                  <summary><span><strong>Oppositional defiant disorder (ODD)</strong> “He refuses to do the work.”</span></summary>
+                  <p class="md-ask">What happened in the minute before he said no? Who can get him started, and what do they do differently?</p>
+                  <p>A child who can’t read the worksheet might prefer a trip to the office to reading it out loud. That’s one possibility. An assessment looks at repeated behaviour, its impact and what else might be going on, including learning difficulties or stress.</p>
+                  <p><a href="https://www.aacap.org/App_Themes/AACAP/docs/facts_for_families/72_children_with_oppositional_defiant_disorder.pdf" target="_blank" rel="noopener">Understanding ODD (PDF) ↗</a> · <a href="https://www.nctsn.org/what-is-child-trauma/trauma-types/complex-trauma/effects" target="_blank" rel="noopener">Traumatic stress in children ↗</a></p>
+                </details>
+                <details id="dx-ocd">
+                  <summary><span><strong>Obsessive-compulsive disorder (OCD)</strong> “I keep going back to check the door.”</span></summary>
+                  <p class="md-ask">What are you afraid will happen if you leave it alone? How long does the relief last once you’ve checked?</p>
+                  <p>OCD can involve intrusive thoughts and repetitive actions or mental rituals that take up time or cause distress. Checking a lock doesn’t tell us whether someone has OCD, feels unsafe for a reason, or is responding to a reminder. An intrusive thought isn’t evidence that an event took place.</p>
+                  <p><a href="https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over" target="_blank" rel="noopener">Understanding OCD ↗</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4346088/" target="_blank" rel="noopener">OCD and trauma review ↗</a></p>
+                </details>
+              </div>
+            </div>
+          </section>
+
+          <div class="ry-ashfield">
+            <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
+            <section id="cost" class="v3-wrap v3-section v3-grid">
+              <div>
+                <div class="v3-kicker">05 &nbsp; / &nbsp; What it cost me</div>
+                <h2>New doctor. New diagnosis. New prescription.</h2>
+                <p class="v3-punch">Same pain, different packaging.</p>
+                <p>It was a treadmill. Faster pace, more effort, same location.</p>
+                <p>Somewhere along the line, a description of what I was struggling with became an explanation of who I was.</p>
+                <p>“This is just who I am.”</p>
+                <p>Once you believe that, what the hell is left to ask?</p>
+              </div>
+              <div>
+                <h3>What I’d like to see change</h3>
+                <p>I want clinicians to make room for a conversation about trauma early on, especially when the diagnoses keep stacking up or somebody keeps coming back saying, “It helps, but it doesn’t fix it.”</p>
+                <p>I’d want them to be just as willing to hear “No,” “I don’t know,” or “I’m not ready to talk about that.”</p>
+                <p>Having several diagnoses doesn’t tell you what happened in childhood. Neither does a treatment that only helped a bit. You don’t have to go looking for a memory to make somebody else’s theory work. Mine included.</p>
+                <p>If medication helps you get through the day, that matters. Talk with your prescriber before <a href="https://www.nimh.nih.gov/health/topics/mental-health-medications" target="_blank" rel="noopener">changing or stopping it</a>.</p>
+              </div>
+            </section>
+          </div>
+
+          <section class="v3-band" id="appointment">
+            <div class="v3-wrap v3-narrow v3-section">
+              <div class="v3-kicker">06 &nbsp; / &nbsp; Your next appointment</div>
+              <h2>Start with the part that keeps getting left out.</h2>
+              <p>Pick one ordinary day. What could somebody have seen you doing? What would they have had absolutely no way of knowing?</p>
+              <p>Here’s a made-up example.</p>
+              <p class="v3-quote v3-callout">“I told you I’m back at work. I didn’t tell you I spend my lunch break in the parking lot trying to pull myself together.”</p>
+              <p>Or, if the details feel like too much right now, try “There’s some history here. Can we talk about how it affects me today and leave the rest for another time?”</p>
+              <p><strong>What would change about the plan if we took that part seriously?</strong></p>
+              <div class="v3-actions">
+                <a href="resources-trauma-therapy">Find a therapist →</a>
+                <a href="resources-alberta-health#crisis">Crisis support →</a>
+              </div>
+            </div>
+          </section>
+
+
+          <section id="sources">
+            <div class="v3-wrap v3-section">
+              <div class="v3-kicker">Research &amp; sources</div>
+              <h2>What a diagnosis can tell you</h2>
+              <details>
+                <summary>Was I misdiagnosed, or did somebody miss part of the story?</summary>
+                <p>Those are different questions. A clinician might conclude the original diagnosis doesn’t fit. They might also confirm it and identify another condition. Or the diagnosis may stay the same while the plan changes to address something important in your history.</p>
+                <p>You can ask which parts of your experience support the diagnosis, what else was considered and what would prompt a review.</p>
+                <p><a id="ref-kessler-1995" href="https://pubmed.ncbi.nlm.nih.gov/7492257/" target="_blank" rel="noopener">Kessler and colleagues on PTSD and co-occurring conditions ↗</a> · <a id="ref-briere-scott-2015" href="https://www.goodreads.com/book/show/1113117.Principles_of_Trauma_Therapy" target="_blank" rel="noopener">Briere and Scott on trauma assessment ↗</a></p>
+              </details>
+              <details>
+                <summary>What does screening for trauma involve?</summary>
+                <p>Asking about experiences is different from screening for symptoms of post-traumatic stress disorder (PTSD). A positive PTSD screen is a reason to look more closely. Diagnosis takes a fuller assessment.</p>
+                <p>When I argue for asking early, that’s my view of what good care should look like. You can ask why a question is being asked, who will see your answer and whether you can come back to it.</p>
+                <p><a href="https://www.ptsd.va.gov/professional/assessment/screens/" target="_blank" rel="noopener">National Center for PTSD on screening ↗</a> · <a href="https://www.nice.org.uk/guidance/ng116/chapter/recommendations" target="_blank" rel="noopener">NICE assessment guidance ↗</a></p>
+              </details>
+              <details>
+                <summary>Can childhood adversity explain ADHD or BPD?</summary>
+                <p>Researchers can find an association between two experiences in a group without knowing what caused either in one person. In a study following twins into young adulthood, Stern and colleagues found an association in childhood but didn’t find support for the claim that abuse or neglect caused adult ADHD.</p>
+                <p>Studies of people with BPD have also documented childhood adversity. You can’t work backwards from a diagnosis to a childhood, or from a childhood to a diagnosis.</p>
+                <p><a id="ref-stern-2018" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6013278/" target="_blank" rel="noopener">Stern and colleagues’ twin study ↗</a> · <a id="ref-szymanski-2011" href="https://doi.org/10.1080/15289168.2011.575704" target="_blank" rel="noopener">Szymanski and colleagues on diagnostic confusion ↗</a> · <a id="ref-zanarini-1997" href="https://pubmed.ncbi.nlm.nih.gov/9247396/" target="_blank" rel="noopener">Zanarini and colleagues on BPD and childhood experiences ↗</a></p>
+              </details>
+              <details>
+                <summary>What about medication and therapy?</summary>
+                <p>Relief matters in its own right. If one part of treatment is working, say so. If another part of life is still a mess, say that too. A response to medication can’t tell you whether you’ve lived through trauma.</p>
+                <p><a href="https://www.nimh.nih.gov/health/topics/mental-health-medications" target="_blank" rel="noopener">Mental health medications and prescriber guidance ↗</a> · <a id="ref-linehan-2015" href="https://www.goodreads.com/book/show/21413263-dbt-skills-training" target="_blank" rel="noopener">Linehan’s DBT Skills Training Manual ↗</a></p>
+              </details>
+              <details>
+                <summary>Further reading on stress, addiction and dissociation</summary>
+                <p>These are background readings. Research on groups can’t tell us what happened to an individual. The specialist dissociation guidelines concern a specific diagnosis and don’t apply to every experience of zoning out.</p>
+                <ul class="md-books">
+                  <li><a id="ref-teicher-nrn-2016" href="https://pubmed.ncbi.nlm.nih.gov/27640984/" target="_blank" rel="noopener">Teicher and colleagues on childhood maltreatment and brain development ↗</a></li>
+                  <li><a id="ref-bremner-2006" href="https://pubmed.ncbi.nlm.nih.gov/17290802/" target="_blank" rel="noopener">Bremner on traumatic stress and the brain ↗</a></li>
+                  <li><a id="ref-heim-nemeroff-2001" href="https://pubmed.ncbi.nlm.nih.gov/11430844/" target="_blank" rel="noopener">Heim and Nemeroff on childhood trauma, mood and anxiety ↗</a></li>
+                  <li><a id="ref-nida-2020" href="https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/preface" target="_blank" rel="noopener">National Institute on Drug Abuse on the science of addiction ↗</a></li>
+                  <li><a id="ref-isstd-2011" href="https://www.tandfonline.com/doi/full/10.1080/15299732.2011.537248" target="_blank" rel="noopener">ISSTD adult dissociative identity disorder treatment guidelines ↗</a></li>
                 </ul>
+              </details>
+              <div class="v3-actions">
+                <a href="assets/website-pdfs/When-Trauma-Is-Misdiagnosed.pdf" download="When-Trauma-Is-Misdiagnosed-Recover-You.pdf" data-fathom-event="download-pdf-when-trauma-is-misdiagnosed">Earlier long-form essay (PDF) ↓</a>
+                <button type="button" data-v3-print hidden>Print this version or save as PDF</button>
+                <a class="v3-top" href="#page-hero">Back to top ↑</a>
               </div>
+              <p class="md-print-note">The earlier essay makes broader claims about trauma. This edition includes the updated research notes and questions for your appointment.</p>
             </div>
-
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <ul class="ry-dx">
-                  <li class="ry-dx__item" id="dx-sud">
-                    <h3 class="ry-dx__name">SUD <span class="ry-dx__q">or Trauma?</span></h3>
-                    <div class="ry-dx__body ry-prose">
-<p>Substance Use Disorder is often the most devastating example of trauma being mistaken for something else. When viewed as a behavioural failure, moral weakness, or character flaw, the entire meaning of addiction is lost. What looks like self-destruction is frequently a form of self-medication — an attempt to manage unbearable internal states that have gone unseen and untreated.</p> <p>When trauma goes unrecognized, treatment focuses on behaviour — detox, abstinence, compliance — rather than the underlying distress that drives it. The result can be tragic: revolving-door rehab, punitive relapse responses, and people dying from misunderstood pain.</p> <blockquote class="ry-pullquote"> <p><strong>When addiction is treated as a moral or behavioural issue instead of a trauma-driven regulation issue, outcomes can be devastating.</strong> People are shamed for survival responses, punished for pain, and left to face withdrawal, stigma, and relapse in isolation.</p> </blockquote>
-                    </div>
-                    <ul class="ry-dx__lens">
-                      <li><strong>Craving and compulsion:</strong> not moral collapse, but a desperate bid for nervous system regulation.</li>
-                      <li><strong>Loss of control:</strong> rooted in neuroadaptation — the brain’s hijacked reward and stress systems.</li>
-                      <li><strong>Relapse cycles:</strong> not lack of willpower, but a reflection of unresolved pain and dysregulation. Note: relapse after a period of abstinence carries real physical risk — tolerance drops, and the dose that once felt manageable can be fatal. If you relapse, please reach out for support immediately.</li>
-                      <li><strong>Shame and secrecy:</strong> survival strategies born from stigma and isolation, not deceit.</li>
-                    </ul>
-                    <div class="ry-dx__clinical">
-                      <span class="ry-dx__clinical-label">Clinically</span>
-                      <p>Substance Use Disorder involves impaired control, compulsive use, and continued behaviour despite consequences. But trauma research reframes it as a maladaptive coping mechanism rooted in neurobiological changes to reward, stress, and attachment systems — the nervous system’s attempt to regulate what the environment never did.</p>
-                    </div>
-                  </li>
-                  <li class="ry-dx__item" id="dx-adhd">
-                    <h3 class="ry-dx__name">ADHD <span class="ry-dx__q">or Trauma?</span></h3>
-                    <div class="ry-dx__body ry-prose">
-<p>What gets labeled as <em>inattention</em> or <em>impulsivity</em> can actually be the after-image of chronic hypervigilance. A traumatized brain isn’t lazy—it’s exhausted from years of scanning for danger and struggling to prioritize in an unsafe world. What looks like “not trying hard enough” is often the nervous system redirecting energy toward threat detection instead of executive function.</p>
-                    </div>
-                    <ul class="ry-dx__lens">
-                      <li><strong>Difficulty focusing:</strong> not a lack of interest, but a nervous system hijacked by alert mode.</li>
-                      <li><strong>Impulsivity:</strong> survival reflexes that once protected against unpredictability.</li>
-                      <li><strong>Hyperactivity:</strong> internal restlessness trying to burn off stored adrenaline.</li>
-                      <li><strong>Daydreaming or zoning out:</strong> a dissociative “safety bubble” when overwhelm hits.</li>
-                    </ul>
-                    <p class="ry-dx__note"><em>Note:</em> Trauma can mimic or worsen ADHD symptoms, but the two can also coexist. Early adversity can amplify executive function challenges in people who already have genuine neurodevelopmental differences.</p>
-                    <div class="ry-dx__clinical">
-                      <span class="ry-dx__clinical-label">Clinically</span>
-                      <p>ADHD is defined as a neurodevelopmental disorder marked by persistent patterns of inattention, hyperactivity, and impulsivity, often associated with dysregulation of dopamine/norepinephrine signaling in frontostriatal circuits (prefrontal cortex and basal ganglia).</p>
-                    </div>
-                    <div class="ry-dx__reading">
-                      <span class="ry-dx__reading-label">Related reading</span>
-                      <ul>
-                        <li><a class="ry-hl" href="https://childmind.org/article/is-it-adhd-or-trauma/" rel="noopener" target="_blank">Is it ADHD or trauma? — Child Mind Institute</a> – overview of how trauma can mimic or exacerbate ADHD-like symptoms in everyday life.</li>
-                        <li><a class="ry-hl" href="https://psychcentral.com/adhd/adhd-and-trauma" rel="noopener" target="_blank">Are ADHD and Trauma Connected? — PsychCentral</a> – accessible discussion of evidence linking childhood trauma and attentional problems.</li>
-                        <li><a class="ry-hl" href="https://pubmed.ncbi.nlm.nih.gov/34392781/" rel="noopener" target="_blank">Childhood Trauma in Adults with ADHD is Associated with Comorbid Anxiety Disorders and Functional Impairment — Peleikis et al. (2022)</a> – peer-reviewed study showing that nearly half of adult ADHD patients report childhood trauma, and that trauma history predicts greater comorbidity and functional impairment.</li>
-                      </ul>
-                    </div>
-                  </li>
-                  <li class="ry-dx__item" id="dx-anxiety">
-                    <h3 class="ry-dx__name">Anxiety <span class="ry-dx__q">or Trauma?</span></h3>
-                    <div class="ry-dx__body ry-prose">
-<p>Chronic anxiety is often the echo of a body that learned the world was not safe. It’s often less a malfunction than a form of body-based memory. Many trauma survivors don’t realize that their constant vigilance is their nervous system trying to prevent past chaos from repeating.</p>
-                    </div>
-                    <ul class="ry-dx__lens">
-                      <li><strong>Constant worry:</strong> a conditioned survival loop, not weakness.</li>
-                      <li><strong>Racing thoughts:</strong> cognitive overdrive to stay one step ahead of danger.</li>
-                      <li><strong>Trouble sleeping:</strong> hyperarousal that keeps the guard up through the night.</li>
-                      <li><strong>Somatic symptoms:</strong> the body <em>speaking</em> the story the mind buried.</li>
-                    </ul>
-                    <div class="ry-dx__clinical">
-                      <span class="ry-dx__clinical-label">Clinically</span>
-                      <p>Anxiety disorders involve excessive fear/worry that is disproportionate to actual threat, linked to heightened amygdala reactivity and dysregulated sympathetic arousal with impaired prefrontal inhibition of threat responses.</p>
-                    </div>
-                    <div class="ry-dx__reading">
-                      <span class="ry-dx__reading-label">Related reading</span>
-                      <ul>
-                        <li><a class="ry-hl" href="https://www.oxjournal.org/from-childhood-to-adulthood-the-impacts-of-trauma-on-anxiety-disorders/" rel="noopener" target="_blank">From Childhood to Adulthood: The Impacts of Trauma on Anxiety Disorders — OxJournal</a> – an accessible overview of how early trauma can reshape brain development and elevate long-term anxiety risk.</li>
-                        <li><a class="ry-hl" href="https://pubmed.ncbi.nlm.nih.gov/30867476/" rel="noopener" target="_blank">The Impact of Early Life Stress on Anxiety Symptoms in Late Adulthood — Lähdepuro et al. (2019)</a> – peer-reviewed longitudinal study showing that childhood emotional and physical trauma significantly predict increased anxiety decades later.</li>
-                        <li><a class="ry-hl" href="https://www.psychologytoday.com/ca/basics/anxiety/the-causes-of-anxiety" rel="noopener" target="_blank">The Causes of Anxiety — Psychology Today</a> – general-audience explanation noting that traumatic experiences in childhood and adulthood can drive chronic anxiety.</li>
-                      </ul>
-                    </div>
-                  </li>
-                  <li class="ry-dx__item" id="dx-depression">
-                    <h3 class="ry-dx__name">Depression <span class="ry-dx__q">or Trauma?</span></h3>
-                    <div class="ry-dx__body ry-prose">
-<p>What's called "depression" can sometimes look like the body's emergency brake — after sustained stress or threat, the system may collapse into withdrawal and shutdown. This is one lens clinicians and researchers use to understand how trauma and depression intersect; it doesn't explain all depression, and the mechanisms are still actively studied. But for trauma survivors, the overlap between shutdown and depressive symptoms is real and often goes unexamined.</p>
-                    </div>
-                    <ul class="ry-dx__lens">
-                      <li><strong>Lack of motivation:</strong> the nervous system conserving energy for survival.</li>
-                      <li><strong>Emotional numbness:</strong> a form of self-anesthesia against chronic pain.</li>
-                      <li><strong>Feelings of worthlessness:</strong> internalized shame from unmet attachment needs.</li>
-                      <li><strong>Suicidal ideation:</strong> often an attempt to escape unbearable internal pain. If this is present, please contact a crisis line now — not later. In Canada, call or text 988, available 24/7.</li>
-                    </ul>
-                    <div class="ry-dx__clinical">
-                      <span class="ry-dx__clinical-label">Clinically</span>
-                      <p>Major Depressive Disorder features persistent low mood and anhedonia with changes in sleep, appetite, cognition, and energy, often associated with altered monoamine signaling, overactive stress pathways, and reduced activity in reward circuitry.</p>
-                    </div>
-                    <div class="ry-dx__reading">
-                      <span class="ry-dx__reading-label">Related reading</span>
-                      <ul>
-                        <li><a class="ry-hl" href="https://www.ptsd.va.gov/understand/related/depression_trauma.asp" rel="noopener" target="_blank">Depression, Trauma, and PTSD — National Center for PTSD</a> – authoritative overview describing how depression commonly develops after trauma and often co-occurs with PTSD in trauma survivors.</li>
-                        <li><a class="ry-hl" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4677006/" rel="noopener" target="_blank">Childhood Trauma and Its Relation to Chronic Depression in Adulthood — Negele et al. (2015)</a> – peer-reviewed study showing strong links between early-life trauma and later-life depression.</li>
-                        <li><a class="ry-hl" href="https://www.psychologytoday.com/ca/blog/finding-new-home/201904/why-do-trauma-survivors-develop-depression" rel="noopener" target="_blank">Why Do Trauma Survivors Develop Depression? — Psychology Today</a> – discussion-oriented article exploring behavioural and psychological pathways from trauma to depression.</li>
-                      </ul>
-                    </div>
-                  </li>
-                  <li class="ry-dx__item" id="dx-bpd">
-                    <h3 class="ry-dx__name">BPD <span class="ry-dx__q">or Trauma?</span></h3>
-                    <div class="ry-dx__body ry-prose">
-<p>Traits commonly labeled as Borderline Personality Disorder often overlap with the scars of early attachment trauma. The emotional storms, unstable identity, and push–pull patterns aren't signs of manipulation or volatility—they often trace back to a nervous system primed for abandonment and threat.</p> <p>The diagnosis itself is legitimate and can be helpful for some. In clinical practice, BPD assessments typically do explore childhood adversity and attachment history—it's part of understanding the presentation. But understanding the trauma roots behind these reactions can shift the focus from pathology to pain, opening the door to more compassionate, effective care.</p>
-                    </div>
-                    <ul class="ry-dx__lens">
-                      <li><strong>Intense emotional swings:</strong> survival responses misfiring in relationships.</li>
-                      <li><strong>Fear of abandonment:</strong> the child's terror of disconnection replayed in adulthood.</li>
-                      <li><strong>Identity confusion:</strong> adaptive shapeshifting to preserve attachment.</li>
-                      <li><strong>Impulsivity and relationship chaos:</strong> unhealed attachment panic, not pathology.</li>
-                    </ul>
-                    <p class="ry-dx__note"><em>Note:</em> BPD is included here not to dismiss the diagnosis, but to highlight how deeply intertwined it is with developmental trauma—and why addressing that trauma directly often transforms treatment outcomes.</p>
-                    <div class="ry-dx__clinical">
-                      <span class="ry-dx__clinical-label">Clinically</span>
-                      <p>Borderline Personality Disorder is defined by pervasive instability of affect, relationships, and self-image with impulsivity and recurrent interpersonal crises, linked to affective dysregulation, heightened threat sensitivity, and attachment system reactivity.</p>
-                    </div>
-                    <div class="ry-dx__reading">
-                      <span class="ry-dx__reading-label">Related reading</span>
-                      <ul>
-                        <li><a class="ry-hl" href="https://www.scientificamerican.com/article/borderline-personality-disorder-may-be-rooted-in-trauma/" rel="noopener" target="_blank">BPD May Be Rooted in Trauma — Scientific American</a> – a well-written, accessible overview showing how childhood adversity and attachment trauma may underlie traits commonly diagnosed as BPD.</li>
-                        <li><a class="ry-hl" href="https://pubmed.ncbi.nlm.nih.gov/36723424/" rel="noopener" target="_blank">A Systematic Review of the Association Between Early Childhood Trauma and Borderline Personality Disorder — Yuan et al. (2023)</a> – up-to-date peer-reviewed synthesis showing that multiple types of early trauma (abuse, neglect, poly-trauma) are strongly linked to BPD development, supporting a trauma-rooted etiological model.</li>
-                        <li><a class="ry-hl" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8495240/" rel="noopener" target="_blank">The Role of Trauma in Early Onset Borderline Personality Disorder: A Biopsychosocial Perspective — Bozzatello et al. (2021)</a> – evidence-based review exploring how childhood trauma interacts with neurobiological vulnerability (stress response systems, brain development) to produce BPD features.</li>
-                      </ul>
-                    </div>
-                  </li>
-                  <li class="ry-dx__item" id="dx-odd">
-                    <h3 class="ry-dx__name">ODD <span class="ry-dx__q">or Trauma?</span></h3>
-                    <div class="ry-dx__body ry-prose">
-<p>What gets labeled as Oppositional Defiant Disorder is often the survival instinct of a child who never felt safe. “Defiance” is frequently a protective stance—an attempt to control an environment that once felt uncontrollable, unpredictable, or dangerous. Kids who shut down, argue, refuse, or “explode” are often showing us their trauma history, not a conduct problem. This isn’t manipulation. It’s adaptation.</p>
-                    </div>
-                    <ul class="ry-dx__lens">
-                      <li><strong>Chronic arguing or defiance:</strong> a fight response developed in unsafe or chaotic homes.</li>
-                      <li><strong>Refusal to follow rules:</strong> a response to adults who were inconsistent, frightening, or untrustworthy.</li>
-                      <li><strong>Angry outbursts:</strong> emotional overload in a nervous system that never learned safe co-regulation.</li>
-                      <li><strong>Blaming others or externalizing:</strong> learned protection from environments where taking responsibility brought punishment.</li>
-                    </ul>
-                    <div class="ry-dx__clinical">
-                      <span class="ry-dx__clinical-label">Clinically</span>
-                      <p>Oppositional Defiant Disorder is defined by a persistent pattern of angry or irritable mood, argumentative or defiant behaviour, and vindictiveness toward authority figures. Trauma-informed perspectives emphasize that these behaviours often arise from attachment disruption, chronic stress, emotional neglect, or unstable caregiving—making trauma assessment essential before diagnosis.</p>
-                    </div>
-                    <div class="ry-dx__reading">
-                      <span class="ry-dx__reading-label">Related reading</span>
-                      <ul>
-                        <li><a class="ry-hl" href="https://www.nctsn.org/what-is-child-trauma/trauma-types/complex-trauma/effects" rel="noopener" target="_blank">Behavioural Effects of Complex Trauma — NCTSN</a> – explains how defiance, aggression, and refusal often emerge from trauma-driven survival responses rather than “oppositional” behaviour.</li>
-                        <li><a class="ry-hl" href="https://starr.org/2011/oppositional-defiant-disorder-or-trauma/" rel="noopener" target="_blank">Oppositional Defiant Disorder or Trauma? — Starr Commonwealth</a> – a trauma-informed perspective illustrating how children labeled “defiant” are often expressing unmet safety needs or attachment injuries.</li>
-                        <li><a class="ry-hl" href="https://www.claritycgc.org/when-traumatic-stress-looks-like-adhd-or-odd-digging-for-the-root-of-behavior/" rel="noopener" target="_blank">When Traumatic Stress Looks Like ADHD or ODD — Clarity Child Guidance Center</a> – breaks down how traumatic stress can mimic ODD and ADHD symptoms, highlighting the importance of assessing the root cause of behaviour.</li>
-                        <li><a class="ry-hl" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9165763/" rel="noopener" target="_blank">Links Between Childhood Trauma and Oppositional Defiant Behaviors — Jang et al. (2022)</a> – peer-reviewed evidence showing significant associations between early trauma exposure and the externalizing behaviours often diagnosed as ODD.</li>
-                      </ul>
-                    </div>
-                  </li>
-                  <li class="ry-dx__item" id="dx-ocd">
-                    <h3 class="ry-dx__name">OCD <span class="ry-dx__q">or Trauma?</span></h3>
-                    <div class="ry-dx__body ry-prose">
-<p>Trauma can trigger, worsen, or closely resemble OCD — but the relationship runs in both directions. Unresolved trauma can drive compulsive rituals as an attempt to reclaim control; it can also amplify the severity of genuine OCD that was already present. What looks irrational may carry a trauma-born logic — but this is one area where the overlap is complex enough to warrant proper clinical assessment rather than assumptions either way.</p>
-                    </div>
-                    <ul class="ry-dx__lens">
-                      <li><strong>Obsessive thoughts:</strong> intrusive echoes of unresolved fear.</li>
-                      <li><strong>Compulsions or rituals:</strong> symbolic acts to restore agency.</li>
-                      <li><strong>Hyper-responsibility:</strong> a child’s belief that vigilance could prevent harm.</li>
-                      <li><strong>Intrusive thoughts:</strong> involuntary flashbacks disguised as obsession.</li>
-                    </ul>
-                    <p class="ry-dx__note"><em>Note:</em> Trauma-linked rituals often track specific triggers or safety themes and can fluctuate with context; in classic OCD, obsessions and compulsions tend to be persistent and ego-dystonic, showing up even without a trauma cue.</p>
-                    <div class="ry-dx__clinical">
-                      <span class="ry-dx__clinical-label">Clinically</span>
-                      <p>Obsessive–Compulsive Disorder is characterized by intrusive, distressing obsessions and repetitive compulsions performed to reduce anxiety, associated with dysfunction in cortico-striato-thalamo-cortical loops and impaired error-monitoring.</p>
-                    </div>
-                    <div class="ry-dx__reading">
-                      <span class="ry-dx__reading-label">Related reading</span>
-                      <ul>
-                        <li><a class="ry-hl" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4346088/" rel="noopener" target="_blank">Trauma-related obsessive–compulsive disorder: A review — Dykshoorn (2014)</a> – literature review demonstrating OCD is far more common among trauma-exposed individuals than in the general population, and arguing for a trauma-linked subtype of OCD.</li>
-                        <li><a class="ry-hl" href="https://doi.org/10.1016/j.jocrd.2021.100587" rel="noopener" target="_blank">The effect of childhood trauma on the severity of obsessive-compulsive symptoms — Destrée et al. (2021)</a> – empirical study finding a strong association between trauma history and higher OCD symptom severity across clinical and nonclinical samples.</li>
-                        <li><a class="ry-hl" href="https://www.psychcentral.com/ocd/ocd-and-trauma" rel="noopener" target="_blank">Can childhood trauma trigger or worsen OCD? — PsychCentral (2022)</a> – a reader-friendly explanation that outlines how stressful and traumatic life events often precede OCD onset or exacerbation, offering a trauma-informed lens for understanding obsessions and compulsions.</li>
-                      </ul>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== THE COST ==================== -->
-        <!-- ===== ash field: the last stretch before Where to Next ===== -->
-        <div class="ry-ashfield">
-          <canvas class="ry-ash-canvas" aria-hidden="true"></canvas>
-
-        <section id="cost">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Why Understanding the Trauma Connection Matters</span>
-                <h2 class="ry-eyebrow-h">The Cost of <strong>Surface-Level Care</strong></h2>
-                <div class="ry-prose">
-<p>When symptoms like anxiety, depression, or ADHD are treated in isolation — without anyone ever asking about trauma — the path to healing doesn't just get harder. For a lot of people, it becomes a treadmill. Faster pace, more effort, same location.
-</p><p>If your diagnosis is a survival response rooted in trauma, treating only the symptom isn't treatment. It's maintenance. It's clinically endorsed rumination dressed up as care — and it can go on for years before anyone stops to ask whether the foundation was ever actually looked at.</p>
-<p>When trauma is the missing piece, here's what gets lost:</p>
-                </div>
-                <ol class="ry-cost">
-                    <li class="ry-cost__item">
-                      <div class="ry-cost__body"><strong>Endless Treatment Loops:</strong> Without addressing the root, symptom-based care — medication adjustments, surface-level coping skills, another referral to another specialist — offers only temporary relief before the same thing resurfaces. New doctor. New diagnosis. New prescription. Same pain, different packaging. The system keeps moving you forward without ever moving you through.</div>
-                    </li>
-                    <li class="ry-cost__item">
-                      <div class="ry-cost__body"><strong>Medication as a Mute Button:</strong> Medication can stabilize — and sometimes that stability is exactly what someone needs to do the deeper work. But when it's used to suppress trauma-driven symptoms without ever addressing the source, it doesn't heal anything. It turns down the volume. And the quieter the signal gets, the easier it becomes to stop looking for what's causing it.</div>
-                    </li>
-                    <li class="ry-cost__item">
-                      <div class="ry-cost__body"><strong>Shame That Calcifies Into Identity:</strong> When a label is all you're given — ADHD, anxiety, depression, "treatment-resistant" — it's almost inevitable that you start wearing it. <em>This is just who I am. My brain is broken. I can't be fixed.</em> Without context, symptoms become character flaws. Without context, survival adaptations become personal failures. And shame that goes unnamed tends to quietly run the show for decades.</div>
-                    </li>
-                    <li class="ry-cost__item">
-                      <div class="ry-cost__body"><strong>The Shift That Changes Everything:</strong> Trauma reframes the central question — from <em>"What is wrong with me?"</em> to <em>"What happened to me?"</em> That's not a small linguistic adjustment. It's the difference between a life spent trying to fix a broken self and a life spent healing an injured one. The first is exhausting and usually impossible. The second is hard — but it has a direction. And direction is what recovery is actually built on.</div>
-                    </li>
-                </ol>
-                <div class="ry-prose">
-<p>The diagnoses may have been accurate. The treatment may have been well-intentioned. But accurate and well-intentioned aren't enough when the real driver is sitting in a part of the history nobody thought to open.
-</p>
-                </div>
-                <blockquote class="ry-pullquote">That&rsquo;s not a failure of the people who tried to help. <strong>It&rsquo;s a failure of a system that still doesn&rsquo;t ask the most important question first.</strong></blockquote>
-              </div>
-            </div>
-          </div>
-        </section>
-        </div>
-        <!-- /.ry-ashfield -->
-
-
-        <!-- ==================== WHERE TO NEXT ==================== -->
-        <section id="where-next">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-8 text-center">
-                <h2 class="ry-band-title">Where to Next?</h2>
-                <p class="ry-lede" style="text-align:center;">Follow the next step in order, or branch out into related topics.</p>
-              </div>
-            </div>
-            <div class="row justify-content-center">
-              <div class="col-12 col-xl-11">
-                <div class="ry-next-grid">
-                  <a class="ry-next-card ry-next-card--up ry-reveal" data-reveal="up" style="--i:0" href="disease-of-addiction">
-                    <span class="ry-next-card__label">Up Next</span>
-                    <div class="ry-next-card__title">Disease or Disorder?</div>
-                    <p>How understanding addiction evolved — and why the framework still matters.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:1" href="dsm-explained">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">The Diagnostic Divide</div>
-                    <p>Why the DSM missed C-PTSD, and how the ICD finally got it right.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:2" href="cptsd-behaviours">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Trauma in Plain Sight</div>
-                    <p>How C-PTSD really appears — in thoughts, habits, relationships, daily life.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                  <a class="ry-next-card ry-reveal" data-reveal="up" style="--i:3" href="trauma-avoidant">
-                    <span class="ry-next-card__label">Explore</span>
-                    <div class="ry-next-card__title">Trauma-Avoidant Care</div>
-                    <p>When 'trauma-informed' becomes a label without substance — how to tell.</p>
-                    <span class="ry-next-card__arrow">Read &rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SOURCES ==================== -->
-        <section id="sources">
-          <div class="container sk__py-l">
-            <div class="row justify-content-center">
-              <div class="col-12 col-lg-10 col-xl-9">
-                <span class="ry-section-eyebrow"><i>//</i> Sources + Further Reading</span>
-                <ol class="ry-sources">
-                  <li id="ref-szymanski-2011">Szymanski, K., Sapanski, L., &amp; Conway, F. (2011). <strong>Trauma and ADHD — association or diagnostic confusion? A clinical perspective.</strong> <em>Journal of Infant, Child, and Adolescent Psychotherapy, 10</em>(1), 51–59. Clinical paper documenting how hypervigilance mimics inattention, hyperarousal mimics hyperactivity, and trauma triggers mimic impulsivity — producing ADHD-identical symptom profiles when trauma history is not assessed. Argues that trauma screening must precede ADHD diagnosis in high-ACE populations, directly substantiating this page's central claim about misdiagnosis. <a href="https://doi.org/10.1080/15289168.2011.575704" rel="noopener" target="_blank">View via DOI</a></li>
-                  <li id="ref-kessler-1995">Kessler, R. C., et al. (1995). <strong>Posttraumatic stress disorder in the National Comorbidity Survey.</strong> <em>Journal of Consulting and Clinical Psychology, 63</em>(4), 556–562. Large epidemiological study demonstrating strong associations between PTSD and subsequent onset of mood, anxiety, and substance use disorders, with temporal sequencing suggesting trauma-related pathology may precede these conditions in a substantial subset of cases. <a href="https://pubmed.ncbi.nlm.nih.gov/7492257/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-teicher-nrn-2016">Teicher, M. H., Samson, J. A., Anderson, C. M., &amp; Ohashi, K. (2016). <strong>The effects of childhood maltreatment on brain structure, function and connectivity.</strong> <em>Nature Reviews Neuroscience, 17</em>(10), 652–666. Synthesizes neuroimaging evidence linking adversity types to distinct neural changes — providing the neurobiological basis for why trauma produces symptom profiles that overlap with multiple diagnostic categories simultaneously. <a href="https://pubmed.ncbi.nlm.nih.gov/27640984/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-bremner-2006">Bremner, J. D. (2006). <strong>Traumatic stress: effects on the brain.</strong> <em>Dialogues in Clinical Neuroscience, 8</em>(4), 445–461. Classic overview of how chronic stress and trauma alter the amygdala, hippocampus, and prefrontal cortex — the structural basis for the attention, regulation, and memory symptoms that commonly lead to misdiagnosis when a trauma history is not identified. <a href="https://pubmed.ncbi.nlm.nih.gov/17290802/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-stern-2018">Stern, A., Agnew-Blais, J., Danese, A., et al. (2018). <strong>Associations between abuse/neglect and ADHD: a systematic review and meta-analysis.</strong> <em>Child Abuse &amp; Neglect, 81</em>, 1–10. Systematic review and meta-analysis showing maltreatment is significantly associated with ADHD symptom presentation — foundational for the page's argument about the mimic vs. coexistence distinction and why trauma assessment is not optional. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6013278/" rel="noopener" target="_blank">View on PMC</a></li>
-                  <li id="ref-zanarini-1997">Zanarini, M. C., et al. (1997). <strong>Reported pathological childhood experiences associated with the development of borderline personality disorder.</strong> <em>Comprehensive Psychiatry, 38</em>(3), 167–174. Documents high rates of childhood abuse and neglect in BPD populations — supporting the page's position that BPD symptoms and C-PTSD presentations overlap significantly, and that the distinction matters clinically for treatment direction. <a href="https://pubmed.ncbi.nlm.nih.gov/9247396/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-heim-nemeroff-2001">Heim, C., &amp; Nemeroff, C. B. (2001). <strong>The role of childhood trauma in the neurobiology of mood and anxiety disorders: preclinical and clinical studies.</strong> <em>Biological Psychiatry, 49</em>(12), 1023–1039. Foundational review establishing how HPA-axis dysregulation after early-life stress produces the sustained anxiety and depressive symptoms that are frequently diagnosed as primary mood disorders — without identifying the developmental trauma that set the HPA axis to a permanently elevated state. <a href="https://pubmed.ncbi.nlm.nih.gov/11430844/" rel="noopener" target="_blank">View on PubMed</a></li>
-                  <li id="ref-nida-2020">National Institute on Drug Abuse. (2020). <strong>Drugs, Brains, and Behavior: The Science of Addiction.</strong> NIH. Authoritative primer on reward, stress, and executive control circuits — relevant to why substance use disorders are frequently comorbid with unidentified trauma, and why abstinence alone does not restore normal regulation in survivors. <a href="https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/preface" rel="noopener" target="_blank">Access NIDA Publication</a></li>
-                  <li id="ref-briere-scott-2015">Briere, J. N., &amp; Scott, C. (2015). <strong>Principles of Trauma Therapy: A Guide to Symptoms, Evaluation, and Treatment</strong> (2nd ed.). SAGE Publications. Comprehensive clinical reference covering differential diagnosis and trauma-informed assessment — including how to distinguish trauma symptoms from primary psychiatric conditions and plan treatment accordingly. <a href="https://www.goodreads.com/book/show/1113117.Principles_of_Trauma_Therapy" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-linehan-2015">Linehan, M. M. (2015). <strong>DBT Skills Training Manual</strong> (2nd ed.). Guilford Press. Practical skills framework for emotion regulation and distress tolerance in trauma-related dysregulation — particularly relevant to presentations where affect instability drives misdiagnosis. <a href="https://www.goodreads.com/book/show/21413263-dbt-skills-training" rel="noopener" target="_blank">View on Goodreads</a></li>
-                  <li id="ref-isstd-2011">International Society for the Study of Trauma and Dissociation. (2011). <strong>Guidelines for treating dissociative identity disorder in adults, third revision.</strong> <em>Journal of Trauma &amp; Dissociation, 12</em>(2), 115–187. Phase-oriented, safety-first treatment guidelines for complex dissociative presentations — relevant to the page's discussion of how dissociation is frequently misread as psychosis, attention disorder, or treatment resistance. <a href="https://www.tandfonline.com/doi/full/10.1080/15299732.2011.537248" rel="noopener" target="_blank">View journal article</a></li>
-                </ol>
-                <p class="ry-sources-note">These sources ground the page's claims about how trauma can mimic or amplify ADHD, BPD, OCD, anxiety, depression, and SUD — and why trauma-informed assessment and phase-oriented treatment matter. Educational use only; not medical advice.</p>
-              </div>
-            </div>
-          </div>
-        </section>
+          </section>
+          <nav class="v3-wrap md-next" id="where-next" aria-label="Related reading">
+            <a class="ry-reveal" data-reveal="up" href="disease-of-addiction"><span>Up next</span>Disease or Disorder? →</a>
+            <a class="ry-reveal" data-reveal="up" style="--i:1" href="dsm-explained"><span>Explore</span>The Diagnostic Divide →</a>
+            <a class="ry-reveal" data-reveal="up" style="--i:2" href="cptsd-behaviours"><span>Explore</span>Trauma in Plain Sight →</a>
+            <a class="ry-reveal" data-reveal="up" style="--i:3" href="trauma-avoidant"><span>Explore</span>Trauma-Avoidant Care →</a>
+          </nav>
+        </article>
 
         <section class="ry-ticker-wrap" aria-label="Crisis support numbers">
           <div class="ry-ticker"><div class="ry-ticker-track">
@@ -809,54 +698,51 @@
   <script src="assets/js/ry-nav-fit.js"></script>
 
   <!-- Recover-You custom scripts -->
+  <script src="assets/js/ry-v3.js"></script>
   <script>
-    /* Site-wide reading progress bar */
     (function () {
-      const progress = document.getElementById('reading-progress');
-      const fill = document.getElementById('reading-progress-fill');
-      if (!progress || !fill) return;
-
-      const hero = document.querySelector('.sk__hero-section');
-
-      function getScrollTop() {
-        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      'use strict';
+      const button = document.querySelector('.md-reveal');
+      const notes = document.querySelectorAll('.md-note');
+      function showNotes(show) {
+        notes.forEach(function (note) { note.hidden = !show; });
+        button.setAttribute('aria-expanded', String(show));
+        button.textContent = show ? 'On paper only' : 'Show my side';
       }
-      function getDocHeight() {
-        return Math.max(
-          document.body.scrollHeight, document.documentElement.scrollHeight,
-          document.body.offsetHeight, document.documentElement.offsetHeight,
-          document.body.clientHeight, document.documentElement.clientHeight
-        );
+      showNotes(false);
+      button.hidden = false;
+      button.addEventListener('click', function () {
+        showNotes(button.getAttribute('aria-expanded') !== 'true');
+      });
+      // Keep the transparent drawing on light paper when enlarged.
+      const cartoon = document.querySelector('.md-cartoon a');
+      if (window.HTMLDialogElement && HTMLDialogElement.prototype.showModal) {
+        const zoom = document.createElement('dialog');
+        zoom.className = 'md-zoom';
+        zoom.setAttribute('aria-label', 'Diagnosis Roulette');
+        const close = document.createElement('button');
+        close.type = 'button';
+        close.textContent = 'Close ×';
+        zoom.append(close, cartoon.querySelector('img').cloneNode());
+        document.body.append(zoom);
+        cartoon.setAttribute('aria-haspopup', 'dialog');
+        cartoon.addEventListener('click', function (event) {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          zoom.showModal();
+        });
+        zoom.addEventListener('click', function () { zoom.close(); });
       }
-      function update() {
-        const scrollTop = getScrollTop();
-        const viewportHeight = window.innerHeight;
-        const docHeight = getDocHeight();
-        let startPoint = 0;
-        if (hero) startPoint = hero.offsetTop + hero.offsetHeight;
-
-        const totalReadableDistance = docHeight - viewportHeight - startPoint;
-        const distanceRead = scrollTop - startPoint;
-
-        if (scrollTop > startPoint) {
-          progress.classList.add('is-visible');
-          if (totalReadableDistance <= 0) { fill.style.width = '100%'; return; }
-          let percent = (distanceRead / totalReadableDistance) * 100;
-          percent = Math.max(0, Math.min(percent, 100));
-          fill.style.width = percent + '%';
-        } else {
-          progress.classList.remove('is-visible');
-          fill.style.width = '0%';
-        }
+      // Old bookmarks may point to a diagnosis or to a reference inside a disclosure.
+      function openBookmark() {
+        const target = document.getElementById(location.hash.substring(1));
+        const panel = target && target.closest('.misdx details');
+        if (!panel) return;
+        panel.open = true;
+        requestAnimationFrame(function () { panel.scrollIntoView({block: 'start'}); });
       }
-
-      window.addEventListener('load', update);
-      window.addEventListener('resize', update);
-      window.addEventListener('scroll', function () {
-        if (update.framePending) return;
-        update.framePending = true;
-        window.requestAnimationFrame(function () { update(); update.framePending = false; });
-      }, { passive: true });
+      window.addEventListener('hashchange', openBookmark);
+      window.addEventListener('load', openBookmark);
     })();
   </script>
 
