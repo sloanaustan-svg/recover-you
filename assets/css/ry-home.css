@@ -65,6 +65,7 @@ body::after {
 .ry-curtain-logo {
   display: block;
   width: min(46vw, 480px);
+  aspect-ratio: 932 / 408;
   height: auto;
 }
 
@@ -113,7 +114,7 @@ body::after {
    -------------------------------------------------------------------- */
 .sk__navbar .navbar-brand img,
 #sk__main-logo {
-  height: 40px !important;
+  height: 50px !important;
   width: auto !important;
   max-width: 140px;
 }
@@ -358,6 +359,73 @@ body.sk__scrolling-started .sk__navbar::before {
   mix-blend-mode: screen;
 }
 
+/* The stationary black overlay has transparent lettering and frame.
+   A white backing keeps the same mark visible without video playback. */
+section.ry-home-hero {
+  min-height: max(100svh, 600px);
+  background: #000;
+}
+.ry-home-hero::after, .ry-home-hero > .sk__parallax-fixer { display: none; }
+.ry-film-intro {
+  position: absolute;
+  z-index: 5;
+  top: max(110px, 13svh);
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(84vw, 105svh, 1550px);
+  text-align: center;
+}
+.ry-film-logo {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  background: #000;
+  overflow: hidden;
+}
+.ry-film-logo::before {
+  content: "";
+  position: absolute;
+  inset: 4% 1%;
+  background: white;
+}
+.ry-film-logo img {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+.ry-film-logo video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  clip-path: inset(4% 1%);
+  filter: grayscale(1) brightness(1.45) contrast(.92);
+  opacity: 0;
+}
+.ry-moving .ry-film-logo video { opacity: 1; }
+.ry-home-action {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: clamp(8px, 1.6vh, 24px);
+  width: min(94vw, 33rem);
+}
+@media (max-width: 991.98px) {
+  .ry-film-intro { width: min(96vw, 74svh); top: max(90px, 14svh); }
+}
+@media (max-height: 690px) and (min-width: 992px) {
+  .ry-film-intro { width: min(78vw, 94svh); top: 111px; }
+}
+@media (max-height: 540px) {
+  .ry-film-intro { width: min(94vw, 440px); top: 86px; }
+  section.ry-home-hero { min-height: 665px; }
+}
+@media (max-width: 600px) {
+  .ry-home-action p { max-width: 21rem; }
+  .ry-home-action a { margin-bottom: 5px; }
+}
 .ry-home-hero__texture {
   position: absolute;
   inset: 0;
@@ -814,17 +882,32 @@ h1.ry-home-mega-red-word {
   .ry-scroll-cue { animation: none; }
 }
 
-/* --------------------------------------------------------------------
-   "How Recover-You Helps" — native DarkStar background parallax
-   (.sk__parallax-background-section / -element, same mechanism as the
-   hero and the Mission section further down the page)
-   -------------------------------------------------------------------- */
+/* Keep the image and particles inside the checklist section. */
 .ry-how-it-helps {
-  /* same fix as .ry-mission below: needs its own stacking context or the
-     z-index:-1 background element escapes and hides behind the page */
   position: relative;
   z-index: 0;
   overflow: hidden;
+}
+/* Keep the entire image behind tall checklists, including short viewports.
+   The extra 10% on either end exceeds the maximum scroll displacement. */
+.ry-helps-background {
+  position: absolute;
+  min-height: 0;
+  inset: -10% 0;
+  background: center / cover no-repeat url("../../images/webp/index-brain.webp");
+  pointer-events: none;
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .ry-helps-background {
+      animation: ry-helps-scroll linear both;
+      animation-timeline: view();
+    }
+    @keyframes ry-helps-scroll {
+      from { transform: translateY(-7%); }
+      to { transform: translateY(7%); }
+    }
+  }
 }
 .ry-parallax-overlay {
   position: absolute;
@@ -1432,7 +1515,7 @@ h1.ry-home-mega-red-word {
 .ry-footer .container { position: relative; z-index: 1; }
 .ry-footer a { color: rgba(255,255,255,0.72); text-decoration: none; }
 .ry-footer a:hover { color: var(--ry-red); }
-.ry-footer .ry-footer-logo { max-height: 40px; width: auto; }
+.ry-footer .ry-footer-logo { max-height: 50px; width: auto; }
 .ry-footer .ry-footer-tagline {
   color: rgba(255,255,255,0.5);
   font-size: 13px;
