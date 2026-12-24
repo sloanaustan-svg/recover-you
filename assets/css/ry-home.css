@@ -236,6 +236,13 @@ body.sk__scrolling-started .sk__navbar .navbar-brand img {
 .sk__navbar {
   position: relative;
 }
+/* Keep the expanded menu out of the mobile layout while the off-canvas
+   menu initializes, so the browser measures incoming anchors correctly. */
+@media (max-width: 991.98px) {
+  #main-nav.sk__navbar:not(.hc-nav-original) {
+    display: none;
+  }
+}
 .sk__navbar::before {
   content: "";
   position: absolute;
@@ -882,11 +889,52 @@ h1.ry-home-mega-red-word {
   .ry-scroll-cue { animation: none; }
 }
 
-/* Keep the image and particles inside the checklist section. */
+/* Carry the portrait's black fade into the checklist image. */
+.ry-mission-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  height: clamp(44px, 4vw, 72px);
+  background: #000;
+  color: var(--ry-red);
+  font: 700 1.125rem/1 'Poppins', sans-serif;
+  letter-spacing: .08em;
+  user-select: none;
+}
+.ry-mission-divider::before,
+.ry-mission-divider::after {
+  content: "";
+  width: min(26vw, 220px);
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(255,255,255,.26));
+}
+.ry-mission-divider::after {
+  transform: scaleX(-1);
+}
+
 .ry-how-it-helps {
   position: relative;
   z-index: 0;
   overflow: hidden;
+}
+/* Fade the moving image and its particles together, below the controls. */
+.ry-how-it-helps::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: clamp(124px, 14vw, 210px);
+  background: linear-gradient(#000, rgba(0,0,0,.88) 23%, rgba(0,0,0,.24) 72%, transparent);
+  z-index: 1;
+  pointer-events: none;
+}
+@media (max-width: 991.98px) {
+  #how-it-helps > .container {
+    padding-top: 128px;
+  }
+  #how-it-helps > .ry-hero-particles-toggle {
+    top: 64px;
+  }
 }
 /* Keep the entire image behind tall checklists, including short viewports.
    The extra 10% on either end exceeds the maximum scroll displacement. */
@@ -1411,7 +1459,7 @@ h1.ry-home-mega-red-word {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 34% center;
+  object-position: 50% 34%;
 }
 .ry-mission-overlay {
   position: absolute;
@@ -1421,7 +1469,7 @@ h1.ry-home-mega-red-word {
       #000 0%,
       rgba(0,0,0,.18) 13%,
       rgba(0,0,0,.14) 73%,
-      #000 100%),
+      #000 96%),
     linear-gradient(90deg,
       rgba(0,0,0,.10) 0%,
       rgba(0,0,0,.20) 29%,
@@ -1434,27 +1482,73 @@ h1.ry-home-mega-red-word {
 .ry-mission > .container {
   position: relative;
   z-index: 2;
+  padding-block: clamp(64px, 7vw, 128px);
 }
 .ry-mission__content {
   padding-left: clamp(28px, 4vw, 68px);
   text-shadow: 0 2px 18px rgba(0,0,0,.72);
 }
+.ry-mission-label {
+  font: 700 .8rem/1.5 'Poppins', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  margin-bottom: .6rem;
+  color: #fff;
+}
+.ry-mission-label span {
+  color: var(--ry-red);
+  margin-right: .3em;
+}
+.ry-mission h2 {
+  font-size: clamp(1.65rem, 2.15vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+  margin-bottom: 1.25rem;
+}
 .ry-mission__content > p {
   max-width: 60ch;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #d0d0d0;
+  text-wrap: pretty;
+}
+.ry-mission__content > .ry-mission-thoughts {
+  font-size: 1.08rem;
+  font-style: italic;
+  color: #fff;
+  margin-bottom: 1.4rem;
 }
 .ry-mission blockquote {
-  margin-top: 40px;
-  padding-left: 25px;
+  margin: 1.6rem 0 1rem;
+  padding-left: 1.15rem;
   border-left: 3px solid var(--ry-red);
 }
-.ry-mission-slash { color: var(--ry-red); }
-.ry-mission-sub { color: var(--ry-red); }
-.ry-mission strong.ry-emph {
-  animation: ryPulseGlow 4s ease-in-out infinite;
+.ry-mission blockquote p {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.125rem, 1.35vw, 1.3rem);
+  line-height: 1.45;
+  font-weight: 700;
+  text-wrap: balance;
 }
-@keyframes ryPulseGlow {
-  0%, 100% { text-shadow: 0 0 4px rgba(255,0,0,0.4); }
-  50% { text-shadow: 0 0 12px rgba(255,0,0,0.7); }
+.ry-mission-link {
+  display: inline-block;
+  padding-block: .6rem;
+  font: 700 1rem/1.5 'Lato', sans-serif;
+  color: #fff;
+  text-decoration: underline var(--ry-red);
+  text-underline-offset: .3em;
+  text-wrap: balance;
+}
+.ry-mission-link:hover,
+.ry-mission-link:focus-visible {
+  text-decoration: underline;
+}
+.ry-mission-link:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
 }
 
 @media (max-width: 991.98px) {
@@ -1463,10 +1557,10 @@ h1.ry-home-mega-red-word {
     height: clamp(300px, 70vw, 520px);
     filter: saturate(.68) brightness(.72) contrast(1.06);
     transform: none;
+    mask-image: linear-gradient(#000 58%, transparent);
   }
   .ry-mission-portrait {
-    height: auto;
-    max-width: none;
+    object-position: 46% 30%;
   }
   .ry-mission-overlay {
     background:
@@ -1492,16 +1586,11 @@ h1.ry-home-mega-red-word {
   .ry-mission-photo {
     height: 310px;
   }
-  .ry-mission-portrait {
-    position: absolute;
-    top: 0;
-    left: 46%;
-    width: auto;
-    height: 310px;
-    transform: translateX(-46%);
-  }
   .ry-mission > .container {
     padding-top: 270px !important;
+  }
+  .ry-mission__content {
+    padding-inline: 1.25rem;
   }
 }
 

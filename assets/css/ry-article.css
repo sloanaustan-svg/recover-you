@@ -3029,6 +3029,77 @@ html:not(.ry-js) .ry-barchart__bar { transform: scaleX(1); }
   .ry-zoom-close { top: 6px; right: 6px; }
 }
 
+/* Opt-in viewer for diagrams with small print. Keep controls in reach
+   while the reader moves around the enlarged image. */
+[data-ry-zoom-detail] img { cursor: zoom-in; }
+html:has(.ry-zoom-detail[open]) { overflow: hidden; }
+.ry-zoom-detail[open] {
+  display: flex;
+  flex-direction: column;
+  width: min(96vw, 1400px);
+  height: min(94vh, 1460px);
+  height: min(94dvh, 1460px);
+  max-width: none;
+  max-height: none;
+  overflow: hidden;
+  border: 1px solid #38383d;
+  border-radius: 10px;
+  background: #0b0b0f;
+  color: #fff;
+}
+.ry-zoom-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px 8px 16px;
+  border-bottom: 1px solid #38383d;
+  font: 700 15px/1.25 'Lato', sans-serif;
+}
+.ry-zoom-bar span { margin-right: auto; }
+@media (pointer: coarse) {
+  .ry-zoom-detail.is-zoomed .ry-zoom-bar span::after {
+    content: "Swipe to pan";
+    display: block;
+    color: #c6c6cb;
+    font-size: 13px;
+    font-weight: 400;
+  }
+}
+.ry-zoom-bar button {
+  position: static;
+  flex: none;
+  min-width: 44px;
+  height: 44px;
+  color: #fff;
+  background: #202024;
+  border: 1px solid #55555d;
+  border-radius: 22px;
+  cursor: pointer;
+}
+.ry-zoom-size { padding: 0 16px; font: inherit; }
+.ry-zoom-bar button:hover { border-color: var(--ry-red); }
+.ry-zoom-detail :focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
+.ry-zoom-view {
+  display: flex;
+  flex: 1;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.ry-zoom-view img {
+  flex: none;
+  margin: auto;
+  max-width: min(100%, 1100px);
+  max-height: 100%;
+  height: auto;
+  cursor: zoom-in;
+}
+.ry-zoom-detail.is-zoomed img {
+  width: clamp(640px, 200%, 1400px);
+  max-width: none;
+  max-height: none;
+  cursor: zoom-out;
+}
+
 /* --------------------------------------------------------------------
    .ry-btn--ghost — the secondary action beside a primary one
    Destructive-adjacent actions (Clear, Cancel, Reset) should be
